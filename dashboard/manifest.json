@@ -1,0 +1,16 @@
+{
+  "name":"مایمانی ۲ — Taskmarket Income Agent",
+  "short_name":"مایمانی ۲",
+  "description":"داشبورد وب‌اپ مایمانی ۲ برای مدیریت Claim، Bounty، درآمد و کیف پول Taskmarket",
+  "lang":"fa",
+  "dir":"rtl",
+  "start_url":"./",
+  "scope":"./",
+  "display":"standalone",
+  "orientation":"portrait",
+  "background_color":"#090d18",
+  "theme_color":"#111827",
+  "icons":[
+    {"src":"icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}
+  ]
+}
