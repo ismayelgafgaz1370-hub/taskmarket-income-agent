@@ -36,7 +36,7 @@ execFileSync("node",["src/scan.mjs"],{stdio:"inherit",env:process.env});
 const scan=JSON.parse(readFileSync("dashboard/scan-status.json","utf8"));
 const candidate=scan.candidates?.[0];
 if(!candidate){
-  save("dashboard/agent-status.json",{stage:"idle",stage_fa:"هیچ Claim واجد شرایطی پیدا نشد",updatedAt:new Date().toISOString()});
+  save("dashboard/agent-status.json",{stage:"idle",stage_fa:"هیچ تسک Claim یا Bounty واجد شرایطی پیدا نشد",updatedAt:new Date().toISOString()});
   process.exit(0);
 }
 
@@ -45,7 +45,18 @@ const terms=cli(["task","terms",candidate.id]).data??{};
 const stake=Number(terms.stake??terms.stakeAmount??terms.requiredStake??0)/1e6;
 const claimAction=(detail.pendingActions??[]).find(a=>a.action==="claim"&&a.role==="worker");
 
-if(detail.mode!=="claim"||detail.status!=="open"||!claimAction||stake>Number(process.env.TASKMARKET_MAX_STAKE_USD??"0")){
+if(detail.status!=="open"||stake>Number(process.env.TASKMARKET_MAX_STAKE_USD??"0")){
+  save("dashboard/agent-status.json",{stage:"task_skipped",stage_fa:"شرایط نهایی تسک مناسب نبود",task_id:candidate.id,updatedAt:new Date().toISOString()});
+  process.exit(0);
+}
+
+if(detail.mode==="bounty"){
+  save(activePath,{task_id:candidate.id,title:detail.title??detail.name??String(detail.description??"").slice(0,100),reward_usd:Number(detail.reward??0)/1e6,status:"open",stage:"bounty_ready_to_execute",mode:"bounty",createdAt:new Date().toISOString()});
+  save("dashboard/agent-status.json",{stage:"bounty_selected",stage_fa:"Bounty انتخاب شد؛ آماده اجرای کار",task_id:candidate.id,task_title:detail.title??detail.name??null,reward_usd:Number(detail.reward??0)/1e6,updatedAt:new Date().toISOString()});
+  process.exit(0);
+}
+
+if(detail.mode!=="claim"||!claimAction){
   save("dashboard/agent-status.json",{stage:"claim_skipped",stage_fa:"شرایط Claim در بازبینی نهایی مناسب نبود",task_id:candidate.id,updatedAt:new Date().toISOString()});
   process.exit(0);
 }
@@ -57,6 +68,7 @@ save(activePath,{
   reward_usd:Number(detail.reward??0)/1e6,
   status:"claimed",
   stage:"claimed_ready_to_execute",
+  mode:"claim",
   claim:claimed.data??claimed,
   claimedAt:new Date().toISOString()
 });
