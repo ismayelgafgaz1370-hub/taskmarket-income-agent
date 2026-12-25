@@ -1,7 +1,7 @@
 {
-  "stage": "building",
-  "stage_fa": "در حال ساخت راه‌حل",
+  "stage": "execution_error",
+  "stage_fa": "خطا در اجرای Bounty",
   "task_id": "0xc0a456a9e3ea8211a285f52ac60d62ea3951154a77b57ff41976c3fb4e3d8a6a",
-  "network": "base",
-  "updatedAt": "2026-12-25T15:56:48.947Z"
+  "error": "No result.md was produced.",
+  "updatedAt": "2026-12-25T18:00:08.141Z"
 }
