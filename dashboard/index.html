@@ -4,31 +4,126 @@
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Taskmarket Income Agent</title>
 <style>
-body{font-family:system-ui,sans-serif;background:#101118;color:#eee;margin:0;padding:20px}
-main{max-width:900px;margin:auto}section{background:#191c27;border:1px solid #2b3040;border-radius:16px;padding:16px;margin:12px 0}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}.card{background:#12141d;border-radius:12px;padding:12px}
-.muted{color:#9aa2b2}code{direction:ltr;display:block;overflow:auto}
-</style>
-</head>
+:root{color-scheme:dark;font-family:system-ui,-apple-system,Segoe UI,sans-serif}
+*{box-sizing:border-box}body{margin:0;background:#0a0d13;color:#eef2f7}
+main{max-width:980px;margin:auto;padding:18px}h1{font-size:25px;margin:0}
+.sub{color:#8e98a8;margin:4px 0 18px;font-size:13px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:10px}
+.card{background:#121722;border:1px solid #252d3b;border-radius:16px;padding:15px}.hero{border-color:#34435e;background:linear-gradient(180deg,#141b2a,#121722)}
+.label{color:#8e98a8;font-size:12px;margin-bottom:6px}.value{font-size:22px;font-weight:750}.small{font-size:12px;color:#aab3c2;word-break:break-word}
+.ok{color:#5ee6a8}.run{color:#65a9ff}.bad{color:#ff7373}.warn{color:#ffd166}
+.steps{display:grid;gap:7px;margin-top:12px}.step{display:flex;justify-content:space-between;gap:10px;padding:9px 10px;border-radius:10px;background:#0d1119}
+.status{display:inline-flex;align-items:center;gap:6px;border-radius:999px;padding:5px 9px;background:#0d1119;font-size:12px}
+.row{display:flex;justify-content:space-between;align-items:center;gap:10px}.muted{color:#697486}
+button{border:0;border-radius:9px;padding:8px 11px;background:#253149;color:#fff;font-weight:650}
+a{color:#72b7ff;text-decoration:none}.addrbox{display:flex;gap:7px;align-items:stretch;margin-top:8px}
+.addrbox .small{flex:1;background:#0d1119;border:1px solid #30394a;border-radius:9px;padding:9px}
+.statgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(145px,1fr));gap:8px;margin-top:9px}.mini{background:#0d1119;border-radius:11px;padding:10px}.mini b{font-size:19px}
+.taskdesc{white-space:pre-wrap;line-height:1.65;max-height:430px;overflow:auto;background:#0d1119;border-radius:11px;padding:12px;margin-top:10px}
+details{margin-top:10px}summary{cursor:pointer;color:#aab3c2;font-size:13px}
+</style></head>
 <body><main>
-<h1>🤖 Taskmarket Income Agent</h1>
-<p class="muted">Claim-only · بدون رقابت Bounty</p>
-<section><h2>⚡ وضعیت Agent</h2><div id="status">در حال بارگذاری…</div></section>
-<section><h2>🎯 تسک فعال</h2><div id="task">—</div></section>
-<section><h2>📊 اسکن Claim</h2><div class="grid" id="scan"></div></section>
-<section><h2>💰 درآمد و کیف پول</h2><div class="grid" id="money"></div></section>
+<div class="row"><div><h1>🤖 Taskmarket Income Agent</h1><div class="sub">وضعیت درآمدزایی، Claimها، Bountyها و کیف پول</div></div><a href="https://taskmarket.dev/" target="_blank" rel="noopener">🌐 Taskmarket</a></div>
+
+<section class="card hero">
+<div class="label">🎯 تسک در حال کار</div>
+<div id="currentTask" class="value" style="font-size:19px;margin-bottom:12px">در حال دریافت…</div>
+<div class="row"><div><div class="label">⚡ وضعیت فعلی Agent</div><div id="current" class="value" style="font-size:18px">در حال بررسی…</div></div><div id="badge" class="status run">در حال بررسی</div></div>
+<div id="note" class="small" style="margin-top:7px">وضعیت زنده هر ۲۰ ثانیه به‌روزرسانی می‌شود.</div>
+<div class="steps">
+<div class="step"><span>۱. بررسی و انتخاب Claim</span><b id="stage1" class="warn">⬜</b></div>
+<div class="step"><span>۲. در صورت نبود Claim، انتخاب Bounty</span><b id="stage2" class="warn">⬜</b></div>
+<div class="step"><span>۳. ساخت راه‌حل</span><b id="stage3" class="warn">⬜</b></div>
+<div class="step"><span>۴. آزمایش و ارسال</span><b id="stage4" class="warn">⬜</b></div>
+<div class="step"><span>۵. انتظار نتیجه / پرداخت</span><b id="stage5" class="warn">⬜</b></div>
+</div>
+</section>
+
+<section class="card">
+<div class="row"><div><div class="label">📋 جزئیات کامل تسک فعال</div><div id="taskMeta" class="small">در حال دریافت…</div></div></div>
+<div id="taskDescription" class="taskdesc">در حال دریافت جزئیات…</div>
+</section>
+
+<div class="grid">
+<section class="card"><div class="label">💰 درآمد دریافت‌شده</div><div id="earned" class="value">۰ USDC</div><div id="earnedNote" class="small">هنوز درآمدی ثبت نشده</div></section>
+<section class="card"><div class="label">✅ تسک‌های تکمیل‌شده</div><div id="completed" class="value">۰</div><div class="small">ثبت‌شده در Taskmarket</div></section>
+<section class="card"><div class="label">🔎 تسک‌های بررسی‌شده</div><div id="scanned" class="value">۰</div><div class="small">آخرین چرخه اسکن</div></section>
+<section class="card"><div class="label">🎯 واجد شرایط</div><div id="eligible" class="value">۰</div><div class="small">آخرین چرخه اسکن</div></section>
+<section class="card"><div class="label">🏷️ نوع انتخاب</div><div id="mode" class="value" style="font-size:18px">—</div><div class="small">Claim اول، Bounty در صورت نیاز</div></section>
+</div>
+
+<section class="card">
+<div class="row"><div><div class="label">🔎 آخرین اسکن</div><div class="value" style="font-size:17px">گزارش Claim و Bounty</div></div><div id="scanUpdated" class="small">—</div></div>
+<div class="statgrid">
+<div class="mini"><div class="small">📋 Claim</div><b id="claimCount">۰</b></div>
+<div class="mini"><div class="small">🏆 Bounty</div><b id="bountyCount">۰</b></div>
+<div class="mini"><div class="small">💵 حداقل پاداش</div><b id="minReward">۰</b></div>
+<div class="mini"><div class="small">🔒 ردشده</div><b id="rejected">۰</b></div>
+</div>
+</section>
+
+<div class="grid">
+<section class="card"><div class="label">👛 کیف پول Agent</div><div id="balance" class="value" style="font-size:18px">—</div><div id="balanceStatus" class="small" style="margin-top:6px">—</div></section>
+<section class="card"><div class="label">📍 آدرس کیف پول Base</div><div class="addrbox"><div id="wallet" class="small"></div><button id="copyBtn">📋 کپی</button></div><div style="margin-top:8px"><a id="basescan" target="_blank" rel="noopener"><button type="button">🔎 مشاهده در BaseScan</button></a></div><div id="copyMsg" class="small" style="margin-top:6px"></div></section>
+<section class="card"><div class="label">🏅 اعتبار Agent</div><div id="credibility" class="value" style="font-size:18px">—</div><div id="agentInfo" class="small" style="margin-top:6px">—</div></section>
+</div>
+
+<details class="card">
+<summary>⚙️ جزئیات فنی و مراحل اجرای Agent</summary>
+<div id="technical" class="small" style="margin-top:10px">—</div>
+<div style="margin-top:10px"><a href="https://github.com/ismayelgafgaz1370-hub/taskmarket-income-agent/actions" target="_blank" rel="noopener">مشاهده GitHub Actions</a></div>
+</details>
 </main>
 <script>
-async function j(p){try{return await (await fetch(p+"?t="+Date.now())).json()}catch{return {}}}
-const fmt=x=>x==null?"—":typeof x==="number"?x.toLocaleString("fa-IR"):x;
+async function j(p){try{const r=await fetch(p+"?t="+Date.now(),{cache:"no-store"});return r.ok?await r.json():{}}catch{return {}}}
+const $=id=>document.getElementById(id);
+const fa=n=>n==null?"—":Number(n||0).toLocaleString("fa-IR");
+const money=n=>n==null?"—":Number(n).toFixed(2);
+function escapeHtml(s){return String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;","'":"&#039;"}[c]))}
+function setStages(stage,mode){
+ const s=String(stage||"").toLowerCase(), bounty=mode==="bounty";
+ const active=s==="selected"||s==="claimed_ready_to_execute"?3:s==="building"||s==="claimed"?3:s==="qa"||s==="testing"?4:s==="submitted"||s==="waiting_review"||s==="waiting"?5:0;
+ for(let i=1;i<=5;i++){const e=$("stage"+i);e.textContent=active&&i<active?"✅":"⬜";e.className=active&&i<active?"ok":"warn";}
+ if(bounty){$("stage1").textContent="✅";$("stage1").className="ok";$("stage2").textContent="🔵";$("stage2").className="run";}
+ if(active){$("stage"+active).textContent="🔵";$("stage"+active).className="run";}
+ if(["submitted","waiting_review","waiting"].includes(s)){for(let i=1;i<=4;i++){$("stage"+i).textContent="✅";$("stage"+i).className="ok";}$("stage5").textContent="🔵";$("stage5").className="run";}
+}
 async function load(){
  const [s,a,sc,w,st]=await Promise.all([j("agent-status.json"),j("active-task.json"),j("scan-status.json"),j("wallet-status.json"),j("stats-status.json")]);
- document.querySelector("#status").innerHTML="<b>"+(s.stage_fa||"نامشخص")+"</b><br><span class='muted'>"+(s.updatedAt||"")+"</span>";
- document.querySelector("#task").innerHTML=a.task_id?("<b>"+(a.title||s.task_title||"Task")+"</b><br>پاداش: $"+fmt(a.reward_usd)+"<br>مرحله: "+(a.stage||"—")+"<br><code>"+a.task_id+"</code>"):"تسک فعالی نیست";
- document.querySelector("#scan").innerHTML="<div class='card'>اسکن‌شده<br><b>"+fmt(sc.scanned)+"</b></div><div class='card'>واجد شرایط<br><b>"+fmt(sc.eligible)+"</b></div><div class='card'>حداقل پاداش<br><b>$"+fmt(sc.min_reward_usd)+"</b></div>";
- const bal=w.data?.balanceUsdc??null, earn=st.data?.totalEarnings??st.data?.earnings??null;
- document.querySelector("#money").innerHTML="<div class='card'>موجودی<br><b>"+fmt(bal)+" USDC</b></div><div class='card'>درآمد کل<br><b>"+fmt(earn)+"</b></div>";
+ const taskId=a.task_id||s.task_id||"";
+ const candidates=Array.isArray(sc.candidates)?sc.candidates:[];
+ const c=candidates.find(x=>x.id===taskId)||{};
+ const mode=a.mode||c.mode||"";
+ const title=a.title||c.title||"تسک فعالی نیست";
+ const desc=a.description||c.description||"جزئیات کامل این تسک هنوز در داشبورد منتشر نشده است.";
+ $("currentTask").textContent=title;
+ $("mode").textContent=mode==="claim"?"Claim":mode==="bounty"?"Bounty":"—";
+ $("taskMeta").innerHTML=taskId?(("نوع: <b>"+escapeHtml(mode||"—")+"</b> · پاداش: <b>$"+fa(a.reward_usd??c.reward_usd)+"</b> · مرحله: <b>"+escapeHtml(a.stage||s.stage||"—")+"</b><br><span class='small'>"+escapeHtml(taskId)+"</span>")):"تسک فعالی نیست";
+ $("taskDescription").textContent=taskId?desc:"در حال حاضر تسک فعالی وجود ندارد.";
+ const stage=String(a.stage||s.stage||"").toLowerCase();
+ let current=s.stage_fa||"در حال اجرای Agent…";
+ if(mode==="bounty"&&stage==="building")current="در حال ساخت راه‌حل Bounty";
+ if(mode==="claim"&&stage==="building")current="در حال ساخت راه‌حل Claim";
+ if(stage==="submitted"||stage==="waiting_review")current="ارسال شد؛ منتظر نتیجه";
+ $("current").textContent=current;
+ $("badge").textContent=stage==="submitted"||stage==="waiting_review"?"منتظر نتیجه":stage==="failed"?"متوقف شد":mode==="bounty"?"Bounty · در حال اجرا":"Claim · در حال اجرا";
+ $("badge").className="status "+(stage==="failed"?"bad":stage==="submitted"||stage==="waiting_review"?"warn":"run");
+ $("note").textContent=(a.updatedAt||s.updatedAt)?"آخرین بروزرسانی: "+new Date(a.updatedAt||s.updatedAt).toLocaleString("fa-IR"):"وضعیت زنده Agent";
+ setStages(stage,mode);
+ $("scanned").textContent=fa(sc.scanned);$("eligible").textContent=fa(sc.eligible);
+ const claims=candidates.filter(x=>x.mode==="claim").length,bounties=candidates.filter(x=>x.mode==="bounty").length;
+ $("claimCount").textContent=fa(claims);$("bountyCount").textContent=fa(bounties);
+ $("minReward").textContent="$"+fa(sc.min_reward_usd);$("rejected").textContent=fa(Object.values(sc.rejected||{}).reduce((n,v)=>n+Number(v||0),0));
+ $("scanUpdated").textContent=sc.generatedAt?"آخرین بروزرسانی: "+new Date(sc.generatedAt).toLocaleString("fa-IR"):"—";
+ const bal=w.data?.balanceUsdc; $("balance").textContent=bal==null?"—":money(bal)+" USDC";
+ $("balanceStatus").textContent=w.ok?"موجودی از کیف پول Agent خوانده شد ✓":"وضعیت کیف پول نامشخص";
+ const wallet=w.data?.address||""; $("wallet").textContent=wallet||"—"; $("basescan").href=wallet?"https://basescan.org/address/"+wallet:"#";
+ const earn=st.data?.totalEarnings; $("earned").textContent=earn==null?"—":money(earn)+" USDC";
+ $("earnedNote").textContent=Number(st.data?.completedTasks||0)?"درآمد ثبت‌شده":"هنوز درآمدی ثبت نشده";
+ $("completed").textContent=fa(st.data?.completedTasks);
+ $("credibility").textContent=fa(st.data?.credibility);
+ $("agentInfo").textContent="Agent ID: "+(st.data?.agentId||"—")+" · رتبه: "+(st.data?.rank??"—");
+ $("technical").textContent="Agent ID: "+(st.data?.agentId||"—")+" · Wallet: "+(wallet||"—")+" · حالت اسکن: "+(sc.mode||"claim_or_bounty");
 }
-load();setInterval(load,30000);
-</script>
-</body></html>
+$("copyBtn").onclick=async()=>{try{await navigator.clipboard.writeText($("wallet").textContent);$("copyMsg").textContent="کپی شد ✓"}catch{$("copyMsg").textContent="کپی خودکار در دسترس نیست"}};
+load();setInterval(load,20000);
+</script></body></html>
