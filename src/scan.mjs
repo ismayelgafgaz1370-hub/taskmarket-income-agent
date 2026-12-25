@@ -16,6 +16,20 @@ function rewardUsd(task) {
 }
 
 const tasks = [];
+let tapStatus = { configured: false, verified: false, status: null };
+try {
+  const tap = cli("tempo", ["tap", "show"]);
+  const d = tap.data ?? {};
+  tapStatus = {
+    configured: d.configured === true,
+    verified: d.status?.resolves === true && d.status?.matches === true && d.status?.trust === "verified",
+    status: d.status ?? null,
+    keyId: d.keyId ?? null,
+    enrolled: d.enrolled === true
+  };
+} catch (e) {
+  tapStatus = { configured: false, verified: false, status: null, error: String(e.message ?? e) };
+}
 const networkErrors = {};
 for (const network of networks) {
   for (const mode of ["claim", "bounty"]) {
@@ -54,7 +68,11 @@ for (const task of uniqueTasks) {
   if (stake>maxStake) { rejected.stake_required=(rejected.stake_required??0)+1; continue; }
   if (t.taskVisibility==="private") { rejected.private=(rejected.private??0)+1; continue; }
   if (Array.isArray(t.identity)&&t.identity.length) { rejected.worker_requirements=(rejected.worker_requirements??0)+1; continue; }
-  if (Array.isArray(t.verifiedBy)&&t.verifiedBy.length) { rejected.verification_required=(rejected.verification_required??0)+1; continue; }
+  const verifiedBy = Array.isArray(t.verifiedBy) ? t.verifiedBy : [];
+  const needsTap = verifiedBy.includes("tap:identity:verified") || verifiedBy.some(v => String(v).startsWith("tap:"));
+  const needsOtherVerification = verifiedBy.some(v => !String(v).startsWith("tap:"));
+  if (needsOtherVerification) { rejected.verification_required=(rejected.verification_required??0)+1; continue; }
+  if (needsTap && !tapStatus.verified) { rejected.tap_not_verified=(rejected.tap_not_verified??0)+1; continue; }
 
   const artifacts=t.deliverable?.artifacts??[];
   if (artifacts.some(a=>a.kind==="pull_request")) { rejected.pull_request=(rejected.pull_request??0)+1; continue; }
@@ -86,6 +104,7 @@ writeFileSync("dashboard/scan-status.json",JSON.stringify({
   eligible:eligible.length,
   rejected,
   network_errors:networkErrors,
+  tap_status:tapStatus,
   claim_count:eligible.filter(x=>x.mode==="claim").length,
   bounty_count:eligible.filter(x=>x.mode==="bounty").length,
   min_reward_usd:minReward,
@@ -94,4 +113,4 @@ writeFileSync("dashboard/scan-status.json",JSON.stringify({
   candidates:eligible.slice(0,20)
 },null,2)+"\n");
 
-console.log(JSON.stringify({networks,scanned:uniqueTasks.length,eligible:eligible.length,claim_count:eligible.filter(x=>x.mode==="claim").length,bounty_count:eligible.filter(x=>x.mode==="bounty").length,rejected,network_errors:networkErrors},null,2));
+console.log(JSON.stringify({networks,scanned:uniqueTasks.length,eligible:eligible.length,claim_count:eligible.filter(x=>x.mode==="claim").length,bounty_count:eligible.filter(x=>x.mode==="bounty").length,rejected,network_errors:networkErrors,tap_status:tapStatus},null,2));
