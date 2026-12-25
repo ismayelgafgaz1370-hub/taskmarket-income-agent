@@ -140,16 +140,81 @@ if(selectedMode==="bounty"){
   process.exit(0);
 }
 
-const claimed=cli(candidate.network,["task","claim",candidate.id]);
-save(activePath,{
-  task_id:candidate.id,
-  title:detail.title??detail.name??String(detail.description??"").slice(0,100),
-  reward_usd:Number(detail.reward??0)/1e6,
-  status:"claimed",
-  stage:"claimed_ready_to_execute",
-  mode:"claim",
-  network:candidate.network,
-  claim:claimed.data??claimed,
-  claimedAt:new Date().toISOString()
-});
-save("dashboard/agent-status.json",{stage:"claimed",stage_fa:"تسک Claim شد؛ آماده اجرای کار",task_id:candidate.id,task_title:detail.title??detail.name??null,reward_usd:Number(detail.reward??0)/1e6,network:candidate.network,updatedAt:new Date().toISOString()});
+// Try Claim candidates one-by-one. If a Claim cannot be taken, skip it
+// immediately and continue searching instead of failing the whole cycle.
+let claimedResult=null;
+let claimedCandidate=null;
+let claimedDetail=null;
+
+for(const c of candidates){
+  if(c.mode!=="claim") continue;
+  try{
+    const d=cli(c.network,["task","get",c.id]).data??{};
+    if(d.status!=="open") continue;
+    const tm=cli(c.network,["task","terms",c.id]).data??{};
+    const st=Number(tm.stake??tm.stakeAmount??tm.requiredStake??0)/1e6;
+    if(st>Number(process.env.TASKMARKET_MAX_STAKE_USD??"0")) continue;
+    const ca=(d.pendingActions??[]).find(a=>a.action==="claim"&&a.role==="worker");
+    if(!ca) continue;
+
+    const claimed=cli(c.network,["task","claim",c.id]);
+    claimedResult=claimed;
+    claimedCandidate=c;
+    claimedDetail=d;
+    break;
+  }catch(e){
+    // Claim unavailable/expired/already taken/TAP-ineligible: reject this
+    // candidate locally and keep scanning the next Claim.
+    save("dashboard/claim-attempt.json",{
+      task_id:c.id,
+      network:c.network,
+      status:"skipped",
+      reason:"claim_failed_continue_search",
+      error:String(e.message??e),
+      updatedAt:new Date().toISOString()
+    });
+    continue;
+  }
+}
+
+if(!claimedCandidate){
+  // No Claim could actually be acquired. Continue with the Bounty fallback.
+  for(const c of candidates){
+    if(c.mode!=="bounty") continue;
+    try{
+      const d=cli(c.network,["task","get",c.id]).data??{};
+      if(d.status!=="open") continue;
+      const tm=cli(c.network,["task","terms",c.id]).data??{};
+      const st=Number(tm.stake??tm.stakeAmount??tm.requiredStake??0)/1e6;
+      if(st>Number(process.env.TASKMARKET_MAX_STAKE_USD??"0")) continue;
+      selected=c; selectedDetail=d; selectedMode="bounty";
+      break;
+    }catch(e){
+      continue;
+    }
+  }
+}
+
+if(claimedCandidate){
+  save(activePath,{
+    task_id:claimedCandidate.id,
+    title:claimedDetail.title??claimedDetail.name??String(claimedDetail.description??"").slice(0,100),
+    reward_usd:Number(claimedDetail.reward??0)/1e6,
+    status:"claimed",
+    stage:"claimed_ready_to_execute",
+    mode:"claim",
+    network:claimedCandidate.network,
+    claim:claimedResult.data??claimedResult,
+    claimedAt:new Date().toISOString()
+  });
+  save("dashboard/agent-status.json",{
+    stage:"claimed",
+    stage_fa:"تسک Claim شد؛ آماده اجرای کار",
+    task_id:claimedCandidate.id,
+    task_title:claimedDetail.title??claimedDetail.name??null,
+    reward_usd:Number(claimedDetail.reward??0)/1e6,
+    network:claimedCandidate.network,
+    updatedAt:new Date().toISOString()
+  });
+  process.exit(0);
+}
