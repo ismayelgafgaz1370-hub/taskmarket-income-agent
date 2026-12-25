@@ -1,0 +1,8 @@
+{
+  "name":"taskmarket-income-agent",
+  "version":"0.1.0",
+  "private":true,
+  "type":"module",
+  "engines":{"node":">=22 <23"},
+  "scripts":{"scan":"node src/scan.mjs","agent":"node scripts/run-agent.mjs","monitor":"node scripts/monitor.mjs"}
+}
