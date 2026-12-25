@@ -99,6 +99,13 @@ function setStages(stage,mode){
  if(active){$("stage"+active).textContent="🔵";$("stage"+active).className="run";}
  if(["submitted","waiting_review","waiting"].includes(s)){for(let i=1;i<=4;i++){$("stage"+i).textContent="✅";$("stage"+i).className="ok";}$("stage5").textContent="🔵";$("stage5").className="run";}
 }
+function updateTaskmarketMoneyFlow(earned,hasWallet,completed){
+ const done=Number(earned||0)>0||Number(completed||0)>0;
+ const vals=[done,Number(earned||0)>0,hasWallet,hasWallet];
+ vals.forEach((v,i)=>{const e=$("tmMoneyStep"+(i+1));if(!e)return;e.textContent=v?"✅":"⬜";e.className=v?"ok":"warn";});
+ $("tmMoneyFlowNote").textContent=hasWallet?"🟢 موجودی واقعی کیف پول دیده شد؛ قابل برداشت است":Number(earned||0)>0?"🟡 پاداش ثبت شده؛ منتظر ورود موجودی به کیف پول هستیم":"🔵 هنوز درآمد پرداخت‌شده‌ای در آمار ثبت نشده";
+ $("tmMoneyFlowNote").className="small "+(hasWallet?"ok":earned>0?"warn":"run");
+}
 async function load(){
  const [s,a,sc,wb,wt,sb,st]=await Promise.all([j("agent-status.json"),j("active-task.json"),j("scan-status.json"),j("wallet-status-base.json"),j("wallet-status-tempo.json"),j("stats-status-base.json"),j("stats-status-tempo.json")]);
  const taskId=a.task_id||s.task_id||"";
@@ -128,13 +135,13 @@ async function load(){
  $("scanUpdated").textContent=sc.generatedAt?"آخرین بروزرسانی: "+new Date(sc.generatedAt).toLocaleString("fa-IR"):"—";
  const baseBal=wb.data?.balanceUsdc; const tempoBal=wt.data?.balanceOusd??wt.data?.balance; $("balance").textContent=(baseBal==null?"—":money(baseBal)+" USDC")+" · "+(tempoBal==null?"—":money(tempoBal)+" OUSD");
  $("balanceStatus").textContent=(wb.ok||wt.ok)?"Base + Tempo از کیف پول Agent خوانده شد ✓":"وضعیت کیف پول نامشخص";
- const baseFree=Number(baseBal??0), tempoFree=Number(tempoBal??0); const hasFreeBase=Number.isFinite(baseFree)&&baseFree>0, hasFreeTempo=Number.isFinite(tempoFree)&&tempoFree>0;
+ const baseFree=Number(baseBal??0), tempoFree=Number(tempoBal??0); const hasFreeBase=Number.isFinite(baseFree)&&baseFree>0, hasFreeTempo=Number.isFinite(tempoFree)&&tempoFree>0; const hasWallet=hasFreeBase||hasFreeTempo;
  $("withdrawable").textContent=(hasFreeBase?money(baseFree)+" USDC":"۰ USDC")+" · "+(hasFreeTempo?money(tempoFree)+" OUSD":"۰ OUSD");
  $("withdrawableNote").textContent=(hasFreeBase||hasFreeTempo)?"🟢 پرداخت آزاد شده و موجودی قابل برداشت است":"🟡 هنوز موجودی آزاد قابل برداشت ثبت نشده";
  $("withdrawableNote").className="small "+((hasFreeBase||hasFreeTempo)?"ok":"warn");
  const wallet=wb.data?.address||wt.data?.address||""; $("wallet").textContent=wallet||"—"; $("basescan").href=wallet?"https://basescan.org/address/"+wallet:"#";
  const earnBase=Number(sb.data?.totalEarnings??0), earnTempo=Number(st.data?.totalEarnings??0); const earn=(Number.isFinite(earnBase)?earnBase:0)+(Number.isFinite(earnTempo)?earnTempo:0); $("earned").textContent=(earnBase||earnTempo)?money(earn)+" (Base USDC + Tempo OUSD)":"۰";
- const completedBase=Number(sb.data?.completedTasks??0), completedTempo=Number(st.data?.completedTasks??0); const completedTotal=completedBase+completedTempo; $("earnedNote").textContent=completedTotal?"درآمد/تسک ثبت‌شده":"هنوز درآمدی ثبت نشده";
+ const completedBase=Number(sb.data?.completedTasks??0), completedTempo=Number(st.data?.completedTasks??0); const completedTotal=completedBase+completedTempo; updateTaskmarketMoneyFlow(earn,hasWallet,completedTotal); $("earnedNote").textContent=completedTotal?"درآمد/تسک ثبت‌شده":"هنوز درآمدی ثبت نشده";
  $("completed").textContent=fa(completedTotal);
  $("credibility").textContent=fa(sb.data?.credibility??st.data?.credibility);
  $("agentInfo").textContent="Base Agent: "+(sb.data?.agentId||"—")+" · Tempo Agent: "+(st.data?.agentId||"—");
