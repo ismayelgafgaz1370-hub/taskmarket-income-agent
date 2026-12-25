@@ -45,9 +45,16 @@ function executeTask(state,statePath){
     "Follow legitimate task-specific verification/delivery steps when required, but never expose secrets.",
     "Do not invent results or claim tests you did not run.",
     "Goal: produce the strongest honest deliverable possible.",
-    "Read TASK.md, inspect the deliverable contract, implement the requested result, and run relevant local checks.",
-    "Put the primary deliverable in result.md unless the task explicitly requires another file kind.",
-    "Include concise verification notes in result.md and never include secrets."
+    "Read TASK.md and its Deliverable contract first.",
+    "If the task asks for a software project, create the actual project files in this task directory; do not reduce a file-based deliverable to a prose answer.",
+    "Build and test the requested artifacts when the required toolchain is available.",
+    "For Android game tasks, prefer a lightweight Godot 4 project and build an installable Android APK when the Android/Godot toolchain is available.",
+    "Create README.md, ASSETS.md, source/project files, and all other required deliverables.",
+    "If a gameplay video is required and a video tool is available, create a short real gameplay capture; otherwise document the limitation honestly rather than fabricating one.",
+    "Before submission, verify required files exist, inspect the project, and run relevant local checks.",
+    "Create submission.zip at the task root containing the complete deliverable and documentation.",
+    "Also create result.md with a concise manifest, test results, known limitations, and the exact contents of submission.zip.",
+    "Never include secrets in any artifact."
   ].join("\n");
 
   const r=spawnSync("opencode",["run","--model","opencode/big-pickle",prompt],{cwd:work,env:{...process.env,CI:"1",OPENCODE_NONINTERACTIVE:"1"},stdio:"inherit",timeout:0});
@@ -55,13 +62,15 @@ function executeTask(state,statePath){
   if(r.status!==0) throw new Error("OpenCode failed with status "+r.status);
 
   if(!existsSync(resolve(work,"result.md"))) throw new Error("No result.md was produced.");
+  if(!existsSync(resolve(work,"submission.zip"))) throw new Error("No submission.zip was produced for this file-based task.");
   stage("qa","راه‌حل ساخته شد؛ در حال کنترل کیفیت");
   const result=readFileSync(resolve(work,"result.md"),"utf8");
   if(result.trim().length<20) throw new Error("result.md is empty or too short");
   if(/BEGIN (RSA|OPENSSH|PRIVATE KEY)|0x[a-fA-F0-9]{64}/.test(result)) throw new Error("Possible secret material in result.md");
 
   stage("submitting","کنترل کیفیت موفق؛ در حال ارسال");
-  const submitted=cli(network,["task","submit",state.task_id,"--file",resolve(work,"result.md")]);
+  const submitted=cli(network,["task","submit",state.task_id,"--file",resolve(work,"submission.zip")]);
+
 
   save(statePath,{...state,status:"submitted",stage:"submitted_waiting_review",submission:submitted.data??submitted,submittedAt:new Date().toISOString()});
   stage("submitted","تسک ارسال شد؛ منتظر بررسی و تسویه",{status:"submitted",submission:submitted.data??submitted});
