@@ -67,7 +67,9 @@ for (const task of uniqueTasks) {
 
   if (stake>maxStake) { rejected.stake_required=(rejected.stake_required??0)+1; continue; }
   if (t.taskVisibility==="private") { rejected.private=(rejected.private??0)+1; continue; }
-  if (Array.isArray(t.identity)&&t.identity.length) { rejected.worker_requirements=(rejected.worker_requirements??0)+1; continue; }
+  // Do not reject every task merely because it declares an identity requirement.
+  // Taskmarket evaluates the worker's actual identity eligibility at gated actions;
+  // for Claim we additionally require a live worker claim action below.
   const verifiedBy = Array.isArray(t.verifiedBy) ? t.verifiedBy : [];
   const needsTap = verifiedBy.includes("tap:identity:verified") || verifiedBy.some(v => String(v).startsWith("tap:"));
   const needsOtherVerification = verifiedBy.some(v => !String(v).startsWith("tap:"));
