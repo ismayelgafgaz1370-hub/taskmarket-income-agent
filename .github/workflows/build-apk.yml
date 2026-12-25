@@ -18,14 +18,16 @@ jobs:
         with:
           distribution: temurin
           java-version: "17"
-      - name: Build release APK
-        uses: gradle/gradle-build-action@v3
+      - name: Set up Gradle
+        uses: gradle/actions/setup-gradle@v4
         with:
           gradle-version: "8.7"
-          arguments: ":app:assembleRelease"
-          build-root-directory: android
+      - name: Build release APK
+        working-directory: android
+        run: gradle :app:assembleRelease
       - name: Publish APK
         uses: actions/upload-artifact@v4
         with:
           name: maymani-2-apk
           path: android/app/build/outputs/apk/release/app-release.apk
+          retention-days: 7
