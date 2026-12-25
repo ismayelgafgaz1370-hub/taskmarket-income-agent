@@ -50,6 +50,10 @@ jobs:
           taskmarket --network base address
           taskmarket --network base whoami
           taskmarket --network base wallet balance
+          taskmarket --network tempo identity register || true
+          taskmarket --network tempo address
+          taskmarket --network tempo whoami
+          taskmarket --network tempo wallet balance
       - name: Publish bootstrap keystore
         if: steps.wallet.outputs.bootstrapped == 'true'
         uses: actions/upload-artifact@v4
@@ -81,8 +85,10 @@ jobs:
         if: always()
         run: |
           mkdir -p dashboard
-          taskmarket wallet balance > dashboard/wallet-status.json || true
-          taskmarket stats > dashboard/stats-status.json || true
+          taskmarket --network base wallet balance > dashboard/wallet-status-base.json || true
+          taskmarket --network tempo wallet balance > dashboard/wallet-status-tempo.json || true
+          taskmarket --network base stats > dashboard/stats-status-base.json || true
+          taskmarket --network tempo stats > dashboard/stats-status-tempo.json || true
       - name: Publish dashboard
         if: always()
         run: |
@@ -90,5 +96,5 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add dashboard/*.json
           if git diff --cached --quiet; then exit 0; fi
-          git commit -m "chore: update Taskmarket agent dashboard"
+          git commit -m "chore: update multi-network Taskmarket dashboard"
           git push origin HEAD:main
