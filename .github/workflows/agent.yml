@@ -51,6 +51,10 @@ jobs:
           taskmarket --network base whoami
           taskmarket --network base wallet balance
           taskmarket --network tempo identity register || true
+          echo "=== TAP status ==="
+          taskmarket --network tempo tap show || true
+          echo "=== TAP-gated Claim candidates ==="
+          taskmarket --network tempo task list --status open --mode claim --verified-by tap:identity:verified --limit 10 || true
           taskmarket --network tempo address
           taskmarket --network tempo whoami
           taskmarket --network tempo wallet balance
@@ -87,6 +91,7 @@ jobs:
           mkdir -p dashboard
           taskmarket --network base wallet balance > dashboard/wallet-status-base.json || true
           taskmarket --network tempo wallet balance > dashboard/wallet-status-tempo.json || true
+          taskmarket --network tempo tap show > dashboard/tap-status.json || true
           taskmarket --network base stats > dashboard/stats-status-base.json || true
           taskmarket --network tempo stats > dashboard/stats-status-tempo.json || true
       - name: Publish dashboard
@@ -97,4 +102,6 @@ jobs:
           git add dashboard/*.json
           if git diff --cached --quiet; then exit 0; fi
           git commit -m "chore: update multi-network Taskmarket dashboard"
+          git fetch origin main
+          git rebase origin/main
           git push origin HEAD:main
