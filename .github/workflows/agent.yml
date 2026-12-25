@@ -29,16 +29,33 @@ jobs:
         run: npm install -g @lucid-agents/taskmarket@latest --no-audit --no-fund
       - name: Prepare wallet
         env:
-          TASKMARKET_IMPORT_KEY: ${{ secrets.TASKMARKET_PRIVATE_KEY }}
+          TASKMARKET_KEYSTORE_B64: ${{ secrets.TASKMARKET_KEYSTORE_B64 }}
         run: |
-          test -n "$TASKMARKET_IMPORT_KEY"
           export HOME="$RUNNER_TEMP/taskmarket-home"
           echo "HOME=$HOME" >> "$GITHUB_ENV"
-          mkdir -p "$HOME"
-          taskmarket --network base wallet import
-          taskmarket address
-          taskmarket whoami
-          taskmarket wallet balance
+          mkdir -p "$HOME/.taskmarket"
+          if [ -n "$TASKMARKET_KEYSTORE_B64" ]; then
+            printf '%s' "$TASKMARKET_KEYSTORE_B64" | base64 --decode > "$HOME/.taskmarket/keystore.json"
+            chmod 600 "$HOME/.taskmarket/keystore.json"
+          elif [ "$GITHUB_EVENT_NAME" = "workflow_dispatch" ]; then
+            taskmarket --network base init --yes
+            base64 -w0 "$HOME/.taskmarket/keystore.json" > "$RUNNER_TEMP/taskmarket-keystore.b64"
+            echo "Wallet created; save the keystore artifact as TASKMARKET_KEYSTORE_B64."
+          else
+            echo "TASKMARKET_KEYSTORE_B64 is not configured. Run this workflow manually once to bootstrap the agent wallet."
+            exit 1
+          fi
+          taskmarket --network base address
+          taskmarket --network base whoami
+          taskmarket --network base wallet balance
+      - name: Publish bootstrap keystore
+        if: github.event_name == 'workflow_dispatch' && hashFiles('${{ runner.temp }}/taskmarket-keystore.b64') != ''
+        uses: actions/upload-artifact@v4
+        with:
+          name: taskmarket-keystore-b64
+          path: ${{ runner.temp }}/taskmarket-keystore.b64
+          retention-days: 1
+
       - name: Install OpenCode
         run: npm install -g opencode-ai --no-audit --no-fund
       - name: Run agent cycle
