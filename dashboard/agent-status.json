@@ -1,5 +1,6 @@
 {
-  "stage": "idle",
-  "stage_fa": "هیچ Claim واجد شرایطی پیدا نشد",
-  "updatedAt": "2026-12-25T12:42:15.303Z"
+  "stage": "building",
+  "stage_fa": "در حال ساخت راه‌حل Claim",
+  "task_id": "0xc0a456a9e3ea8211a285f52ac60d62ea3951154a77b57ff41976c3fb4e3d8a6a",
+  "updatedAt": "2026-12-25T12:51:54.454Z"
 }
