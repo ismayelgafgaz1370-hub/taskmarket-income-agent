@@ -22,13 +22,13 @@ jobs:
         uses: gradle/actions/setup-gradle@v4
         with:
           gradle-version: "8.7"
-      - name: Build release APK
+      - name: Build installable APK
         working-directory: android
-        run: gradle :app:assembleRelease
+        run: gradle :app:assembleDebug
       - name: Publish APK
         uses: actions/upload-artifact@v4
         with:
           name: maymani-2-apk-${{ github.run_number }}
-          path: android/app/build/outputs/apk/release/app-release.apk
+          path: android/app/build/outputs/apk/debug/app-debug.apk
           retention-days: 7
           if-no-files-found: error
