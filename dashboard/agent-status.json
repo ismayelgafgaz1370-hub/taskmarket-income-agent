@@ -1,7 +1,11 @@
 {
-  "stage": "execution_error",
-  "stage_fa": "خطا در اجرای Bounty",
+  "stage": "submitted",
+  "stage_fa": "تسک ارسال شد؛ منتظر بررسی و تسویه",
   "task_id": "0xc0a456a9e3ea8211a285f52ac60d62ea3951154a77b57ff41976c3fb4e3d8a6a",
-  "error": "No result.md was produced.",
-  "updatedAt": "2026-12-25T15:03:45.483Z"
+  "network": "base",
+  "status": "submitted",
+  "submission": {
+    "submissionId": "3a9c5881-f722-49f3-85d5-37ceda543fb8"
+  },
+  "updatedAt": "2026-12-25T15:20:43.600Z"
 }
