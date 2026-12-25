@@ -4,9 +4,10 @@ import { mkdirSync, writeFileSync } from "node:fs";
 const minReward = Number(process.env.TASKMARKET_MIN_REWARD_USD ?? "1");
 const maxStake = Number(process.env.TASKMARKET_MAX_STAKE_USD ?? "0");
 const limit = Number(process.env.TASKMARKET_MAX_TASKS_PER_SCAN ?? "30");
+const networks = ["base", "tempo"];
 
-function cli(args) {
-  const out = execFileSync("taskmarket", args, { encoding: "utf8", env: process.env });
+function cli(network, args) {
+  const out = execFileSync("taskmarket", ["--network", network, ...args], { encoding: "utf8", env: process.env });
   return JSON.parse(out.trim().split("\n").filter(Boolean).at(-1));
 }
 function rewardUsd(task) {
@@ -14,9 +15,22 @@ function rewardUsd(task) {
   return Number.isFinite(n) ? (n > 1000 ? n / 1e6 : n) : 0;
 }
 
-const lists = ["claim","bounty"].map(mode => cli(["task","list","--status","open","--mode",mode,"--sort","reward_desc","--limit",String(limit)]));
-const tasks = lists.flatMap((list, i) => (list.data?.tasks ?? list.data ?? []).map(task => ({...task, _mode: ["claim","bounty"][i]})));
-const uniqueTasks = [...new Map(tasks.map(t => [t.id, t])).values()];
+const tasks = [];
+const networkErrors = {};
+for (const network of networks) {
+  for (const mode of ["claim", "bounty"]) {
+    try {
+      const list = cli(network, ["task", "list", "--status", "open", "--mode", mode, "--sort", "reward_desc", "--limit", String(limit)]);
+      for (const task of (list.data?.tasks ?? list.data ?? [])) {
+        tasks.push({ ...task, _mode: mode, _network: network });
+      }
+    } catch (e) {
+      networkErrors[network] = String(e.message ?? e);
+    }
+  }
+}
+
+const uniqueTasks = [...new Map(tasks.map(t => [t._network + ":" + t.id, t])).values()];
 const rejected = {};
 const eligible = [];
 
@@ -26,8 +40,8 @@ for (const task of uniqueTasks) {
 
   let detail, terms;
   try {
-    detail=cli(["task","get",task.id]);
-    terms=cli(["task","terms",task.id]);
+    detail=cli(task._network, ["task","get",task.id]);
+    terms=cli(task._network, ["task","terms",task.id]);
   } catch {
     rejected.read_error=(rejected.read_error??0)+1;
     continue;
@@ -54,20 +68,30 @@ for (const task of uniqueTasks) {
     expiryTime:t.expiryTime??null,
     deliverable:t.deliverable??null,
     pendingActions:t.pendingActions??[],
-    mode:t.mode??task._mode
+    mode:t.mode??task._mode,
+    network:task._network
   });
 }
 
+eligible.sort((a,b) => {
+  if (a.mode !== b.mode) return a.mode === "claim" ? -1 : 1;
+  return b.reward_usd - a.reward_usd;
+});
+
 mkdirSync("dashboard",{recursive:true});
 writeFileSync("dashboard/scan-status.json",JSON.stringify({
-  mode:"claim_or_bounty",
+  mode:"multi_network_claim_or_bounty",
+  networks,
   scanned:uniqueTasks.length,
   eligible:eligible.length,
   rejected,
+  network_errors:networkErrors,
+  claim_count:eligible.filter(x=>x.mode==="claim").length,
+  bounty_count:eligible.filter(x=>x.mode==="bounty").length,
   min_reward_usd:minReward,
   max_stake_usd:maxStake,
   generatedAt:new Date().toISOString(),
-  candidates:eligible.slice(0,10)
+  candidates:eligible.slice(0,20)
 },null,2)+"\n");
 
-console.log(JSON.stringify({scanned:uniqueTasks.length,eligible:eligible.length,rejected},null,2));
+console.log(JSON.stringify({networks,scanned:uniqueTasks.length,eligible:eligible.length,claim_count:eligible.filter(x=>x.mode==="claim").length,bounty_count:eligible.filter(x=>x.mode==="bounty").length,rejected,network_errors:networkErrors},null,2));
