@@ -1,5 +1,8 @@
 name: Build Maymani 2 APK
 
+permissions:
+  contents: write
+
 on:
   workflow_dispatch:
   push:
@@ -32,3 +35,16 @@ jobs:
           path: android/app/build/outputs/apk/debug/app-debug.apk
           retention-days: 7
           if-no-files-found: error
+      - name: Publish public APK to GitHub Pages source
+        run: |
+          mkdir -p dashboard/downloads
+          cp android/app/build/outputs/apk/debug/app-debug.apk dashboard/downloads/maymani-2.apk
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add dashboard/downloads/maymani-2.apk
+          if git diff --cached --quiet; then
+            echo "APK unchanged"
+          else
+            git commit -m "build: publish Maymani 2 APK"
+            git push
+          fi
