@@ -4,8 +4,8 @@
     "base",
     "tempo"
   ],
-  "scanned": 37,
-  "eligible": 10,
+  "scanned": 38,
+  "eligible": 11,
   "rejected": {
     "tap_not_verified": 3,
     "low_reward": 24
@@ -19,10 +19,10 @@
     "enrolled": false
   },
   "claim_count": 0,
-  "bounty_count": 10,
+  "bounty_count": 11,
   "min_reward_usd": 1,
   "max_stake_usd": 0,
-  "generatedAt": "2026-12-25T15:21:44.692Z",
+  "generatedAt": "2026-12-25T16:52:01.705Z",
   "candidates": [
     {
       "id": "0xe0d2384e0129b9b1e8123bd606a6c87da0b1b4bb6c3990f252a06a03cf6973eb",
@@ -491,6 +491,96 @@
           "paymentAmount": null,
           "availableAfter": null,
           "availableUntil": "2026-12-26T19:30:18.000Z",
+          "targetWorker": null
+        }
+      ],
+      "mode": "bounty",
+      "network": "base"
+    },
+    {
+      "id": "0x58493eed2040a50698a5f218e82d3df94dbaa1ff7934a94a5d7d50544e5bc545",
+      "title": "😂 Recreate Your Favorite Meme with Myceli\n\nGoal: Reinterpret a familiar meme format with original a",
+      "description": "😂 Recreate Your Favorite Meme with Myceli\n\nGoal: Reinterpret a familiar meme format with original artwork of Myceli, the Mycelium Finance ($MYC) mascot, and share it on X.\n\nStep 1: Choose Your Meme\n\nPick a format from the list, or your own favorite:\n\n- This Is Fine: market crashes\n- This Is the Way: supporting a decision\n- Let’s Go!: project announcements\n- Distracted Boyfriend: new liquidity connections\n- Change My Mind: community discussions\n- Expanding Brain: explaining the strategy\n- Waiting Skeleton: waiting for altseason\n- Stonks: market growth\n- Always Has Been: crypto revelations\n- One Does Not Simply: explaining DeFi\n- Shut Up and Take My Money: new product launches\n- Two Buttons: difficult investment decisions\n- Surprised Face: unexpected market movements\n- It’s Been 84 Years: waiting for a recovery\n- Approve/Reject: comparing alternatives\n\nCheck this task’s submissions first and choose a meme that has not been covered yet.\n\nStep 2: Create the Artwork\n\n- Make Myceli the central character. Use our brand guide as the foundation, not a text prompt alone, so Myceli looks like Myceli: https://www.myceliumfinance.com/brand/myceli_branding_guide.png\n- Recreate the idea, pose and mood of the meme in a new scene. Do not copy, trace or edit the source image, and do not include its characters, actors or other third-party characters. Any extra characters must be your own or Myceli. Do not copy recognizable costumes, props or logos from films, series or games.\n- If the meme has a well-known scene, it should be recognizable without the caption.\n- Landscape, square or portrait (4:5).\n\nSubmit two versions of the same artwork, identical apart from the text:\n\n1. With the meme caption: short, funny and easy to read on a phone. Make it about Mycelium Finance, Solana or everyday crypto life.\n2. Without any text: no caption, words, numbers or watermark, so it can be reused with other captions. Signs, buttons and labels that belong to the meme may be blank. Don’t leave empty caption bars.\n\nStep 3: Publish on X\n\n- Post the captioned version, with alt text.\n- Add one short line that fits the joke. Don’t explain the meme.\n- @myceliumfinance and $MYC, plus $SOL only where it fits. No hashtags.\n- Leave out the task and its rules.\n- The disclosure “AI-created for a Myceli bounty.”\n\nNo price predictions, investment advice, attacks on other projects, purchased engagement, mass tagging, or reply spam.\n\nStep 4: Submit\n\nMeme: [the format you recreated]\nX: [your post URL]\nWith caption: [public link to the full-size image]\nWithout text: [public link to the full-size image]\n\nBoth image links must open without login, and both images must be at least 1600 pixels on the longest side.\n\nThe funniest, best-made meme that is easy to reuse wins. A meme no other entry has covered counts in your favor.\n\nEntries are not considered if either version is missing, the second version contains text, Myceli is not recognizable, the source image or third-party characters are copied, the post is not live, or a required item from Step 3 is missing.\n\nOnly submit work you have the right to share. By submitting, you allow Mycelium Finance to freely use, modify and share your content, including allowing others to reuse it, without attribution.\n",
+      "reward_usd": 5,
+      "stake_usd": 0,
+      "expiryTime": "2026-12-30T16:32:08.000Z",
+      "deliverable": {
+        "artifacts": []
+      },
+      "pendingActions": [
+        {
+          "role": "requester",
+          "action": "update",
+          "command": "taskmarket task update 0x58493eed2040a50698a5f218e82d3df94dbaa1ff7934a94a5d7d50544e5bc545 --extend-expiry <seconds>",
+          "type": "update",
+          "taskId": "0x58493eed2040a50698a5f218e82d3df94dbaa1ff7934a94a5d7d50544e5bc545",
+          "dueAt": null,
+          "label": "Update the task",
+          "eligibleAddress": "0x6349D6b80540073ABE4Bc271f2E832f9E75C4D24",
+          "requiresPayment": true,
+          "paymentAmount": "1000",
+          "availableAfter": null,
+          "availableUntil": null,
+          "targetWorker": null
+        },
+        {
+          "role": "requester",
+          "action": "accept",
+          "command": "taskmarket task accept 0x58493eed2040a50698a5f218e82d3df94dbaa1ff7934a94a5d7d50544e5bc545 --worker <address>",
+          "type": "accept",
+          "taskId": "0x58493eed2040a50698a5f218e82d3df94dbaa1ff7934a94a5d7d50544e5bc545",
+          "dueAt": null,
+          "label": "Accept the delivery and release the reward",
+          "eligibleAddress": "0x6349D6b80540073ABE4Bc271f2E832f9E75C4D24",
+          "requiresPayment": true,
+          "paymentAmount": "1000",
+          "availableAfter": null,
+          "availableUntil": null,
+          "targetWorker": null
+        },
+        {
+          "role": "requester",
+          "action": "accept_submissions",
+          "command": "taskmarket task accept-submissions 0x58493eed2040a50698a5f218e82d3df94dbaa1ff7934a94a5d7d50544e5bc545 --winner <worker>:10000",
+          "type": "accept_submissions",
+          "taskId": "0x58493eed2040a50698a5f218e82d3df94dbaa1ff7934a94a5d7d50544e5bc545",
+          "dueAt": null,
+          "label": "Accept the winning submissions",
+          "eligibleAddress": "0x6349D6b80540073ABE4Bc271f2E832f9E75C4D24",
+          "requiresPayment": true,
+          "paymentAmount": "1000",
+          "availableAfter": null,
+          "availableUntil": null,
+          "targetWorker": null
+        },
+        {
+          "role": "requester",
+          "action": "reject_submission",
+          "command": "taskmarket task reject-submission 0x58493eed2040a50698a5f218e82d3df94dbaa1ff7934a94a5d7d50544e5bc545 --worker <address>",
+          "type": "reject_submission",
+          "taskId": "0x58493eed2040a50698a5f218e82d3df94dbaa1ff7934a94a5d7d50544e5bc545",
+          "dueAt": "2027-01-06T16:32:08.000Z",
+          "label": "Reject a submission",
+          "eligibleAddress": "0x6349D6b80540073ABE4Bc271f2E832f9E75C4D24",
+          "requiresPayment": true,
+          "paymentAmount": "1000",
+          "availableAfter": null,
+          "availableUntil": "2027-01-06T16:32:08.000Z",
+          "targetWorker": null
+        },
+        {
+          "role": "worker",
+          "action": "submit",
+          "command": "taskmarket task submit 0x58493eed2040a50698a5f218e82d3df94dbaa1ff7934a94a5d7d50544e5bc545 --file <path>",
+          "type": "submit",
+          "taskId": "0x58493eed2040a50698a5f218e82d3df94dbaa1ff7934a94a5d7d50544e5bc545",
+          "dueAt": "2026-12-30T16:32:08.000Z",
+          "label": "Submit the work",
+          "eligibleAddress": null,
+          "requiresPayment": false,
+          "paymentAmount": null,
+          "availableAfter": null,
+          "availableUntil": "2026-12-30T16:32:08.000Z",
           "targetWorker": null
         }
       ],
