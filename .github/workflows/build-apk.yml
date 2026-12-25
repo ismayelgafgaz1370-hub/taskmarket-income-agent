@@ -32,3 +32,4 @@ jobs:
           path: android/app/build/outputs/apk/release/app-release.apk
           retention-days: 7
           if-no-files-found: error
+          overwrite: true
