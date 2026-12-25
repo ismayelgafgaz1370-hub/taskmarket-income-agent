@@ -4,14 +4,15 @@ import { resolve } from "node:path";
 
 const active=JSON.parse(readFileSync("dashboard/active-task.json","utf8"));
 if(!active.task_id||active.status==="paid_or_settled")process.exit(0);
+const network=active.network??"base";
 
 function cli(args){
-  const out=execFileSync("taskmarket",args,{encoding:"utf8",env:process.env});
+  const out=execFileSync("taskmarket",["--network",network,...args],{encoding:"utf8",env:process.env});
   return JSON.parse(out.trim().split("\n").filter(Boolean).at(-1));
 }
 function stage(stage,fa,extra={}){
   mkdirSync("dashboard",{recursive:true});
-  writeFileSync("dashboard/agent-status.json",JSON.stringify({stage,stage_fa:fa,task_id:active.task_id,...extra,updatedAt:new Date().toISOString()},null,2)+"\n");
+  writeFileSync("dashboard/agent-status.json",JSON.stringify({stage,stage_fa:fa,task_id:active.task_id,network,...extra,updatedAt:new Date().toISOString()},null,2)+"\n");
 }
 
 const task=cli(["task","get",active.task_id]).data??{};
@@ -29,7 +30,7 @@ writeFileSync(resolve(work,"TASK.md"),
   "## Task description\n"+(task.description??"")+
   "\n\n## Deliverable contract\n"+JSON.stringify(task.deliverable??{},null,2)+"\n");
 
-stage("building","در حال ساخت راه‌حل Claim");
+stage("building","در حال ساخت راه‌حل");
 
 const prompt=[
 "You are an autonomous Taskmarket worker. Complete the task described in TASK.md.",
