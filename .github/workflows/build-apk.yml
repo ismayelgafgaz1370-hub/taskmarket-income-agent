@@ -28,8 +28,7 @@ jobs:
       - name: Publish APK
         uses: actions/upload-artifact@v4
         with:
-          name: maymani-2-apk
+          name: maymani-2-apk-${{ github.run_number }}
           path: android/app/build/outputs/apk/release/app-release.apk
           retention-days: 7
           if-no-files-found: error
-          overwrite: true
