@@ -28,6 +28,7 @@ jobs:
       - name: Install Taskmarket CLI
         run: npm install -g @lucid-agents/taskmarket@latest --no-audit --no-fund
       - name: Prepare wallet
+        id: wallet
         env:
           TASKMARKET_KEYSTORE_B64: ${{ secrets.TASKMARKET_KEYSTORE_B64 }}
         run: |
@@ -40,6 +41,7 @@ jobs:
           elif [ "$GITHUB_EVENT_NAME" = "workflow_dispatch" ]; then
             taskmarket --network base init --yes
             base64 -w0 "$HOME/.taskmarket/keystore.json" > "$RUNNER_TEMP/taskmarket-keystore.b64"
+            echo "bootstrapped=true" >> "$GITHUB_OUTPUT"
             echo "Wallet created; save the keystore artifact as TASKMARKET_KEYSTORE_B64."
           else
             echo "TASKMARKET_KEYSTORE_B64 is not configured. Run this workflow manually once to bootstrap the agent wallet."
@@ -49,7 +51,7 @@ jobs:
           taskmarket --network base whoami
           taskmarket --network base wallet balance
       - name: Publish bootstrap keystore
-        if: github.event_name == 'workflow_dispatch' && hashFiles('${{ runner.temp }}/taskmarket-keystore.b64') != ''
+        if: steps.wallet.outputs.bootstrapped == 'true'
         uses: actions/upload-artifact@v4
         with:
           name: taskmarket-keystore-b64
