@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="fa" dir="rtl">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#111827"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="apple-mobile-web-app-title" content="مایمانی ۲"><link rel="manifest" href="manifest.json"><link rel="icon" href="icon.svg" type="image/svg+xml">
 <title>Taskmarket Income Agent</title>
 <style>
 :root{color-scheme:dark;font-family:system-ui,-apple-system,Segoe UI,sans-serif}
@@ -22,7 +22,7 @@ a{color:#72b7ff;text-decoration:none}.addrbox{display:flex;gap:7px;align-items:s
 details{margin-top:10px}summary{cursor:pointer;color:#aab3c2;font-size:13px}
 </style></head>
 <body><main>
-<div class="row"><div><h1>🤖 Taskmarket Income Agent</h1><div class="sub">وضعیت درآمدزایی، Claimها، Bountyها و کیف پول</div></div><a href="https://taskmarket.dev/" target="_blank" rel="noopener">🌐 Taskmarket</a></div>
+<div class="row"><div><h1>💠 مایمانی ۲</h1><div class="sub">وب‌اپ درآمدزایی · Claim اول، Bounty در صورت نیاز</div></div><a href="https://taskmarket.dev/" target="_blank" rel="noopener">🌐 Taskmarket</a></div>
 
 <section class="card hero">
 <div class="label">🎯 تسک در حال کار</div>
@@ -149,4 +149,4 @@ async function load(){
 }
 $("copyBtn").onclick=async()=>{try{await navigator.clipboard.writeText($("wallet").textContent);$("copyMsg").textContent="کپی شد ✓"}catch{$("copyMsg").textContent="کپی خودکار در دسترس نیست"}};
 load();setInterval(load,20000);
-</script></body></html>
+if("serviceWorker" in navigator){window.addEventListener("load",()=>navigator.serviceWorker.register("sw.js").catch(()=>{}));}</script></body></html>
