@@ -37,6 +37,7 @@ jobs:
           mkdir -p "$HOME"
           taskmarket --network base wallet import
           taskmarket address
+          taskmarket whoami
           taskmarket wallet balance
       - name: Install OpenCode
         run: npm install -g opencode-ai --no-audit --no-fund
