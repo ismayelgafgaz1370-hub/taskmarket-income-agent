@@ -1,0 +1,31 @@
+name: Build Maymani 2 APK
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - "android/**"
+      - ".github/workflows/build-apk.yml"
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Set up Java
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "17"
+      - name: Build release APK
+        uses: gradle/gradle-build-action@v3
+        with:
+          gradle-version: "8.7"
+          arguments: ":app:assembleRelease"
+          build-root-directory: android
+      - name: Publish APK
+        uses: actions/upload-artifact@v4
+        with:
+          name: maymani-2-apk
+          path: android/app/build/outputs/apk/release/app-release.apk
