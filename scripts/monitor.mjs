@@ -40,24 +40,49 @@ if(!candidate){
   process.exit(0);
 }
 
-const detail=cli(["task","get",candidate.id]).data??{};
-const terms=cli(["task","terms",candidate.id]).data??{};
-const stake=Number(terms.stake??terms.stakeAmount??terms.requiredStake??0)/1e6;
-const claimAction=(detail.pendingActions??[]).find(a=>a.action==="claim"&&a.role==="worker");
+// Prefer Claim candidates. Only fall back to Bounty when no Claim can actually be claimed.
+const candidates=scan.candidates??[];
+let selected=null;
+let selectedDetail=null;
+let selectedMode=null;
 
-if(detail.status!=="open"||stake>Number(process.env.TASKMARKET_MAX_STAKE_USD??"0")){
-  save("dashboard/agent-status.json",{stage:"task_skipped",stage_fa:"شرایط نهایی تسک مناسب نبود",task_id:candidate.id,updatedAt:new Date().toISOString()});
+for(const c of candidates){
+  const d=cli(["task","get",c.id]).data??{};
+  if(d.status!=="open") continue;
+  const tm=cli(["task","terms",c.id]).data??{};
+  const st=Number(tm.stake??tm.stakeAmount??tm.requiredStake??0)/1e6;
+  if(st>Number(process.env.TASKMARKET_MAX_STAKE_USD??"0")) continue;
+
+  const ca=(d.pendingActions??[]).find(a=>a.action==="claim"&&a.role==="worker");
+  if(d.mode==="claim"&&ca){
+    selected=c; selectedDetail=d; selectedMode="claim";
+    break;
+  }
+}
+
+if(!selected){
+  for(const c of candidates){
+    const d=cli(["task","get",c.id]).data??{};
+    if(d.status!=="open"||d.mode!=="bounty") continue;
+    const tm=cli(["task","terms",c.id]).data??{};
+    const st=Number(tm.stake??tm.stakeAmount??tm.requiredStake??0)/1e6;
+    if(st>Number(process.env.TASKMARKET_MAX_STAKE_USD??"0")) continue;
+    selected=c; selectedDetail=d; selectedMode="bounty";
+    break;
+  }
+}
+
+if(!selected){
+  save("dashboard/agent-status.json",{stage:"idle",stage_fa:"Claim مناسبی نبود و Bounty واجد شرایطی هم پیدا نشد",updatedAt:new Date().toISOString()});
   process.exit(0);
 }
 
-if(detail.mode==="bounty"){
+const detail=selectedDetail;
+const candidate=selected;
+
+if(selectedMode==="bounty"){
   save(activePath,{task_id:candidate.id,title:detail.title??detail.name??String(detail.description??"").slice(0,100),reward_usd:Number(detail.reward??0)/1e6,status:"open",stage:"bounty_ready_to_execute",mode:"bounty",createdAt:new Date().toISOString()});
-  save("dashboard/agent-status.json",{stage:"bounty_selected",stage_fa:"Bounty انتخاب شد؛ آماده اجرای کار",task_id:candidate.id,task_title:detail.title??detail.name??null,reward_usd:Number(detail.reward??0)/1e6,updatedAt:new Date().toISOString()});
-  process.exit(0);
-}
-
-if(detail.mode!=="claim"||!claimAction){
-  save("dashboard/agent-status.json",{stage:"claim_skipped",stage_fa:"شرایط Claim در بازبینی نهایی مناسب نبود",task_id:candidate.id,updatedAt:new Date().toISOString()});
+  save("dashboard/agent-status.json",{stage:"bounty_selected",stage_fa:"Claim مناسب پیدا نشد؛ Bounty انتخاب شد",task_id:candidate.id,task_title:detail.title??detail.name??null,reward_usd:Number(detail.reward??0)/1e6,updatedAt:new Date().toISOString()});
   process.exit(0);
 }
 
