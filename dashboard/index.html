@@ -88,7 +88,7 @@ function setStages(stage,mode){
  if(["submitted","waiting_review","waiting"].includes(s)){for(let i=1;i<=4;i++){$("stage"+i).textContent="✅";$("stage"+i).className="ok";}$("stage5").textContent="🔵";$("stage5").className="run";}
 }
 async function load(){
- const [s,a,sc,w,st]=await Promise.all([j("agent-status.json"),j("active-task.json"),j("scan-status.json"),j("wallet-status.json"),j("stats-status.json")]);
+ const [s,a,sc,wb,wt,sb,st]=await Promise.all([j("agent-status.json"),j("active-task.json"),j("scan-status.json"),j("wallet-status-base.json"),j("wallet-status-tempo.json"),j("stats-status-base.json"),j("stats-status-tempo.json")]);
  const taskId=a.task_id||s.task_id||"";
  const candidates=Array.isArray(sc.candidates)?sc.candidates:[];
  const c=candidates.find(x=>x.id===taskId)||{};
@@ -114,15 +114,15 @@ async function load(){
  $("claimCount").textContent=fa(claims);$("bountyCount").textContent=fa(bounties);
  $("minReward").textContent="$"+fa(sc.min_reward_usd);$("rejected").textContent=fa(Object.values(sc.rejected||{}).reduce((n,v)=>n+Number(v||0),0));
  $("scanUpdated").textContent=sc.generatedAt?"آخرین بروزرسانی: "+new Date(sc.generatedAt).toLocaleString("fa-IR"):"—";
- const bal=w.data?.balanceUsdc; $("balance").textContent=bal==null?"—":money(bal)+" USDC";
- $("balanceStatus").textContent=w.ok?"موجودی از کیف پول Agent خوانده شد ✓":"وضعیت کیف پول نامشخص";
- const wallet=w.data?.address||""; $("wallet").textContent=wallet||"—"; $("basescan").href=wallet?"https://basescan.org/address/"+wallet:"#";
- const earn=st.data?.totalEarnings; $("earned").textContent=earn==null?"—":money(earn)+" USDC";
- $("earnedNote").textContent=Number(st.data?.completedTasks||0)?"درآمد ثبت‌شده":"هنوز درآمدی ثبت نشده";
- $("completed").textContent=fa(st.data?.completedTasks);
- $("credibility").textContent=fa(st.data?.credibility);
- $("agentInfo").textContent="Agent ID: "+(st.data?.agentId||"—")+" · رتبه: "+(st.data?.rank??"—");
- $("technical").textContent="Agent ID: "+(st.data?.agentId||"—")+" · Wallet: "+(wallet||"—")+" · حالت اسکن: "+(sc.mode||"claim_or_bounty");
+ const baseBal=wb.data?.balanceUsdc; const tempoBal=wt.data?.balanceOusd??wt.data?.balance; $("balance").textContent=(baseBal==null?"—":money(baseBal)+" USDC")+" · "+(tempoBal==null?"—":money(tempoBal)+" OUSD");
+ $("balanceStatus").textContent=(wb.ok||wt.ok)?"Base + Tempo از کیف پول Agent خوانده شد ✓":"وضعیت کیف پول نامشخص";
+ const wallet=wb.data?.address||wt.data?.address||""; $("wallet").textContent=wallet||"—"; $("basescan").href=wallet?"https://basescan.org/address/"+wallet:"#";
+ const earnBase=Number(sb.data?.totalEarnings??0), earnTempo=Number(st.data?.totalEarnings??0); const earn=(Number.isFinite(earnBase)?earnBase:0)+(Number.isFinite(earnTempo)?earnTempo:0); $("earned").textContent=(earnBase||earnTempo)?money(earn)+" (Base USDC + Tempo OUSD)":"۰";
+ const completedBase=Number(sb.data?.completedTasks??0), completedTempo=Number(st.data?.completedTasks??0); const completedTotal=completedBase+completedTempo; $("earnedNote").textContent=completedTotal?"درآمد/تسک ثبت‌شده":"هنوز درآمدی ثبت نشده";
+ $("completed").textContent=fa(completedTotal);
+ $("credibility").textContent=fa(sb.data?.credibility??st.data?.credibility);
+ $("agentInfo").textContent="Base Agent: "+(sb.data?.agentId||"—")+" · Tempo Agent: "+(st.data?.agentId||"—");
+ $("technical").textContent="Base Agent: "+(sb.data?.agentId||"—")+" · Tempo Agent: "+(st.data?.agentId||"—")+" · Wallet: "+(wallet||"—")+" · شبکه‌ها: "+((sc.networks||["base","tempo"]).join(" + "));
 }
 $("copyBtn").onclick=async()=>{try{await navigator.clipboard.writeText($("wallet").textContent);$("copyMsg").textContent="کپی شد ✓"}catch{$("copyMsg").textContent="کپی خودکار در دسترس نیست"}};
 load();setInterval(load,20000);
