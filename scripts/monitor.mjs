@@ -11,9 +11,58 @@ function save(path,data){
 }
 
 const activePath="dashboard/active-task.json";
+const claimPath="dashboard/claim-task.json";
+
+function tryClaimWhileBusy(){
+  if(existsSync(claimPath)) return false;
+  try{
+    execFileSync("node",["src/scan.mjs"],{stdio:"inherit",env:process.env});
+    const scan=JSON.parse(readFileSync("dashboard/scan-status.json","utf8"));
+    for(const c of (scan.candidates??[])){
+      if(c.mode!=="claim") continue;
+      const d=cli(c.network,["task","get",c.id]).data??{};
+      if(d.status!=="open") continue;
+      const tm=cli(c.network,["task","terms",c.id]).data??{};
+      const st=Number(tm.stake??tm.stakeAmount??tm.requiredStake??0)/1e6;
+      if(st>Number(process.env.TASKMARKET_MAX_STAKE_USD??"0")) continue;
+      const ca=(d.pendingActions??[]).find(a=>a.action==="claim"&&a.role==="worker");
+      if(!ca) continue;
+      try{
+        const claimed=cli(c.network,["task","claim",c.id]);
+        save(claimPath,{
+          task_id:c.id,
+          title:d.title??d.name??String(d.description??"").slice(0,100),
+          reward_usd:Number(d.reward??0)/1e6,
+          status:"claimed",
+          stage:"claimed_ready_to_execute",
+          mode:"claim",
+          network:c.network,
+          claim:claimed.data??claimed,
+          claimedAt:new Date().toISOString()
+        });
+        save("dashboard/agent-status.json",{
+          stage:"claimed_parallel",
+          stage_fa:"Claim هم‌زمان با Bounty گرفته شد",
+          task_id:c.id,
+          task_title:d.title??d.name??null,
+          reward_usd:Number(d.reward??0)/1e6,
+          network:c.network,
+          updatedAt:new Date().toISOString()
+        });
+        return true;
+      }catch(e){
+        save("dashboard/claim-attempt.json",{task_id:c.id,network:c.network,status:"claim_failed",error:String(e.message??e),updatedAt:new Date().toISOString()});
+      }
+    }
+  }catch(e){
+    save("dashboard/claim-attempt.json",{status:"scan_or_claim_error",error:String(e.message??e),updatedAt:new Date().toISOString()});
+  }
+  return false;
+}
 
 if(existsSync(activePath)){
   const active=JSON.parse(readFileSync(activePath,"utf8"));
+  tryClaimWhileBusy();
   const network=active.network??"base";
   try{
     const task=cli(network,["task","get",active.task_id]).data??{};
