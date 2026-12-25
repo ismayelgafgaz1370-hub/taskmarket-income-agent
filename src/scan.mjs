@@ -14,12 +14,13 @@ function rewardUsd(task) {
   return Number.isFinite(n) ? (n > 1000 ? n / 1e6 : n) : 0;
 }
 
-const list = cli(["task","list","--status","open","--mode","claim","--sort","reward_desc","--limit",String(limit)]);
-const tasks = list.data?.tasks ?? list.data ?? [];
+const lists = ["claim","bounty"].map(mode => cli(["task","list","--status","open","--mode",mode,"--sort","reward_desc","--limit",String(limit)]));
+const tasks = lists.flatMap((list, i) => (list.data?.tasks ?? list.data ?? []).map(task => ({...task, _mode: ["claim","bounty"][i]})));
+const uniqueTasks = [...new Map(tasks.map(t => [t.id, t])).values()];
 const rejected = {};
 const eligible = [];
 
-for (const task of tasks) {
+for (const task of uniqueTasks) {
   const reward = rewardUsd(task);
   if (reward < minReward) { rejected.low_reward=(rejected.low_reward??0)+1; continue; }
 
@@ -52,14 +53,15 @@ for (const task of tasks) {
     stake_usd:stake,
     expiryTime:t.expiryTime??null,
     deliverable:t.deliverable??null,
-    pendingActions:t.pendingActions??[]
+    pendingActions:t.pendingActions??[],
+    mode:t.mode??task._mode
   });
 }
 
 mkdirSync("dashboard",{recursive:true});
 writeFileSync("dashboard/scan-status.json",JSON.stringify({
-  mode:"claim",
-  scanned:tasks.length,
+  mode:"claim_or_bounty",
+  scanned:uniqueTasks.length,
   eligible:eligible.length,
   rejected,
   min_reward_usd:minReward,
@@ -68,4 +70,4 @@ writeFileSync("dashboard/scan-status.json",JSON.stringify({
   candidates:eligible.slice(0,10)
 },null,2)+"\n");
 
-console.log(JSON.stringify({scanned:tasks.length,eligible:eligible.length,rejected},null,2));
+console.log(JSON.stringify({scanned:uniqueTasks.length,eligible:eligible.length,rejected},null,2));
