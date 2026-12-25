@@ -51,6 +51,10 @@ function tryClaimWhileBusy(){
         });
         return true;
       }catch(e){
+        const msg=String(e.message??e);
+        // A TAP-gated Claim must never block the worker from trying other
+        // non-TAP Claims/Bounties on the same scan cycle.
+        if (/tap|verified|eligib|not.?eligible/i.test(msg)) continue;
         save("dashboard/claim-attempt.json",{task_id:c.id,network:c.network,status:"claim_failed",error:String(e.message??e),updatedAt:new Date().toISOString()});
       }
     }
