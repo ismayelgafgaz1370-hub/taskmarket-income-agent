@@ -17,6 +17,9 @@ jobs:
   agent:
     runs-on: ubuntu-latest
     timeout-minutes: 55
+    env:
+      TASKMARKET_NETWORK: base
+      TASKMARKET_API_URL: https://api.taskmarket.dev
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -30,6 +33,7 @@ jobs:
         run: |
           test -n "$TASKMARKET_IMPORT_KEY"
           export HOME="$RUNNER_TEMP/taskmarket-home"
+          echo "HOME=$HOME" >> "$GITHUB_ENV"
           mkdir -p "$HOME"
           taskmarket --network base wallet import
           taskmarket address
