@@ -44,7 +44,8 @@ details{margin-top:10px}summary{cursor:pointer;color:#aab3c2;font-size:13px}
 </section>
 
 <div class="grid">
-<section class="card"><div class="label">💰 درآمد دریافت‌شده</div><div id="earned" class="value">۰ USDC</div><div id="earnedNote" class="small">هنوز درآمدی ثبت نشده</div></section>
+<section class="card"><div class="label">💰 درآمد دریافت‌شده</div><div id="earned" class="value">۰</div><div id="earnedNote" class="small">هنوز درآمدی ثبت نشده</div></section>
+<section class="card"><div class="label">💸 موجودی آزاد و قابل برداشت</div><div id="withdrawable" class="value">—</div><div id="withdrawableNote" class="small">تا وقتی پرداخت آزاد نشود، قابل برداشت نیست</div></section>
 <section class="card"><div class="label">✅ تسک‌های تکمیل‌شده</div><div id="completed" class="value">۰</div><div class="small">ثبت‌شده در Taskmarket</div></section>
 <section class="card"><div class="label">🔎 تسک‌های بررسی‌شده</div><div id="scanned" class="value">۰</div><div class="small">آخرین چرخه اسکن</div></section>
 <section class="card"><div class="label">🎯 واجد شرایط</div><div id="eligible" class="value">۰</div><div class="small">آخرین چرخه اسکن</div></section>
@@ -116,6 +117,10 @@ async function load(){
  $("scanUpdated").textContent=sc.generatedAt?"آخرین بروزرسانی: "+new Date(sc.generatedAt).toLocaleString("fa-IR"):"—";
  const baseBal=wb.data?.balanceUsdc; const tempoBal=wt.data?.balanceOusd??wt.data?.balance; $("balance").textContent=(baseBal==null?"—":money(baseBal)+" USDC")+" · "+(tempoBal==null?"—":money(tempoBal)+" OUSD");
  $("balanceStatus").textContent=(wb.ok||wt.ok)?"Base + Tempo از کیف پول Agent خوانده شد ✓":"وضعیت کیف پول نامشخص";
+ const baseFree=Number(baseBal??0), tempoFree=Number(tempoBal??0); const hasFreeBase=Number.isFinite(baseFree)&&baseFree>0, hasFreeTempo=Number.isFinite(tempoFree)&&tempoFree>0;
+ $("withdrawable").textContent=(hasFreeBase?money(baseFree)+" USDC":"۰ USDC")+" · "+(hasFreeTempo?money(tempoFree)+" OUSD":"۰ OUSD");
+ $("withdrawableNote").textContent=(hasFreeBase||hasFreeTempo)?"🟢 پرداخت آزاد شده و موجودی قابل برداشت است":"🟡 هنوز موجودی آزاد قابل برداشت ثبت نشده";
+ $("withdrawableNote").className="small "+((hasFreeBase||hasFreeTempo)?"ok":"warn");
  const wallet=wb.data?.address||wt.data?.address||""; $("wallet").textContent=wallet||"—"; $("basescan").href=wallet?"https://basescan.org/address/"+wallet:"#";
  const earnBase=Number(sb.data?.totalEarnings??0), earnTempo=Number(st.data?.totalEarnings??0); const earn=(Number.isFinite(earnBase)?earnBase:0)+(Number.isFinite(earnTempo)?earnTempo:0); $("earned").textContent=(earnBase||earnTempo)?money(earn)+" (Base USDC + Tempo OUSD)":"۰";
  const completedBase=Number(sb.data?.completedTasks??0), completedTempo=Number(st.data?.completedTasks??0); const completedTotal=completedBase+completedTempo; $("earnedNote").textContent=completedTotal?"درآمد/تسک ثبت‌شده":"هنوز درآمدی ثبت نشده";
