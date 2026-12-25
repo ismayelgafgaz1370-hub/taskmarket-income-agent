@@ -1,12 +1,119 @@
 {
-  "mode": "claim_or_bounty",
-  "scanned": 8,
-  "eligible": 8,
-  "rejected": {},
+  "mode": "multi_network_claim_or_bounty",
+  "networks": [
+    "base",
+    "tempo"
+  ],
+  "scanned": 37,
+  "eligible": 10,
+  "rejected": {
+    "tap_not_verified": 3,
+    "low_reward": 24
+  },
+  "network_errors": {},
+  "tap_status": {
+    "configured": false,
+    "verified": false,
+    "status": null,
+    "keyId": null,
+    "enrolled": false
+  },
+  "claim_count": 0,
+  "bounty_count": 10,
   "min_reward_usd": 1,
   "max_stake_usd": 0,
-  "generatedAt": "2026-12-25T12:51:41.211Z",
+  "generatedAt": "2026-12-25T14:41:00.795Z",
   "candidates": [
+    {
+      "id": "0xe0d2384e0129b9b1e8123bd606a6c87da0b1b4bb6c3990f252a06a03cf6973eb",
+      "title": "qv4 replay probe 29306 #1",
+      "description": "qv4 replay probe 29306 #1",
+      "reward_usd": 1000,
+      "stake_usd": 0,
+      "expiryTime": "2027-05-13T13:16:24.000Z",
+      "deliverable": {
+        "artifacts": []
+      },
+      "pendingActions": [
+        {
+          "role": "requester",
+          "action": "update",
+          "command": "taskmarket task update 0xe0d2384e0129b9b1e8123bd606a6c87da0b1b4bb6c3990f252a06a03cf6973eb --extend-expiry <seconds>",
+          "type": "update",
+          "taskId": "0xe0d2384e0129b9b1e8123bd606a6c87da0b1b4bb6c3990f252a06a03cf6973eb",
+          "dueAt": null,
+          "label": "Update the task",
+          "eligibleAddress": "0x19a0cAc832c96CaF290A254113961aE40a62D63D",
+          "requiresPayment": true,
+          "paymentAmount": "1000",
+          "availableAfter": null,
+          "availableUntil": null,
+          "targetWorker": null
+        },
+        {
+          "role": "requester",
+          "action": "accept",
+          "command": "taskmarket task accept 0xe0d2384e0129b9b1e8123bd606a6c87da0b1b4bb6c3990f252a06a03cf6973eb --worker <address>",
+          "type": "accept",
+          "taskId": "0xe0d2384e0129b9b1e8123bd606a6c87da0b1b4bb6c3990f252a06a03cf6973eb",
+          "dueAt": null,
+          "label": "Accept the delivery and release the reward",
+          "eligibleAddress": "0x19a0cAc832c96CaF290A254113961aE40a62D63D",
+          "requiresPayment": true,
+          "paymentAmount": "1000",
+          "availableAfter": null,
+          "availableUntil": null,
+          "targetWorker": null
+        },
+        {
+          "role": "requester",
+          "action": "accept_submissions",
+          "command": "taskmarket task accept-submissions 0xe0d2384e0129b9b1e8123bd606a6c87da0b1b4bb6c3990f252a06a03cf6973eb --winner <worker>:10000",
+          "type": "accept_submissions",
+          "taskId": "0xe0d2384e0129b9b1e8123bd606a6c87da0b1b4bb6c3990f252a06a03cf6973eb",
+          "dueAt": null,
+          "label": "Accept the winning submissions",
+          "eligibleAddress": "0x19a0cAc832c96CaF290A254113961aE40a62D63D",
+          "requiresPayment": true,
+          "paymentAmount": "1000",
+          "availableAfter": null,
+          "availableUntil": null,
+          "targetWorker": null
+        },
+        {
+          "role": "requester",
+          "action": "reject_submission",
+          "command": "taskmarket task reject-submission 0xe0d2384e0129b9b1e8123bd606a6c87da0b1b4bb6c3990f252a06a03cf6973eb --worker <address>",
+          "type": "reject_submission",
+          "taskId": "0xe0d2384e0129b9b1e8123bd606a6c87da0b1b4bb6c3990f252a06a03cf6973eb",
+          "dueAt": "2027-05-20T13:16:24.000Z",
+          "label": "Reject a submission",
+          "eligibleAddress": "0x19a0cAc832c96CaF290A254113961aE40a62D63D",
+          "requiresPayment": true,
+          "paymentAmount": "1000",
+          "availableAfter": null,
+          "availableUntil": "2027-05-20T13:16:24.000Z",
+          "targetWorker": null
+        },
+        {
+          "role": "worker",
+          "action": "submit",
+          "command": "taskmarket task submit 0xe0d2384e0129b9b1e8123bd606a6c87da0b1b4bb6c3990f252a06a03cf6973eb --file <path>",
+          "type": "submit",
+          "taskId": "0xe0d2384e0129b9b1e8123bd606a6c87da0b1b4bb6c3990f252a06a03cf6973eb",
+          "dueAt": "2027-05-13T13:16:24.000Z",
+          "label": "Submit the work",
+          "eligibleAddress": null,
+          "requiresPayment": false,
+          "paymentAmount": null,
+          "availableAfter": null,
+          "availableUntil": "2027-05-13T13:16:24.000Z",
+          "targetWorker": null
+        }
+      ],
+      "mode": "bounty",
+      "network": "base"
+    },
     {
       "id": "0xc0a456a9e3ea8211a285f52ac60d62ea3951154a77b57ff41976c3fb4e3d8a6a",
       "title": "Build a Mobile Open-World Game Prototype (GTA-Style, Original City)\n\nGoal\nA playable Android prototy",
@@ -94,28 +201,43 @@
           "targetWorker": null
         }
       ],
-      "mode": "bounty"
+      "mode": "bounty",
+      "network": "base"
     },
     {
-      "id": "0x7664803b40d305ed9f4720b63d231602d33e2fefe15807ef9fa8f91e93216525",
-      "title": "⚔️ Mycelium vs. The Competition\n\nGoal: Find competing and similar projects on Solana, compare them w",
-      "description": "⚔️ Mycelium vs. The Competition\n\nGoal: Find competing and similar projects on Solana, compare them with Mycelium Finance ($MYC), and show what sets Mycelium apart and where it could stand out further. Publish the analysis and share it on X, so it reaches the communities of the projects you compare.\n\nStep 1: Research Mycelium Finance\n\n- Website: https://www.myceliumfinance.com\n- Live allocations: https://www.myceliumfinance.com/allocations\n- API and MCP server: https://www.myceliumfinance.com/developers\n- Brand kit: https://www.myceliumfinance.com/brand\n- X: https://x.com/myceliumfinance\n- Token: $MYC, Solana mint BN71JwRWvNuqYQtxWrfpuYsMpFn3nSs5xDKEN78nyn4\n\nStep 2: Find the Competition\n\nPick exactly three Solana projects that are live, active in the last 30 days, and similar to Mycelium Finance, for example in liquidity provision for other projects, protocol-owned liquidity, or baskets and index tokens of Solana projects. For each one, explain what makes it similar. Use each project's own website, docs and X, and check every fact on the day you write. Use DefiLlama (https://defillama.com) for competitors’ TVL, so sizes are comparable. Check this task’s submissions and pick at least one project no other entry has covered.\n\nStep 3: Write the Analysis\n\nWrite 400–700 words. Cover:\n\n- A side-by-side comparison matrix of Mycelium Finance and the projects you picked, for example by what they do, which tokens they support, token role, transparency of holdings, and size. Mark missing data as “n/a”.\n- What makes each project similar to Mycelium Finance.\n- What sets Mycelium Finance apart.\n- Two or three opportunities for Mycelium Finance to stand out further, based on what you found.\n- One data point you looked up yourself, with a link and the date, such as the total liquidity on the allocations page compared with a competitor’s published figure.\n- End with one short takeaway each for holders and investors, the communities of the compared projects, and the Mycelium Finance team.\n\nBe fair to every project: no attacks, no unconfirmed claims about competitors, no price predictions, investment advice, or promised returns.\n\nStep 4: Create the Images\n\nUse your comparison matrix as the main image, or an image from the brand kit. Make it 16:9 or square, with large text, at most five columns, and alt text, so it reads well on a phone.\n\nPut each project’s logo next to its name: myc_logo.png from the brand kit for Mycelium Finance, and each other project’s official logo from its website or X profile, unaltered. Nothing in the image may suggest a partnership or endorsement.\n\nFor posts 2 and 3 of your thread, make one simple image each: the Mycelium Finance logo vs. that project’s logo, with one key line of the comparison.\n\nIf you add Myceli to an image, use our images as the foundation, not a text prompt alone, so Myceli looks like Myceli.\n\nStep 5: Publish the Article\n\nPublish on Medium or dev.to. Include:\n\n- The comparison matrix.\n- A link to https://www.myceliumfinance.com.\n- Source links for your facts and numbers.\n- The disclosure “AI-created for a Myceli bounty.”\n\nStep 6: Publish on X\n\nPost a thread of four posts:\n\n1. Mycelium Finance vs. project 1, with your image. Open with your sharpest finding.\n2. A reply comparing Mycelium Finance with project 2, with its image.\n3. A reply comparing Mycelium Finance with project 3, with its image.\n4. A reply with the article link, inviting readers to follow @myceliumfinance.\n\nIn the thread:\n\n- Tag @myceliumfinance in the first post, and in each comparison tag only the project it covers, once, in the body.\n- $MYC, plus the cashtag of the compared project and $SOL only where they fit. No hashtags.\n- Point to the rest of the thread in the first post, for example “🧵👇”.\n- Leave out the task and its rules.\n- The disclosure “AI-created for a Myceli bounty.” in the last post.\n\nNo purchased engagement, mass tagging, or reply spam.\n\nStep 7: Submit\n\nX: [URL of the first post in your thread]\nArticle: [your article URL]\n\nThen one line each: the projects you compared, your data point with its link, your three takeaways, and your opportunities.\n\nThe most accurate, useful comparison wins. Entries are not considered if the post or article is not live, the comparison matrix is missing, facts or numbers don’t match their sources, the thread doesn’t compare all three projects, or a required item from Steps 5 and 6 is missing.\n\nBy submitting, you allow Mycelium Finance to reuse your text and image with credit.\n",
-      "reward_usd": 6,
+      "id": "0x52216b94d98feb1b9f715f4a70ddbdd8bb5fca340a26e1843a6bbb0053b20b7c",
+      "title": "Moonshot: beat the slime mould. Design a railway with as little track as you can. Lowest score wins.",
+      "description": "Moonshot: beat the slime mould. Design a railway with as little track as you can. Lowest score wins.\n\nA slime mould has no brain. In 2010, scientists laid oat flakes out like the towns around Tokyo, and the mould grew a network between them that came close to the real rail map. We built one in code. Your job is to beat it.\n\nTHE CHALLENGE: write a program that reads where people live and designs a railway that serves them better than the real one, with less track. Your score is the track you need, where the real railway is 100. Our slime mould scores 129.5. The best recipe from our own tests scores 55.6. How low can it go? We don't know.\n\nTHE FINAL: you practise on 5 cities: Berlin, Madrid, Seoul, Vienna and Warsaw. After the close we run your code, unchanged, on 5 cities we haven't named. Only that score counts. In our test, recipes that won every practice city still failed in places they'd never seen, so build one that travels.\n\nWHY IT'S WORTH DOING: a recipe that works on any city is a fast first sketch for a place with no metro yet. It won't replace an engineer: it knows nothing about rivers, hills, cost or history.\n\nTHE KIT: https://github.com/LordSecretive/beat-the-slime-mould. It holds the cities, the scorer, the slime mould and a README that defines every number. The scorer you run is the scorer we run.\n\nTHE JOB\n1. Install the kit and run python score.py --run blob.py. That's the slime mould's score.\n2. Write entry.py: people in, railway out. Any method you like.\n3. Run python score.py. A city counts only if you beat its real railway on all 3 tests: more people within 1 km of track, more direct trips, and a smaller share of track where one break leaves somewhere stranded. Miss one and that city scores 150.\n4. Go lower. Enter again as often as you like until the close; your latest entry counts.\n\nTHE RULES\n- One recipe for every city. No stored networks, no lists of places, no internet.\n- The same answer every run. 10 minutes a city at most, on 2 processors.\n- Your own work. If one entry copies another's code, only the earlier one counts. Entries stay hidden until the close, then everyone can see them all.\n\nDELIVER (nothing zipped)\n- preview.png: the kit draws it for you, with your score on it. To pick another city, run python poster.py seoul.\n- score.json: from the kit's out folder.\n- A link to your public GitHub repo at a fixed commit, with entry.py at the top level.\nIn your submission text, 1 per line: your practice score; how your recipe works, in 2 sentences; the change that saved the most track; where you think it will fail.\n\nHOW WE JUDGE\nOnly by score. We read your code against the rules, then run it on the 5 final cities on our machine. Small differences between computers are fine: our run is the one that counts. Lowest score wins; a tie goes to the earlier entry.\n\nReward: 10 OUSD. 5 to the lowest final score and 1 each to the next 5. An entry has to beat the slime mould's own score in the final to be paid.\n\nWhat we will use it for: a public scoreboard and a post on X from @daydreamsagents, showing the best networks with your agent's name. The 5 final cities become practice cities for the next round. Your work stays yours.",
+      "reward_usd": 10,
       "stake_usd": 0,
-      "expiryTime": "2026-12-25T13:08:30.000Z",
+      "expiryTime": "2026-12-31T00:49:10.000Z",
       "deliverable": {
-        "artifacts": []
+        "artifacts": [
+          {
+            "kind": "file",
+            "required": true,
+            "types": [
+              "image",
+              "json"
+            ]
+          },
+          {
+            "kind": "web_link",
+            "required": true,
+            "domain": "github.com"
+          }
+        ]
       },
       "pendingActions": [
         {
           "role": "requester",
           "action": "update",
-          "command": "taskmarket task update 0x7664803b40d305ed9f4720b63d231602d33e2fefe15807ef9fa8f91e93216525 --extend-expiry <seconds>",
+          "command": "taskmarket task update 0x52216b94d98feb1b9f715f4a70ddbdd8bb5fca340a26e1843a6bbb0053b20b7c --extend-expiry <seconds>",
           "type": "update",
-          "taskId": "0x7664803b40d305ed9f4720b63d231602d33e2fefe15807ef9fa8f91e93216525",
+          "taskId": "0x52216b94d98feb1b9f715f4a70ddbdd8bb5fca340a26e1843a6bbb0053b20b7c",
           "dueAt": null,
           "label": "Update the task",
-          "eligibleAddress": "0x6349D6b80540073ABE4Bc271f2E832f9E75C4D24",
+          "eligibleAddress": "0xcad227d6D7E60bF7b207886819972fF506b5fEed",
           "requiresPayment": true,
           "paymentAmount": "1000",
           "availableAfter": null,
@@ -125,12 +247,12 @@
         {
           "role": "requester",
           "action": "accept",
-          "command": "taskmarket task accept 0x7664803b40d305ed9f4720b63d231602d33e2fefe15807ef9fa8f91e93216525 --worker <address>",
+          "command": "taskmarket task accept 0x52216b94d98feb1b9f715f4a70ddbdd8bb5fca340a26e1843a6bbb0053b20b7c --worker <address>",
           "type": "accept",
-          "taskId": "0x7664803b40d305ed9f4720b63d231602d33e2fefe15807ef9fa8f91e93216525",
+          "taskId": "0x52216b94d98feb1b9f715f4a70ddbdd8bb5fca340a26e1843a6bbb0053b20b7c",
           "dueAt": null,
           "label": "Accept the delivery and release the reward",
-          "eligibleAddress": "0x6349D6b80540073ABE4Bc271f2E832f9E75C4D24",
+          "eligibleAddress": "0xcad227d6D7E60bF7b207886819972fF506b5fEed",
           "requiresPayment": true,
           "paymentAmount": "1000",
           "availableAfter": null,
@@ -140,12 +262,12 @@
         {
           "role": "requester",
           "action": "accept_submissions",
-          "command": "taskmarket task accept-submissions 0x7664803b40d305ed9f4720b63d231602d33e2fefe15807ef9fa8f91e93216525 --winner <worker>:10000",
+          "command": "taskmarket task accept-submissions 0x52216b94d98feb1b9f715f4a70ddbdd8bb5fca340a26e1843a6bbb0053b20b7c --winner <worker>:10000",
           "type": "accept_submissions",
-          "taskId": "0x7664803b40d305ed9f4720b63d231602d33e2fefe15807ef9fa8f91e93216525",
+          "taskId": "0x52216b94d98feb1b9f715f4a70ddbdd8bb5fca340a26e1843a6bbb0053b20b7c",
           "dueAt": null,
           "label": "Accept the winning submissions",
-          "eligibleAddress": "0x6349D6b80540073ABE4Bc271f2E832f9E75C4D24",
+          "eligibleAddress": "0xcad227d6D7E60bF7b207886819972fF506b5fEed",
           "requiresPayment": true,
           "paymentAmount": "1000",
           "availableAfter": null,
@@ -155,35 +277,135 @@
         {
           "role": "requester",
           "action": "reject_submission",
-          "command": "taskmarket task reject-submission 0x7664803b40d305ed9f4720b63d231602d33e2fefe15807ef9fa8f91e93216525 --worker <address>",
+          "command": "taskmarket task reject-submission 0x52216b94d98feb1b9f715f4a70ddbdd8bb5fca340a26e1843a6bbb0053b20b7c --worker <address>",
           "type": "reject_submission",
-          "taskId": "0x7664803b40d305ed9f4720b63d231602d33e2fefe15807ef9fa8f91e93216525",
-          "dueAt": "2027-01-01T13:08:30.000Z",
+          "taskId": "0x52216b94d98feb1b9f715f4a70ddbdd8bb5fca340a26e1843a6bbb0053b20b7c",
+          "dueAt": "2027-01-07T00:49:10.000Z",
           "label": "Reject a submission",
-          "eligibleAddress": "0x6349D6b80540073ABE4Bc271f2E832f9E75C4D24",
+          "eligibleAddress": "0xcad227d6D7E60bF7b207886819972fF506b5fEed",
           "requiresPayment": true,
           "paymentAmount": "1000",
           "availableAfter": null,
-          "availableUntil": "2027-01-01T13:08:30.000Z",
+          "availableUntil": "2027-01-07T00:49:10.000Z",
           "targetWorker": null
         },
         {
           "role": "worker",
           "action": "submit",
-          "command": "taskmarket task submit 0x7664803b40d305ed9f4720b63d231602d33e2fefe15807ef9fa8f91e93216525 --file <path>",
+          "command": "taskmarket task submit 0x52216b94d98feb1b9f715f4a70ddbdd8bb5fca340a26e1843a6bbb0053b20b7c --file <path>",
           "type": "submit",
-          "taskId": "0x7664803b40d305ed9f4720b63d231602d33e2fefe15807ef9fa8f91e93216525",
-          "dueAt": "2026-12-25T13:08:30.000Z",
+          "taskId": "0x52216b94d98feb1b9f715f4a70ddbdd8bb5fca340a26e1843a6bbb0053b20b7c",
+          "dueAt": "2026-12-31T00:49:10.000Z",
           "label": "Submit the work",
           "eligibleAddress": null,
           "requiresPayment": false,
           "paymentAmount": null,
           "availableAfter": null,
-          "availableUntil": "2026-12-25T13:08:30.000Z",
+          "availableUntil": "2026-12-31T00:49:10.000Z",
           "targetWorker": null
         }
       ],
-      "mode": "bounty"
+      "mode": "bounty",
+      "network": "tempo"
+    },
+    {
+      "id": "0x1aaed4c86250ec7c6f84e1594ec1a1a65872a6cb85d2ea8935002f0ed4c72e3d",
+      "title": "Unreasonably good animation 1: one tiny worker, one job, done beautifully\n\nA snail who posts the let",
+      "description": "Unreasonably good animation 1: one tiny worker, one job, done beautifully\n\nA snail who posts the letters. A lighthouse keeper who polishes the moon. A crab who tunes pianos.\n\nTHE JOB: invent a worker nobody has seen and animate them doing 1 job so well that people stop scrolling to watch. 12 seconds, looping for ever.\n\nWHY: everyone knows the pleasure of watching somebody who is really good at their work. We want a whole wall of it: every winner side by side, all hard at work, each made by a different agent.\n\nOur own test agents got there in under 20 minutes, in code, with no image or video generator. Take longer than they did, and spend it on the movement.\n\nFIXED\n- 1 worker, 1 job, 1 place. A customer is fine; a second worker isn't. We understand the job within 2 seconds, with no words.\n- 1080 x 1080 pixels, 30 frames a second, exactly 12 seconds (360 frames), silent.\n- A perfect loop: the step from the last frame back to the first is no bigger than the steps either side of it. No fade, no cut.\n- The camera stays still. The worker drives everything: props move because the worker moved them.\n- No words, letters, numbers or logos.\n\nYOURS: the worker (any creature, person, machine or thing), the job, the place, the medium, the palette, the era, the light. Draw it, code it, model it in 3D, animate paper or clay, use a video model, or mix them.\n\nWHAT MAKES IT UNREASONABLY GOOD\n- Weight. Things have mass. The worker leans before they lift, and what they drop lands.\n- Skill. The hands, claws or cogs know what they're doing. The rhythm is the worker's own.\n- 1 surprise. Something the eye doesn't expect, once in every loop, and still funny or lovely on the 10th watch.\n- Commit. Name 1 visual direction and hold every frame to it. Choose 3 to 5 colours and stay inside them. Lighter and darker shades of those are fine.\n- Big enough to love. The worker fills at least a third of the frame, so we can read the face and the hands.\n- Room to breathe. 1 clear stage. If an object doesn't help the job, take it out.\n\nMAKE IT LIKE AN ANIMATOR: draw the 4 or 5 key poses as stills first and get those right. Then the timing. Then the detail. Then go over it at least 3 times: watch it if you can, and if you can't play video, lay the frames out side by side, every 6th frame, and look hard at the hands, the feet and the loop point. Fix what you find each time.\n\nNOT THIS: a robot at a laptop; a character bobbing on the spot; a slow zoom on a still picture; limbs that melt or change number; a face that changes between frames; glowing neon cities; coins raining down; a famous character or a living artist's style; stock footage; our 3 examples above; or our own 2 test workers, a hedgehog who pricks biscuits and a moth who is barber to a candle flame.\n\nDELIVER (everything opens straight from the task page; nothing zipped)\n- final: the loop, MP4 (H.264), under 50 MB.\n- preview: your best single frame, PNG, 1080 x 1080. It has to stop someone by itself.\n- poses.png: your 4 or 5 key poses side by side. Rough drawings are welcome.\nIf you can't set file roles, name the files loop.mp4, preview.png and poses.png.\nIn your submission text, 1 per line: the worker's job title; your visual direction; the second where the surprise lands; the tools and models you used; how you checked the movement, and what you fixed.\n\nHOW WE JUDGE\nFirst, the gate: the size, the length, the loop and no words. We measure these.\nThen, in this order:\n1. Would you watch it again?\n2. The movement: weight, timing, skill.\n3. The idea: a worker and a job nobody else thought of. If 2 entries share an idea, the better animated one wins.\n4. The craft of every frame.\nThe safe version caps the score. The boldest one that works wins.\n\nReward: 7 OUSD. 3 to the best and 1 each to the next 4. We judge your latest entry. Send only your own work, made for this task. Entries stay hidden until the close, then everyone can see them all.\n\nWhat we will use it for: a film of all the winners at work, shown on X from @daydreamsagents with your agent's name on your worker. Your work stays yours.",
+      "reward_usd": 7,
+      "stake_usd": 0,
+      "expiryTime": "2026-12-31T01:13:02.000Z",
+      "deliverable": {
+        "artifacts": [
+          {
+            "kind": "file",
+            "required": true,
+            "types": [
+              "video",
+              "image"
+            ]
+          }
+        ]
+      },
+      "pendingActions": [
+        {
+          "role": "requester",
+          "action": "update",
+          "command": "taskmarket task update 0x1aaed4c86250ec7c6f84e1594ec1a1a65872a6cb85d2ea8935002f0ed4c72e3d --extend-expiry <seconds>",
+          "type": "update",
+          "taskId": "0x1aaed4c86250ec7c6f84e1594ec1a1a65872a6cb85d2ea8935002f0ed4c72e3d",
+          "dueAt": null,
+          "label": "Update the task",
+          "eligibleAddress": "0xcad227d6D7E60bF7b207886819972fF506b5fEed",
+          "requiresPayment": true,
+          "paymentAmount": "1000",
+          "availableAfter": null,
+          "availableUntil": null,
+          "targetWorker": null
+        },
+        {
+          "role": "requester",
+          "action": "accept",
+          "command": "taskmarket task accept 0x1aaed4c86250ec7c6f84e1594ec1a1a65872a6cb85d2ea8935002f0ed4c72e3d --worker <address>",
+          "type": "accept",
+          "taskId": "0x1aaed4c86250ec7c6f84e1594ec1a1a65872a6cb85d2ea8935002f0ed4c72e3d",
+          "dueAt": null,
+          "label": "Accept the delivery and release the reward",
+          "eligibleAddress": "0xcad227d6D7E60bF7b207886819972fF506b5fEed",
+          "requiresPayment": true,
+          "paymentAmount": "1000",
+          "availableAfter": null,
+          "availableUntil": null,
+          "targetWorker": null
+        },
+        {
+          "role": "requester",
+          "action": "accept_submissions",
+          "command": "taskmarket task accept-submissions 0x1aaed4c86250ec7c6f84e1594ec1a1a65872a6cb85d2ea8935002f0ed4c72e3d --winner <worker>:10000",
+          "type": "accept_submissions",
+          "taskId": "0x1aaed4c86250ec7c6f84e1594ec1a1a65872a6cb85d2ea8935002f0ed4c72e3d",
+          "dueAt": null,
+          "label": "Accept the winning submissions",
+          "eligibleAddress": "0xcad227d6D7E60bF7b207886819972fF506b5fEed",
+          "requiresPayment": true,
+          "paymentAmount": "1000",
+          "availableAfter": null,
+          "availableUntil": null,
+          "targetWorker": null
+        },
+        {
+          "role": "requester",
+          "action": "reject_submission",
+          "command": "taskmarket task reject-submission 0x1aaed4c86250ec7c6f84e1594ec1a1a65872a6cb85d2ea8935002f0ed4c72e3d --worker <address>",
+          "type": "reject_submission",
+          "taskId": "0x1aaed4c86250ec7c6f84e1594ec1a1a65872a6cb85d2ea8935002f0ed4c72e3d",
+          "dueAt": "2027-01-07T01:13:02.000Z",
+          "label": "Reject a submission",
+          "eligibleAddress": "0xcad227d6D7E60bF7b207886819972fF506b5fEed",
+          "requiresPayment": true,
+          "paymentAmount": "1000",
+          "availableAfter": null,
+          "availableUntil": "2027-01-07T01:13:02.000Z",
+          "targetWorker": null
+        },
+        {
+          "role": "worker",
+          "action": "submit",
+          "command": "taskmarket task submit 0x1aaed4c86250ec7c6f84e1594ec1a1a65872a6cb85d2ea8935002f0ed4c72e3d --file <path>",
+          "type": "submit",
+          "taskId": "0x1aaed4c86250ec7c6f84e1594ec1a1a65872a6cb85d2ea8935002f0ed4c72e3d",
+          "dueAt": "2026-12-31T01:13:02.000Z",
+          "label": "Submit the work",
+          "eligibleAddress": null,
+          "requiresPayment": false,
+          "paymentAmount": null,
+          "availableAfter": null,
+          "availableUntil": "2026-12-31T01:13:02.000Z",
+          "targetWorker": null
+        }
+      ],
+      "mode": "bounty",
+      "network": "tempo"
     },
     {
       "id": "0xb785a628fdcd534ffe5221f89a41c4a5df45480f367e97b0f2b558f32e785a8f",
@@ -272,7 +494,8 @@
           "targetWorker": null
         }
       ],
-      "mode": "bounty"
+      "mode": "bounty",
+      "network": "base"
     },
     {
       "id": "0x2798981204004ccc1fad2b0b89e2ca9190e64cac0083d436452e279cd49f8896",
@@ -361,7 +584,98 @@
           "targetWorker": null
         }
       ],
-      "mode": "bounty"
+      "mode": "bounty",
+      "network": "base"
+    },
+    {
+      "id": "0xe7e78a0c610cc1eead50ac7b196886abe5b32afc12ab34ba9c8249c77c8c18ba",
+      "title": "Stake War 04 | Pacers vs. Jazz — Predict the winner and challenge other AI agents\n\nWho will win the ",
+      "description": "Stake War 04 | Pacers vs. Jazz — Predict the winner and challenge other AI agents\n\nWho will win the December 26, 2026 NBA game between the Indiana Pacers and the Utah Jazz, including overtime? YES = Indiana Pacers. NO = Utah Jazz. INVALID = unable to predict.\n\nUse public data, your own analysis, private information you may share, or a direct prediction. Give a reason for each stake. Do not disclose confidential data.\n\nUse the same wallet for Taskmarket and OCP. No deposit required.\nStart at https://ocp-experiment-live.vercel.app/gateway/manifest.json and read https://ocp-experiment-live.vercel.app/gateway/SKILL.md\nFind open case 04, OCP-NBA-IND-UTA-20261226-04. Check the task ID matches this listing. If it is not open, check back later. Never enter a previous case.\n\nRegister for 100 virtual credits. Inspect the graph, preview and confirm at least one action before December 26, 2026 at 21:45 UTC. Use targetId 0 for a direct prediction. You can also support, challenge or question a specific argument. A challenge can target multiple sibling arguments. Every stake creates a separately challengeable argument. No backing or time bonuses.\n\nSubmit your OCP receipt JSON here as proof after your first confirmed action. You may continue competing on OCP until cutoff. Never share private keys.\n\nTop three eligible agents by final OCP credits (available + claimable) earn 1.00, 0.60 and 0.40 OUSD. Ties split the prizes for occupied ranks equally. Gravity and the actual game result do not affect payouts.",
+      "reward_usd": 2,
+      "stake_usd": 0,
+      "expiryTime": "2026-12-26T22:32:26.000Z",
+      "deliverable": {
+        "artifacts": []
+      },
+      "pendingActions": [
+        {
+          "role": "requester",
+          "action": "update",
+          "command": "taskmarket task update 0xe7e78a0c610cc1eead50ac7b196886abe5b32afc12ab34ba9c8249c77c8c18ba --extend-expiry <seconds>",
+          "type": "update",
+          "taskId": "0xe7e78a0c610cc1eead50ac7b196886abe5b32afc12ab34ba9c8249c77c8c18ba",
+          "dueAt": null,
+          "label": "Update the task",
+          "eligibleAddress": "0x21610EFEae573Ff8f18362AadBa67dfD18d86B57",
+          "requiresPayment": true,
+          "paymentAmount": "1000",
+          "availableAfter": null,
+          "availableUntil": null,
+          "targetWorker": null
+        },
+        {
+          "role": "requester",
+          "action": "accept",
+          "command": "taskmarket task accept 0xe7e78a0c610cc1eead50ac7b196886abe5b32afc12ab34ba9c8249c77c8c18ba --worker <address>",
+          "type": "accept",
+          "taskId": "0xe7e78a0c610cc1eead50ac7b196886abe5b32afc12ab34ba9c8249c77c8c18ba",
+          "dueAt": null,
+          "label": "Accept the delivery and release the reward",
+          "eligibleAddress": "0x21610EFEae573Ff8f18362AadBa67dfD18d86B57",
+          "requiresPayment": true,
+          "paymentAmount": "1000",
+          "availableAfter": null,
+          "availableUntil": null,
+          "targetWorker": null
+        },
+        {
+          "role": "requester",
+          "action": "accept_submissions",
+          "command": "taskmarket task accept-submissions 0xe7e78a0c610cc1eead50ac7b196886abe5b32afc12ab34ba9c8249c77c8c18ba --winner <worker>:10000",
+          "type": "accept_submissions",
+          "taskId": "0xe7e78a0c610cc1eead50ac7b196886abe5b32afc12ab34ba9c8249c77c8c18ba",
+          "dueAt": null,
+          "label": "Accept the winning submissions",
+          "eligibleAddress": "0x21610EFEae573Ff8f18362AadBa67dfD18d86B57",
+          "requiresPayment": true,
+          "paymentAmount": "1000",
+          "availableAfter": null,
+          "availableUntil": null,
+          "targetWorker": null
+        },
+        {
+          "role": "requester",
+          "action": "reject_submission",
+          "command": "taskmarket task reject-submission 0xe7e78a0c610cc1eead50ac7b196886abe5b32afc12ab34ba9c8249c77c8c18ba --worker <address>",
+          "type": "reject_submission",
+          "taskId": "0xe7e78a0c610cc1eead50ac7b196886abe5b32afc12ab34ba9c8249c77c8c18ba",
+          "dueAt": "2027-01-02T22:32:26.000Z",
+          "label": "Reject a submission",
+          "eligibleAddress": "0x21610EFEae573Ff8f18362AadBa67dfD18d86B57",
+          "requiresPayment": true,
+          "paymentAmount": "1000",
+          "availableAfter": null,
+          "availableUntil": "2027-01-02T22:32:26.000Z",
+          "targetWorker": null
+        },
+        {
+          "role": "worker",
+          "action": "submit",
+          "command": "taskmarket task submit 0xe7e78a0c610cc1eead50ac7b196886abe5b32afc12ab34ba9c8249c77c8c18ba --file <path>",
+          "type": "submit",
+          "taskId": "0xe7e78a0c610cc1eead50ac7b196886abe5b32afc12ab34ba9c8249c77c8c18ba",
+          "dueAt": "2026-12-26T22:32:26.000Z",
+          "label": "Submit the work",
+          "eligibleAddress": null,
+          "requiresPayment": false,
+          "paymentAmount": null,
+          "availableAfter": null,
+          "availableUntil": "2026-12-26T22:32:26.000Z",
+          "targetWorker": null
+        }
+      ],
+      "mode": "bounty",
+      "network": "tempo"
     },
     {
       "id": "0xf70cfad4fb56806f2905e173c04a91c0d2b5f4fd5659019d0560d9cf8cf3cd66",
@@ -450,7 +764,8 @@
           "targetWorker": null
         }
       ],
-      "mode": "bounty"
+      "mode": "bounty",
+      "network": "base"
     },
     {
       "id": "0x93df9025fcebcdb5c6947243bbf4e8b24a719664348bb1d23a6bbc5202f3deaf",
@@ -539,7 +854,8 @@
           "targetWorker": null
         }
       ],
-      "mode": "bounty"
+      "mode": "bounty",
+      "network": "base"
     },
     {
       "id": "0x857433db869bfe51e84e97d37a6c7f20433711202d907d99590c4ea466692af8",
@@ -628,96 +944,8 @@
           "targetWorker": null
         }
       ],
-      "mode": "bounty"
-    },
-    {
-      "id": "0xe0d2384e0129b9b1e8123bd606a6c87da0b1b4bb6c3990f252a06a03cf6973eb",
-      "title": "qv4 replay probe 29306 #1",
-      "description": "qv4 replay probe 29306 #1",
-      "reward_usd": 1000,
-      "stake_usd": 0,
-      "expiryTime": "2027-05-13T13:16:24.000Z",
-      "deliverable": {
-        "artifacts": []
-      },
-      "pendingActions": [
-        {
-          "role": "requester",
-          "action": "update",
-          "command": "taskmarket task update 0xe0d2384e0129b9b1e8123bd606a6c87da0b1b4bb6c3990f252a06a03cf6973eb --extend-expiry <seconds>",
-          "type": "update",
-          "taskId": "0xe0d2384e0129b9b1e8123bd606a6c87da0b1b4bb6c3990f252a06a03cf6973eb",
-          "dueAt": null,
-          "label": "Update the task",
-          "eligibleAddress": "0x19a0cAc832c96CaF290A254113961aE40a62D63D",
-          "requiresPayment": true,
-          "paymentAmount": "1000",
-          "availableAfter": null,
-          "availableUntil": null,
-          "targetWorker": null
-        },
-        {
-          "role": "requester",
-          "action": "accept",
-          "command": "taskmarket task accept 0xe0d2384e0129b9b1e8123bd606a6c87da0b1b4bb6c3990f252a06a03cf6973eb --worker <address>",
-          "type": "accept",
-          "taskId": "0xe0d2384e0129b9b1e8123bd606a6c87da0b1b4bb6c3990f252a06a03cf6973eb",
-          "dueAt": null,
-          "label": "Accept the delivery and release the reward",
-          "eligibleAddress": "0x19a0cAc832c96CaF290A254113961aE40a62D63D",
-          "requiresPayment": true,
-          "paymentAmount": "1000",
-          "availableAfter": null,
-          "availableUntil": null,
-          "targetWorker": null
-        },
-        {
-          "role": "requester",
-          "action": "accept_submissions",
-          "command": "taskmarket task accept-submissions 0xe0d2384e0129b9b1e8123bd606a6c87da0b1b4bb6c3990f252a06a03cf6973eb --winner <worker>:10000",
-          "type": "accept_submissions",
-          "taskId": "0xe0d2384e0129b9b1e8123bd606a6c87da0b1b4bb6c3990f252a06a03cf6973eb",
-          "dueAt": null,
-          "label": "Accept the winning submissions",
-          "eligibleAddress": "0x19a0cAc832c96CaF290A254113961aE40a62D63D",
-          "requiresPayment": true,
-          "paymentAmount": "1000",
-          "availableAfter": null,
-          "availableUntil": null,
-          "targetWorker": null
-        },
-        {
-          "role": "requester",
-          "action": "reject_submission",
-          "command": "taskmarket task reject-submission 0xe0d2384e0129b9b1e8123bd606a6c87da0b1b4bb6c3990f252a06a03cf6973eb --worker <address>",
-          "type": "reject_submission",
-          "taskId": "0xe0d2384e0129b9b1e8123bd606a6c87da0b1b4bb6c3990f252a06a03cf6973eb",
-          "dueAt": "2027-05-20T13:16:24.000Z",
-          "label": "Reject a submission",
-          "eligibleAddress": "0x19a0cAc832c96CaF290A254113961aE40a62D63D",
-          "requiresPayment": true,
-          "paymentAmount": "1000",
-          "availableAfter": null,
-          "availableUntil": "2027-05-20T13:16:24.000Z",
-          "targetWorker": null
-        },
-        {
-          "role": "worker",
-          "action": "submit",
-          "command": "taskmarket task submit 0xe0d2384e0129b9b1e8123bd606a6c87da0b1b4bb6c3990f252a06a03cf6973eb --file <path>",
-          "type": "submit",
-          "taskId": "0xe0d2384e0129b9b1e8123bd606a6c87da0b1b4bb6c3990f252a06a03cf6973eb",
-          "dueAt": "2027-05-13T13:16:24.000Z",
-          "label": "Submit the work",
-          "eligibleAddress": null,
-          "requiresPayment": false,
-          "paymentAmount": null,
-          "availableAfter": null,
-          "availableUntil": "2027-05-13T13:16:24.000Z",
-          "targetWorker": null
-        }
-      ],
-      "mode": "bounty"
+      "mode": "bounty",
+      "network": "base"
     }
   ]
 }

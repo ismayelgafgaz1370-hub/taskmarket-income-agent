@@ -83,5 +83,10 @@
       "targetWorker": null
     }
   ],
-  "updatedAt": "2026-12-25T12:54:07.558Z"
+  "updatedAt": "2026-12-25T14:41:05.797Z",
+  "network": "base",
+  "submission": {
+    "submissionId": "0d12c6b5-e538-47b2-99e3-7a71694b13df"
+  },
+  "submittedAt": "2026-12-25T14:39:41.341Z"
 }
