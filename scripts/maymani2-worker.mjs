@@ -107,16 +107,17 @@ function makeJsonManifest(workDir, task) {
   const manifest = join(WORK_ROOT, "submission.json");
   const files = [];
   function walk(dir, prefix = "") {
-    for (const name of readdirSync(dir, { withFileTypes: true })) {
-      if (name === ".git") continue;
+    for (const entry of readdirSync(dir, { withFileTypes: true })) {
+      const name = entry.name;
+      if (name === ".git" || name === "submission.json" || name === "github-capture.html") continue;
       const full = join(dir, name);
       const rel = prefix ? join(prefix, name) : name;
-      if (name === "submission.json" || name === "github-capture.html") continue;
-      if (name === "DELIVERABLE.md") {
+      if (entry.isDirectory()) {
+        if (name !== "node_modules") walk(full, rel);
+      } else if (name === "DELIVERABLE.md") {
         files.push({ path: rel, size: statSync(full).size, summary: readFileSync(full, "utf8").slice(0, 12000) });
-      } else if (name !== "node_modules") {
-        if (name.isDirectory?.()) walk(full, rel);
-        else files.push({ path: rel, size: statSync(full).size });
+      } else {
+        files.push({ path: rel, size: statSync(full).size });
       }
     }
   }
