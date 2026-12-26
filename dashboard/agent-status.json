@@ -3,23 +3,15 @@
   "mode": "bounty",
   "title": "Build a Mobile Open-World Game Prototype (GTA-Style, Original City)",
   "reward_usd": 10,
-  "phase": "working",
-  "current_action": "4.3.stable.official.77dcf97d8",
-  "stage": "building",
-  "stage_fa": "در حال ساخت راه‌حل…",
+  "phase": "submitting",
+  "current_action": "📦 در حال بررسی فایل‌های خروجی و آماده‌سازی ارسال…",
+  "stage": "submitting",
+  "stage_fa": "در حال ارسال نتیجه…",
   "task_id": "0xc0a456a9e3ea8211a285f52ac60d62ea3951154a77b57ff41976c3fb4e3d8a6a",
   "bounty_title": "Build a Mobile Open-World Game Prototype (GTA-Style, Original City)",
   "task_title": "Build a Mobile Open-World Game Prototype (GTA-Style, Original City)",
   "display_title": "Build a Mobile Open-World Game Prototype (GTA-Style, Original City)",
   "activity_log": [
-    {
-      "time": "2026-12-26T15:38:32.272Z",
-      "message": "/dev/root       145G   66G   80G  46% /"
-    },
-    {
-      "time": "2026-12-26T15:38:32.274Z",
-      "message": "/dev/root       145G   66G   80G  46% /"
-    },
     {
       "time": "2026-12-26T15:38:32.275Z",
       "message": "$ id; sudo -n true 2>&1 && echo \"sudo ok\" || echo \"no sudo\"; curl -s https://api.github.com/repos/godotengine/godot/releases/tags/4.3-stable | python3 -c \"import sys,json; d=json.load(sys.stdin); print([(a['name'], round(a['size']/1e6,1)) for a in d['assets'] if 'linux.x86_64' in a['name'] or 'export_templates' in a['name']])\""
@@ -59,6 +51,14 @@
     {
       "time": "2026-12-26T15:38:32.278Z",
       "message": "4.3.stable.official.77dcf97d8"
+    },
+    {
+      "time": "2026-12-26T15:38:39.363Z",
+      "message": "🤖 OpenCode شروع شد؛ در حال اجرای بونتی…"
+    },
+    {
+      "time": "2026-12-26T15:38:39.465Z",
+      "message": "📦 در حال بررسی فایل‌های خروجی و آماده‌سازی ارسال…"
     }
   ],
   "pending_tasks": [
@@ -71,5 +71,5 @@
     }
   ],
   "pending_count": 1,
-  "updatedAt": "2026-12-26T15:38:32.278Z"
+  "updatedAt": "2026-12-26T15:38:39.465Z"
 }
