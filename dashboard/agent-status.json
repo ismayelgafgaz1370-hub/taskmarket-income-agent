@@ -4,7 +4,7 @@
   "title": "🎄 A Myceli Christmas",
   "reward_usd": 5,
   "phase": "working",
-  "current_action": "href=\"/brand/myceli_x402.png\"",
+  "current_action": "Brand | Mycelium Finance Strategy Performers Allocation x402 SWAP MYCELIUM SWAP Brand Plant once. Grow everywhere. Myceli, the Mycelium Finance mascot, and the logo for your posts, articles and integrations. Free to use in content about Mycelium Finance. Keep Myceli recognizable; do not use the artwork to imply endorsement or partnership. Primary #EDE0D4 Background #1B1A17 Accent #5C7057 Brand guide Logo variations, Myceli's expressions, a turnaround of the full character and the color palette. Start here. Open Download Logo The Mycelium Finance logo: Myceli's head in a circle. Open Download Myceli builds x402 Myceli carving \"x402\" out of stone at a workbench. For posts about the x402 API and agents. Open Download Myceli in the forest Myceli resting in a forest at sunset: the website's hero artwork. Open Download Myceli HODL Myceli holding up a diamond above the word HODL. Open Download Myceli in the clouds Myceli riding a green candle through the clouds. Open Download Cute Myceli by Fuji at Sunset 夕暮れの富士山とかわいいMyceli Open Download Muscular Myceli Relaxing on Rio Beach Myceli musculoso relaxando na praia no Rio Open Download Myceli at Gyeongbokgung Palace, Seoul 서울 경복궁의 Myceli Open Download Myceli at the Palace of Culture, Warsaw Myceli przy Pałacu Kultury w Warszawie Open Download Myceli at the Taj Mahal at Sunrise सूर्योदय के समय ताजमहल में Myceli Open Download Myceli by the Niger Bridge at Sunset Myceli n'akụkụ Akwa Niger mgbe anyanwụ na-ada Open Download Myceli in a Chestnut Winter Coat Open Download Myceli on a Park Bench by Monas Myceli di bangku taman dekat Monas Open Download Myceli Overlooking Kuala Lumpur at Dusk Myceli memandang Kuala Lumpur waktu senja Open Download Myceli Overlooking the Bosphorus, Istanbul Myceli İstanbul Boğazı'nı seyrediyor Open Download Myceli Overlooking the Sagrada Familia, Barcelona Myceli contempla la Sagrada Familia, Barcelona Open Download Myceli under a Tree by Monas, Jakarta Myceli di bawah pohon dekat Monas, Jakarta Open Download Myceli Waving by Monas at Sunset Myceli melambai di dekat Monas saat matahari terbenam Open Download Myceli Waving by the Galata Tower, Istanbul Myceli Galata Kulesi'nin yanında el sallıyor, İstanbul Open Download Myceli Waving by Wat Arun, Bangkok Myceli โบกมือที่วัดอรุณ กรุงเทพฯ Open Download Myceli Waving in Merdeka Square, Jakarta Myceli melambai di Lapangan Merdeka, Jakarta Open Download Myceli myc signal Open Download Myceli wall street bet Open Download Myceli's Autumn Sunrise on the Great Wall Myceli在长城迎接秋日日出 Open Download Myceli's Sunrise over Borobudur Myceli menyambut matahari terbit di Borobudur Open Download Sunset Café by the Eiffel Tower Un café au coucher du soleil près de la tour Eiffel Open Download Privacy Policy Disclaimer Terms & Conditions Developers Discord Twitter CoinMarketCap CoinGecko Blockspot Streamflow GitHub Copyright © 2026 – www.myceliumfinance.com – All Rights Reserved.",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0xb785a628fdcd534ffe5221f89a41c4a5df45480f367e97b0f2b558f32e785a8f",
@@ -13,52 +13,52 @@
   "display_title": "🎄 A Myceli Christmas",
   "activity_log": [
     {
-      "time": "2026-12-26T18:04:44.989Z",
-      "message": "href=\"/brand/myceli_branding_guide.png\""
+      "time": "2026-12-26T18:04:47.728Z",
+      "message": "href=\"/brand/myceli_wall_street_bet.png\""
     },
     {
-      "time": "2026-12-26T18:04:44.989Z",
-      "message": "src=\"/_next/image?url=%2Fbrand%2Fmyceli_branding_guide.png&amp;w=3840&amp;q=75\""
-    },
-    {
-      "time": "2026-12-26T18:04:44.990Z",
-      "message": "href=\"/brand/myceli_branding_guide.png\""
-    },
-    {
-      "time": "2026-12-26T18:04:44.990Z",
-      "message": "href=\"/brand/myceli_branding_guide.png\""
-    },
-    {
-      "time": "2026-12-26T18:04:44.990Z",
-      "message": "href=\"/brand/myc_logo.png\""
-    },
-    {
-      "time": "2026-12-26T18:04:44.990Z",
-      "message": "src=\"/_next/image?url=%2Fbrand%2Fmyc_logo.png&amp;w=3840&amp;q=75\""
-    },
-    {
-      "time": "2026-12-26T18:04:44.991Z",
-      "message": "href=\"/brand/myc_logo.png\""
-    },
-    {
-      "time": "2026-12-26T18:04:44.991Z",
-      "message": "href=\"/brand/myc_logo.png\""
-    },
-    {
-      "time": "2026-12-26T18:04:44.991Z",
+      "time": "2026-12-26T18:04:47.729Z",
       "message": "href=\"/brand/myceli_x402.png\""
     },
     {
-      "time": "2026-12-26T18:04:44.992Z",
-      "message": "src=\"/_next/image?url=%2Fbrand%2Fmyceli_x402.png&amp;w=3840&amp;q=75\""
+      "time": "2026-12-26T18:04:50.785Z",
+      "message": "$ curl -sL \"https://www.myceliumfinance.com/brand\" -o /tmp/brand.html && python3 - <<'EOF'"
     },
     {
-      "time": "2026-12-26T18:04:44.992Z",
-      "message": "href=\"/brand/myceli_x402.png\""
+      "time": "2026-12-26T18:04:50.785Z",
+      "message": "import re, html"
     },
     {
-      "time": "2026-12-26T18:04:44.992Z",
-      "message": "href=\"/brand/myceli_x402.png\""
+      "time": "2026-12-26T18:04:50.786Z",
+      "message": "s=open('/tmp/brand.html').read()"
+    },
+    {
+      "time": "2026-12-26T18:04:50.786Z",
+      "message": "t=re.sub(r'<script.*?</script>|<style.*?</style>','',s,flags=re.S)"
+    },
+    {
+      "time": "2026-12-26T18:04:50.786Z",
+      "message": "t=re.sub(r'<[^>]+>',' ',t)"
+    },
+    {
+      "time": "2026-12-26T18:04:50.787Z",
+      "message": "t=html.unescape(t)"
+    },
+    {
+      "time": "2026-12-26T18:04:50.787Z",
+      "message": "t=re.sub(r'\\s+',' ',t)"
+    },
+    {
+      "time": "2026-12-26T18:04:50.787Z",
+      "message": "print(t[:6000])"
+    },
+    {
+      "time": "2026-12-26T18:04:50.787Z",
+      "message": "EOF"
+    },
+    {
+      "time": "2026-12-26T18:04:50.788Z",
+      "message": "Brand | Mycelium Finance Strategy Performers Allocation x402 SWAP MYCELIUM SWAP Brand Plant once. Grow everywhere. Myceli, the Mycelium Finance mascot, and the logo for your posts, articles and integrations. Free to use in content about Mycelium Finance. Keep Myceli recognizable; do not use the artwork to imply endorsement or partnership. Primary #EDE0D4 Background #1B1A17 Accent #5C7057 Brand guide Logo variations, Myceli's expressions, a turnaround of the full character and the color palette. "
     }
   ],
   "pending_tasks": [
@@ -71,5 +71,5 @@
     }
   ],
   "pending_count": 1,
-  "updatedAt": "2026-12-26T18:04:44.992Z"
+  "updatedAt": "2026-12-26T18:04:50.788Z"
 }
