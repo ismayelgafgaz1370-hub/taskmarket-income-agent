@@ -4,7 +4,7 @@
   "title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
   "reward_usd": 5,
   "phase": "working",
-  "current_action": "⏳ OpenCode هنوز در حال کار است؛ 0 دقیقه از آخرین خروجی گذشته…",
+  "current_action": "11 passed in 4.15s",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x2798981204004ccc1fad2b0b89e2ca9190e64cac0083d436452e279cd49f8896",
@@ -13,52 +13,52 @@
   "display_title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
   "activity_log": [
     {
-      "time": "2026-12-26T21:54:04.722Z",
-      "message": "_write_output(normalized, sample_rate, out_path, job.format)"
-    },
-    {
-      "time": "2026-12-26T21:54:04.722Z",
-      "message": "decoded, decoded_sr = sf.read(str(out_path), dtype=\"float64\")"
-    },
-    {
-      "time": "2026-12-26T21:54:04.723Z",
-      "message": "after_lufs = loudness.measure_lufs(decoded, decoded_sr)"
-    },
-    {
-      "time": "2026-12-26T21:54:04.723Z",
-      "message": "if np.isfinite(after_lufs) and abs(after_lufs - target) <= 0.25:"
-    },
-    {
-      "time": "2026-12-26T21:54:04.723Z",
-      "message": "break"
-    },
-    {
-      "time": "2026-12-26T21:54:04.724Z",
-      "message": "normalized, _, _ = loudness.normalize_lufs(decoded, decoded_sr, target,"
-    },
-    {
-      "time": "2026-12-26T21:54:04.724Z",
-      "message": "-                                               tolerance=0.6, max_iterations=3)"
-    },
-    {
-      "time": "2026-12-26T21:54:04.724Z",
-      "message": "+                                               tolerance=0.12, max_iterations=4)"
-    },
-    {
-      "time": "2026-12-26T21:54:04.724Z",
-      "message": "duration_seconds = len(normalized) / sample_rate"
-    },
-    {
-      "time": "2026-12-26T21:54:04.724Z",
-      "message": "return {"
-    },
-    {
-      "time": "2026-12-26T21:54:04.725Z",
-      "message": "\"id\": _safe_name(job),"
-    },
-    {
       "time": "2026-12-26T21:54:08.286Z",
       "message": "⏳ OpenCode هنوز در حال کار است؛ 0 دقیقه از آخرین خروجی گذشته…"
+    },
+    {
+      "time": "2026-12-26T21:54:19.801Z",
+      "message": "$ cd /home/runner/work/taskmarket-income-agent/taskmarket-income-agent/audio_suite && PYTHONPATH=src python3 -m audio_suite.cli generate --batch samples/inputs/all.json --out-dir samples/outputs --models-dir /tmp/opencode/models --manifest samples/outputs/manifest.json && python3 -m pytest -q"
+    },
+    {
+      "time": "2026-12-26T21:54:19.802Z",
+      "message": "2026-12-26 21:54:08.962907241 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at \"/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171\" because filename \"5620e0c7-8062-4dce-aeb7-520c7ef76171\" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+"
+    },
+    {
+      "time": "2026-12-26T21:54:19.802Z",
+      "message": "[1/6] tts_000_welcome_to_the_local_audio_suite__ev.wav  4.65s  LUFS -22.241 -> -14.034"
+    },
+    {
+      "time": "2026-12-26T21:54:19.802Z",
+      "message": "[2/6] music_001_warm_lo-fi_chill_study_beat_with_sof.wav  22.86s  LUFS -12.918 -> -14.0"
+    },
+    {
+      "time": "2026-12-26T21:54:19.802Z",
+      "message": "[3/6] music_002_warm_lo-fi_chill_study_beat_with_sof.mp3  22.86s  LUFS -12.918 -> -14.263"
+    },
+    {
+      "time": "2026-12-26T21:54:19.803Z",
+      "message": "[4/6] sfx_003_bright_magical_notification_chime_wi.wav  1.00s  LUFS -13.215 -> -14.0"
+    },
+    {
+      "time": "2026-12-26T21:54:19.803Z",
+      "message": "[5/6] sfx_004_cinematic_low_impact_boom_with_a_sho.wav  1.50s  LUFS -20.243 -> -14.177"
+    },
+    {
+      "time": "2026-12-26T21:54:19.803Z",
+      "message": "[6/6] sfx_005_quick_airy_whoosh_sweep_passing_by.wav  1.20s  LUFS -12.297 -> -14.0"
+    },
+    {
+      "time": "2026-12-26T21:54:19.803Z",
+      "message": "Manifest: samples/outputs/manifest.json"
+    },
+    {
+      "time": "2026-12-26T21:54:19.803Z",
+      "message": "...........                                                              [100%]"
+    },
+    {
+      "time": "2026-12-26T21:54:19.804Z",
+      "message": "11 passed in 4.15s"
     }
   ],
   "pending_tasks": [
@@ -74,5 +74,5 @@
   "failed_bounties": [
     "0x58493eed2040a50698a5f218e82d3df94dbaa1ff7934a94a5d7d50544e5bc545"
   ],
-  "updatedAt": "2026-12-26T21:54:08.286Z"
+  "updatedAt": "2026-12-26T21:54:19.804Z"
 }
