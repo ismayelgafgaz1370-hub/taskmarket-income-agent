@@ -62,6 +62,17 @@ jobs:
 
           npm config set fund false
           npm config set audit false
+
+          # OpenCode frequently uses standard shell utilities while inspecting a workspace.
+          # Ubuntu runners do not always include ripgrep, and a missing \`rg\` can strand
+          # an otherwise healthy bounty. Install the small CLI toolset up front.
+          run_with_timeout_retry "system CLI tools" 120 \
+            sudo apt-get update -y
+          run_with_timeout_retry "ripgrep and jq" 120 \
+            sudo apt-get install -y --no-install-recommends ripgrep jq
+          command -v rg
+          command -v jq
+
           run_with_timeout_retry "npm global dependencies" 180 \
             npm install -g @lucid-agents/taskmarket@latest opencode-ai playwright --no-audit --no-fund
 
