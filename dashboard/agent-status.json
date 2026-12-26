@@ -4,7 +4,7 @@
   "title": "🎄 A Myceli Christmas",
   "reward_usd": 5,
   "phase": "working",
-  "current_action": "HTTP 000",
+  "current_action": "/tmp/opencode/verify.png: HTML document, ASCII text",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0xb785a628fdcd534ffe5221f89a41c4a5df45480f367e97b0f2b558f32e785a8f",
@@ -13,52 +13,52 @@
   "display_title": "🎄 A Myceli Christmas",
   "activity_log": [
     {
-      "time": "2026-12-26T18:50:08.259Z",
-      "message": "Invalid uploader"
+      "time": "2026-12-26T18:50:19.503Z",
+      "message": "location: https://tmpfiles.org/wHAmNEIyQWuu/myceli_krakow_szopka.png"
     },
     {
-      "time": "2026-12-26T18:50:08.259Z",
-      "message": "HTTP 412"
+      "time": "2026-12-26T18:50:19.503Z",
+      "message": "server: cloudflare"
     },
     {
-      "time": "2026-12-26T18:50:14.300Z",
-      "message": "$ for host in \"https://tmpfiles.org/api/v1/upload\" \"https://litterbox.catbox.moe/resources/internals/api.php\" \"https://uguu.se/upload.php\"; do echo \"== $host\"; curl -sS --max-time 40 -F \"file=@myceli_krakow_szopka.png\" -F \"reqtype=fileupload\" -F \"time=72h\" \"$host\" -w \"\\nHTTP %{http_code}\\n\" | head -5; done"
+      "time": "2026-12-26T18:50:19.503Z",
+      "message": "nel: {\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}"
     },
     {
-      "time": "2026-12-26T18:50:14.301Z",
-      "message": "== https://tmpfiles.org/api/v1/upload"
+      "time": "2026-12-26T18:50:19.504Z",
+      "message": "x-powered-by: PHP/8.4.28"
     },
     {
-      "time": "2026-12-26T18:50:14.301Z",
-      "message": "{\"status\":\"success\",\"data\":{\"url\":\"https://tmpfiles.org/wHAmNEIyQWuu/myceli_krakow_szopka.png\"}}"
+      "time": "2026-12-26T18:50:19.504Z",
+      "message": "cache-control: no-cache, private"
     },
     {
-      "time": "2026-12-26T18:50:14.301Z",
-      "message": "HTTP 200"
+      "time": "2026-12-26T18:50:19.505Z",
+      "message": "set-cookie: XSRF-TOKEN=eyJpdiI6IjR1Z04wbEF5NkxuUkg0MmFwc1Mvdmc9PSIsInZhbHVlIjoiRmI2Y3NrNm9HN3lVZE92eE8vYks2ZUV6M0UxVVRYNWYwUmhDVEV3OWx5ajRWSXBtazN3bmJpUUZEblg2TFg1U1BKdzdDWjMzbTlSaVY0R05ENzY2MHZheERMTmhvQllDM1BVbjhqSStQeVBIT0YyalZSUGRrWGJ2WjVMOXI3NDciLCJtYWMiOiJkMWU5NDRjOGY4MGZlODg2NmRhMDJiZGI5MTQ4OTk3NTA1MjkyNjQ1NDY5NzBlZjZkNDE5ZTg4NTdlZTIwMGZmIiwidGFnIjoiIn0%3D; expires=Sat, 26 Dec 2026 20:50:19 GMT; Max-Age=7200; path=/; secure; samesite=lax"
     },
     {
-      "time": "2026-12-26T18:50:14.302Z",
-      "message": "== https://litterbox.catbox.moe/resources/internals/api.php"
+      "time": "2026-12-26T18:50:19.505Z",
+      "message": "set-cookie: tmpfiles_session=eyJpdiI6IkZQaDB4WmpvbXArcnd5NktjTnpBNWc9PSIsInZhbHVlIjoiSjA4ZHVEZ3haK0pPRUVsRFE0UGl5RnhVSmo5SzVVRkZQbysrWjl4bGZmL1BsK1NEenhFaTU2WW5pTGFTOFhwbUxxbzBsR0tFdGl5TEhqRGZMWFJEVDhhMlJLZDk5QXYrTmVZejRydXdWVEN1TnhzOStweDdrUDJzSHNJVDhjMUYiLCJtYWMiOiJjOThhYjE4ZGNhMDNmZmY0MDI0ZjM0NTgyN2RhMjlmNjA4OGU0Y2UyZDdkZjc2OTYxNWExOGIzNDVmZDhmNjRkIiwidGFnIjoiIn0%3D; expires=Sat, 26 Dec 2026 20:50:19 GMT; Max-Age=7200; path=/; secure; httponly; samesite=lax"
     },
     {
-      "time": "2026-12-26T18:50:14.302Z",
-      "message": "Invalid uploader"
+      "time": "2026-12-26T18:50:19.506Z",
+      "message": "cf-cache-status: BYPASS"
     },
     {
-      "time": "2026-12-26T18:50:14.302Z",
-      "message": "HTTP 412"
+      "time": "2026-12-26T18:50:19.506Z",
+      "message": "report-to: {\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=8Uj7cp6ctMEWfLbPxrzOoqvIbhTlwldmSdTK0427ns5LKO8FDsAQ3Y%2F%2BhXNcuBhthjx3rrCYVRsJau22QKMxP9Kp4o10p0r2RjNZ7%2BJjb%2FZMKKOFo0TP6Dsn0c8JZGQ%3D\"}]}"
     },
     {
-      "time": "2026-12-26T18:50:14.302Z",
-      "message": "== https://uguu.se/upload.php"
+      "time": "2026-12-26T18:50:19.506Z",
+      "message": "---"
     },
     {
-      "time": "2026-12-26T18:50:14.303Z",
-      "message": "curl: (6) Could not resolve host: uguu.se"
+      "time": "2026-12-26T18:50:19.506Z",
+      "message": "download 302 478"
     },
     {
-      "time": "2026-12-26T18:50:14.322Z",
-      "message": "HTTP 000"
+      "time": "2026-12-26T18:50:19.507Z",
+      "message": "/tmp/opencode/verify.png: HTML document, ASCII text"
     }
   ],
   "pending_tasks": [
@@ -72,5 +72,5 @@
   ],
   "pending_count": 1,
   "failed_bounties": [],
-  "updatedAt": "2026-12-26T18:50:14.322Z"
+  "updatedAt": "2026-12-26T18:50:19.507Z"
 }
