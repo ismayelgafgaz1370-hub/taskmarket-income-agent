@@ -4,7 +4,7 @@
   "title": "😂 Recreate Your Favorite Meme with Myceli",
   "reward_usd": 5,
   "phase": "working",
-  "current_action": "https://www.myceliumfinance.com/og-image.jpg?v=2\\",
+  "current_action": "Mycelium Finance</title><meta name=\"description\" content=\"Myceli artwork, the Mycelium Finance logo and brand colors, free to use in content about Mycelium Finance.\"/><link rel=\"canonical\" href=\"https://www.myceliumfinance.com/brand\"/><meta property=\"og:title\" content=\"Brand | Mycelium Finance\"/><meta property=\"og:description\" content=\"Myceli artwork, the Mycelium Finance logo and brand colors, free to use in content about Mycelium Finance.\"/><meta property=\"og:url\" content=\"https://www.mycelium",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x58493eed2040a50698a5f218e82d3df94dbaa1ff7934a94a5d7d50544e5bc545",
@@ -13,52 +13,52 @@
   "display_title": "😂 Recreate Your Favorite Meme with Myceli",
   "activity_log": [
     {
-      "time": "2026-12-26T21:28:15.416Z",
-      "message": "# re.findall gives partials; better do full match"
+      "time": "2026-12-26T21:28:21.437Z",
+      "message": "/brand/Myceli%20Overlooking%20Kuala%20Lumpur%20at%20Dusk.jpg"
     },
     {
-      "time": "2026-12-26T21:28:15.417Z",
-      "message": "urls = re.findall(r'''((?:https?://|/)[^\\s\"'()]+\\.(?:png|jpg|jpeg|svg|webp)(?:\\?[^\\s\"'()]*)?)''', html, re.I)"
+      "time": "2026-12-26T21:28:21.437Z",
+      "message": "/brand/Myceli%20Overlooking%20the%20Bosphorus%2C%20Istanbul.jpg"
     },
     {
-      "time": "2026-12-26T21:28:15.417Z",
-      "message": "for u in sorted(set(urls))[:30]:"
+      "time": "2026-12-26T21:28:21.438Z",
+      "message": "/brand/Myceli%20Overlooking%20the%20Sagrada%20Familia%2C%20Barcelona.jpg"
     },
     {
-      "time": "2026-12-26T21:28:15.418Z",
-      "message": "print(u)"
+      "time": "2026-12-26T21:28:21.438Z",
+      "message": "/brand/Myceli%20Waving%20by%20Monas%20at%20Sunset.jpg"
     },
     {
-      "time": "2026-12-26T21:28:15.419Z",
-      "message": "PY"
+      "time": "2026-12-26T21:28:21.439Z",
+      "message": "/brand/Myceli%20Waving%20by%20Wat%20Arun%2C%20Bangkok.jpg"
     },
     {
-      "time": "2026-12-26T21:28:15.419Z",
-      "message": "/_next/image?url=%2Fbrand%2Fmyc_logo.png"
+      "time": "2026-12-26T21:28:21.440Z",
+      "message": "/brand/Myceli%20Waving%20by%20the%20Galata%20Tower%2C%20Istanbul.jpg"
     },
     {
-      "time": "2026-12-26T21:28:15.420Z",
-      "message": "/apple-touch-icon.png"
+      "time": "2026-12-26T21:28:21.440Z",
+      "message": "/brand/Myceli%20Waving%20in%20Merdeka%20Square%2C%20Jakarta.jpg"
     },
     {
-      "time": "2026-12-26T21:28:15.421Z",
-      "message": "/brand/hero-forest.webp"
+      "time": "2026-12-26T21:28:21.441Z",
+      "message": "/brand/Myceli%20at%20Gyeongbokgung%20Palace%2C%20Seoul.jpg"
     },
     {
-      "time": "2026-12-26T21:28:15.421Z",
-      "message": "/icon-192.png"
+      "time": "2026-12-26T21:28:21.441Z",
+      "message": "/brand/Myceli%20at%20a%20Christmas%20Market%20by%20the%20Brandenburg%20Gate.jpg"
     },
     {
-      "time": "2026-12-26T21:28:15.422Z",
-      "message": "/icon-32.png"
+      "time": "2026-12-26T21:28:21.442Z",
+      "message": "/brand/Myceli%20at%20the%20Palace%20of%20Culture%2C%20Warsaw.jpg"
     },
     {
-      "time": "2026-12-26T21:28:15.422Z",
-      "message": "https://www.myceliumfinance.com/og-image.jpg?v=2"
+      "time": "2026-12-26T21:28:21.443Z",
+      "message": "---"
     },
     {
-      "time": "2026-12-26T21:28:15.423Z",
-      "message": "https://www.myceliumfinance.com/og-image.jpg?v=2\\"
+      "time": "2026-12-26T21:28:21.443Z",
+      "message": "Mycelium Finance</title><meta name=\"description\" content=\"Myceli artwork, the Mycelium Finance logo and brand colors, free to use in content about Mycelium Finance.\"/><link rel=\"canonical\" href=\"https://www.myceliumfinance.com/brand\"/><meta property=\"og:title\" content=\"Brand | Mycelium Finance\"/><meta property=\"og:description\" content=\"Myceli artwork, the Mycelium Finance logo and brand colors, free to use in content about Mycelium Finance.\"/><meta property=\"og:url\" content=\"https://www.mycelium"
     }
   ],
   "pending_tasks": [
@@ -72,5 +72,5 @@
   ],
   "pending_count": 1,
   "failed_bounties": [],
-  "updatedAt": "2026-12-26T21:28:15.423Z"
+  "updatedAt": "2026-12-26T21:28:21.443Z"
 }
