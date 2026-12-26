@@ -492,7 +492,7 @@ async function main() {
 
       // Priority 1: Claim tasks.
       const claims = listTasks("claim");
-      const claim = claims.find(t => t.status === "open" && !t.claimedBy);
+      const claim = claims.find(t => t.status === "open" && !t.claimedBy && !pending.has(t.id));
       if (claim) {
         await workClaim(claim, pending);
         await sleep(INTERVAL_MS);
@@ -501,7 +501,7 @@ async function main() {
 
       // Priority 2: Bounties worth at least $0.01.
       const bounties = listTasks("bounty", MIN_BOUNTY)
-        .filter(t => t.status === "open" && taskReward(t) >= 0.01)
+        .filter(t => t.status === "open" && taskReward(t) >= 0.01 && !pending.has(t.id))
         .sort((a,b) => taskReward(b) - taskReward(a));
       const bounty = bounties.find(t => taskTitle(t) !== BLOCKED_BOUNTY_TITLE);
       if (bounty) {
