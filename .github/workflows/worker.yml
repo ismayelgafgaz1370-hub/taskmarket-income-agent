@@ -33,10 +33,43 @@ jobs:
           node-version: "22"
 
       - name: Install Taskmarket CLI and OpenCode
+        shell: bash
         run: |
-          npm install -g @lucid-agents/taskmarket@latest opencode-ai playwright --no-audit --no-fund
-          npx playwright install chromium
-          python3 -m pip install --user --quiet matplotlib pillow
+          set -u
+
+          run_with_timeout_retry() {
+            local label="$1"
+            local timeout_seconds="$2"
+            shift 2
+            local attempt=1
+            while [ "$attempt" -le 2 ]; do
+              echo "[$label] attempt $attempt/2"
+              if timeout --foreground "${timeout_seconds}s" "$@"; then
+                echo "[$label] success"
+                return 0
+              fi
+              rc=$?
+              echo "[$label] timed out or failed (exit $rc)"
+              if [ "$attempt" -lt 2 ]; then
+                echo "[$label] retrying once..."
+                sleep 5
+              fi
+              attempt=$((attempt + 1))
+            done
+            echo "[$label] failed after timeout/retry; stopping this worker run instead of waiting indefinitely."
+            return 1
+          }
+
+          npm config set fund false
+          npm config set audit false
+          run_with_timeout_retry "npm global dependencies" 180 \
+            npm install -g @lucid-agents/taskmarket@latest opencode-ai playwright --no-audit --no-fund
+
+          run_with_timeout_retry "Playwright Chromium" 180 \
+            npx playwright install chromium
+
+          run_with_timeout_retry "Python dependencies" 120 \
+            python3 -m pip install --user --quiet matplotlib pillow
 
       - name: Prepare existing wallet
         run: |
