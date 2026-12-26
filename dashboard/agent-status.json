@@ -1,64 +1,64 @@
 {
-  "phase": "working",
   "taskId": "0xc0a456a9e3ea8211a285f52ac60d62ea3951154a77b57ff41976c3fb4e3d8a6a",
   "mode": "bounty",
   "title": "Build a Mobile Open-World Game Prototype (GTA-Style, Original City)",
   "reward_usd": 10,
+  "phase": "working",
+  "current_action": "OpenJDK 64-Bit Server VM Temurin-25.0.5.1+2 (build 25.0.5.1+2-LTS, mixed mode, sharing)",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0xc0a456a9e3ea8211a285f52ac60d62ea3951154a77b57ff41976c3fb4e3d8a6a",
   "bounty_title": "Build a Mobile Open-World Game Prototype (GTA-Style, Original City)",
   "task_title": "Build a Mobile Open-World Game Prototype (GTA-Style, Original City)",
   "display_title": "Build a Mobile Open-World Game Prototype (GTA-Style, Original City)",
-  "current_action": null,
   "activity_log": [
     {
-      "time": "2026-12-26T15:37:41.807Z",
-      "message": ".taskmarket/"
+      "time": "2026-12-26T15:37:52.907Z",
+      "message": "hca"
     },
     {
-      "time": "2026-12-26T15:37:41.807Z",
-      "message": "*.log"
+      "time": "2026-12-26T15:37:52.907Z",
+      "message": "hostedtoolcache"
     },
     {
-      "time": "2026-12-26T15:37:41.807Z",
-      "message": "dashboard/runtime-*.json"
+      "time": "2026-12-26T15:37:52.907Z",
+      "message": "microsoft"
     },
     {
-      "time": "2026-12-26T15:37:42.340Z",
-      "message": "$ which godot4 godot unity-editor blender java python3 node ffmpeg adb gradle zip unzip wget curl 2>&1 | head -20"
+      "time": "2026-12-26T15:37:52.908Z",
+      "message": "pipelinesagent-cache"
     },
     {
-      "time": "2026-12-26T15:37:42.340Z",
-      "message": "/usr/bin/java"
+      "time": "2026-12-26T15:37:52.908Z",
+      "message": "pipx"
     },
     {
-      "time": "2026-12-26T15:37:42.340Z",
-      "message": "/usr/bin/python3"
+      "time": "2026-12-26T15:37:52.908Z",
+      "message": "pipx_bin"
     },
     {
-      "time": "2026-12-26T15:37:42.341Z",
-      "message": "/opt/hostedtoolcache/node/22.24.0/x64/bin/node"
+      "time": "2026-12-26T15:37:52.909Z",
+      "message": "post-generation"
     },
     {
-      "time": "2026-12-26T15:37:42.341Z",
-      "message": "/usr/bin/gradle"
+      "time": "2026-12-26T15:37:52.909Z",
+      "message": "primer"
     },
     {
-      "time": "2026-12-26T15:37:42.341Z",
-      "message": "/usr/bin/zip"
+      "time": "2026-12-26T15:37:52.909Z",
+      "message": "runner-cache"
     },
     {
-      "time": "2026-12-26T15:37:42.342Z",
-      "message": "/usr/bin/unzip"
+      "time": "2026-12-26T15:37:52.909Z",
+      "message": "openjdk version \"25.0.5.1\" 2026-11-17 LTS"
     },
     {
-      "time": "2026-12-26T15:37:42.342Z",
-      "message": "/usr/bin/wget"
+      "time": "2026-12-26T15:37:52.910Z",
+      "message": "OpenJDK Runtime Environment Temurin-25.0.5.1+2 (build 25.0.5.1+2-LTS)"
     },
     {
-      "time": "2026-12-26T15:37:42.342Z",
-      "message": "/usr/bin/curl"
+      "time": "2026-12-26T15:37:52.910Z",
+      "message": "OpenJDK 64-Bit Server VM Temurin-25.0.5.1+2 (build 25.0.5.1+2-LTS, mixed mode, sharing)"
     }
   ],
   "pending_tasks": [
@@ -71,5 +71,5 @@
     }
   ],
   "pending_count": 1,
-  "updatedAt": "2026-12-26T15:37:46.772Z"
+  "updatedAt": "2026-12-26T15:37:52.910Z"
 }
