@@ -4,7 +4,7 @@
   "title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
   "reward_usd": 5,
   "phase": "working",
-  "current_action": "Successfully installed cloudpickle-3.1.3 dlinfo-2.0.0 espeakng-loader-0.2.4 joblib-1.6.0 kokoro-onnx-0.7.0 phonemizer-3.6.0",
+  "current_action": "-rw-r--r-- 1 runner runner  27M Dec 26 21:47 voices-v1.0.bin",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x2798981204004ccc1fad2b0b89e2ca9190e64cac0083d436452e279cd49f8896",
@@ -12,38 +12,6 @@
   "task_title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
   "display_title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
   "activity_log": [
-    {
-      "time": "2026-12-26T21:47:41.680Z",
-      "message": "Requirement already satisfied: typing-extensions in /usr/lib/python3/dist-packages (from phonemizer>=3.4.0->kokoro-onnx) (4.15.0)"
-    },
-    {
-      "time": "2026-12-26T21:47:41.681Z",
-      "message": "Collecting cloudpickle>=3.0 (from joblib->phonemizer>=3.4.0->kokoro-onnx)"
-    },
-    {
-      "time": "2026-12-26T21:47:41.681Z",
-      "message": "Downloading cloudpickle-3.1.3-py3-none-any.whl.metadata (7.1 kB)"
-    },
-    {
-      "time": "2026-12-26T21:47:41.681Z",
-      "message": "Downloading kokoro_onnx-0.7.0-py3-none-any.whl (27 kB)"
-    },
-    {
-      "time": "2026-12-26T21:47:41.681Z",
-      "message": "Downloading espeakng_loader-0.2.4-py3-none-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (10.1 MB)"
-    },
-    {
-      "time": "2026-12-26T21:47:41.681Z",
-      "message": "━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 10.1/10.1 MB 87.4 MB/s eta 0:00:00"
-    },
-    {
-      "time": "2026-12-26T21:47:41.681Z",
-      "message": "Downloading phonemizer-3.6.0-py3-none-any.whl (125 kB)"
-    },
-    {
-      "time": "2026-12-26T21:47:41.681Z",
-      "message": "Downloading dlinfo-2.0.0-py3-none-any.whl (3.7 kB)"
-    },
     {
       "time": "2026-12-26T21:47:41.682Z",
       "message": "Downloading joblib-1.6.0-py3-none-any.whl (306 kB)"
@@ -59,6 +27,38 @@
     {
       "time": "2026-12-26T21:47:41.683Z",
       "message": "Successfully installed cloudpickle-3.1.3 dlinfo-2.0.0 espeakng-loader-0.2.4 joblib-1.6.0 kokoro-onnx-0.7.0 phonemizer-3.6.0"
+    },
+    {
+      "time": "2026-12-26T21:47:44.400Z",
+      "message": "$ python3 -c \"import kokoro_onnx, inspect; print(inspect.signature(kokoro_onnx.Kokoro.__init__)); print(inspect.signature(kokoro_onnx.Kokoro.create))\""
+    },
+    {
+      "time": "2026-12-26T21:47:44.400Z",
+      "message": "2026-12-26 21:47:44.285363835 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at \"/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171\" because filename \"5620e0c7-8062-4dce-aeb7-520c7ef76171\" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+"
+    },
+    {
+      "time": "2026-12-26T21:47:44.400Z",
+      "message": "(self, model_path: str, voices_path: str, espeak_config: kokoro_onnx.config.EspeakConfig | None = None, vocab_config: dict | str | None = None)"
+    },
+    {
+      "time": "2026-12-26T21:47:44.400Z",
+      "message": "(self, text: str, voice: str | NDArray[numpy.float32], speed: float = 1.0, lang: str = 'en-us', is_phonemes: bool = False, trim: bool = True, sentence_pause: float = 0.25, clause_pause: float = 0.1, continuous: bool = False) -> tuple[NDArray[numpy.float32], int]"
+    },
+    {
+      "time": "2026-12-26T21:47:49.112Z",
+      "message": "$ mkdir -p /tmp/opencode/models && curl -L --fail --silent --show-error -o /tmp/opencode/models/kokoro-v1.0.onnx https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/kokoro-v1.0.onnx && curl -L --fail --silent --show-error -o /tmp/opencode/models/voices-v1.0.bin https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/voices-v1.0.bin && ls -lh /tmp/opencode/models"
+    },
+    {
+      "time": "2026-12-26T21:47:49.113Z",
+      "message": "total 338M"
+    },
+    {
+      "time": "2026-12-26T21:47:49.113Z",
+      "message": "-rw-r--r-- 1 runner runner 311M Dec 26 21:47 kokoro-v1.0.onnx"
+    },
+    {
+      "time": "2026-12-26T21:47:49.113Z",
+      "message": "-rw-r--r-- 1 runner runner  27M Dec 26 21:47 voices-v1.0.bin"
     }
   ],
   "pending_tasks": [
@@ -74,5 +74,5 @@
   "failed_bounties": [
     "0x58493eed2040a50698a5f218e82d3df94dbaa1ff7934a94a5d7d50544e5bc545"
   ],
-  "updatedAt": "2026-12-26T21:47:41.683Z"
+  "updatedAt": "2026-12-26T21:47:49.113Z"
 }
