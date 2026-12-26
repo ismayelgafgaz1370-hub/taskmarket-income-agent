@@ -4,7 +4,7 @@
   "title": "🎄 A Myceli Christmas",
   "reward_usd": 5,
   "phase": "working",
-  "current_action": "https://huggingface.co/Salesforce/blip-image-captioning-base",
+  "current_action": "content-length: 647427238",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0xb785a628fdcd534ffe5221f89a41c4a5df45480f367e97b0f2b558f32e785a8f",
@@ -13,52 +13,52 @@
   "display_title": "🎄 A Myceli Christmas",
   "activity_log": [
     {
-      "time": "2026-12-26T18:12:15.843Z",
-      "message": "['.gitattributes', 'README.md', 'epcert_cfg_test_blip.json', 'model_config.json', 'split_0.onnx', 'split_1.onnx']"
-    },
-    {
-      "time": "2026-12-26T18:12:18.859Z",
-      "message": "$ curl -s \"https://huggingface.co/api/models/onnx-community/Salesforce_blip-image-captioning-base/resolve/main/README.md\" | head -80"
-    },
-    {
-      "time": "2026-12-26T18:12:18.860Z",
-      "message": "{\"error\":\"Sorry, we can't find the page you are looking for.\"}"
-    },
-    {
-      "time": "2026-12-26T18:12:22.272Z",
-      "message": "$ curl -sL \"https://huggingface.co/onnx-community/Salesforce_blip-image-captioning-base/raw/main/README.md\" | head -60"
-    },
-    {
-      "time": "2026-12-26T18:12:22.273Z",
-      "message": "---"
-    },
-    {
-      "time": "2026-12-26T18:12:22.273Z",
-      "message": "license: bsd-3-clause"
-    },
-    {
-      "time": "2026-12-26T18:12:22.274Z",
-      "message": "---"
-    },
-    {
-      "time": "2026-12-26T18:12:22.274Z",
-      "message": "Model split into two vision_model and text_decoder."
-    },
-    {
-      "time": "2026-12-26T18:12:22.275Z",
-      "message": "Run the vision model once and capture the outputs encoder_hidden_states and encoder_attention_mask."
-    },
-    {
-      "time": "2026-12-26T18:12:22.276Z",
-      "message": "Feed them as inputs to the text decoder and generate the image caption."
-    },
-    {
       "time": "2026-12-26T18:12:22.276Z",
       "message": "converted to onnx from source:"
     },
     {
       "time": "2026-12-26T18:12:22.277Z",
       "message": "https://huggingface.co/Salesforce/blip-image-captioning-base"
+    },
+    {
+      "time": "2026-12-26T18:12:26.191Z",
+      "message": "$ curl -sI -L \"https://huggingface.co/onnx-community/Salesforce_blip-image-captioning-base/resolve/main/split_0.onnx\" | grep -iE 'content-length|http/|location' | tail -6; curl -sI -L \"https://huggingface.co/onnx-community/Salesforce_blip-image-captioning-base/resolve/main/split_1.onnx\" | grep -iE 'content-length|http/' | tail -4"
+    },
+    {
+      "time": "2026-12-26T18:12:26.192Z",
+      "message": "HTTP/2 302"
+    },
+    {
+      "time": "2026-12-26T18:12:26.192Z",
+      "message": "content-length: 1020"
+    },
+    {
+      "time": "2026-12-26T18:12:26.193Z",
+      "message": "location: https://us.aws.cdn.hf.co/xet-bridge-us/695086ed80186ef177640698/6d76624fddc6f2542eb90c3376dad4a07e99bd21002976157db49c6d54d73c5a?user_id=public&response-content-disposition=inline%3B+filename*%3DUTF-8%27%27split_0.onnx%3B+filename%3D%22split_0.onnx%22%3B&X-Xet-Cas-Uid=public&xip=v2EGxmrgOHY&Expires=1798312345&Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly91cy5hd3MuY2RuLmhmLmNvL3hldC1icmlkZ2UtdXMvNjk1MDg2ZWQ4MDE4NmVmMTc3NjQwNjk4LzZkNzY2MjRmZGRjNmYyNTQyZWI5MGMzMzc2ZGFkNGEwN2U5OWJk"
+    },
+    {
+      "time": "2026-12-26T18:12:26.193Z",
+      "message": "HTTP/2 200"
+    },
+    {
+      "time": "2026-12-26T18:12:26.194Z",
+      "message": "content-length: 345122738"
+    },
+    {
+      "time": "2026-12-26T18:12:26.194Z",
+      "message": "HTTP/2 302"
+    },
+    {
+      "time": "2026-12-26T18:12:26.195Z",
+      "message": "content-length: 1020"
+    },
+    {
+      "time": "2026-12-26T18:12:26.195Z",
+      "message": "HTTP/2 200"
+    },
+    {
+      "time": "2026-12-26T18:12:26.196Z",
+      "message": "content-length: 647427238"
     }
   ],
   "pending_tasks": [
@@ -72,5 +72,5 @@
   ],
   "pending_count": 1,
   "failed_bounties": [],
-  "updatedAt": "2026-12-26T18:12:22.277Z"
+  "updatedAt": "2026-12-26T18:12:26.196Z"
 }
