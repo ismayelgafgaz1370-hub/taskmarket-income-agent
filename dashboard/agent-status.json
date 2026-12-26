@@ -4,7 +4,7 @@
   "title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
   "reward_usd": 5,
   "phase": "working",
-  "current_action": "\"platform\": platform.platform(),",
+  "current_action": "\"generation_seconds\": round(warm, 3),",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x2798981204004ccc1fad2b0b89e2ca9190e64cac0083d436452e279cd49f8896",
@@ -13,52 +13,52 @@
   "display_title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
   "activity_log": [
     {
-      "time": "2026-12-26T21:54:47.819Z",
-      "message": "+        \"audio_seconds\": round(len(normalized) / sr2, 2),"
+      "time": "2026-12-26T21:54:52.869Z",
+      "message": "})"
     },
     {
-      "time": "2026-12-26T21:54:47.819Z",
-      "message": "+        \"generation_seconds\": round(warm, 3),"
+      "time": "2026-12-26T21:54:52.870Z",
+      "message": "warm_start = time.perf_counter()"
     },
     {
-      "time": "2026-12-26T21:54:47.820Z",
-      "message": "+        \"total_seconds\": round(warm_total, 3),"
+      "time": "2026-12-26T21:54:52.870Z",
+      "message": "audio2, sr2 = backends.generate_tts(text, \"kokoro-82m-v1.0-onnx\", 42, models_dir)"
     },
     {
-      "time": "2026-12-26T21:54:47.820Z",
-      "message": "+        \"seconds_per_minute_of_audio\": round(60.0 * warm_total / (len(normalized) / sr2), 2),"
+      "time": "2026-12-26T21:54:52.870Z",
+      "message": "warm = time.perf_counter() - warm_start"
     },
     {
-      "time": "2026-12-26T21:54:47.820Z",
-      "message": "+        \"realtime_factor\": round((len(normalized) / sr2) / warm_total, 2),"
+      "time": "2026-12-26T21:54:52.870Z",
+      "message": "+norm_start = time.perf_counter()"
     },
     {
-      "time": "2026-12-26T21:54:47.820Z",
-      "message": "+        \"loudness_before\": round(before, 2),"
+      "time": "2026-12-26T21:54:52.870Z",
+      "message": "normalized, before, after = loudness.normalize_lufs(audio2, sr2, -14.0)"
     },
     {
-      "time": "2026-12-26T21:54:47.820Z",
-      "message": "+        \"loudness_after\": round(after, 2),"
+      "time": "2026-12-26T21:54:52.870Z",
+      "message": "-warm_total = warm + (time.perf_counter() - warm_start - warm)"
     },
     {
-      "time": "2026-12-26T21:54:47.820Z",
-      "message": "+    })"
+      "time": "2026-12-26T21:54:52.871Z",
+      "message": "+warm_total = warm + (time.perf_counter() - norm_start)"
     },
     {
-      "time": "2026-12-26T21:54:47.821Z",
-      "message": "except Exception as exc:"
+      "time": "2026-12-26T21:54:52.871Z",
+      "message": "results.append({"
     },
     {
-      "time": "2026-12-26T21:54:47.821Z",
-      "message": "results.append({\"pipeline\": \"tts (kokoro-82m-v1.0-onnx)\", \"error\": str(exc)})"
+      "time": "2026-12-26T21:54:52.871Z",
+      "message": "\"pipeline\": \"tts (kokoro-82m-v1.0-onnx, warm synthesis + LUFS norm)\","
     },
     {
-      "time": "2026-12-26T21:54:47.822Z",
-      "message": "report = {"
+      "time": "2026-12-26T21:54:52.871Z",
+      "message": "\"audio_seconds\": round(len(normalized) / sr2, 2),"
     },
     {
-      "time": "2026-12-26T21:54:47.822Z",
-      "message": "\"platform\": platform.platform(),"
+      "time": "2026-12-26T21:54:52.871Z",
+      "message": "\"generation_seconds\": round(warm, 3),"
     }
   ],
   "pending_tasks": [
@@ -74,5 +74,5 @@
   "failed_bounties": [
     "0x58493eed2040a50698a5f218e82d3df94dbaa1ff7934a94a5d7d50544e5bc545"
   ],
-  "updatedAt": "2026-12-26T21:54:47.822Z"
+  "updatedAt": "2026-12-26T21:54:52.871Z"
 }
