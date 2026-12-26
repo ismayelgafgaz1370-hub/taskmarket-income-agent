@@ -1,0 +1,75 @@
+{
+  "taskId": "0xb785a628fdcd534ffe5221f89a41c4a5df45480f367e97b0f2b558f32e785a8f",
+  "mode": "bounty",
+  "title": "🎄 A Myceli Christmas",
+  "reward_usd": 5,
+  "phase": "working",
+  "current_action": "> build · big-pickle",
+  "stage": "building",
+  "stage_fa": "در حال ساخت راه‌حل…",
+  "task_id": "0xb785a628fdcd534ffe5221f89a41c4a5df45480f367e97b0f2b558f32e785a8f",
+  "bounty_title": "🎄 A Myceli Christmas",
+  "task_title": "🎄 A Myceli Christmas",
+  "display_title": "🎄 A Myceli Christmas",
+  "activity_log": [
+    {
+      "time": "2026-12-26T16:02:00.389Z",
+      "message": "parse_float=parse_float, parse_int=parse_int,"
+    },
+    {
+      "time": "2026-12-26T16:02:00.390Z",
+      "message": "parse_constant=parse_constant, object_pairs_hook=object_pairs_hook, **kw)"
+    },
+    {
+      "time": "2026-12-26T16:02:00.390Z",
+      "message": "File \"/usr/lib/python3.14/json/__init__.py\", line 352, in loads"
+    },
+    {
+      "time": "2026-12-26T16:02:00.390Z",
+      "message": "return _default_decoder.decode(s)"
+    },
+    {
+      "time": "2026-12-26T16:02:00.391Z",
+      "message": "~~~~~~~~~~~~~~~~~~~~~~~^^^"
+    },
+    {
+      "time": "2026-12-26T16:02:00.391Z",
+      "message": "File \"/usr/lib/python3.14/json/decoder.py\", line 345, in decode"
+    },
+    {
+      "time": "2026-12-26T16:02:00.391Z",
+      "message": "obj, end = self.raw_decode(s, idx=_w(s, 0).end())"
+    },
+    {
+      "time": "2026-12-26T16:02:00.391Z",
+      "message": "~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^"
+    },
+    {
+      "time": "2026-12-26T16:02:00.392Z",
+      "message": "File \"/usr/lib/python3.14/json/decoder.py\", line 363, in raw_decode"
+    },
+    {
+      "time": "2026-12-26T16:02:00.392Z",
+      "message": "raise JSONDecodeError(\"Expecting value\", s, err.value) from None"
+    },
+    {
+      "time": "2026-12-26T16:02:00.392Z",
+      "message": "json.decoder.JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "time": "2026-12-26T16:02:00.610Z",
+      "message": "> build · big-pickle"
+    }
+  ],
+  "pending_tasks": [
+    {
+      "task_id": "0xe0d2384e0129b9b1e8123bd606a6c87da0b1b4bb6c3990f252a06a03cf6973eb",
+      "mode": "bounty",
+      "title": "qv4 replay probe 29306 #1",
+      "reward_usd": 0.001,
+      "status": "waiting_for_review_or_payment"
+    }
+  ],
+  "pending_count": 1,
+  "updatedAt": "2026-12-26T16:02:00.610Z"
+}
