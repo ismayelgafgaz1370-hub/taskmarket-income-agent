@@ -1,63 +1,63 @@
 {
-  "phase": "working",
   "taskId": "0xc0a456a9e3ea8211a285f52ac60d62ea3951154a77b57ff41976c3fb4e3d8a6a",
   "mode": "bounty",
   "title": "Build a Mobile Open-World Game Prototype (GTA-Style, Original City)",
   "reward_usd": 10,
+  "phase": "working",
+  "current_action": "> build · big-pickle",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0xc0a456a9e3ea8211a285f52ac60d62ea3951154a77b57ff41976c3fb4e3d8a6a",
   "bounty_title": "Build a Mobile Open-World Game Prototype (GTA-Style, Original City)",
   "task_title": "Build a Mobile Open-World Game Prototype (GTA-Style, Original City)",
   "display_title": "Build a Mobile Open-World Game Prototype (GTA-Style, Original City)",
-  "current_action": null,
   "activity_log": [
     {
-      "time": "2026-12-26T15:34:22.408Z",
-      "message": "-rw-r--r-- 1 runner runner 102850785 Dec 26 15:34 android_release.apk"
+      "time": "2026-12-26T15:34:30.633Z",
+      "message": "etag: \"90f406937db6597e6aa45baf61ad23d7\""
     },
     {
-      "time": "2026-12-26T15:34:22.469Z",
-      "message": "-rw-r--r-- 1 runner runner        11 Dec 26 15:34 version.txt"
+      "time": "2026-12-26T15:34:30.634Z",
+      "message": "last-modified: Wed, 26 Mar 2025 09:41:22 GMT"
     },
     {
-      "time": "2026-12-26T15:34:22.472Z",
-      "message": "-rw-r--r-- 1 runner runner   9737248 Dec 26 15:34 web_release.zip"
+      "time": "2026-12-26T15:34:30.634Z",
+      "message": "x-checksum-md5: 90f406937db6597e6aa45baf61ad23d7"
     },
     {
-      "time": "2026-12-26T15:34:23.026Z",
-      "message": "$ cd /tmp/opencode/godot && curl -L --fail -o templates.tpz https://github.com/godotengine/godot/releases/download/4.8-stable/Godot_v4.8-stable_export_templates.tpz && mkdir -p templates && unzip -o -q templates.tpz -d templates && ls -lh templates/templates/ | grep android"
+      "time": "2026-12-26T15:34:30.634Z",
+      "message": "x-checksum-sha1: cca92d0effb79c13a8c56210668c64841e2bed66"
     },
     {
-      "time": "2026-12-26T15:34:23.027Z",
-      "message": "% Total    % Received % Xferd  Average Speed  Time    Time    Time   Current"
+      "time": "2026-12-26T15:34:30.634Z",
+      "message": "set-cookie: __cf_bm=wzsRSBXhPDYc_ACLRJVqohvVystexK7IfoaXcaB9C7o-1798299270.592667-1.0.1.1-Ff__LcZoJbIq2r6SQ26jR10kPzQXAQEg.jGjJVo9FMbEnhkDGw7ikjeVclFqb4VlE5KWwCDOBnITzZIem07L0H_wj0FfwrBzTFzpL86Yf_MBNht5QGIlqK3HiGJlctUk; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=maven.org; Expires=Sat, 26 Dec 2026 16:04:30 GMT"
     },
     {
-      "time": "2026-12-26T15:34:23.028Z",
-      "message": "Dload  Upload  Total   Spent   Left   Speed"
+      "time": "2026-12-26T15:34:30.634Z",
+      "message": "server: cloudflare"
     },
     {
-      "time": "2026-12-26T15:34:23.028Z",
-      "message": "0      0   0      0   0      0      0      0                              0\r  0      0   0      0   0      0      0      0                              0\r  0      0   0      0   0      0      0      0                              0"
+      "time": "2026-12-26T15:34:30.634Z",
+      "message": "alt-svc: h3=\":443\"; ma=86400"
     },
     {
-      "time": "2026-12-26T15:34:23.029Z",
-      "message": "0      0   0      0   0      0      0      0                              0\r 25  1.25G  25 325.9M   0      0 306.9M      0   00:04   00:01   00:03 325.9M\r 56  1.25G  56 728.8M   0      0 353.6M      0   00:03   00:02   00:01 364.4M\r 81  1.25G  81  1.02G   0      0 342.5M      0   00:03   00:03         349.5M\r100  1.25G 100  1.25G   0      0 360.8M      0   00:03   00:03         349.5M\r100  1.25G 100  1.25G   0      0 360.5M      0   00:03   00:03         349.5M\r100  1.25G 100  1.25G   0      0 3"
+      "time": "2026-12-26T15:34:31.581Z",
+      "message": "$ echo \"ANDROID_HOME=${ANDROID_HOME:-}\" && echo \"ANDROID_SDK_ROOT=${ANDROID_SDK_ROOT:-}\" && ls /usr/local/lib/android/ 2>/dev/null | head -10 && ls /opt/android* 2>/dev/null | head -10 && which sdkmanager adb emulator 2>/dev/null | head -10"
     },
     {
-      "time": "2026-12-26T15:34:23.030Z",
-      "message": "-rw-r--r-- 1 runner runner 116M Dec 10 17:31 android_debug.apk"
+      "time": "2026-12-26T15:34:31.582Z",
+      "message": "ANDROID_HOME=/usr/local/lib/android/sdk"
     },
     {
-      "time": "2026-12-26T15:34:23.030Z",
-      "message": "-rw-r--r-- 1 runner runner  99M Dec 10 17:31 android_release.apk"
+      "time": "2026-12-26T15:34:31.586Z",
+      "message": "ANDROID_SDK_ROOT=/usr/local/lib/android/sdk"
     },
     {
-      "time": "2026-12-26T15:34:23.032Z",
-      "message": "-rw-r--r-- 1 runner runner 199M Dec 10 17:31 android_source.zip"
+      "time": "2026-12-26T15:34:31.587Z",
+      "message": "sdk"
     },
     {
-      "time": "2026-12-26T15:34:23.206Z",
+      "time": "2026-12-26T15:34:32.695Z",
       "message": "> build · big-pickle"
     }
   ],
@@ -71,5 +71,5 @@
     }
   ],
   "pending_count": 1,
-  "updatedAt": "2026-12-26T15:34:29.019Z"
+  "updatedAt": "2026-12-26T15:34:32.695Z"
 }
