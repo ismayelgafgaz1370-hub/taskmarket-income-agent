@@ -4,7 +4,7 @@
   "title": "Build a Mobile Open-World Game Prototype (GTA-Style, Original City)",
   "reward_usd": 10,
   "phase": "working",
-  "current_action": "3e92dd6 agent: live status update",
+  "current_action": "Godot_v4.8-stable_mono_linux_x86_64.zip 97603374 https://github.com/godotengine/godot/releases/download/4.8-stable/Godot_v4.8-stable_mono_linux_x86_64.zip",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0xc0a456a9e3ea8211a285f52ac60d62ea3951154a77b57ff41976c3fb4e3d8a6a",
@@ -13,52 +13,52 @@
   "display_title": "Build a Mobile Open-World Game Prototype (GTA-Style, Original City)",
   "activity_log": [
     {
-      "time": "2026-12-26T15:32:22.006Z",
-      "message": "drwxr-xr-x 2 runner runner  4096 Dec 26 15:30 dashboard"
+      "time": "2026-12-26T15:32:31.474Z",
+      "message": "$ curl -sL --max-time 20 https://api.github.com/repos/godotengine/godot/releases/latest | python3 -c \"import sys,json; d=json.load(sys.stdin); print(d.get('tag_name')); [print(a['name'], a['size'], a['browser_download_url']) for a in d.get('assets',[]) if 'linux' in a['name'].lower() or 'export_templates' in a['name'].lower()]\""
     },
     {
-      "time": "2026-12-26T15:32:22.006Z",
-      "message": "-rw-r--r-- 1 runner runner    76 Dec 26 15:30 gradle.properties"
+      "time": "2026-12-26T15:32:31.474Z",
+      "message": "4.8-stable"
     },
     {
-      "time": "2026-12-26T15:32:22.006Z",
-      "message": "-rw-r--r-- 1 runner runner 18061 Dec 26 15:30 index.html"
+      "time": "2026-12-26T15:32:31.475Z",
+      "message": "Godot_v4.8-stable_export_templates.tpz 1351038273 https://github.com/godotengine/godot/releases/download/4.8-stable/Godot_v4.8-stable_export_templates.tpz"
     },
     {
-      "time": "2026-12-26T15:32:22.006Z",
-      "message": "-rw-r--r-- 1 runner runner   149 Dec 26 15:30 package.json"
+      "time": "2026-12-26T15:32:31.475Z",
+      "message": "Godot_v4.8-stable_linux.arm32.zip 59895412 https://github.com/godotengine/godot/releases/download/4.8-stable/Godot_v4.8-stable_linux.arm32.zip"
     },
     {
-      "time": "2026-12-26T15:32:22.006Z",
-      "message": "drwxr-xr-x 2 runner runner  4096 Dec 26 15:30 scripts"
+      "time": "2026-12-26T15:32:31.476Z",
+      "message": "Godot_v4.8-stable_linux.arm64.zip 63653579 https://github.com/godotengine/godot/releases/download/4.8-stable/Godot_v4.8-stable_linux.arm64.zip"
     },
     {
-      "time": "2026-12-26T15:32:22.007Z",
-      "message": "-rw-r--r-- 1 runner runner   267 Dec 26 15:30 settings.gradle"
+      "time": "2026-12-26T15:32:31.476Z",
+      "message": "Godot_v4.8-stable_linux.x86_32.zip 63241332 https://github.com/godotengine/godot/releases/download/4.8-stable/Godot_v4.8-stable_linux.x86_32.zip"
     },
     {
-      "time": "2026-12-26T15:32:22.007Z",
-      "message": "drwxr-xr-x 2 runner runner  4096 Dec 26 15:30 src"
+      "time": "2026-12-26T15:32:31.476Z",
+      "message": "Godot_v4.8-stable_linux.x86_64.zip 66987858 https://github.com/godotengine/godot/releases/download/4.8-stable/Godot_v4.8-stable_linux.x86_64.zip"
     },
     {
-      "time": "2026-12-26T15:32:22.007Z",
-      "message": "bede088 agent: live status update"
+      "time": "2026-12-26T15:32:31.476Z",
+      "message": "Godot_v4.8-stable_mono_export_templates.tpz 1184517225 https://github.com/godotengine/godot/releases/download/4.8-stable/Godot_v4.8-stable_mono_export_templates.tpz"
     },
     {
-      "time": "2026-12-26T15:32:22.007Z",
-      "message": "d88c812 agent: live status update"
+      "time": "2026-12-26T15:32:31.477Z",
+      "message": "Godot_v4.8-stable_mono_linux_arm32.zip 90478655 https://github.com/godotengine/godot/releases/download/4.8-stable/Godot_v4.8-stable_mono_linux_arm32.zip"
     },
     {
-      "time": "2026-12-26T15:32:22.007Z",
-      "message": "75816d9 agent: live status update"
+      "time": "2026-12-26T15:32:31.477Z",
+      "message": "Godot_v4.8-stable_mono_linux_arm64.zip 94224073 https://github.com/godotengine/godot/releases/download/4.8-stable/Godot_v4.8-stable_mono_linux_arm64.zip"
     },
     {
-      "time": "2026-12-26T15:32:22.007Z",
-      "message": "170f155 agent: live status update"
+      "time": "2026-12-26T15:32:31.477Z",
+      "message": "Godot_v4.8-stable_mono_linux_x86_32.zip 93817013 https://github.com/godotengine/godot/releases/download/4.8-stable/Godot_v4.8-stable_mono_linux_x86_32.zip"
     },
     {
-      "time": "2026-12-26T15:32:22.008Z",
-      "message": "3e92dd6 agent: live status update"
+      "time": "2026-12-26T15:32:31.477Z",
+      "message": "Godot_v4.8-stable_mono_linux_x86_64.zip 97603374 https://github.com/godotengine/godot/releases/download/4.8-stable/Godot_v4.8-stable_mono_linux_x86_64.zip"
     }
   ],
   "pending_tasks": [
@@ -71,5 +71,5 @@
     }
   ],
   "pending_count": 1,
-  "updatedAt": "2026-12-26T15:32:22.008Z"
+  "updatedAt": "2026-12-26T15:32:31.477Z"
 }
