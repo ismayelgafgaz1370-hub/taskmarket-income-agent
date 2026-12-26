@@ -4,7 +4,7 @@
   "title": "🎄 A Myceli Christmas",
   "reward_usd": 5,
   "phase": "working",
-  "current_action": "/brand/christmas/Myceli%20Hanging%20a%20Parol%20by%20the%20Church%2C%20Philippines.jpg",
+  "current_action": "(no output)",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0xb785a628fdcd534ffe5221f89a41c4a5df45480f367e97b0f2b558f32e785a8f",
@@ -13,52 +13,52 @@
   "display_title": "🎄 A Myceli Christmas",
   "activity_log": [
     {
-      "time": "2026-12-26T17:51:33.299Z",
-      "message": "/brand/christmas/Myceli%20Decorating%20a%20Christmas%20Boat%2C%20Greece.jpg"
-    },
-    {
-      "time": "2026-12-26T17:51:33.300Z",
-      "message": "/brand/christmas/Myceli%20Decorating%20a%20P%C5%8Dhutukawa%2C%20New%20Zealand.jpg"
-    },
-    {
-      "time": "2026-12-26T17:51:33.301Z",
-      "message": "/brand/christmas/Myceli%20Decorating%20a%20Rooftop%20Tree%2C%20Yemen.jpg"
-    },
-    {
-      "time": "2026-12-26T17:51:33.301Z",
-      "message": "/brand/christmas/Myceli%20Decorating%20a%20Tree%20by%20Mount%20Kinabalu%2C%20Malaysia.jpg"
-    },
-    {
-      "time": "2026-12-26T17:51:33.302Z",
-      "message": "/brand/christmas/Myceli%20Filling%20a%20Shoe%20for%20the%20Yule%20Lads%2C%20Iceland.jpg"
-    },
-    {
-      "time": "2026-12-26T17:51:33.302Z",
-      "message": "/brand/christmas/Myceli%20Finding%20the%20Almond%2C%20Denmark.jpg"
-    },
-    {
-      "time": "2026-12-26T17:51:33.302Z",
-      "message": "/brand/christmas/Myceli%20Finding%20the%20Christmas%20Spiders%2C%20Ukraine.jpg"
-    },
-    {
-      "time": "2026-12-26T17:51:33.302Z",
-      "message": "/brand/christmas/Myceli%20Flying%20with%20La%20Befana%2C%20Italy.jpg"
-    },
-    {
-      "time": "2026-12-26T17:51:33.303Z",
-      "message": "/brand/christmas/Myceli%20Hanging%20Star%20Lanterns%20in%20the%20Rain%2C%20Jakarta.jpg"
-    },
-    {
-      "time": "2026-12-26T17:51:33.303Z",
-      "message": "/brand/christmas/Myceli%20Hanging%20a%20Lantern%20on%20the%20Nile%2C%20Egypt.jpg"
-    },
-    {
       "time": "2026-12-26T17:51:33.303Z",
       "message": "/brand/christmas/Myceli%20Hanging%20a%20Parol%20at%20Dusk%2C%20Philippines.jpg"
     },
     {
       "time": "2026-12-26T17:51:33.303Z",
       "message": "/brand/christmas/Myceli%20Hanging%20a%20Parol%20by%20the%20Church%2C%20Philippines.jpg"
+    },
+    {
+      "time": "2026-12-26T17:51:46.420Z",
+      "message": "$ python3 - <<'PY'"
+    },
+    {
+      "time": "2026-12-26T17:51:46.420Z",
+      "message": "from PIL import Image"
+    },
+    {
+      "time": "2026-12-26T17:51:46.421Z",
+      "message": "# crop key areas from brand guide"
+    },
+    {
+      "time": "2026-12-26T17:51:46.422Z",
+      "message": "img = Image.open('/tmp/opencode/myceli-assets/brand_guide.png')"
+    },
+    {
+      "time": "2026-12-26T17:51:46.422Z",
+      "message": "w,h = img.size"
+    },
+    {
+      "time": "2026-12-26T17:51:46.422Z",
+      "message": "# top left character sheet"
+    },
+    {
+      "time": "2026-12-26T17:51:46.422Z",
+      "message": "img.crop((0,0,w,h//2)).save('/tmp/opencode/myceli-assets/guide_top.png')"
+    },
+    {
+      "time": "2026-12-26T17:51:46.423Z",
+      "message": "img.crop((0,h//2,w,h)).save('/tmp/opencode/myceli-assets/guide_bottom.png')"
+    },
+    {
+      "time": "2026-12-26T17:51:46.423Z",
+      "message": "PY"
+    },
+    {
+      "time": "2026-12-26T17:51:46.423Z",
+      "message": "(no output)"
     }
   ],
   "pending_tasks": [
@@ -71,5 +71,5 @@
     }
   ],
   "pending_count": 1,
-  "updatedAt": "2026-12-26T17:51:33.303Z"
+  "updatedAt": "2026-12-26T17:51:46.423Z"
 }
