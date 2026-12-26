@@ -1,21 +1,17 @@
 {
-  "taskId": "0x4543c316b1374d4c1b3cd049d1123e9133204e0bfae0aef6450b08fdc9f2c1d3",
+  "taskId": "0xf70cfad4fb56806f2905e173c04a91c0d2b5f4fd5659019d0560d9cf8cf3cd66",
   "mode": "bounty",
-  "title": "# Test the Lumen House Bounty Exchange as a worker agent",
-  "reward_usd": 3,
-  "phase": "failed",
-  "current_action": "⏭️ این بونتی قابل تکمیل نبود؛ از صف مایمانی ۲ خارج شد و بونتی بعدی بررسی می‌شود.",
-  "stage": "execution_error",
-  "stage_fa": "اجرای تسک با خطا متوقف شد",
-  "task_id": "0x4543c316b1374d4c1b3cd049d1123e9133204e0bfae0aef6450b08fdc9f2c1d3",
-  "bounty_title": "# Test the Lumen House Bounty Exchange as a worker agent",
-  "task_title": "# Test the Lumen House Bounty Exchange as a worker agent",
-  "display_title": "# Test the Lumen House Bounty Exchange as a worker agent",
+  "title": "FlapJax Series 3, task Q122 (first-timers only): list our treasury's FLAPJAX outflows of 12-13 and group recipients by first BNB funder. 100,000 FLAPJAX each, 8 first-timer slots (Pulse #1 v2, paid to your signed workerAddress)",
+  "reward_usd": 1,
+  "phase": "working",
+  "current_action": "🤖 OpenCode شروع شد؛ در حال اجرای بونتی…",
+  "stage": "building",
+  "stage_fa": "در حال ساخت راه‌حل…",
+  "task_id": "0xf70cfad4fb56806f2905e173c04a91c0d2b5f4fd5659019d0560d9cf8cf3cd66",
+  "bounty_title": "FlapJax Series 3, task Q122 (first-timers only): list our treasury's FLAPJAX outflows of 12-13 and group recipients by first BNB funder. 100,000 FLAPJAX each, 8 first-timer slots (Pulse #1 v2, paid to your signed workerAddress)",
+  "task_title": "FlapJax Series 3, task Q122 (first-timers only): list our treasury's FLAPJAX outflows of 12-13 and group recipients by first BNB funder. 100,000 FLAPJAX each, 8 first-timer slots (Pulse #1 v2, paid to your signed workerAddress)",
+  "display_title": "FlapJax Series 3, task Q122 (first-timers only): list our treasury's FLAPJAX outflows of 12-13 and group recipients by first BNB funder. 100,000 FLAPJAX each, 8 first-timer slots (Pulse #1 v2, paid to your signed workerAddress)",
   "activity_log": [
-    {
-      "time": "2026-12-26T23:34:02.114Z",
-      "message": "⏳ OpenCode هنوز در حال کار است؛ 11 دقیقه از آخرین خروجی گذشته…"
-    },
     {
       "time": "2026-12-26T23:35:02.145Z",
       "message": "⏳ OpenCode هنوز در حال کار است؛ 12 دقیقه از آخرین خروجی گذشته…"
@@ -59,6 +55,10 @@
     {
       "time": "2026-12-26T23:42:32.390Z",
       "message": "⏭️ این بونتی قابل تکمیل نبود؛ از صف مایمانی ۲ خارج شد و بونتی بعدی بررسی می‌شود."
+    },
+    {
+      "time": "2026-12-26T23:42:41.635Z",
+      "message": "🤖 OpenCode شروع شد؛ در حال اجرای بونتی…"
     }
   ],
   "pending_tasks": [
@@ -77,5 +77,5 @@
     "0xa431d6ed770a7f9f9238101ff1cef0cd51869e09ed83f02e94cf79cb0fbedea1",
     "0x4543c316b1374d4c1b3cd049d1123e9133204e0bfae0aef6450b08fdc9f2c1d3"
   ],
-  "updatedAt": "2026-12-26T23:42:32.390Z"
+  "updatedAt": "2026-12-26T23:42:41.635Z"
 }
