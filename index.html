@@ -113,16 +113,34 @@ function updateMoneyFlow(){
 }
 async function submissions(){
  try{
-  let d={entries:[],prizes:[]};
-  try{const r=await fetch(CFG.submissions+"?t="+Date.now(),{cache:"no-store"});if(r.ok)d=await r.json();}catch(e){}
-  let agent={pending_tasks:[]};
-  try{const r=await fetch(selectedUrl+"?t="+Date.now(),{cache:"no-store"});if(r.ok)agent=await r.json();}catch(e){}
-  const entries=Array.isArray(d.entries)?d.entries:[];window.__prizeCount=Array.isArray(d.prizes)?d.prizes.length:0;updateMoneyFlow();
-  const durable=Array.isArray(agent.pending_tasks)?agent.pending_tasks.map(e=>({...e,status:e.status||"waiting_for_review_or_payment"})):[];
+  const getJSON=async(url)=>{
+   const ctl=new AbortController();const timer=setTimeout(()=>ctl.abort(),5000);
+   try{const r=await fetch(url+"?t="+Date.now(),{cache:"no-store",signal:ctl.signal});if(!r.ok)throw Error("HTTP "+r.status);return await r.json();}finally{clearTimeout(timer);}
+  };
+  const urls=[
+   "https://raw.githubusercontent.com/ismayelgafgaz1370-hub/taskmarket-income-agent/main/dashboard/submissions-status.json",
+   "https://raw.githubusercontent.com/ismayelgafgaz1370-hub/taskmarket-income-agent/main/dashboard/submitted-tasks.json",
+   "https://raw.githubusercontent.com/ismayelgafgaz1370-hub/taskmarket-income-agent/main/dashboard/agent-status.json"
+  ];
+  const [legacyRes,submittedRes,agentRes]=await Promise.allSettled(urls.map(getJSON));
+  const legacy=legacyRes.status==="fulfilled"?legacyRes.value:{};
+  const submitted=submittedRes.status==="fulfilled"?submittedRes.value:[];
+  const agent=agentRes.status==="fulfilled"?agentRes.value:{};
+  const legacyEntries=Array.isArray(legacy.entries)?legacy.entries:[];
+  const submittedEntries=Array.isArray(submitted)?submitted:[];
+  const durable=Array.isArray(agent.pending_tasks)?agent.pending_tasks:[];
+  const all=[...legacyEntries,...submittedEntries,...durable].map(e=>{
+   const x={...e};
+   if(!x.status&&x.stage==="waiting_for_review_or_payment")x.status="waiting_for_review_or_payment";
+   if(x.submission&&x.submission.submissionId&&!x.submission_id)x.submission_id=x.submission.submissionId;
+   return x;
+  });
   const byKey=new Map();
-  [...entries,...durable].forEach(e=>{if(e.status==="superseded")return;const key=e.submission_id||e.submissionId||e.task_id||e.taskId||e.id;if(key)byKey.set(key,e);});
+  all.forEach(e=>{if(e.status==="superseded")return;const key=e.submission_id||e.submissionId||e.task_id||e.taskId||e.id;if(key)byKey.set(key,e);});
   const live=[...byKey.values()];
-  const wins=live.filter(e=>["won","winner","paid","rewarded"].includes(String(e.status||"").toLowerCase())).length+(Array.isArray(d.prizes)?d.prizes.length:0);
+  window.__prizeCount=Array.isArray(legacy.prizes)?legacy.prizes.length:0;
+  updateMoneyFlow();
+  const wins=live.filter(e=>["won","winner","paid","rewarded"].includes(String(e.status||"").toLowerCase())).length+window.__prizeCount;
   const pending=live.filter(e=>!["won","winner","paid","rewarded","rejected","failed","cancelled"].includes(String(e.status||"").toLowerCase()));
   $("submitted").textContent=fa(live.length);$("wins").textContent=fa(wins);
   $("pendingCount").textContent=fa(pending.length)+" بونتی";
@@ -135,8 +153,11 @@ async function submissions(){
     const num=(i+1).toLocaleString("fa-IR");
     return '<section class="card hero" style="margin-top:8px"><div class="row"><div><div class="label">🎯 بونتی '+num+'</div><div class="value" style="font-size:18px">'+title+'</div></div><div class="status '+(done?"ok":"warn")+'">'+status+'</div></div><div class="steps">'+c.map(([n,d])=>'<div class="step"><span>'+n+'</span><b class="'+(d?"ok":"warn")+'">'+(d?"✅":"⬜")+"</b></div>").join("")+'</div></section>';
   }).join(""):'<div class="small">بونتی در انتظار داوری وجود ندارد.</div>';
-  if(Array.isArray(d.prizes)&&d.prizes.length){$("earned").textContent=fa(d.prizes.reduce((s,p)=>s+Number(p.amount||p.reward||0),0))+" USDC";$("earnedNote").textContent="جایزه ثبت‌شده";}else{$("earned").textContent="۰ USDC";$("earnedNote").textContent="هنوز جایزه‌ای ثبت نشده";}
- }catch(e){$("submitted").textContent="—";$("wins").textContent="—";$("earned").textContent="—";$("earnedNote").textContent="گزارش ارسال‌ها هنوز آماده نیست"}
+  if(window.__prizeCount){$("earned").textContent=fa(legacy.prizes.reduce((s,p)=>s+Number(p.amount||p.reward||0),0))+" USDC";$("earnedNote").textContent="جایزه ثبت‌شده";}else{$("earned").textContent="۰ USDC";$("earnedNote").textContent="هنوز جایزه‌ای ثبت نشده";}
+ }catch(e){
+  $("pendingCount").textContent="خطا در دریافت؛ تلاش مجدد خودکار";
+  $("pendingBounties").innerHTML='<div class="small">اتصال به وضعیت بونتی‌ها موقتاً برقرار نشد.</div>';
+ }
 }
 async function runs(){
  try{
