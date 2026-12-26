@@ -4,7 +4,7 @@
   "title": "🎄 A Myceli Christmas",
   "reward_usd": 5,
   "phase": "working",
-  "current_action": "genai ok 0.20.0",
+  "current_action": "-rw-r--r-- 1 runner runner 176M Dec 26 18:26 vision.onnx.data",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0xb785a628fdcd534ffe5221f89a41c4a5df45480f367e97b0f2b558f32e785a8f",
@@ -13,52 +13,52 @@
   "display_title": "🎄 A Myceli Christmas",
   "activity_log": [
     {
-      "time": "2026-12-26T18:25:57.534Z",
-      "message": "onnxruntime/cuda/cuda-int4-rtn-block-32/embedding.onnx.data"
+      "time": "2026-12-26T18:26:26.618Z",
+      "message": "-rw-r--r-- 1 runner runner 1.6K Dec 26 18:26 config.json"
     },
     {
-      "time": "2026-12-26T18:25:57.535Z",
-      "message": "onnxruntime/cuda/cuda-int4-rtn-block-32/genai_config.json"
+      "time": "2026-12-26T18:26:26.618Z",
+      "message": "-rw-r--r-- 1 runner runner 2.3K Dec 26 18:26 embedding.onnx"
     },
     {
-      "time": "2026-12-26T18:25:57.536Z",
-      "message": "onnxruntime/cuda/cuda-int4-rtn-block-32/generation_config.json"
+      "time": "2026-12-26T18:26:26.619Z",
+      "message": "-rw-r--r-- 1 runner runner 198M Dec 26 18:26 embedding.onnx.data"
     },
     {
-      "time": "2026-12-26T18:25:57.536Z",
-      "message": "onnxruntime/cuda/cuda-int4-rtn-block-32/processor_config.json"
+      "time": "2026-12-26T18:26:26.619Z",
+      "message": "-rw-r--r-- 1 runner runner 2.8K Dec 26 18:26 genai_config.json"
     },
     {
-      "time": "2026-12-26T18:25:57.537Z",
-      "message": "onnxruntime/cuda/cuda-int4-rtn-block-32/text.onnx"
+      "time": "2026-12-26T18:26:26.620Z",
+      "message": "-rw-r--r-- 1 runner runner  255 Dec 26 18:26 generation_config.json"
     },
     {
-      "time": "2026-12-26T18:25:57.537Z",
-      "message": "onnxruntime/cuda/cuda-int4-rtn-block-32/text.onnx.data"
+      "time": "2026-12-26T18:26:26.620Z",
+      "message": "-rw-r--r-- 1 runner runner 1.6K Dec 26 18:26 processor_config.json"
     },
     {
-      "time": "2026-12-26T18:25:57.538Z",
-      "message": "onnxruntime/cuda/cuda-int4-rtn-block-32/tokenizer.json"
+      "time": "2026-12-26T18:26:26.621Z",
+      "message": "-rw-r--r-- 1 runner runner 1.3M Dec 26 18:26 text.onnx"
     },
     {
-      "time": "2026-12-26T18:25:57.538Z",
-      "message": "onnxruntime/cuda/cuda-int4-rtn-block-32/tokenizer_config.json"
+      "time": "2026-12-26T18:26:26.621Z",
+      "message": "-rw-r--r-- 1 runner runner 2.4G Dec 26 18:26 text.onnx.data"
     },
     {
-      "time": "2026-12-26T18:25:57.539Z",
-      "message": "onnxruntime/cuda/cuda-int4-rtn-block-32/vision.onnx"
+      "time": "2026-12-26T18:26:26.622Z",
+      "message": "-rw-r--r-- 1 runner runner  11M Dec 26 18:26 tokenizer.json"
     },
     {
-      "time": "2026-12-26T18:25:57.539Z",
-      "message": "onnxruntime/cuda/cuda-int4-rtn-block-32/vision.onnx.data"
+      "time": "2026-12-26T18:26:26.622Z",
+      "message": "-rw-r--r-- 1 runner runner  694 Dec 26 18:26 tokenizer_config.json"
     },
     {
-      "time": "2026-12-26T18:26:02.049Z",
-      "message": "$ python3 -m pip install --quiet --user onnxruntime-genai 2>&1 | tail -5; python3 -c \"import onnxruntime_genai as og; print('genai ok', og.__version__ if hasattr(og,'__version__') else '')\""
+      "time": "2026-12-26T18:26:26.623Z",
+      "message": "-rw-r--r-- 1 runner runner 2.9M Dec 26 18:26 vision.onnx"
     },
     {
-      "time": "2026-12-26T18:26:02.050Z",
-      "message": "genai ok 0.20.0"
+      "time": "2026-12-26T18:26:26.623Z",
+      "message": "-rw-r--r-- 1 runner runner 176M Dec 26 18:26 vision.onnx.data"
     }
   ],
   "pending_tasks": [
@@ -72,5 +72,5 @@
   ],
   "pending_count": 1,
   "failed_bounties": [],
-  "updatedAt": "2026-12-26T18:26:02.050Z"
+  "updatedAt": "2026-12-26T18:26:26.623Z"
 }
