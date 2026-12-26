@@ -11,8 +11,8 @@ const MODEL = process.env.OPENCODE_MODEL || "opencode/big-pickle";
 // allowed some time, but if it stops producing progress for too long it is treated
 // as stuck and the bounty is skipped so the scanner can move to the next one.
 const OPENCODE_TIMEOUT_MS = 45 * 60 * 1000;
-const OPENCODE_INACTIVITY_MS = 10 * 60 * 1000;
-const CLI_TIMEOUT_MS = 10 * 60 * 1000;
+const OPENCODE_INACTIVITY_MS = 20 * 60 * 1000;
+const CLI_TIMEOUT_MS = 15 * 60 * 1000;
 const BLOCKED_BOUNTY_TITLE = "Build a Mobile Open-World Game Prototype (GTA-Style, Original City)";
 const WORK_ROOT = join(tmpdir(), "maymani2-work");
 const STATE_FILE = join(WORK_ROOT, "state.json");
@@ -294,10 +294,17 @@ Rules:
       child.kill("SIGTERM");
       setTimeout(() => child.kill("SIGKILL"), 10000).unref();
     }, OPENCODE_TIMEOUT_MS);
+    const heartbeatTimer = setInterval(() => {
+      const silentFor = Date.now() - lastProgressAt;
+      if (silentFor < OPENCODE_INACTIVITY_MS) {
+        reportActivity(`⏳ OpenCode هنوز در حال کار است؛ ${Math.floor(silentFor / 60000)} دقیقه از آخرین خروجی گذشته…`, { taskId: task.id, mode: task.mode, title: taskTitle(task), reward_usd: taskReward(task) });
+      }
+    }, 60000);
     const inactivityTimer = setInterval(() => {
       if (Date.now() - lastProgressAt >= OPENCODE_INACTIVITY_MS) {
-        reportActivity("⏭️ بیش از ۱۰ دقیقه هیچ پیشرفتی از OpenCode دریافت نشد؛ این بونتی گیر کرده، متوقف و از صف رد می‌شود.", { taskId: task.id, mode: task.mode, title: taskTitle(task), reward_usd: taskReward(task), phase: "failed" });
+        reportActivity("⏭️ بیش از ۲۰ دقیقه هیچ خروجی از OpenCode دریافت نشد؛ این بونتی گیر کرده، متوقف و از صف رد می‌شود.", { taskId: task.id, mode: task.mode, title: taskTitle(task), reward_usd: taskReward(task), phase: "failed" });
         clearInterval(inactivityTimer);
+        clearInterval(heartbeatTimer);
         child.kill("SIGTERM");
         setTimeout(() => child.kill("SIGKILL"), 10000).unref();
       }
@@ -305,12 +312,14 @@ Rules:
     child.on("close", (status, signal) => {
       clearTimeout(hardTimer);
       clearInterval(inactivityTimer);
+      clearInterval(heartbeatTimer);
       if (buffer.trim()) onData(buffer + "\n");
       resolve({ status, signal, output });
     });
     child.on("error", error => {
       clearTimeout(hardTimer);
       clearInterval(inactivityTimer);
+      clearInterval(heartbeatTimer);
       reportActivity("❌ اجرای OpenCode شکست خورد: " + (error.message || error), { taskId: task.id, mode: task.mode, title: taskTitle(task), reward_usd: taskReward(task), phase: "failed" });
       resolve({ status: -1, signal: null });
     });
