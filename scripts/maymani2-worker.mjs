@@ -12,10 +12,9 @@ const STATE_FILE = join(WORK_ROOT, "state.json");
 
 function taskTitle(task) {
   const raw = task?.title || task?.name || task?.description || "";
-  const title = String(raw).replace(/\\r?\\n[\\s\\S]*$/, "").trim();
+  const title = String(raw).replace(/\r?\n[\s\S]*$/, "").trim();
   return title || null;
 }
- true });
 
 function cli(args) {
   const out = execFileSync("taskmarket", ["--network", NETWORK, ...args], {
