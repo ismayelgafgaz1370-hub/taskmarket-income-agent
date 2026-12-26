@@ -4,7 +4,7 @@
   "title": "🎄 A Myceli Christmas",
   "reward_usd": 5,
   "phase": "working",
-  "current_action": "process.exit(result.status ?? 1);",
+  "current_action": "]",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0xb785a628fdcd534ffe5221f89a41c4a5df45480f367e97b0f2b558f32e785a8f",
@@ -13,52 +13,52 @@
   "display_title": "🎄 A Myceli Christmas",
   "activity_log": [
     {
-      "time": "2026-12-26T17:47:18.377Z",
-      "message": "...process.env,"
+      "time": "2026-12-26T17:47:23.673Z",
+      "message": "\"label\": \"Submit the work\","
     },
     {
-      "time": "2026-12-26T17:47:18.378Z",
-      "message": "CI: \"1\","
+      "time": "2026-12-26T17:47:23.674Z",
+      "message": "\"eligibleAddress\": null,"
     },
     {
-      "time": "2026-12-26T17:47:18.378Z",
-      "message": "OPENCODE_NONINTERACTIVE: \"1\""
+      "time": "2026-12-26T17:47:23.674Z",
+      "message": "\"requiresPayment\": false,"
     },
     {
-      "time": "2026-12-26T17:47:18.378Z",
-      "message": "},"
+      "time": "2026-12-26T17:47:23.674Z",
+      "message": "\"paymentAmount\": null,"
     },
     {
-      "time": "2026-12-26T17:47:18.378Z",
-      "message": "timeout: 0"
+      "time": "2026-12-26T17:47:23.674Z",
+      "message": "\"availableAfter\": null,"
     },
     {
-      "time": "2026-12-26T17:47:18.379Z",
+      "time": "2026-12-26T17:47:23.675Z",
+      "message": "\"availableUntil\": \"2027-05-13T13:16:24.000Z\","
+    },
+    {
+      "time": "2026-12-26T17:47:23.675Z",
+      "message": "\"targetWorker\": null"
+    },
+    {
+      "time": "2026-12-26T17:47:23.675Z",
       "message": "}"
     },
     {
-      "time": "2026-12-26T17:47:18.379Z",
-      "message": ");"
+      "time": "2026-12-26T17:47:23.676Z",
+      "message": "],"
     },
     {
-      "time": "2026-12-26T17:47:18.379Z",
-      "message": "if (result.error) {"
+      "time": "2026-12-26T17:47:23.676Z",
+      "message": "\"updatedAt\": \"2026-12-26T04:17:45.662Z\""
     },
     {
-      "time": "2026-12-26T17:47:18.380Z",
-      "message": "console.error(result.error);"
-    },
-    {
-      "time": "2026-12-26T17:47:18.380Z",
-      "message": "process.exit(1);"
-    },
-    {
-      "time": "2026-12-26T17:47:18.380Z",
+      "time": "2026-12-26T17:47:23.676Z",
       "message": "}"
     },
     {
-      "time": "2026-12-26T17:47:18.380Z",
-      "message": "process.exit(result.status ?? 1);"
+      "time": "2026-12-26T17:47:23.677Z",
+      "message": "]"
     }
   ],
   "pending_tasks": [
@@ -71,5 +71,5 @@
     }
   ],
   "pending_count": 1,
-  "updatedAt": "2026-12-26T17:47:18.380Z"
+  "updatedAt": "2026-12-26T17:47:23.677Z"
 }
