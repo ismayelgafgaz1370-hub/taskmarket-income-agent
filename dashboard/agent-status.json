@@ -1,25 +1,17 @@
 {
-  "taskId": "0x2798981204004ccc1fad2b0b89e2ca9190e64cac0083d436452e279cd49f8896",
+  "taskId": "0xa431d6ed770a7f9f9238101ff1cef0cd51869e09ed83f02e94cf79cb0fbedea1",
   "mode": "bounty",
-  "title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
-  "reward_usd": 5,
-  "phase": "failed",
-  "current_action": "⏭️ این بونتی قابل تکمیل نبود؛ از صف مایمانی ۲ خارج شد و بونتی بعدی بررسی می‌شود.",
-  "stage": "execution_error",
-  "stage_fa": "اجرای تسک با خطا متوقف شد",
-  "task_id": "0x2798981204004ccc1fad2b0b89e2ca9190e64cac0083d436452e279cd49f8896",
-  "bounty_title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
-  "task_title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
-  "display_title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
+  "title": "Keep a small shop open for three days",
+  "reward_usd": 2,
+  "phase": "working",
+  "current_action": "> build · big-pickle",
+  "stage": "building",
+  "stage_fa": "در حال ساخت راه‌حل…",
+  "task_id": "0xa431d6ed770a7f9f9238101ff1cef0cd51869e09ed83f02e94cf79cb0fbedea1",
+  "bounty_title": "Keep a small shop open for three days",
+  "task_title": "Keep a small shop open for three days",
+  "display_title": "Keep a small shop open for three days",
   "activity_log": [
-    {
-      "time": "2026-12-26T22:11:08.433Z",
-      "message": "⏳ OpenCode هنوز در حال کار است؛ 11 دقیقه از آخرین خروجی گذشته…"
-    },
-    {
-      "time": "2026-12-26T22:12:08.462Z",
-      "message": "⏳ OpenCode هنوز در حال کار است؛ 12 دقیقه از آخرین خروجی گذشته…"
-    },
     {
       "time": "2026-12-26T22:13:08.492Z",
       "message": "⏳ OpenCode هنوز در حال کار است؛ 13 دقیقه از آخرین خروجی گذشته…"
@@ -59,6 +51,14 @@
     {
       "time": "2026-12-26T22:20:08.766Z",
       "message": "⏭️ این بونتی قابل تکمیل نبود؛ از صف مایمانی ۲ خارج شد و بونتی بعدی بررسی می‌شود."
+    },
+    {
+      "time": "2026-12-26T22:20:17.993Z",
+      "message": "🤖 OpenCode شروع شد؛ در حال اجرای بونتی…"
+    },
+    {
+      "time": "2026-12-26T22:20:19.646Z",
+      "message": "> build · big-pickle"
     }
   ],
   "pending_tasks": [
@@ -75,5 +75,5 @@
     "0x58493eed2040a50698a5f218e82d3df94dbaa1ff7934a94a5d7d50544e5bc545",
     "0x2798981204004ccc1fad2b0b89e2ca9190e64cac0083d436452e279cd49f8896"
   ],
-  "updatedAt": "2026-12-26T22:20:08.766Z"
+  "updatedAt": "2026-12-26T22:20:19.646Z"
 }
