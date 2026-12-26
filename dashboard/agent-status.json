@@ -4,7 +4,7 @@
   "title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
   "reward_usd": 5,
   "phase": "working",
-  "current_action": "def make_seamless_loop(x: np.ndarray, sr: int, crossfade: float = 0.25) -> np.ndarray:",
+  "current_action": "return fade_edges(out, sr, fade_in=0.002, fade_out=0.002)",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x2798981204004ccc1fad2b0b89e2ca9190e64cac0083d436452e279cd49f8896",
@@ -13,52 +13,52 @@
   "display_title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
   "activity_log": [
     {
-      "time": "2026-12-26T19:14:03.065Z",
-      "message": "ir = rng.standard_normal(ir_len) * np.exp(-6.0 * t / max(decay, 0.01))"
+      "time": "2026-12-26T19:14:12.941Z",
+      "message": "==================================================================="
     },
     {
-      "time": "2026-12-26T19:14:03.065Z",
-      "message": "ir = lowpass(ir, 4500.0, sr, order=1)"
+      "time": "2026-12-26T19:14:12.942Z",
+      "message": "--- /home/runner/work/taskmarket-income-agent/taskmarket-income-agent/local_audio_suite/las/synth.py"
     },
     {
-      "time": "2026-12-26T19:14:03.066Z",
-      "message": "ir /= (np.sqrt(np.sum(ir ** 2)) or 1.0)"
+      "time": "2026-12-26T19:14:12.942Z",
+      "message": "+++ /home/runner/work/taskmarket-income-agent/taskmarket-income-agent/local_audio_suite/las/synth.py"
     },
     {
-      "time": "2026-12-26T19:14:03.066Z",
-      "message": "-    wet = signal.fftconvolve(x, ir, mode=\"full\")[:len(x)]"
+      "time": "2026-12-26T19:14:12.942Z",
+      "message": "@@ -132,6 +132,8 @@"
     },
     {
-      "time": "2026-12-26T19:14:03.066Z",
-      "message": "+    if x.ndim == 2:"
+      "time": "2026-12-26T19:14:12.942Z",
+      "message": "out = np.array(x[:n - cf], dtype=np.float64)"
     },
     {
-      "time": "2026-12-26T19:14:03.066Z",
-      "message": "+        wet = np.column_stack("
+      "time": "2026-12-26T19:14:12.943Z",
+      "message": "tail = x[n - cf:n]"
     },
     {
-      "time": "2026-12-26T19:14:03.067Z",
-      "message": "+            [signal.fftconvolve(x[:, c], ir, mode=\"full\")[:len(x)] for c in range(x.shape[1])]"
+      "time": "2026-12-26T19:14:12.943Z",
+      "message": "w_in = np.linspace(0.0, 1.0, cf)"
     },
     {
-      "time": "2026-12-26T19:14:03.067Z",
-      "message": "+        )"
+      "time": "2026-12-26T19:14:12.943Z",
+      "message": "w_out = 1.0 - w_in"
     },
     {
-      "time": "2026-12-26T19:14:03.067Z",
-      "message": "+    else:"
+      "time": "2026-12-26T19:14:12.944Z",
+      "message": "+if out.ndim == 2:"
     },
     {
-      "time": "2026-12-26T19:14:03.067Z",
-      "message": "+        wet = signal.fftconvolve(x, ir, mode=\"full\")[:len(x)]"
+      "time": "2026-12-26T19:14:12.944Z",
+      "message": "+    w_in, w_out = w_in[:, None], w_out[:, None]"
     },
     {
-      "time": "2026-12-26T19:14:03.068Z",
-      "message": "return (1.0 - mix) * x + mix * wet"
+      "time": "2026-12-26T19:14:12.944Z",
+      "message": "out[:cf] = out[:cf] * w_out + tail * w_in"
     },
     {
-      "time": "2026-12-26T19:14:03.068Z",
-      "message": "def make_seamless_loop(x: np.ndarray, sr: int, crossfade: float = 0.25) -> np.ndarray:"
+      "time": "2026-12-26T19:14:12.944Z",
+      "message": "return fade_edges(out, sr, fade_in=0.002, fade_out=0.002)"
     }
   ],
   "pending_tasks": [
@@ -75,5 +75,5 @@
     "0xb785a628fdcd534ffe5221f89a41c4a5df45480f367e97b0f2b558f32e785a8f",
     "0x58493eed2040a50698a5f218e82d3df94dbaa1ff7934a94a5d7d50544e5bc545"
   ],
-  "updatedAt": "2026-12-26T19:14:03.068Z"
+  "updatedAt": "2026-12-26T19:14:12.945Z"
 }
