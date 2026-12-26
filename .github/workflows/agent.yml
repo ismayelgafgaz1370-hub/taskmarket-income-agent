@@ -25,6 +25,43 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: "22.21.0"
+          cache: "npm"
+          cache-dependency-path: package.json
+      - name: Cache build tools and package managers
+        uses: actions/cache@v4
+        with:
+          path: |
+            ~/.npm
+            ~/.cache
+            ~/.gradle/caches
+            ~/.gradle/wrapper
+            ~/godot
+          key: ${{ runner.os }}-taskmarket-tools-v2-${{ hashFiles('package.json') }}
+          restore-keys: |
+            ${{ runner.os }}-taskmarket-tools-v2-
+      - name: Install system build tools
+        run: |
+          set -euo pipefail
+          sudo apt-get update -y
+          sudo apt-get install -y --no-install-recommends python3 python3-pip python3-venv zip unzip ffmpeg openjdk-17-jdk
+          python3 --version
+          ffmpeg -version | head -n 1
+          java -version
+      - name: Prepare Godot 4 toolchain
+        env:
+          GODOT_VERSION: "4.5.1"
+        run: |
+          set -euo pipefail
+          mkdir -p "$HOME/godot"
+          if [ ! -x "$HOME/godot/godot" ]; then
+            cd "$RUNNER_TEMP"
+            curl -L --fail --retry 3 -o godot.zip "https://github.com/godotengine/godot/releases/download/${GODOT_VERSION}-stable/Godot_v${GODOT_VERSION}-stable_linux.x86_64.zip"
+            unzip -q godot.zip -d "$HOME/godot"
+            mv "$HOME/godot"/Godot_v${GODOT_VERSION}-stable_linux.x86_64 "$HOME/godot/godot"
+            chmod +x "$HOME/godot/godot"
+          fi
+          echo "$HOME/godot" >> "$GITHUB_PATH"
+          "$HOME/godot/godot" --version
       - name: Install Taskmarket CLI
         run: npm install -g @lucid-agents/taskmarket@latest --no-audit --no-fund
       - name: Prepare wallet
