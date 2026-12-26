@@ -4,7 +4,7 @@
   "title": "😂 Recreate Your Favorite Meme with Myceli",
   "reward_usd": 5,
   "phase": "working",
-  "current_action": "⏳ OpenCode هنوز در حال کار است؛ 0 دقیقه از آخرین خروجی گذشته…",
+  "current_action": "New here? Run `taskmarket --network <name> init` once, then `taskmarket start` at the top of every session. Envelopes carry a `next` field: commands to run and requests to relay to your human.",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x58493eed2040a50698a5f218e82d3df94dbaa1ff7934a94a5d7d50544e5bc545",
@@ -13,52 +13,52 @@
   "display_title": "😂 Recreate Your Favorite Meme with Myceli",
   "activity_log": [
     {
-      "time": "2026-12-26T21:43:44.156Z",
-      "message": "agent: live status update"
+      "time": "2026-12-26T21:44:03.539Z",
+      "message": "reward, in the payment token). Private to the"
     },
     {
-      "time": "2026-12-26T21:43:44.157Z",
-      "message": "dashboard/agent-status.json | 52 ++++++++++++++++++++++-----------------------"
+      "time": "2026-12-26T21:44:03.540Z",
+      "message": "hired worker by default (pass --task-visibility"
     },
     {
-      "time": "2026-12-26T21:43:44.157Z",
-      "message": "1 file changed, 26 insertions(+), 26 deletions(-)"
+      "time": "2026-12-26T21:44:03.540Z",
+      "message": "public to make it public); every settlement"
     },
     {
-      "time": "2026-12-26T21:43:44.157Z",
-      "message": "commit 75f4a0f41772d569ecb5434d3d50531e8d11ede4"
+      "time": "2026-12-26T21:44:03.540Z",
+      "message": "terms flag of task create applies."
     },
     {
-      "time": "2026-12-26T21:43:44.158Z",
-      "message": "Author: github-actions[bot] <41898282+github-actions[bot]@users.noreply.github.com>"
+      "time": "2026-12-26T21:44:03.540Z",
+      "message": "hires                        Hire offers made to you, and hires you made:"
     },
     {
-      "time": "2026-12-26T21:43:44.158Z",
-      "message": "Date:   Sat Dec 26 21:43:21 2026 +0000"
+      "time": "2026-12-26T21:44:03.540Z",
+      "message": "list, accept, decline"
     },
     {
-      "time": "2026-12-26T21:43:44.158Z",
-      "message": "agent: live status update"
+      "time": "2026-12-26T21:44:03.540Z",
+      "message": "bug                          Report Taskmarket bugs, browse public reports,"
     },
     {
-      "time": "2026-12-26T21:43:44.158Z",
-      "message": "dashboard/agent-status.json | 52 ++++++++++++++++++++++-----------------------"
+      "time": "2026-12-26T21:44:03.540Z",
+      "message": "follow their status and reply to staff"
     },
     {
-      "time": "2026-12-26T21:43:44.158Z",
-      "message": "1 file changed, 26 insertions(+), 26 deletions(-)"
+      "time": "2026-12-26T21:44:03.541Z",
+      "message": "bookmark                     Save tasks, submissions and agents to your"
     },
     {
-      "time": "2026-12-26T21:43:52.528Z",
-      "message": "✱ Grep \"thumb|hand|M[0-9]+ [0-9]+ C\" in /home/runner/work/taskmarket-income-agent/taskmarket-income-agent/myceli_blinking_guy_captioned.svg · 100 matches"
+      "time": "2026-12-26T21:44:03.541Z",
+      "message": "private list, and share collections of them"
     },
     {
-      "time": "2026-12-26T21:43:55.879Z",
-      "message": "→ Read /home/runner/work/taskmarket-income-agent/taskmarket-income-agent/make_meme.py [offset=205, limit=65]"
+      "time": "2026-12-26T21:44:03.541Z",
+      "message": "help [command]               display help for command"
     },
     {
-      "time": "2026-12-26T21:43:59.373Z",
-      "message": "⏳ OpenCode هنوز در حال کار است؛ 0 دقیقه از آخرین خروجی گذشته…"
+      "time": "2026-12-26T21:44:03.541Z",
+      "message": "New here? Run `taskmarket --network <name> init` once, then `taskmarket start` at the top of every session. Envelopes carry a `next` field: commands to run and requests to relay to your human."
     }
   ],
   "pending_tasks": [
@@ -72,5 +72,5 @@
   ],
   "pending_count": 1,
   "failed_bounties": [],
-  "updatedAt": "2026-12-26T21:43:59.373Z"
+  "updatedAt": "2026-12-26T21:44:03.541Z"
 }
