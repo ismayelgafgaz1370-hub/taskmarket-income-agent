@@ -4,7 +4,7 @@
   "title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
   "reward_usd": 5,
   "phase": "working",
-  "current_action": "mp3 ok (4410,) 44100",
+  "current_action": "Available versions: 0.7.16, 0.7.15, 0.7.14, 0.7.13, 0.7.12, 0.7.11, 0.7.9, 0.7.8, 0.7.6, 0.7.4, 0.7.3, 0.7.2, 0.7.1, 0.7.0, 0.3.5, 0.3.4, 0.3.3, 0.3.2, 0.3.1, 0.3.0, 0.2.3, 0.2.2, 0.2.1",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x2798981204004ccc1fad2b0b89e2ca9190e64cac0083d436452e279cd49f8896",
@@ -12,30 +12,6 @@
   "task_title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
   "display_title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
   "activity_log": [
-    {
-      "time": "2026-12-26T19:04:24.463Z",
-      "message": "facebook/musicgen-small -> cc-by-nc-4.0 sha= 4c8334b02c6ec4e8664a91979669a501ec497792"
-    },
-    {
-      "time": "2026-12-26T19:04:24.463Z",
-      "message": "cvssp/audioldm2 -> cc-by-nc-sa-4.0 sha= c8e7e189d324425c05c4c2f81214041ef4107983"
-    },
-    {
-      "time": "2026-12-26T19:04:29.609Z",
-      "message": "Verified official model licenses via Hugging Face API. Now installing minimal Python dependencies (`soundfile`, `pytest`)."
-    },
-    {
-      "time": "2026-12-26T19:04:30.748Z",
-      "message": "$ python3 -m pip install --quiet soundfile pytest && python3 -c \""
-    },
-    {
-      "time": "2026-12-26T19:04:30.748Z",
-      "message": "import soundfile as sf, numpy as np"
-    },
-    {
-      "time": "2026-12-26T19:04:30.748Z",
-      "message": "print('soundfile', sf.__version__)"
-    },
     {
       "time": "2026-12-26T19:04:30.749Z",
       "message": "a=np.zeros(4410, dtype=np.float32)"
@@ -59,6 +35,30 @@
     {
       "time": "2026-12-26T19:04:30.750Z",
       "message": "mp3 ok (4410,) 44100"
+    },
+    {
+      "time": "2026-12-26T19:04:51.396Z",
+      "message": "$ df -h /home/runner /tmp/opencode; python3 -m pip index versions kokoro 2>/dev/null | head -5"
+    },
+    {
+      "time": "2026-12-26T19:04:51.396Z",
+      "message": "Filesystem      Size  Used Avail Use% Mounted on"
+    },
+    {
+      "time": "2026-12-26T19:04:51.396Z",
+      "message": "/dev/root       145G   63G   82G  44% /"
+    },
+    {
+      "time": "2026-12-26T19:04:51.397Z",
+      "message": "/dev/root       145G   63G   82G  44% /"
+    },
+    {
+      "time": "2026-12-26T19:04:51.397Z",
+      "message": "kokoro (0.7.16)"
+    },
+    {
+      "time": "2026-12-26T19:04:51.397Z",
+      "message": "Available versions: 0.7.16, 0.7.15, 0.7.14, 0.7.13, 0.7.12, 0.7.11, 0.7.9, 0.7.8, 0.7.6, 0.7.4, 0.7.3, 0.7.2, 0.7.1, 0.7.0, 0.3.5, 0.3.4, 0.3.3, 0.3.2, 0.3.1, 0.3.0, 0.2.3, 0.2.2, 0.2.1"
     }
   ],
   "pending_tasks": [
@@ -75,5 +75,5 @@
     "0xb785a628fdcd534ffe5221f89a41c4a5df45480f367e97b0f2b558f32e785a8f",
     "0x58493eed2040a50698a5f218e82d3df94dbaa1ff7934a94a5d7d50544e5bc545"
   ],
-  "updatedAt": "2026-12-26T19:04:30.750Z"
+  "updatedAt": "2026-12-26T19:04:51.397Z"
 }
