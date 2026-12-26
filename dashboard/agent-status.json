@@ -4,7 +4,7 @@
   "title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
   "reward_usd": 5,
   "phase": "working",
-  "current_action": "◈ Exa Web Search \"cvssp/audioldm2 license model card CC BY 4.0 or noncommercial\"",
+  "current_action": "◈ Exa Web Search \"cvssp/audioldm-s-full-v2 license Hugging Face model card\"",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x2798981204004ccc1fad2b0b89e2ca9190e64cac0083d436452e279cd49f8896",
@@ -12,14 +12,6 @@
   "task_title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
   "display_title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
   "activity_log": [
-    {
-      "time": "2026-12-26T19:03:57.409Z",
-      "message": "Virtualization:                          AMD-V"
-    },
-    {
-      "time": "2026-12-26T19:03:57.409Z",
-      "message": "Hypervisor vendor:                       Microsoft"
-    },
     {
       "time": "2026-12-26T19:03:57.410Z",
       "message": "Virtualization type:                     full"
@@ -59,6 +51,14 @@
     {
       "time": "2026-12-26T19:04:08.826Z",
       "message": "◈ Exa Web Search \"cvssp/audioldm2 license model card CC BY 4.0 or noncommercial\""
+    },
+    {
+      "time": "2026-12-26T19:04:16.499Z",
+      "message": "◈ Exa Web Search \"hkchengrex/MMAudio license Apache 2.0 text to audio Hugging Face model card\""
+    },
+    {
+      "time": "2026-12-26T19:04:16.709Z",
+      "message": "◈ Exa Web Search \"cvssp/audioldm-s-full-v2 license Hugging Face model card\""
     }
   ],
   "pending_tasks": [
@@ -75,5 +75,5 @@
     "0xb785a628fdcd534ffe5221f89a41c4a5df45480f367e97b0f2b558f32e785a8f",
     "0x58493eed2040a50698a5f218e82d3df94dbaa1ff7934a94a5d7d50544e5bc545"
   ],
-  "updatedAt": "2026-12-26T19:04:08.826Z"
+  "updatedAt": "2026-12-26T19:04:16.709Z"
 }
