@@ -19,12 +19,21 @@ let activityLog = [];
 // A bounty task is not owned/claimable by the worker, so there is no worker-side cancel action;
 // skipping it is the safe equivalent and lets the scanner move to the next bounty.
 const failedBounties = new Set();
+const MAX_FAILED_BOUNTIES = 500;
+
+function trimFailedBounties() {
+  while (failedBounties.size > MAX_FAILED_BOUNTIES) {
+    const oldest = failedBounties.values().next().value;
+    if (oldest == null) break;
+    failedBounties.delete(oldest);
+  }
+}
 
 function loadFailedBounties() {
   try {
     const raw = JSON.parse(readFileSync(DASHBOARD_STATE_FILE, "utf8"));
     const ids = Array.isArray(raw?.failed_bounties) ? raw.failed_bounties : [];
-    return ids.filter(Boolean).map(String);
+    return ids.filter(Boolean).map(String).slice(-MAX_FAILED_BOUNTIES);
   } catch {
     return [];
   }
@@ -33,6 +42,7 @@ function loadFailedBounties() {
 function persistFailedBounty(taskId) {
   if (!taskId) return;
   failedBounties.add(String(taskId));
+  trimFailedBounties();
 }
 
 function pendingSnapshot() {
@@ -532,6 +542,7 @@ async function main() {
   const pending = loadPending();
   pendingRef = pending;
   for (const id of loadFailedBounties()) failedBounties.add(id);
+  trimFailedBounties();
   let baselineBalance = 0;
   try { baselineBalance = walletBalance(); } catch {}
 
