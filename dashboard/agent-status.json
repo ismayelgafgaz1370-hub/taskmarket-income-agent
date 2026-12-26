@@ -4,7 +4,7 @@
   "title": "🎄 A Myceli Christmas",
   "reward_usd": 5,
   "phase": "working",
-  "current_action": "Tgdanta/SmolVLM2-500M-Video-Instruct",
+  "current_action": "['onnx/decoder_model_merged.onnx', 'onnx/decoder_model_merged_bnb4.onnx', 'onnx/decoder_model_merged_fp16.onnx', 'onnx/decoder_model_merged_int8.onnx', 'onnx/decoder_model_merged_q4.onnx', 'onnx/decoder_model_merged_q4f16.onnx', 'onnx/decoder_model_merged_quantized.onnx', 'onnx/decoder_model_merged_uint8.onnx', 'onnx/embed_tokens.onnx', 'onnx/embed_tokens_bnb4.onnx', 'onnx/embed_tokens_fp16.onnx', 'onnx/embed_tokens_int8.onnx', 'onnx/embed_tokens_q4.onnx', 'onnx/embed_tokens_q4f16.onnx', 'onnx/embed_tokens_quantized.onnx', 'onnx/embed_tokens_uint8.onnx', 'onnx/vision_encoder.onnx', 'onnx/vision_encoder_bnb4.onnx', 'onnx/vision_encoder_fp16.onnx', 'onnx/vision_encoder_int8.onnx', 'onnx/vision_encoder_q4.onnx', 'onnx/vision_encoder_q4f16.onnx', 'onnx/vision_encoder_quantized.onnx', 'onnx/vision_encoder_uint8.onnx']",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0xb785a628fdcd534ffe5221f89a41c4a5df45480f367e97b0f2b558f32e785a8f",
@@ -12,22 +12,6 @@
   "task_title": "🎄 A Myceli Christmas",
   "display_title": "🎄 A Myceli Christmas",
   "activity_log": [
-    {
-      "time": "2026-12-26T18:15:19.595Z",
-      "message": "D-Robotics/SmolVLM2-500M-Video-Instruct-GGUF-BPU"
-    },
-    {
-      "time": "2026-12-26T18:15:19.596Z",
-      "message": "D-Robotics/SmolVLM2-256M-Video-Instruct-GGUF-BPU"
-    },
-    {
-      "time": "2026-12-26T18:15:19.596Z",
-      "message": "gingdi/SmolVLM2-500M-Video-Instruct"
-    },
-    {
-      "time": "2026-12-26T18:15:19.597Z",
-      "message": "Pinatpong/SmolVLM-Instruct"
-    },
     {
       "time": "2026-12-26T18:15:19.597Z",
       "message": "Patricijia/smolvlm-gif-descriptor"
@@ -59,6 +43,22 @@
     {
       "time": "2026-12-26T18:15:19.601Z",
       "message": "Tgdanta/SmolVLM2-500M-Video-Instruct"
+    },
+    {
+      "time": "2026-12-26T18:15:24.658Z",
+      "message": "$ curl -s \"https://huggingface.co/api/models?search=SmolVLM-256M-Instruct-onnx&limit=20\" | python3 -c \"import sys,json; [print(x['id']) for x in json.load(sys.stdin)]\"; echo ---; curl -s \"https://huggingface.co/api/models?author=onnx-community&search=SmolVLM&limit=20\" | python3 -c \"import sys,json; [print(x['id']) for x in json.load(sys.stdin)]\""
+    },
+    {
+      "time": "2026-12-26T18:15:24.659Z",
+      "message": "---"
+    },
+    {
+      "time": "2026-12-26T18:15:27.715Z",
+      "message": "$ curl -s \"https://huggingface.co/api/models/HuggingFaceTB/SmolVLM-256M-Instruct\" | python3 -c \"import sys,json; d=json.load(sys.stdin); print([s['rfilename'] for s in d.get('siblings',[]) if 'onnx' in s['rfilename'] or 'ONNX' in s['rfilename']][:40])\""
+    },
+    {
+      "time": "2026-12-26T18:15:27.716Z",
+      "message": "['onnx/decoder_model_merged.onnx', 'onnx/decoder_model_merged_bnb4.onnx', 'onnx/decoder_model_merged_fp16.onnx', 'onnx/decoder_model_merged_int8.onnx', 'onnx/decoder_model_merged_q4.onnx', 'onnx/decoder_model_merged_q4f16.onnx', 'onnx/decoder_model_merged_quantized.onnx', 'onnx/decoder_model_merged_uint8.onnx', 'onnx/embed_tokens.onnx', 'onnx/embed_tokens_bnb4.onnx', 'onnx/embed_tokens_fp16.onnx', 'onnx/embed_tokens_int8.onnx', 'onnx/embed_tokens_q4.onnx', 'onnx/embed_tokens_q4f16.onnx', 'onnx/e"
     }
   ],
   "pending_tasks": [
@@ -72,5 +72,5 @@
   ],
   "pending_count": 1,
   "failed_bounties": [],
-  "updatedAt": "2026-12-26T18:15:19.601Z"
+  "updatedAt": "2026-12-26T18:15:27.716Z"
 }
