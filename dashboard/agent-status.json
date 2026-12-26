@@ -4,7 +4,7 @@
   "title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
   "reward_usd": 5,
   "phase": "working",
-  "current_action": "→ Read /home/runner/work/taskmarket-income-agent/taskmarket-income-agent/audio_suite/src/audio_suite/dsp.py [offset=95, limit=130]",
+  "current_action": "text = prompt.lower()",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x2798981204004ccc1fad2b0b89e2ca9190e64cac0083d436452e279cd49f8896",
@@ -13,52 +13,52 @@
   "display_title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
   "activity_log": [
     {
-      "time": "2026-12-26T21:52:44.394Z",
-      "message": "==================================================================="
+      "time": "2026-12-26T21:53:02.239Z",
+      "message": "-    stereo[:xfade] = head * (1 - fade[:, None]) + tail * fade[:, None]"
     },
     {
-      "time": "2026-12-26T21:52:44.395Z",
-      "message": "--- /home/runner/work/taskmarket-income-agent/taskmarket-income-agent/audio_suite/tests/test_suite.py"
+      "time": "2026-12-26T21:53:02.240Z",
+      "message": "-    stereo[-xfade:] = stereo[-xfade:] * (1 - fade[:, None]) + head * fade[:, None]"
     },
     {
-      "time": "2026-12-26T21:52:44.395Z",
-      "message": "+++ /home/runner/work/taskmarket-income-agent/taskmarket-income-agent/audio_suite/tests/test_suite.py"
+      "time": "2026-12-26T21:53:02.240Z",
+      "message": "-    stereo /= max(1e-9, float(np.max(np.abs(stereo))))"
     },
     {
-      "time": "2026-12-26T21:52:44.395Z",
-      "message": "@@ -146,8 +146,9 @@"
+      "time": "2026-12-26T21:53:02.240Z",
+      "message": "-    return stereo.astype(np.float32), sample_rate"
     },
     {
-      "time": "2026-12-26T21:52:44.395Z",
-      "message": "assert field in item"
+      "time": "2026-12-26T21:53:02.240Z",
+      "message": "+    out = stereo[:n].copy()"
     },
     {
-      "time": "2026-12-26T21:52:44.395Z",
-      "message": "assert item[\"model\"] == \"mock-tts\""
+      "time": "2026-12-26T21:53:02.240Z",
+      "message": "+    weights = np.linspace(0.0, np.pi / 2, xfade, endpoint=False)"
     },
     {
-      "time": "2026-12-26T21:52:44.396Z",
-      "message": "assert abs(item[\"loudness\"][\"after_lufs\"] - (-14.0)) < 0.5"
+      "time": "2026-12-26T21:53:02.240Z",
+      "message": "+    out[:xfade] = (stereo[:xfade] * np.sin(weights)[:, None]"
     },
     {
-      "time": "2026-12-26T21:52:44.396Z",
-      "message": "assert (out_dir / item[\"output\"]).is_file()"
+      "time": "2026-12-26T21:53:02.241Z",
+      "message": "+                   + stereo[n:n + xfade] * np.cos(weights)[:, None])"
     },
     {
-      "time": "2026-12-26T21:52:44.396Z",
-      "message": "+    assert list(empty_models.iterdir()) == []"
+      "time": "2026-12-26T21:53:02.241Z",
+      "message": "+    out /= max(1e-9, float(np.max(np.abs(out))))"
     },
     {
-      "time": "2026-12-26T21:52:44.396Z",
-      "message": "def test_full_three_pipeline_mock_batch_offline(tmp_path, monkeypatch):"
+      "time": "2026-12-26T21:53:02.241Z",
+      "message": "+    return out.astype(np.float32), sample_rate"
     },
     {
-      "time": "2026-12-26T21:52:44.396Z",
-      "message": "monkeypatch.setenv(\"AUDIO_SUITE_MODELS_DIR\", str(tmp_path / \"no_weights\"))"
+      "time": "2026-12-26T21:53:02.241Z",
+      "message": "def _sfx_family(prompt: str) -> str:"
     },
     {
-      "time": "2026-12-26T21:52:47.517Z",
-      "message": "→ Read /home/runner/work/taskmarket-income-agent/taskmarket-income-agent/audio_suite/src/audio_suite/dsp.py [offset=95, limit=130]"
+      "time": "2026-12-26T21:53:02.242Z",
+      "message": "text = prompt.lower()"
     }
   ],
   "pending_tasks": [
@@ -74,5 +74,5 @@
   "failed_bounties": [
     "0x58493eed2040a50698a5f218e82d3df94dbaa1ff7934a94a5d7d50544e5bc545"
   ],
-  "updatedAt": "2026-12-26T21:52:47.518Z"
+  "updatedAt": "2026-12-26T21:53:02.242Z"
 }
