@@ -4,7 +4,7 @@
   "title": "🎄 A Myceli Christmas",
   "reward_usd": 5,
   "phase": "working",
-  "current_action": "-rw-r--r-- 1 runner runner 166K Dec 26 17:51 og.jpg",
+  "current_action": "/brand/christmas/Myceli%20Hanging%20a%20Parol%20by%20the%20Church%2C%20Philippines.jpg",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0xb785a628fdcd534ffe5221f89a41c4a5df45480f367e97b0f2b558f32e785a8f",
@@ -13,52 +13,52 @@
   "display_title": "🎄 A Myceli Christmas",
   "activity_log": [
     {
-      "time": "2026-12-26T17:51:04.099Z",
-      "message": "# save whole resized for inspection"
+      "time": "2026-12-26T17:51:33.299Z",
+      "message": "/brand/christmas/Myceli%20Decorating%20a%20Christmas%20Boat%2C%20Greece.jpg"
     },
     {
-      "time": "2026-12-26T17:51:04.099Z",
-      "message": "img.resize((1200,800)).save('/tmp/opencode/myceli-assets/brand_guide_small.png')"
+      "time": "2026-12-26T17:51:33.300Z",
+      "message": "/brand/christmas/Myceli%20Decorating%20a%20P%C5%8Dhutukawa%2C%20New%20Zealand.jpg"
     },
     {
-      "time": "2026-12-26T17:51:04.099Z",
-      "message": "PY"
+      "time": "2026-12-26T17:51:33.301Z",
+      "message": "/brand/christmas/Myceli%20Decorating%20a%20Rooftop%20Tree%2C%20Yemen.jpg"
     },
     {
-      "time": "2026-12-26T17:51:04.100Z",
-      "message": "(1536, 1024)"
+      "time": "2026-12-26T17:51:33.301Z",
+      "message": "/brand/christmas/Myceli%20Decorating%20a%20Tree%20by%20Mount%20Kinabalu%2C%20Malaysia.jpg"
     },
     {
-      "time": "2026-12-26T17:51:27.184Z",
-      "message": "$ cd /tmp/opencode/myceli-assets && curl -sS -L -o og.jpg \"https://www.myceliumfinance.com/og-image.jpg?v=2\" && curl -sS -L -o myceli1.png \"https://www.myceliumfinance.com/brand/Myceli.png\" 2>&1 | tail -2; curl -sS -L -o myceli2.png \"https://www.myceliumfinance.com/brand/myceli.png\" 2>&1 | tail -2; ls -lh /tmp/opencode/myceli-assets/"
+      "time": "2026-12-26T17:51:33.302Z",
+      "message": "/brand/christmas/Myceli%20Filling%20a%20Shoe%20for%20the%20Yule%20Lads%2C%20Iceland.jpg"
     },
     {
-      "time": "2026-12-26T17:51:27.184Z",
-      "message": "total 4.4M"
+      "time": "2026-12-26T17:51:33.302Z",
+      "message": "/brand/christmas/Myceli%20Finding%20the%20Almond%2C%20Denmark.jpg"
     },
     {
-      "time": "2026-12-26T17:51:27.184Z",
-      "message": "-rw-r--r-- 1 runner runner 639K Dec 26 17:49 berlin.jpg"
+      "time": "2026-12-26T17:51:33.302Z",
+      "message": "/brand/christmas/Myceli%20Finding%20the%20Christmas%20Spiders%2C%20Ukraine.jpg"
     },
     {
-      "time": "2026-12-26T17:51:27.185Z",
-      "message": "-rw-r--r-- 1 runner runner 2.2M Dec 26 17:49 brand_guide.png"
+      "time": "2026-12-26T17:51:33.302Z",
+      "message": "/brand/christmas/Myceli%20Flying%20with%20La%20Befana%2C%20Italy.jpg"
     },
     {
-      "time": "2026-12-26T17:51:27.185Z",
-      "message": "-rw-r--r-- 1 runner runner 1.4M Dec 26 17:51 brand_guide_small.png"
+      "time": "2026-12-26T17:51:33.303Z",
+      "message": "/brand/christmas/Myceli%20Hanging%20Star%20Lanterns%20in%20the%20Rain%2C%20Jakarta.jpg"
     },
     {
-      "time": "2026-12-26T17:51:27.185Z",
-      "message": "-rw-r--r-- 1 runner runner  32K Dec 26 17:51 myceli1.png"
+      "time": "2026-12-26T17:51:33.303Z",
+      "message": "/brand/christmas/Myceli%20Hanging%20a%20Lantern%20on%20the%20Nile%2C%20Egypt.jpg"
     },
     {
-      "time": "2026-12-26T17:51:27.186Z",
-      "message": "-rw-r--r-- 1 runner runner  32K Dec 26 17:51 myceli2.png"
+      "time": "2026-12-26T17:51:33.303Z",
+      "message": "/brand/christmas/Myceli%20Hanging%20a%20Parol%20at%20Dusk%2C%20Philippines.jpg"
     },
     {
-      "time": "2026-12-26T17:51:27.186Z",
-      "message": "-rw-r--r-- 1 runner runner 166K Dec 26 17:51 og.jpg"
+      "time": "2026-12-26T17:51:33.303Z",
+      "message": "/brand/christmas/Myceli%20Hanging%20a%20Parol%20by%20the%20Church%2C%20Philippines.jpg"
     }
   ],
   "pending_tasks": [
@@ -71,5 +71,5 @@
     }
   ],
   "pending_count": 1,
-  "updatedAt": "2026-12-26T17:51:27.186Z"
+  "updatedAt": "2026-12-26T17:51:33.303Z"
 }
