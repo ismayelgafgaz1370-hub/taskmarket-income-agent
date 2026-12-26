@@ -10,6 +10,10 @@ const MODEL = process.env.OPENCODE_MODEL || "opencode/big-pickle";
 const WORK_ROOT = join(tmpdir(), "maymani2-work");
 const STATE_FILE = join(WORK_ROOT, "state.json");
 
+function taskTitle(task) {
+  return task?.title || task?.name || String(task?.description || "").split("\n")[0].trim() || null;
+}
+
 mkdirSync(WORK_ROOT, { recursive: true });
 
 function cli(args) {
@@ -207,7 +211,7 @@ function submitDeliverable(task, workDir) {
 }
 
 async function workClaim(task) {
-  saveState({ phase: "claiming", taskId: task.id, mode: "claim", title: task.description, reward_usd: taskReward(task) });
+  saveState({ phase: "claiming", taskId: task.id, mode: "claim", title: taskTitle(task), reward_usd: taskReward(task) });
   let claimed = false;
   try {
     const current = getTask(task.id);
@@ -226,20 +230,20 @@ async function workClaim(task) {
     const dir = join(WORK_ROOT, task.id.slice(2));
     rmSync(dir, { recursive: true, force: true });
     mkdirSync(dir, { recursive: true });
-    saveState({ phase: "working", taskId: task.id, mode: "claim", title: task.description, reward_usd: taskReward(task) });
+    saveState({ phase: "working", taskId: task.id, mode: "claim", title: taskTitle(task), reward_usd: taskReward(task) });
 
     if (!runOpenCode({ ...current, ...task }, dir)) {
       try { cli(["task", "release", task.id]); } catch {}
       return false;
     }
 
-    saveState({ phase: "submitting", taskId: task.id, mode: "claim", title: task.description, reward_usd: taskReward(task) });
+    saveState({ phase: "submitting", taskId: task.id, mode: "claim", title: taskTitle(task), reward_usd: taskReward(task) });
     const submitted = submitDeliverable({ ...current, ...task }, dir);
     if (!submitted?.ok) {
       try { cli(["task", "release", task.id]); } catch {}
       return false;
     }
-    saveState({ phase: "completed", taskId: task.id, mode: "claim", title: task.description, reward_usd: taskReward(task) });
+    saveState({ phase: "completed", taskId: task.id, mode: "claim", title: taskTitle(task), reward_usd: taskReward(task) });
     return true;
   } catch (e) {
     console.error("Claim worker error:", e?.message || e);
@@ -251,7 +255,7 @@ async function workClaim(task) {
 }
 
 async function workBounty(task) {
-  saveState({ phase: "working", taskId: task.id, mode: "bounty", title: task.description, reward_usd: taskReward(task) });
+  saveState({ phase: "working", taskId: task.id, mode: "bounty", title: taskTitle(task), reward_usd: taskReward(task) });
   const dir = join(WORK_ROOT, task.id.slice(2));
   rmSync(dir, { recursive: true, force: true });
   mkdirSync(dir, { recursive: true });
@@ -261,11 +265,11 @@ async function workBounty(task) {
     if (!current || current.status !== "open" || current.mode !== "bounty") return false;
     if (!runOpenCode({ ...current, ...task }, dir)) return false;
 
-    saveState({ phase: "submitting", taskId: task.id, mode: "bounty", title: task.description, reward_usd: taskReward(task) });
+    saveState({ phase: "submitting", taskId: task.id, mode: "bounty", title: taskTitle(task), reward_usd: taskReward(task) });
     const submitted = submitDeliverable({ ...current, ...task }, dir);
     if (!submitted?.ok) return false;
 
-    saveState({ phase: "completed", taskId: task.id, mode: "bounty", title: task.description, reward_usd: taskReward(task) });
+    saveState({ phase: "completed", taskId: task.id, mode: "bounty", title: taskTitle(task), reward_usd: taskReward(task) });
     return true;
   } catch (e) {
     console.error("Bounty worker error:", e?.message || e);
