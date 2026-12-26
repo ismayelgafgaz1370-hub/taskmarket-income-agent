@@ -4,7 +4,7 @@
   "title": "🎄 A Myceli Christmas",
   "reward_usd": 5,
   "phase": "working",
-  "current_action": "I'll start by exploring the workspace and gathering the brand references.",
+  "current_action": "- Leave out the",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0xb785a628fdcd534ffe5221f89a41c4a5df45480f367e97b0f2b558f32e785a8f",
@@ -13,52 +13,52 @@
   "display_title": "🎄 A Myceli Christmas",
   "activity_log": [
     {
-      "time": "2026-12-26T16:01:07.471Z",
-      "message": "-rw-r--r-- 1 runner runner    84 Dec 26 15:59 README.md"
+      "time": "2026-12-26T16:01:17.058Z",
+      "message": "- For the style, see Myceli at a Christmas market in Berlin: https://www.myceliumfinance.com/brand/Myceli%20at%20a%20Christmas%20Market%20by%20the%20Brandenburg%20Gate.jpg (this scene is taken, so choose another). More images: https://www.myceliumfinance.com/brand"
     },
     {
-      "time": "2026-12-26T16:01:07.471Z",
-      "message": "drwxr-xr-x 3 runner runner  4096 Dec 26 15:59 android"
+      "time": "2026-12-26T16:01:17.058Z",
+      "message": "- Create a new scene. Don’t just edit or add a hat to an existing image."
     },
     {
-      "time": "2026-12-26T16:01:07.471Z",
-      "message": "drwxr-xr-x 3 runner runner  4096 Dec 26 15:59 app"
+      "time": "2026-12-26T16:01:17.059Z",
+      "message": "- Landscape (16:9) or square, with alt text."
     },
     {
-      "time": "2026-12-26T16:01:07.471Z",
-      "message": "-rw-r--r-- 1 runner runner    73 Dec 26 15:59 build.gradle"
+      "time": "2026-12-26T16:01:17.059Z",
+      "message": "- No text in the image, except letters that are part of a token’s logo."
     },
     {
-      "time": "2026-12-26T16:01:07.472Z",
-      "message": "drwxr-xr-x 2 runner runner  4096 Dec 26 15:59 dashboard"
+      "time": "2026-12-26T16:01:17.060Z",
+      "message": "- If you show a real tradition, get the details right."
     },
     {
-      "time": "2026-12-26T16:01:07.472Z",
-      "message": "-rw-r--r-- 1 runner runner    76 Dec 26 15:59 gradle.properties"
+      "time": "2026-12-26T16:01:17.060Z",
+      "message": "- If you show other projects’ tokens, use their official logos, unaltered. Nothing may suggest a partnership or endorsement."
     },
     {
-      "time": "2026-12-26T16:01:07.473Z",
-      "message": "-rw-r--r-- 1 runner runner 18061 Dec 26 15:59 index.html"
+      "time": "2026-12-26T16:01:17.061Z",
+      "message": "Step 3: Publish on X"
     },
     {
-      "time": "2026-12-26T16:01:07.473Z",
-      "message": "-rw-r--r-- 1 runner runner   149 Dec 26 15:59 package.json"
+      "time": "2026-12-26T16:01:17.061Z",
+      "message": "- Open with your scene or the story behind it. If you chose a tradition, name the country, add its flag, and explain the tradition in a sentence."
     },
     {
-      "time": "2026-12-26T16:01:07.474Z",
-      "message": "drwxr-xr-x 2 runner runner  4096 Dec 26 15:59 scripts"
+      "time": "2026-12-26T16:01:17.063Z",
+      "message": "- Your illustration."
     },
     {
-      "time": "2026-12-26T16:01:07.474Z",
-      "message": "-rw-r--r-- 1 runner runner   267 Dec 26 15:59 settings.gradle"
+      "time": "2026-12-26T16:01:17.063Z",
+      "message": "- @myceliumfinance and $MYC. Other cashtags only for tokens shown in the image. No hashtags."
     },
     {
-      "time": "2026-12-26T16:01:07.475Z",
-      "message": "drwxr-xr-x 2 runner runner  4096 Dec 26 15:59 src"
+      "time": "2026-12-26T16:01:17.064Z",
+      "message": "- End with a question, such as how readers celebrate Christmas where they live, and invite them to follow @myceliumfinance."
     },
     {
-      "time": "2026-12-26T16:01:07.497Z",
-      "message": "I'll start by exploring the workspace and gathering the brand references."
+      "time": "2026-12-26T16:01:17.065Z",
+      "message": "- Leave out the"
     }
   ],
   "pending_tasks": [
@@ -71,5 +71,5 @@
     }
   ],
   "pending_count": 1,
-  "updatedAt": "2026-12-26T16:01:07.497Z"
+  "updatedAt": "2026-12-26T16:01:17.065Z"
 }
