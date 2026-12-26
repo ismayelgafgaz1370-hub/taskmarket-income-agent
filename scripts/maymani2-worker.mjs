@@ -7,7 +7,11 @@ const NETWORK = process.env.TASKMARKET_NETWORK || "base";
 const INTERVAL_MS = 5000;
 const MIN_BOUNTY = "0.01";
 const MODEL = process.env.OPENCODE_MODEL || "opencode/big-pickle";
-const OPENCODE_TIMEOUT_MS = 180 * 60 * 1000;
+// Never let one bounty monopolize the worker. A long-running OpenCode process is
+// allowed some time, but if it stops producing progress for too long it is treated
+// as stuck and the bounty is skipped so the scanner can move to the next one.
+const OPENCODE_TIMEOUT_MS = 45 * 60 * 1000;
+const OPENCODE_INACTIVITY_MS = 10 * 60 * 1000;
 const BLOCKED_BOUNTY_TITLE = "Build a Mobile Open-World Game Prototype (GTA-Style, Original City)";
 const WORK_ROOT = join(tmpdir(), "maymani2-work");
 const STATE_FILE = join(WORK_ROOT, "state.json");
@@ -266,6 +270,7 @@ Rules:
     });
     let buffer = "";
     let output = "";
+    let lastProgressAt = Date.now();
     const onData = chunk => {
       buffer += String(chunk);
       output += String(chunk);
@@ -273,23 +278,36 @@ Rules:
       buffer = lines.pop() || "";
       for (const line of lines) {
         const clean = line.trim();
-        if (clean) reportActivity(clean, { taskId: task.id, mode: task.mode, title: taskTitle(task), reward_usd: taskReward(task) });
+        if (clean) {
+          lastProgressAt = Date.now();
+          reportActivity(clean, { taskId: task.id, mode: task.mode, title: taskTitle(task), reward_usd: taskReward(task) });
+        }
       }
     };
     child.stdout.on("data", onData);
     child.stderr.on("data", onData);
-    const timer = setTimeout(() => {
-      reportActivity("⏱️ زمان اجرای OpenCode به سقف ۱۸۰ دقیقه رسید؛ در حال توقف ایمن…", { taskId: task.id, mode: task.mode, title: taskTitle(task), reward_usd: taskReward(task), phase: "failed" });
+    const hardTimer = setTimeout(() => {
+      reportActivity("⏱️ سقف ۴۵ دقیقه‌ای OpenCode رسید؛ این بونتی گیر کرده/بیش‌ازحد طولانی است، متوقفش می‌کنم و سراغ بعدی می‌روم.", { taskId: task.id, mode: task.mode, title: taskTitle(task), reward_usd: taskReward(task), phase: "failed" });
       child.kill("SIGTERM");
       setTimeout(() => child.kill("SIGKILL"), 10000).unref();
     }, OPENCODE_TIMEOUT_MS);
+    const inactivityTimer = setInterval(() => {
+      if (Date.now() - lastProgressAt >= OPENCODE_INACTIVITY_MS) {
+        reportActivity("⏭️ بیش از ۱۰ دقیقه هیچ پیشرفتی از OpenCode دریافت نشد؛ این بونتی گیر کرده، متوقف و از صف رد می‌شود.", { taskId: task.id, mode: task.mode, title: taskTitle(task), reward_usd: taskReward(task), phase: "failed" });
+        clearInterval(inactivityTimer);
+        child.kill("SIGTERM");
+        setTimeout(() => child.kill("SIGKILL"), 10000).unref();
+      }
+    }, 30000);
     child.on("close", (status, signal) => {
-      clearTimeout(timer);
+      clearTimeout(hardTimer);
+      clearInterval(inactivityTimer);
       if (buffer.trim()) onData(buffer + "\n");
       resolve({ status, signal, output });
     });
     child.on("error", error => {
-      clearTimeout(timer);
+      clearTimeout(hardTimer);
+      clearInterval(inactivityTimer);
       reportActivity("❌ اجرای OpenCode شکست خورد: " + (error.message || error), { taskId: task.id, mode: task.mode, title: taskTitle(task), reward_usd: taskReward(task), phase: "failed" });
       resolve({ status: -1, signal: null });
     });
