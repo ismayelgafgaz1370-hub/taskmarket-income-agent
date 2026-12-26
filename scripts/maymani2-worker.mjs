@@ -1,4 +1,4 @@
-import { execFileSync, spawnSync } from "node:child_process";
+import { execFileSync, spawn } from "node:child_process";
 import { mkdirSync, rmSync, writeFileSync, existsSync, readdirSync, statSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 import { tmpdir } from "node:os";
@@ -226,7 +226,7 @@ Rules:
   reportActivity("🤖 OpenCode شروع شد؛ در حال اجرای بونتی…", { taskId: task.id, mode: task.mode, title: taskTitle(task), reward_usd: taskReward(task) });
 
   const r = await new Promise(resolve => {
-    const child = require("node:child_process").spawn("opencode", ["run", "--model", MODEL, brief], {
+    const child = spawn("opencode", ["run", "--model", MODEL, brief], {
       cwd: workDir,
       stdio: ["ignore", "pipe", "pipe"],
       env: { ...process.env, CI: "1", OPENCODE_NONINTERACTIVE: "1" }
