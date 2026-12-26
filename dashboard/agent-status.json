@@ -4,7 +4,7 @@
   "title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
   "reward_usd": 5,
   "phase": "working",
-  "current_action": "if job.pipeline == \"tts\":",
+  "current_action": "return path",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x2798981204004ccc1fad2b0b89e2ca9190e64cac0083d436452e279cd49f8896",
@@ -13,52 +13,52 @@
   "display_title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
   "activity_log": [
     {
-      "time": "2026-12-26T21:57:23.970Z",
-      "message": "==================================================================="
-    },
-    {
-      "time": "2026-12-26T21:57:23.971Z",
-      "message": "--- /home/runner/work/taskmarket-income-agent/taskmarket-income-agent/audio_suite/src/audio_suite/cli.py"
-    },
-    {
-      "time": "2026-12-26T21:57:23.971Z",
+      "time": "2026-12-26T21:57:31.799Z",
       "message": "+++ /home/runner/work/taskmarket-income-agent/taskmarket-income-agent/audio_suite/src/audio_suite/cli.py"
     },
     {
-      "time": "2026-12-26T21:57:23.971Z",
-      "message": "@@ -54,9 +54,8 @@"
+      "time": "2026-12-26T21:57:31.799Z",
+      "message": "@@ -43,10 +43,9 @@"
     },
     {
-      "time": "2026-12-26T21:57:23.971Z",
-      "message": "def run_job(job: batch.Job, out_dir: Path, models_dir: Path) -> dict[str, Any]:"
+      "time": "2026-12-26T21:57:31.799Z",
+      "message": "return path"
     },
     {
-      "time": "2026-12-26T21:57:23.971Z",
-      "message": "\"\"\"Generate, normalize, write, and describe one audio job.\"\"\""
+      "time": "2026-12-26T21:57:31.799Z",
+      "message": "wav_tmp = path.with_suffix(\".tmp.wav\")"
     },
     {
-      "time": "2026-12-26T21:57:23.972Z",
-      "message": "started = time.perf_counter()"
+      "time": "2026-12-26T21:57:31.800Z",
+      "message": "sf.write(str(wav_tmp), audio, sample_rate, subtype=\"PCM_24\")"
     },
     {
-      "time": "2026-12-26T21:57:23.972Z",
-      "message": "model_name = job.model or PIPELINE_DEFAULTS[job.pipeline]"
+      "time": "2026-12-26T21:57:31.800Z",
+      "message": "try:"
     },
     {
-      "time": "2026-12-26T21:57:23.972Z",
-      "message": "-    from .models import get_model"
+      "time": "2026-12-26T21:57:31.800Z",
+      "message": "-    dsp_module = __import__(\"audio_suite.dsp\", fromlist=[\"encode_mp3\"])"
     },
     {
-      "time": "2026-12-26T21:57:23.972Z",
-      "message": "model_spec = get_model(model_name, job.pipeline)"
+      "time": "2026-12-26T21:57:31.800Z",
+      "message": "-    dsp_module.encode_mp3(str(wav_tmp), str(path))"
     },
     {
-      "time": "2026-12-26T21:57:23.972Z",
-      "message": "generate_started = time.perf_counter()"
+      "time": "2026-12-26T21:57:31.800Z",
+      "message": "+    dsp.encode_mp3(str(wav_tmp), str(path))"
     },
     {
-      "time": "2026-12-26T21:57:23.973Z",
-      "message": "if job.pipeline == \"tts\":"
+      "time": "2026-12-26T21:57:31.801Z",
+      "message": "finally:"
+    },
+    {
+      "time": "2026-12-26T21:57:31.801Z",
+      "message": "wav_tmp.unlink(missing_ok=True)"
+    },
+    {
+      "time": "2026-12-26T21:57:31.801Z",
+      "message": "return path"
     }
   ],
   "pending_tasks": [
@@ -74,5 +74,5 @@
   "failed_bounties": [
     "0x58493eed2040a50698a5f218e82d3df94dbaa1ff7934a94a5d7d50544e5bc545"
   ],
-  "updatedAt": "2026-12-26T21:57:23.973Z"
+  "updatedAt": "2026-12-26T21:57:31.801Z"
 }
