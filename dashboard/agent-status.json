@@ -4,7 +4,7 @@
   "title": "🎄 A Myceli Christmas",
   "reward_usd": 5,
   "phase": "working",
-  "current_action": "/brand/Sunset%20Caf%C3%A9%20by%20the%20Eiffel%20Tower.png\\",
+  "current_action": "Myceli with a Peace Apple, China.jpg",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0xb785a628fdcd534ffe5221f89a41c4a5df45480f367e97b0f2b558f32e785a8f",
@@ -13,52 +13,52 @@
   "display_title": "🎄 A Myceli Christmas",
   "activity_log": [
     {
-      "time": "2026-12-26T18:52:52.226Z",
-      "message": "/brand/Myceli"
+      "time": "2026-12-26T18:52:57.559Z",
+      "message": "Myceli at the Giant Lantern Festival, Philippines.jpg"
     },
     {
-      "time": "2026-12-26T18:52:52.226Z",
-      "message": "/brand/Myceli"
+      "time": "2026-12-26T18:52:57.559Z",
+      "message": "Myceli at the Harbin Ice and Snow World, China.jpg"
     },
     {
-      "time": "2026-12-26T18:52:52.226Z",
-      "message": "/brand/Myceli"
+      "time": "2026-12-26T18:52:57.559Z",
+      "message": "Myceli at the Kūčios Table, Lithuania.jpg"
     },
     {
-      "time": "2026-12-26T18:52:52.227Z",
-      "message": "/brand/Myceli"
+      "time": "2026-12-26T18:52:57.560Z",
+      "message": "Myceli at the Lalibela Christmas Vigil, Ethiopia.jpg"
     },
     {
-      "time": "2026-12-26T18:52:52.227Z",
-      "message": "/brand/Myceli"
+      "time": "2026-12-26T18:52:57.560Z",
+      "message": "Myceli at the Night of the Radishes, Mexico.jpg"
     },
     {
-      "time": "2026-12-26T18:52:52.227Z",
-      "message": "/brand/Myceli"
+      "time": "2026-12-26T18:52:57.560Z",
+      "message": "Myceli at the Santurantikuy Market, Peru.jpg"
     },
     {
-      "time": "2026-12-26T18:52:52.228Z",
-      "message": "/brand/Myceli"
+      "time": "2026-12-26T18:52:57.561Z",
+      "message": "Myceli by the Floating Christmas Tree in Rio, Brazil.jpg"
     },
     {
-      "time": "2026-12-26T18:52:52.228Z",
-      "message": "/brand/Myceli"
+      "time": "2026-12-26T18:52:57.561Z",
+      "message": "Myceli by the Madeiro Bonfire, Portugal.jpg"
     },
     {
-      "time": "2026-12-26T18:52:52.228Z",
-      "message": "/brand/Sunset%20Caf%C3%A9%20by%20the%20Eiffel%20Tower.png\\"
+      "time": "2026-12-26T18:52:57.561Z",
+      "message": "Myceli by the Spider Web Tree, Ukraine.jpg"
     },
     {
-      "time": "2026-12-26T18:52:52.228Z",
-      "message": "/brand/Sunset%20Caf%C3%A9%20by%20the%20Eiffel%20Tower.png\\"
+      "time": "2026-12-26T18:52:57.562Z",
+      "message": "Myceli with a Christmas Cake in Tokyo, Japan.jpg"
     },
     {
-      "time": "2026-12-26T18:52:52.229Z",
-      "message": "/brand/Sunset%20Caf%C3%A9%20by%20the%20Eiffel%20Tower.png\\"
+      "time": "2026-12-26T18:52:57.562Z",
+      "message": "Myceli with a Golden Star in Toraja, Indonesia.jpg"
     },
     {
-      "time": "2026-12-26T18:52:52.229Z",
-      "message": "/brand/Sunset%20Caf%C3%A9%20by%20the%20Eiffel%20Tower.png\\"
+      "time": "2026-12-26T18:52:57.562Z",
+      "message": "Myceli with a Peace Apple, China.jpg"
     }
   ],
   "pending_tasks": [
@@ -72,5 +72,5 @@
   ],
   "pending_count": 1,
   "failed_bounties": [],
-  "updatedAt": "2026-12-26T18:52:52.229Z"
+  "updatedAt": "2026-12-26T18:52:57.562Z"
 }
