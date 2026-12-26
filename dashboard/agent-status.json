@@ -4,7 +4,7 @@
   "title": "Build a Mobile Open-World Game Prototype (GTA-Style, Original City)",
   "reward_usd": 10,
   "phase": "working",
-  "current_action": "/usr/bin/gradle",
+  "current_action": "./app/build.gradle",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0xc0a456a9e3ea8211a285f52ac60d62ea3951154a77b57ff41976c3fb4e3d8a6a",
@@ -13,52 +13,52 @@
   "display_title": "Build a Mobile Open-World Game Prototype (GTA-Style, Original City)",
   "activity_log": [
     {
-      "time": "2026-12-26T15:36:30.123Z",
-      "message": "$ pwd && echo \"---\" && uname -a && echo \"---\" && which godot4 godot unity-editor unityhub dotnet python3 node npm pip3 ffmpeg adb java gradle 2>&1 | tail -20"
+      "time": "2026-12-26T15:36:33.093Z",
+      "message": "./.github/workflows/pages.yml"
     },
     {
-      "time": "2026-12-26T15:36:30.123Z",
-      "message": "/home/runner/work/taskmarket-income-agent/taskmarket-income-agent"
+      "time": "2026-12-26T15:36:33.093Z",
+      "message": "./.github/workflows/withdraw.yml"
     },
     {
-      "time": "2026-12-26T15:36:30.123Z",
-      "message": "---"
+      "time": "2026-12-26T15:36:33.102Z",
+      "message": "./.github/workflows/worker-watchdog.yml"
     },
     {
-      "time": "2026-12-26T15:36:30.123Z",
-      "message": "Linux runnervmee2he 7.0.0-1024-azure #25-Ubuntu SMP PREEMPT Wed Dec  2 14:21:04 UTC 2026 x86_64 GNU/Linux"
+      "time": "2026-12-26T15:36:33.222Z",
+      "message": "./.github/workflows/worker.yml"
     },
     {
-      "time": "2026-12-26T15:36:30.124Z",
-      "message": "---"
+      "time": "2026-12-26T15:36:33.333Z",
+      "message": "./.gitignore"
     },
     {
-      "time": "2026-12-26T15:36:30.124Z",
-      "message": "/usr/bin/dotnet"
+      "time": "2026-12-26T15:36:33.451Z",
+      "message": "./README.md"
     },
     {
-      "time": "2026-12-26T15:36:30.125Z",
-      "message": "/usr/bin/python3"
+      "time": "2026-12-26T15:36:33.452Z",
+      "message": "./android/.gitkeep"
     },
     {
-      "time": "2026-12-26T15:36:30.125Z",
-      "message": "/opt/hostedtoolcache/node/22.24.0/x64/bin/node"
+      "time": "2026-12-26T15:36:33.571Z",
+      "message": "./android/app/build.gradle"
     },
     {
-      "time": "2026-12-26T15:36:30.125Z",
-      "message": "/opt/hostedtoolcache/node/22.24.0/x64/bin/npm"
+      "time": "2026-12-26T15:36:33.572Z",
+      "message": "./android/build.gradle"
     },
     {
-      "time": "2026-12-26T15:36:30.125Z",
-      "message": "/usr/bin/pip3"
+      "time": "2026-12-26T15:36:33.610Z",
+      "message": "./android/gradle.properties"
     },
     {
-      "time": "2026-12-26T15:36:30.126Z",
-      "message": "/usr/bin/java"
+      "time": "2026-12-26T15:36:33.611Z",
+      "message": "./android/settings.gradle"
     },
     {
-      "time": "2026-12-26T15:36:30.126Z",
-      "message": "/usr/bin/gradle"
+      "time": "2026-12-26T15:36:33.620Z",
+      "message": "./app/build.gradle"
     }
   ],
   "pending_tasks": [
@@ -71,5 +71,5 @@
     }
   ],
   "pending_count": 1,
-  "updatedAt": "2026-12-26T15:36:30.126Z"
+  "updatedAt": "2026-12-26T15:36:33.620Z"
 }
