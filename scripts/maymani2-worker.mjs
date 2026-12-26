@@ -12,6 +12,7 @@ const MODEL = process.env.OPENCODE_MODEL || "opencode/big-pickle";
 // as stuck and the bounty is skipped so the scanner can move to the next one.
 const OPENCODE_TIMEOUT_MS = 45 * 60 * 1000;
 const OPENCODE_INACTIVITY_MS = 10 * 60 * 1000;
+const CLI_TIMEOUT_MS = 10 * 60 * 1000;
 const BLOCKED_BOUNTY_TITLE = "Build a Mobile Open-World Game Prototype (GTA-Style, Original City)";
 const WORK_ROOT = join(tmpdir(), "maymani2-work");
 const STATE_FILE = join(WORK_ROOT, "state.json");
@@ -90,7 +91,9 @@ function cli(args) {
   const out = execFileSync("taskmarket", ["--network", NETWORK, ...args], {
     encoding: "utf8",
     env: process.env,
-    maxBuffer: 20 * 1024 * 1024
+    maxBuffer: 20 * 1024 * 1024,
+    timeout: CLI_TIMEOUT_MS,
+    killSignal: "SIGTERM"
   });
   const line = out.trim().split("\n").filter(Boolean).at(-1) || "{}";
   return JSON.parse(line);
@@ -551,6 +554,9 @@ async function workBounty(task, pending) {
     return true;
   } catch (e) {
     console.error("Bounty worker error:", e?.message || e);
+    persistFailedBounty(task.id);
+    saveState({ phase: "failed", taskId: task.id, mode: "bounty", title: taskTitle(task), reward_usd: taskReward(task), note: "بونتی به‌علت خطای اجرایی/timeout متوقف شد؛ از این بونتی رد شد و بونتی بعدی بررسی می‌شود." });
+    reportActivity("⏭️ خطای اجرایی یا timeout؛ این بونتی علامت‌گذاری شد و بونتی بعدی بررسی می‌شود.", { taskId: task.id, mode: "bounty", title: taskTitle(task), reward_usd: taskReward(task), phase: "failed" });
     return false;
   }
 }
