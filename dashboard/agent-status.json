@@ -1,66 +1,11 @@
 {
-  "taskId": "0xb785a628fdcd534ffe5221f89a41c4a5df45480f367e97b0f2b558f32e785a8f",
-  "mode": "bounty",
-  "title": "🎄 A Myceli Christmas",
-  "reward_usd": 5,
-  "phase": "working",
-  "current_action": "[31.0s]",
-  "stage": "building",
-  "stage_fa": "در حال ساخت راه‌حل…",
-  "task_id": "0xb785a628fdcd534ffe5221f89a41c4a5df45480f367e97b0f2b558f32e785a8f",
-  "bounty_title": "🎄 A Myceli Christmas",
-  "task_title": "🎄 A Myceli Christmas",
-  "display_title": "🎄 A Myceli Christmas",
-  "activity_log": [
-    {
-      "time": "2026-12-26T18:32:05.926Z",
-      "message": "[\"/tmp/opencode/q_char.png\",\"Describe this character in exact visual detail: head shape and silhouette, what protrudes from the top, face, eyes, mouth, body, limbs, colors, clothing. Do not guess.\"],"
-    },
-    {
-      "time": "2026-12-26T18:32:05.927Z",
-      "message": "[\"/tmp/opencode/q_gm.png\",\"Describe this small character icon in exact visual detail: head silhouette, protrusions, face, eyes, mouth, colors and shapes.\"]"
-    },
-    {
-      "time": "2026-12-26T18:32:05.928Z",
-      "message": "]'"
-    },
-    {
-      "time": "2026-12-26T18:32:05.928Z",
-      "message": "ok"
-    },
-    {
-      "time": "2026-12-26T18:32:05.929Z",
-      "message": "=== /tmp/opencode/q_char.png"
-    },
-    {
-      "time": "2026-12-26T18:32:05.929Z",
-      "message": "Q: Describe this character in exact visual detail: head shape and silhouette, what protrudes from the top, face, eyes, mouth, body, limbs, colors, clothing. Do not guess."
-    },
-    {
-      "time": "2026-12-26T18:32:05.930Z",
-      "message": "A: There is no character visible in the image. The image shows the title \"MYC CELLI\" in a stylized, brushstroke font, overlaid on a scenic landscape with mountains, a lake, trees, and a setting sun. A tree branch with leaves is visible in the upper left corner. The bottom left corner shows a partial view of a figure’s shoulder and arm, but no head, face, or other facial features are visible. No limbs, clothing, or definitive head shape or silhouette can be described."
-    },
-    {
-      "time": "2026-12-26T18:32:05.931Z",
-      "message": "[43.1s]"
-    },
-    {
-      "time": "2026-12-26T18:32:05.931Z",
-      "message": "=== /tmp/opencode/q_gm.png"
-    },
-    {
-      "time": "2026-12-26T18:32:05.932Z",
-      "message": "Q: Describe this small character icon in exact visual detail: head silhouette, protrusions, face, eyes, mouth, colors and shapes."
-    },
-    {
-      "time": "2026-12-26T18:32:05.932Z",
-      "message": "A: A small, stylized cartoon character icon, depicted in a chibi style, is shown in profile facing left. The character has a round head with a light beige or pale pink complexion. Its hair is spiky and composed of dark green, leaf-like protrusions that radiate outward from the head, each ending in a small, circular ring. The character wears large, black, rectangular sunglasses that cover the eyes, giving no visible eye detail. The mouth is a simple, straight horizontal line, conveying a neutral "
-    },
-    {
-      "time": "2026-12-26T18:32:05.933Z",
-      "message": "[31.0s]"
-    }
-  ],
+  "phase": "starting",
+  "stage": "starting",
+  "stage_fa": "در حال راه‌اندازی مایمانی ۲…",
+  "bounty_title": null,
+  "task_title": null,
+  "display_title": null,
+  "reward_usd": null,
   "pending_tasks": [
     {
       "task_id": "0xe0d2384e0129b9b1e8123bd606a6c87da0b1b4bb6c3990f252a06a03cf6973eb",
@@ -71,6 +16,5 @@
     }
   ],
   "pending_count": 1,
-  "failed_bounties": [],
-  "updatedAt": "2026-12-26T18:32:05.933Z"
+  "updatedAt": "2026-12-26T18:41:01.393Z"
 }
