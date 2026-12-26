@@ -1,5 +1,8 @@
 {
   "name": "taskmarket-income-agent",
   "private": true,
-  "version": "0.0.0"
+  "version": "0.1.0",
+  "scripts": {
+    "opencode": "node scripts/opencode-run.mjs"
+  }
 }
