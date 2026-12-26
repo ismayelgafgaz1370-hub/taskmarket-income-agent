@@ -4,7 +4,7 @@
   "title": "😂 Recreate Your Favorite Meme with Myceli",
   "reward_usd": 5,
   "phase": "working",
-  "current_action": "/usr/share/fonts/truetype/dejavu/DejaVuSansCondensed-Bold.ttf: DejaVu Sans,DejaVu Sans Condensed",
+  "current_action": "/tmp/opencode/Anton-Regular.ttf: TrueType Font data, digitally signed, 18 tables, 1st \"DSIG\", 13 names, Microsoft, language 0x409, Copyright 2020 The Anton Project Authors (https://github.com/googlefonts/AntonFont.git)AntonRegu",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x58493eed2040a50698a5f218e82d3df94dbaa1ff7934a94a5d7d50544e5bc545",
@@ -12,14 +12,6 @@
   "task_title": "😂 Recreate Your Favorite Meme with Myceli",
   "display_title": "😂 Recreate Your Favorite Meme with Myceli",
   "activity_log": [
-    {
-      "time": "2026-12-26T21:38:38.709Z",
-      "message": "/usr/share/fonts/truetype/liberation/LiberationSans-Regular.ttf: Liberation Sans"
-    },
-    {
-      "time": "2026-12-26T21:38:38.710Z",
-      "message": "/usr/share/fonts/truetype/dejavu/DejaVuSans-Oblique.ttf: DejaVu Sans"
-    },
     {
       "time": "2026-12-26T21:38:38.710Z",
       "message": "/usr/share/fonts/truetype/dejavu/DejaVuSerif-Bold.ttf: DejaVu Serif"
@@ -59,6 +51,14 @@
     {
       "time": "2026-12-26T21:38:38.712Z",
       "message": "/usr/share/fonts/truetype/dejavu/DejaVuSansCondensed-Bold.ttf: DejaVu Sans,DejaVu Sans Condensed"
+    },
+    {
+      "time": "2026-12-26T21:38:42.805Z",
+      "message": "$ curl -sS -L \"https://github.com/google/fonts/raw/main/ofl/anton/Anton-Regular.ttf\" -o /tmp/opencode/Anton-Regular.ttf && file /tmp/opencode/Anton-Regular.ttf"
+    },
+    {
+      "time": "2026-12-26T21:38:42.806Z",
+      "message": "/tmp/opencode/Anton-Regular.ttf: TrueType Font data, digitally signed, 18 tables, 1st \"DSIG\", 13 names, Microsoft, language 0x409, Copyright 2020 The Anton Project Authors (https://github.com/googlefonts/AntonFont.git)AntonRegu"
     }
   ],
   "pending_tasks": [
@@ -72,5 +72,5 @@
   ],
   "pending_count": 1,
   "failed_bounties": [],
-  "updatedAt": "2026-12-26T21:38:38.712Z"
+  "updatedAt": "2026-12-26T21:38:42.806Z"
 }
