@@ -1,11 +1,26 @@
 {
-  "phase": "starting",
-  "stage": "starting",
-  "stage_fa": "در حال راه‌اندازی مایمانی ۲…",
-  "bounty_title": null,
-  "task_title": null,
-  "display_title": null,
-  "reward_usd": null,
+  "taskId": "0xc0a456a9e3ea8211a285f52ac60d62ea3951154a77b57ff41976c3fb4e3d8a6a",
+  "mode": "bounty",
+  "title": "Build a Mobile Open-World Game Prototype (GTA-Style, Original City)",
+  "reward_usd": 10,
+  "phase": "submitting",
+  "current_action": "📦 در حال بررسی فایل‌های خروجی و آماده‌سازی ارسال…",
+  "stage": "submitting",
+  "stage_fa": "در حال ارسال نتیجه…",
+  "task_id": "0xc0a456a9e3ea8211a285f52ac60d62ea3951154a77b57ff41976c3fb4e3d8a6a",
+  "bounty_title": "Build a Mobile Open-World Game Prototype (GTA-Style, Original City)",
+  "task_title": "Build a Mobile Open-World Game Prototype (GTA-Style, Original City)",
+  "display_title": "Build a Mobile Open-World Game Prototype (GTA-Style, Original City)",
+  "activity_log": [
+    {
+      "time": "2026-12-26T15:31:37.912Z",
+      "message": "🤖 OpenCode شروع شد؛ در حال اجرای بونتی…"
+    },
+    {
+      "time": "2026-12-26T15:31:37.918Z",
+      "message": "📦 در حال بررسی فایل‌های خروجی و آماده‌سازی ارسال…"
+    }
+  ],
   "pending_tasks": [
     {
       "task_id": "0xe0d2384e0129b9b1e8123bd606a6c87da0b1b4bb6c3990f252a06a03cf6973eb",
@@ -16,5 +31,5 @@
     }
   ],
   "pending_count": 1,
-  "updatedAt": "2026-12-26T15:31:31.585Z"
+  "updatedAt": "2026-12-26T15:31:37.918Z"
 }
