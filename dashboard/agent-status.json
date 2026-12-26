@@ -4,7 +4,7 @@
   "title": "🎄 A Myceli Christmas",
   "reward_usd": 5,
   "phase": "working",
-  "current_action": "/dev/root       145G   62G   83G  43% /",
+  "current_action": "Invalid username or password.",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0xb785a628fdcd534ffe5221f89a41c4a5df45480f367e97b0f2b558f32e785a8f",
@@ -13,52 +13,52 @@
   "display_title": "🎄 A Myceli Christmas",
   "activity_log": [
     {
-      "time": "2026-12-26T18:11:50.189Z",
-      "message": "GGKGGTTGGTTGBTTTGBTTTBBBBBGGGOOBBKKKKKKKBBGTTTPPCCCCPTGTGGPGGGBGTGGGBGBBBKKBGGGGGGBKKBGYGBBBBBGBBGBB"
+      "time": "2026-12-26T18:12:01.942Z",
+      "message": "Xenova/blip-image-captioning-base ERR 401 Client Error. (Request ID: Root=1-6b300371-14fc345d5f5283ad597c5036;f103c9cb-baa1-465c-84fd-72efb8baed31)"
     },
     {
-      "time": "2026-12-26T18:11:50.189Z",
-      "message": "GBGTBTTBTGTBKBBBBKBBGGBBBBBBBBBTTTTTGGTPCCPPPTTTTGTPTTTTGTBBBGTGGGGGBGBBBKKBGGGGBBKKKBGOGBBBBBOGBBBB"
+      "time": "2026-12-26T18:12:01.943Z",
+      "message": "Repository Not Found for url: https://huggingface.co/api/models/Xenova/blip-image-captioning-base/tree/main?recursive=true&expand=false."
     },
     {
-      "time": "2026-12-26T18:11:50.190Z",
-      "message": "BBGGBTGBBBTTKKKKBBBBBBBBBBBBBBBGPPTPTTTTTTTTTPYTBKBGTPTTTGBBBGTBBGGGTPPTGBBBGGBGBGBKKBBOGBKBBBGBBBBK"
+      "time": "2026-12-26T18:12:01.943Z",
+      "message": "Please make sure you specified the correct `repo_id` and `repo_type`."
     },
     {
-      "time": "2026-12-26T18:11:50.190Z",
-      "message": "KGTBBGBBTTBBBBBKBBBBBBBKBBBBGTCCCCCCCCCTTGBBGBBGGBKBBGGBTTTGGBBTTTPTTPCCCTBBBBBBBBKKKKKBBKKBKKBBKKBB"
+      "time": "2026-12-26T18:12:01.944Z",
+      "message": "If you are trying to access a private or gated repo, make sure you are authenticated and your token has the required permissions."
     },
     {
-      "time": "2026-12-26T18:11:50.190Z",
-      "message": "BGGBBBBTTTTBBBBBTGKGGBBBBBTTTTPPPPPCPTGTGBBBKBBBGBBKKKBBBTBTGTGTTGTTTTTTTPTBBBBBBBKKKBKBBKKKBBBKKKKK"
+      "time": "2026-12-26T18:12:01.944Z",
+      "message": "For more details, see https://huggingface.co/docs/huggingface_hub/authentication"
     },
     {
-      "time": "2026-12-26T18:11:50.191Z",
-      "message": "KBBKKKBTGGTGGBGTTPTTPPBKBGGBGTTTTTTTPTKKBBBGKKKBGGBBKBBBBTTGTGGGBBBGTGKBBTTBBKBBBBKKKKBBBKKBKBBBBKKK"
+      "time": "2026-12-26T18:12:01.945Z",
+      "message": "Invalid username or password."
     },
     {
-      "time": "2026-12-26T18:11:50.200Z",
-      "message": "KBBKKBGBKKBTGGTTTTTTTTTTGKKKGTGTGGBBGBBBKBGGBBKBGGGBBKBBBTPPPPPTGBKBBGBBBBBTTBBBBBBKKKKKKKKKKKKKKKKK"
+      "time": "2026-12-26T18:12:01.945Z",
+      "message": "onnx-community/SmolVLM-256M-Instruct-onnx ERR 401 Client Error. (Request ID: Root=1-6b300371-2804589b77ad05f86d92057f;1081d5de-acc9-4f86-9c53-1935bf3522bb)"
     },
     {
-      "time": "2026-12-26T18:11:54.695Z",
-      "message": "$ curl -sI https://huggingface.co | head -3; df -h . | tail -1"
+      "time": "2026-12-26T18:12:01.946Z",
+      "message": "Repository Not Found for url: https://huggingface.co/api/models/onnx-community/SmolVLM-256M-Instruct-onnx/tree/main?recursive=true&expand=false."
     },
     {
-      "time": "2026-12-26T18:11:54.695Z",
-      "message": "HTTP/2 200"
+      "time": "2026-12-26T18:12:01.946Z",
+      "message": "Please make sure you specified the correct `repo_id` and `repo_type`."
     },
     {
-      "time": "2026-12-26T18:11:54.696Z",
-      "message": "content-type: text/html; charset=utf-8"
+      "time": "2026-12-26T18:12:01.947Z",
+      "message": "If you are trying to access a private or gated repo, make sure you are authenticated and your token has the required permissions."
     },
     {
-      "time": "2026-12-26T18:11:54.696Z",
-      "message": "content-length: 181496"
+      "time": "2026-12-26T18:12:01.948Z",
+      "message": "For more details, see https://huggingface.co/docs/huggingface_hub/authentication"
     },
     {
-      "time": "2026-12-26T18:11:54.697Z",
-      "message": "/dev/root       145G   62G   83G  43% /"
+      "time": "2026-12-26T18:12:01.948Z",
+      "message": "Invalid username or password."
     }
   ],
   "pending_tasks": [
@@ -72,5 +72,5 @@
   ],
   "pending_count": 1,
   "failed_bounties": [],
-  "updatedAt": "2026-12-26T18:11:54.697Z"
+  "updatedAt": "2026-12-26T18:12:01.948Z"
 }
