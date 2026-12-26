@@ -1,66 +1,11 @@
 {
-  "taskId": "0xb785a628fdcd534ffe5221f89a41c4a5df45480f367e97b0f2b558f32e785a8f",
-  "mode": "bounty",
-  "title": "🎄 A Myceli Christmas",
-  "reward_usd": 5,
-  "phase": "working",
-  "current_action": "og.jpg (1200, 630) RGB",
-  "stage": "building",
-  "stage_fa": "در حال ساخت راه‌حل…",
-  "task_id": "0xb785a628fdcd534ffe5221f89a41c4a5df45480f367e97b0f2b558f32e785a8f",
-  "bounty_title": "🎄 A Myceli Christmas",
-  "task_title": "🎄 A Myceli Christmas",
-  "display_title": "🎄 A Myceli Christmas",
-  "activity_log": [
-    {
-      "time": "2026-12-26T17:51:46.423Z",
-      "message": "(no output)"
-    },
-    {
-      "time": "2026-12-26T17:52:17.517Z",
-      "message": "$ cd /tmp/opencode/myceli-assets && curl -sS -L -o myceli_ref.png \"https://www.myceliumfinance.com/brand/Myceli%20in%20a%20Chestnut%20Winter%20Coat.png\" && curl -sS -L -o myceli_cute.png \"https://www.myceliumfinance.com/brand/Cute%20Myceli%20by%20Fuji%20at%20Sunset.png\" && file myceli_ref.png myceli_cute.png && python3 - <<'PY'"
-    },
-    {
-      "time": "2026-12-26T17:52:17.517Z",
-      "message": "from PIL import Image"
-    },
-    {
-      "time": "2026-12-26T17:52:17.518Z",
-      "message": "for n in ['myceli_ref.png','myceli_cute.png','og.jpg']:"
-    },
-    {
-      "time": "2026-12-26T17:52:17.518Z",
-      "message": "i=Image.open(n)"
-    },
-    {
-      "time": "2026-12-26T17:52:17.518Z",
-      "message": "print(n, i.size, i.mode)"
-    },
-    {
-      "time": "2026-12-26T17:52:17.519Z",
-      "message": "PY"
-    },
-    {
-      "time": "2026-12-26T17:52:17.519Z",
-      "message": "myceli_ref.png:  PNG image data, 1670 x 942, 8-bit/color RGB, non-interlaced"
-    },
-    {
-      "time": "2026-12-26T17:52:17.519Z",
-      "message": "myceli_cute.png: PNG image data, 1670 x 942, 8-bit/color RGB, non-interlaced"
-    },
-    {
-      "time": "2026-12-26T17:52:17.519Z",
-      "message": "myceli_ref.png (1670, 942) RGB"
-    },
-    {
-      "time": "2026-12-26T17:52:17.520Z",
-      "message": "myceli_cute.png (1670, 942) RGB"
-    },
-    {
-      "time": "2026-12-26T17:52:17.520Z",
-      "message": "og.jpg (1200, 630) RGB"
-    }
-  ],
+  "phase": "starting",
+  "stage": "starting",
+  "stage_fa": "در حال راه‌اندازی مایمانی ۲…",
+  "bounty_title": null,
+  "task_title": null,
+  "display_title": null,
+  "reward_usd": null,
   "pending_tasks": [
     {
       "task_id": "0xe0d2384e0129b9b1e8123bd606a6c87da0b1b4bb6c3990f252a06a03cf6973eb",
@@ -71,5 +16,5 @@
     }
   ],
   "pending_count": 1,
-  "updatedAt": "2026-12-26T17:52:17.520Z"
+  "updatedAt": "2026-12-26T17:54:35.597Z"
 }
