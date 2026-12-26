@@ -11,7 +11,9 @@ const WORK_ROOT = join(tmpdir(), "maymani2-work");
 const STATE_FILE = join(WORK_ROOT, "state.json");
 
 function taskTitle(task) {
-  return task?.title || task?.name || String(task?.description || "").split("\n")[0].trim() || null;
+  const raw = task?.title || task?.name || task?.description || "";
+  const firstLine = String(raw).split(/\r?\n/)[0].trim();
+  return firstLine || null;
 }
 
 mkdirSync(WORK_ROOT, { recursive: true });

@@ -150,7 +150,7 @@ async function submissions(){
   $("submitted").textContent=fa(live.length);$("wins").textContent=fa(wins);
   $("pendingCount").textContent=fa(pending.length)+" بونتی";
   $("pendingBounties").innerHTML=pending.length?pending.map((e,i)=>{
-    const title=e.title||e.name||"بونتی بدون نام"; const done=["won","winner","paid","rewarded"].includes(String(e.status||"").toLowerCase());
+    const title=String(e.title||e.name||"بونتی بدون نام").split(/\r?\n/)[0].trim()||"بونتی بدون نام"; const done=["won","winner","paid","rewarded"].includes(String(e.status||"").toLowerCase());
     const c=[["بررسی بونتی",true],["انتخاب بونتی",true],["ساخت راه‌حل",true],["آزمایش و کنترل کیفیت",true],["ارسال بونتی",true],["داوری",done],["دریافت جایزه",["paid","rewarded"].includes(String(e.status||"").toLowerCase())]];
     return '<section class="card hero" style="margin-top:8px"><div class="row"><div><div class="label">🎯 بونتی '+(i+1).toLocaleString("fa-IR")+'</div><div class="value" style="font-size:18px">'+title+'</div></div><div class="status '+(done?"ok":"warn")+'">'+(done?"🏆 نتیجه ثبت شده":"⏳ منتظر داوری")+'</div></div><div class="steps">'+c.map(([n,d])=>'<div class="step"><span>'+n+'</span><b class="'+(d?"ok":"warn")+'">'+(d?"✅":"⬜")+"</b></div>").join("")+'</div></section>';
   }).join(""):'<div class="small">بونتی در انتظار داوری وجود ندارد.</div>';
