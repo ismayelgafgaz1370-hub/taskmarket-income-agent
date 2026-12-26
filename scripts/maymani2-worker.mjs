@@ -88,7 +88,10 @@ Rules:
 2. Work only inside this workspace.
 3. Build the actual deliverable, not an explanation of how to build it.
 4. Run relevant tests/checks when possible.
-5. Put a concise human-readable summary in DELIVERABLE.md.\n6. If the task asks for a screenshot, visual, chart, diagram, UI, or game, create the requested visual artifact. For HTML/UI/game work, create a runnable index.html. For charts, prefer a PNG/SVG chart plus the source data. If a screenshot is useful, use `npx playwright screenshot file://$PWD/index.html screenshot.png` after creating the page.\n7. Use the available worker tools: Node/HTML/JS, Python (including matplotlib/Pillow when available), and Playwright Chromium for screenshots.\n8. Keep visual artifacts in the workspace with clear names such as screenshot.png, chart.png, diagram.png, or index.html.
+5. Put a concise human-readable summary in DELIVERABLE.md.
+6. If the task asks for a screenshot, visual, chart, diagram, UI, or game, create the requested visual artifact. For HTML/UI/game work, create a runnable index.html. For charts, prefer a PNG/SVG chart plus the source data. If a screenshot is useful, use `npx playwright screenshot file://$PWD/index.html screenshot.png` after creating the page.
+7. Use the available worker tools: Node/HTML/JS, Python (including matplotlib/Pillow when available), and Playwright Chromium for screenshots.
+8. Keep visual artifacts in the workspace with clear names such as screenshot.png, chart.png, diagram.png, or index.html.
 6. Keep all files needed by the requester inside this workspace.
 7. Do not use credentials, private keys, or hidden environment values.
 8. When the task is impossible to complete reliably, exit non-zero rather than fabricating a result.
