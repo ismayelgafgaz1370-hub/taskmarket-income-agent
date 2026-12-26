@@ -4,7 +4,7 @@
   "title": "🎄 A Myceli Christmas",
   "reward_usd": 5,
   "phase": "working",
-  "current_action": "ratelimit: \"resolvers\";r=2999;t=272",
+  "current_action": "['.gitattributes', 'README.md', 'epcert_cfg_test_blip.json', 'model_config.json', 'split_0.onnx', 'split_1.onnx']",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0xb785a628fdcd534ffe5221f89a41c4a5df45480f367e97b0f2b558f32e785a8f",
@@ -12,38 +12,6 @@
   "task_title": "🎄 A Myceli Christmas",
   "display_title": "🎄 A Myceli Christmas",
   "activity_log": [
-    {
-      "time": "2026-12-26T18:12:01.948Z",
-      "message": "Invalid username or password."
-    },
-    {
-      "time": "2026-12-26T18:12:05.589Z",
-      "message": "$ curl -s \"https://huggingface.co/api/models?search=blip-image-captioning-base&limit=10\" | head -c 1500"
-    },
-    {
-      "time": "2026-12-26T18:12:05.589Z",
-      "message": "[{\"_id\":\"63974666f74f697677e32689\",\"id\":\"Salesforce/blip-image-captioning-base\",\"likes\":904,\"trendingScore\":1,\"private\":false,\"downloads\":1006161,\"tags\":[\"transformers\",\"pytorch\",\"tf\",\"blip\",\"image-text-to-text\",\"image-captioning\",\"image-to-text\",\"arxiv:2201.12086\",\"license:bsd-3-clause\",\"endpoints_compatible\",\"region:us\"],\"pipeline_tag\":\"image-to-text\",\"library_name\":\"transformers\",\"createdAt\":\"2022-12-12T15:19:02.000Z\",\"modelId\":\"Salesforce/blip-image-captioning-base\"},{\"_id\":\"63c68eee44a11268"
-    },
-    {
-      "time": "2026-12-26T18:12:08.647Z",
-      "message": "$ curl -sI \"https://huggingface.co/Salesforce/blip-image-captioning-base/resolve/main/config.json\" | head -8"
-    },
-    {
-      "time": "2026-12-26T18:12:08.647Z",
-      "message": "HTTP/2 307"
-    },
-    {
-      "time": "2026-12-26T18:12:08.648Z",
-      "message": "content-type: text/plain; charset=utf-8"
-    },
-    {
-      "time": "2026-12-26T18:12:08.648Z",
-      "message": "content-length: 278"
-    },
-    {
-      "time": "2026-12-26T18:12:08.649Z",
-      "message": "date: Sat, 26 Dec 2026 18:12:08 GMT"
-    },
     {
       "time": "2026-12-26T18:12:08.649Z",
       "message": "location: /api/resolve-cache/models/Salesforce/blip-image-captioning-base/82a37760796d32b1411fe092ab5d4e227313294b/config.json?%2FSalesforce%2Fblip-image-captioning-base%2Fresolve%2Fmain%2Fconfig.json=&etag=%22097cf86f841795297c18434d5753a83bd0eecdb1%22"
@@ -59,6 +27,38 @@
     {
       "time": "2026-12-26T18:12:08.650Z",
       "message": "ratelimit: \"resolvers\";r=2999;t=272"
+    },
+    {
+      "time": "2026-12-26T18:12:12.056Z",
+      "message": "$ curl -s \"https://huggingface.co/api/models?search=blip-image-captioning&filter=onnx&limit=10\" | python3 -c \"import sys,json; [print(x['id']) for x in json.load(sys.stdin)]\"; echo ---; curl -s \"https://huggingface.co/api/models?search=SmolVLM-256M-Instruct-onnx&limit=5\" | python3 -c \"import sys,json; [print(x['id']) for x in json.load(sys.stdin)]\""
+    },
+    {
+      "time": "2026-12-26T18:12:12.056Z",
+      "message": "Duckq/blip-image-captioning-onnx"
+    },
+    {
+      "time": "2026-12-26T18:12:12.057Z",
+      "message": "onnx-community/Salesforce_blip-image-captioning-base"
+    },
+    {
+      "time": "2026-12-26T18:12:12.057Z",
+      "message": "ningpp/blip-image-captioning-large-ONNX"
+    },
+    {
+      "time": "2026-12-26T18:12:12.058Z",
+      "message": "ningpp/blip-image-captioning-base-ONNX"
+    },
+    {
+      "time": "2026-12-26T18:12:12.058Z",
+      "message": "---"
+    },
+    {
+      "time": "2026-12-26T18:12:15.842Z",
+      "message": "$ curl -s \"https://huggingface.co/api/models/onnx-community/Salesforce_blip-image-captioning-base\" | python3 -c \"import sys,json; d=json.load(sys.stdin); print([s['rfilename'] for s in d.get('siblings',[])])\""
+    },
+    {
+      "time": "2026-12-26T18:12:15.843Z",
+      "message": "['.gitattributes', 'README.md', 'epcert_cfg_test_blip.json', 'model_config.json', 'split_0.onnx', 'split_1.onnx']"
     }
   ],
   "pending_tasks": [
@@ -72,5 +72,5 @@
   ],
   "pending_count": 1,
   "failed_bounties": [],
-  "updatedAt": "2026-12-26T18:12:08.650Z"
+  "updatedAt": "2026-12-26T18:12:15.843Z"
 }
