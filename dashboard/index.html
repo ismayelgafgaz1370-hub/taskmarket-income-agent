@@ -111,9 +111,10 @@ async function wallet(){
    fetch(CFG.statsBase+"?t="+Date.now(),{cache:"no-store"})
   ]);
   if(rb.ok) base=await rb.json(); if(rt.ok) tempo=await rt.json(); if(rs.ok) stats=await rs.json();
-  const bu=base?.data?.balanceUsdc, tu=tempo?.data?.balanceUsdc;
+  const bu=base?.data?.balanceUsdc ?? null, tu=tempo?.data?.balanceUsdc ?? null;
   const addr=base?.data?.address||tempo?.data?.address||"";
   const earned=stats?.data?.totalEarnings;
+  if (bu===null && tu===null) throw Error("فایل موجودی کیف پول هنوز قابل دریافت نیست");
   $("balance").textContent=(bu==null?"—":Number(bu).toFixed(2)+" USDC")+" · "+(tu==null?"—":Number(tu).toFixed(2)+" OUSD");
   const freeBase=Number(bu||0), freeTempo=Number(tu||0);
   const free=freeBase+freeTempo;
