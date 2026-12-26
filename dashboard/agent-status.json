@@ -1,66 +1,11 @@
 {
-  "taskId": "0x58493eed2040a50698a5f218e82d3df94dbaa1ff7934a94a5d7d50544e5bc545",
-  "mode": "bounty",
-  "title": "😂 Recreate Your Favorite Meme with Myceli",
-  "reward_usd": 5,
-  "phase": "working",
-  "current_action": "> build · big-pickle",
-  "stage": "building",
-  "stage_fa": "در حال ساخت راه‌حل…",
-  "task_id": "0x58493eed2040a50698a5f218e82d3df94dbaa1ff7934a94a5d7d50544e5bc545",
-  "bounty_title": "😂 Recreate Your Favorite Meme with Myceli",
-  "task_title": "😂 Recreate Your Favorite Meme with Myceli",
-  "display_title": "😂 Recreate Your Favorite Meme with Myceli",
-  "activity_log": [
-    {
-      "time": "2026-12-26T21:28:21.440Z",
-      "message": "/brand/Myceli%20Waving%20by%20the%20Galata%20Tower%2C%20Istanbul.jpg"
-    },
-    {
-      "time": "2026-12-26T21:28:21.440Z",
-      "message": "/brand/Myceli%20Waving%20in%20Merdeka%20Square%2C%20Jakarta.jpg"
-    },
-    {
-      "time": "2026-12-26T21:28:21.441Z",
-      "message": "/brand/Myceli%20at%20Gyeongbokgung%20Palace%2C%20Seoul.jpg"
-    },
-    {
-      "time": "2026-12-26T21:28:21.441Z",
-      "message": "/brand/Myceli%20at%20a%20Christmas%20Market%20by%20the%20Brandenburg%20Gate.jpg"
-    },
-    {
-      "time": "2026-12-26T21:28:21.442Z",
-      "message": "/brand/Myceli%20at%20the%20Palace%20of%20Culture%2C%20Warsaw.jpg"
-    },
-    {
-      "time": "2026-12-26T21:28:21.443Z",
-      "message": "---"
-    },
-    {
-      "time": "2026-12-26T21:28:21.443Z",
-      "message": "Mycelium Finance</title><meta name=\"description\" content=\"Myceli artwork, the Mycelium Finance logo and brand colors, free to use in content about Mycelium Finance.\"/><link rel=\"canonical\" href=\"https://www.myceliumfinance.com/brand\"/><meta property=\"og:title\" content=\"Brand | Mycelium Finance\"/><meta property=\"og:description\" content=\"Myceli artwork, the Mycelium Finance logo and brand colors, free to use in content about Mycelium Finance.\"/><meta property=\"og:url\" content=\"https://www.mycelium"
-    },
-    {
-      "time": "2026-12-26T21:28:33.149Z",
-      "message": "! permission requested: external_directory (/tmp/*); auto-rejecting"
-    },
-    {
-      "time": "2026-12-26T21:28:33.155Z",
-      "message": "✗ mkdir -p /tmp/brand && curl -sL \"https://www.myceliumfinance.com/brand/myceli_hodl.png\" -o /tmp/brand/myceli_hodl.png && curl -sL \"https://www.myceliumfinance.com/brand/myceli_bullish_in_the_clouds.png\" -o /tmp/brand/myceli_bullish.png && curl -sL \"https://www.myceliumfinance.com/brand/myceli_wall_street_bet.png\" -o /tmp/brand/myceli_wsb.png && curl -sL \"https://www.myceliumfinance.com/brand/myceli_myc-signal.png\" -o /tmp/brand/myceli_signal.png && ls -la /tmp/brand/ && file /tmp/brand/* faile"
-    },
-    {
-      "time": "2026-12-26T21:28:33.156Z",
-      "message": "Error: The user rejected permission to use this specific tool call."
-    },
-    {
-      "time": "2026-12-26T21:28:33.503Z",
-      "message": "⚠️ OpenCode تمام شد اما DELIVERABLE.md ساخته نشده؛ یک بار دیگر تلاش می‌کنم."
-    },
-    {
-      "time": "2026-12-26T21:28:34.791Z",
-      "message": "> build · big-pickle"
-    }
-  ],
+  "phase": "starting",
+  "stage": "starting",
+  "stage_fa": "در حال راه‌اندازی مایمانی ۲…",
+  "bounty_title": null,
+  "task_title": null,
+  "display_title": null,
+  "reward_usd": null,
   "pending_tasks": [
     {
       "task_id": "0xe0d2384e0129b9b1e8123bd606a6c87da0b1b4bb6c3990f252a06a03cf6973eb",
@@ -71,6 +16,5 @@
     }
   ],
   "pending_count": 1,
-  "failed_bounties": [],
-  "updatedAt": "2026-12-26T21:28:34.791Z"
+  "updatedAt": "2026-12-26T21:29:53.510Z"
 }
