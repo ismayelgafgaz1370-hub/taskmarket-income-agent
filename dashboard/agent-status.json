@@ -1,5 +1,11 @@
 {
-  "stage": "released_for_next_task",
-  "stage_fa": "تسک قبلی ارسال شده؛ جایگاه آزاد و آماده انتخاب تسک بعدی",
-  "updatedAt": "2026-12-26T04:07:29.318Z"
+  "stage": "submitted",
+  "stage_fa": "تسک ارسال شد؛ منتظر بررسی و تسویه",
+  "task_id": "0xe0d2384e0129b9b1e8123bd606a6c87da0b1b4bb6c3990f252a06a03cf6973eb",
+  "network": "base",
+  "status": "submitted",
+  "submission": {
+    "submissionId": "cb04baa6-5802-4684-9264-5d7f045fb63f"
+  },
+  "updatedAt": "2026-12-26T04:14:10.569Z"
 }
