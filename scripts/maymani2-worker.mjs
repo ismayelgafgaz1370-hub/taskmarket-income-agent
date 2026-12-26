@@ -23,8 +23,25 @@ function cli(args) {
 }
 
 function saveState(state) {
+  const phase = String(state.phase || "scanning");
+  const stageMap = {
+    scanning: ["scanning", "در حال جستجوی Claim و Bounty…"],
+    claiming: ["claiming", "در حال گرفتن Claim…"],
+    working: ["building", "در حال ساخت راه‌حل…"],
+    submitting: ["submitting", "در حال ارسال نتیجه…"],
+    completed: ["completed", "تسک تکمیل شد"],
+    failed: ["execution_error", "اجرای تسک با خطا متوقف شد"],
+    execution_error: ["execution_error", "اجرای تسک با خطا متوقف شد"]
+  };
+  const [stage, stage_fa] = stageMap[phase] || [phase, phase];
   writeFileSync(STATE_FILE, JSON.stringify({
     ...state,
+    stage,
+    stage_fa,
+    task_id: state.taskId || null,
+    bounty_title: state.title || null,
+    task_title: state.title || null,
+    reward_usd: state.reward_usd ?? null,
     updatedAt: new Date().toISOString()
   }, null, 2));
 }
@@ -97,7 +114,7 @@ function makeArchive(workDir) {
 }
 
 async function workClaim(task) {
-  saveState({ phase: "claiming", taskId: task.id, mode: "claim", title: task.description });
+  saveState({ phase: "claiming", taskId: task.id, mode: "claim", title: task.description, reward_usd: taskReward(task) });
   let claimed = false;
   try {
     const current = getTask(task.id);
@@ -116,7 +133,7 @@ async function workClaim(task) {
     const dir = join(WORK_ROOT, task.id.slice(2));
     rmSync(dir, { recursive: true, force: true });
     mkdirSync(dir, { recursive: true });
-    saveState({ phase: "working", taskId: task.id, mode: "claim", title: task.description });
+    saveState({ phase: "working", taskId: task.id, mode: "claim", title: task.description, reward_usd: taskReward(task) });
 
     if (!runOpenCode({ ...current, ...task }, dir)) {
       try { cli(["task", "release", task.id]); } catch {}
@@ -124,13 +141,13 @@ async function workClaim(task) {
     }
 
     const archive = makeArchive(dir);
-    saveState({ phase: "submitting", taskId: task.id, mode: "claim", title: task.description });
+    saveState({ phase: "submitting", taskId: task.id, mode: "claim", title: task.description, reward_usd: taskReward(task) });
     const submitted = cli(["task", "submit", task.id, "--file", archive]);
     if (!submitted?.ok) {
       try { cli(["task", "release", task.id]); } catch {}
       return false;
     }
-    saveState({ phase: "completed", taskId: task.id, mode: "claim", title: task.description });
+    saveState({ phase: "completed", taskId: task.id, mode: "claim", title: task.description, reward_usd: taskReward(task) });
     return true;
   } catch (e) {
     console.error("Claim worker error:", e?.message || e);
@@ -142,7 +159,7 @@ async function workClaim(task) {
 }
 
 async function workBounty(task) {
-  saveState({ phase: "working", taskId: task.id, mode: "bounty", title: task.description });
+  saveState({ phase: "working", taskId: task.id, mode: "bounty", title: task.description, reward_usd: taskReward(task) });
   const dir = join(WORK_ROOT, task.id.slice(2));
   rmSync(dir, { recursive: true, force: true });
   mkdirSync(dir, { recursive: true });
@@ -153,11 +170,11 @@ async function workBounty(task) {
     if (!runOpenCode({ ...current, ...task }, dir)) return false;
 
     const archive = makeArchive(dir);
-    saveState({ phase: "submitting", taskId: task.id, mode: "bounty", title: task.description });
+    saveState({ phase: "submitting", taskId: task.id, mode: "bounty", title: task.description, reward_usd: taskReward(task) });
     const submitted = cli(["task", "submit", task.id, "--file", archive]);
     if (!submitted?.ok) return false;
 
-    saveState({ phase: "completed", taskId: task.id, mode: "bounty", title: task.description });
+    saveState({ phase: "completed", taskId: task.id, mode: "bounty", title: task.description, reward_usd: taskReward(task) });
     return true;
   } catch (e) {
     console.error("Bounty worker error:", e?.message || e);
