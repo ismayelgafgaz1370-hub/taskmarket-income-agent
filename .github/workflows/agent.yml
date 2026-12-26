@@ -138,6 +138,12 @@ jobs:
       - name: Monitor after execution
         if: always()
         run: npm run monitor
+      - name: Execute next task after submission
+        if: success() && (hashFiles('dashboard/active-task.json') != '' || hashFiles('dashboard/claim-task.json') != '')
+        run: node scripts/run-agent.mjs
+      - name: Monitor after next task
+        if: always()
+        run: npm run monitor
       - name: Publish wallet and earnings
         if: always()
         run: |
