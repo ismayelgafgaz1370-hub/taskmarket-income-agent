@@ -4,7 +4,7 @@
   "title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
   "reward_usd": 5,
   "phase": "working",
-  "current_action": "◈ Exa Web Search \"cvssp/audioldm-s-full-v2 license Hugging Face model card\"",
+  "current_action": "cvssp/audioldm2 -> cc-by-nc-sa-4.0 sha= c8e7e189d324425c05c4c2f81214041ef4107983",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x2798981204004ccc1fad2b0b89e2ca9190e64cac0083d436452e279cd49f8896",
@@ -13,52 +13,52 @@
   "display_title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
   "activity_log": [
     {
-      "time": "2026-12-26T19:03:57.410Z",
-      "message": "Virtualization type:                     full"
+      "time": "2026-12-26T19:04:24.460Z",
+      "message": "import json,urllib.request"
     },
     {
-      "time": "2026-12-26T19:03:57.410Z",
-      "message": "L1d cache:                               64 KiB (2 instances)"
+      "time": "2026-12-26T19:04:24.460Z",
+      "message": "for repo in ['ACE-Music/Ace-Step1.5','ACE-Music/ACE-Step-v1-3.5B','hexgrad/Kokoro-82M','facebook/musicgen-small','cvssp/audioldm2']:"
     },
     {
-      "time": "2026-12-26T19:03:57.410Z",
-      "message": "total        used        free      shared  buff/cache   available"
+      "time": "2026-12-26T19:04:24.461Z",
+      "message": "try:"
     },
     {
-      "time": "2026-12-26T19:03:57.411Z",
-      "message": "Mem:            15Gi       1.3Gi       8.8Gi        49Mi       5.9Gi        14Gi"
+      "time": "2026-12-26T19:04:24.461Z",
+      "message": "d=json.load(urllib.request.urlopen('https://huggingface.co/api/models/'+repo, timeout=10))"
     },
     {
-      "time": "2026-12-26T19:03:57.411Z",
-      "message": "Swap:          3.0Gi          0B       3.0Gi"
+      "time": "2026-12-26T19:04:24.461Z",
+      "message": "print(repo, '->', d.get('cardData',{}).get('license'), 'sha=', d.get('sha'))"
     },
     {
-      "time": "2026-12-26T19:03:58.050Z",
-      "message": "◈ Exa Web Search \"Kokoro-82M hexgrad license Apache 2.0 weights Hugging Face model card\""
+      "time": "2026-12-26T19:04:24.462Z",
+      "message": "except Exception as e: print(repo,'ERR',e)"
     },
     {
-      "time": "2026-12-26T19:04:02.889Z",
-      "message": "◈ Exa Web Search \"ACE-Step Hugging Face license Apache 2.0 weights text to music model\""
+      "time": "2026-12-26T19:04:24.462Z",
+      "message": "\""
     },
     {
-      "time": "2026-12-26T19:04:03.158Z",
-      "message": "◈ Exa Web Search \"Magenta pretrained checkpoints license Apache 2.0 melody_rnn music_vae official storage.googleapis.com/magentadata/models\""
+      "time": "2026-12-26T19:04:24.462Z",
+      "message": "ACE-Music/Ace-Step1.5 -> mit sha= 19671f406d603126926c1b7e2adc169acbcade22"
     },
     {
-      "time": "2026-12-26T19:04:08.713Z",
-      "message": "◈ Exa Web Search \"TangoFlux declare-lab license Apache 2.0 text-to-audio weights\""
+      "time": "2026-12-26T19:04:24.462Z",
+      "message": "ACE-Music/ACE-Step-v1-3.5B -> apache-2.0 sha= 82cd0d7b6322bd28cd4e830fe675ddb6180ce36c"
     },
     {
-      "time": "2026-12-26T19:04:08.826Z",
-      "message": "◈ Exa Web Search \"cvssp/audioldm2 license model card CC BY 4.0 or noncommercial\""
+      "time": "2026-12-26T19:04:24.463Z",
+      "message": "hexgrad/Kokoro-82M -> apache-2.0 sha= f3ff3571791e39611d31c381e3a41a3af07b4987"
     },
     {
-      "time": "2026-12-26T19:04:16.499Z",
-      "message": "◈ Exa Web Search \"hkchengrex/MMAudio license Apache 2.0 text to audio Hugging Face model card\""
+      "time": "2026-12-26T19:04:24.463Z",
+      "message": "facebook/musicgen-small -> cc-by-nc-4.0 sha= 4c8334b02c6ec4e8664a91979669a501ec497792"
     },
     {
-      "time": "2026-12-26T19:04:16.709Z",
-      "message": "◈ Exa Web Search \"cvssp/audioldm-s-full-v2 license Hugging Face model card\""
+      "time": "2026-12-26T19:04:24.463Z",
+      "message": "cvssp/audioldm2 -> cc-by-nc-sa-4.0 sha= c8e7e189d324425c05c4c2f81214041ef4107983"
     }
   ],
   "pending_tasks": [
@@ -75,5 +75,5 @@
     "0xb785a628fdcd534ffe5221f89a41c4a5df45480f367e97b0f2b558f32e785a8f",
     "0x58493eed2040a50698a5f218e82d3df94dbaa1ff7934a94a5d7d50544e5bc545"
   ],
-  "updatedAt": "2026-12-26T19:04:16.709Z"
+  "updatedAt": "2026-12-26T19:04:24.463Z"
 }
