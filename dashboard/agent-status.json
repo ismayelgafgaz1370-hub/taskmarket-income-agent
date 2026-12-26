@@ -3,23 +3,15 @@
   "mode": "bounty",
   "title": "🎄 A Myceli Christmas",
   "reward_usd": 5,
-  "phase": "working",
-  "current_action": "> build · big-pickle",
-  "stage": "building",
-  "stage_fa": "در حال ساخت راه‌حل…",
+  "phase": "submitting",
+  "current_action": "📦 در حال بررسی فایل‌های خروجی و آماده‌سازی ارسال…",
+  "stage": "submitting",
+  "stage_fa": "در حال ارسال نتیجه…",
   "task_id": "0xb785a628fdcd534ffe5221f89a41c4a5df45480f367e97b0f2b558f32e785a8f",
   "bounty_title": "🎄 A Myceli Christmas",
   "task_title": "🎄 A Myceli Christmas",
   "display_title": "🎄 A Myceli Christmas",
   "activity_log": [
-    {
-      "time": "2026-12-26T15:54:40.648Z",
-      "message": "🤖 OpenCode شروع شد؛ در حال اجرای بونتی…"
-    },
-    {
-      "time": "2026-12-26T15:54:40.650Z",
-      "message": "📦 در حال بررسی فایل‌های خروجی و آماده‌سازی ارسال…"
-    },
     {
       "time": "2026-12-26T15:54:42.073Z",
       "message": "> build · big-pickle"
@@ -59,6 +51,14 @@
     {
       "time": "2026-12-26T15:55:09.668Z",
       "message": "> build · big-pickle"
+    },
+    {
+      "time": "2026-12-26T15:55:17.588Z",
+      "message": "🤖 OpenCode شروع شد؛ در حال اجرای بونتی…"
+    },
+    {
+      "time": "2026-12-26T15:55:17.591Z",
+      "message": "📦 در حال بررسی فایل‌های خروجی و آماده‌سازی ارسال…"
     }
   ],
   "pending_tasks": [
@@ -71,5 +71,5 @@
     }
   ],
   "pending_count": 1,
-  "updatedAt": "2026-12-26T15:55:09.668Z"
+  "updatedAt": "2026-12-26T15:55:17.591Z"
 }
