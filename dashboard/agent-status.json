@@ -3,62 +3,62 @@
   "mode": "bounty",
   "title": "Build a Mobile Open-World Game Prototype (GTA-Style, Original City)",
   "reward_usd": 10,
-  "phase": "submitting",
-  "current_action": "📦 در حال بررسی فایل‌های خروجی و آماده‌سازی ارسال…",
-  "stage": "submitting",
-  "stage_fa": "در حال ارسال نتیجه…",
+  "phase": "working",
+  "current_action": "🧪 ساخت راه‌حل تمام شد؛ آماده بررسی خروجی و ارسال.",
+  "stage": "building",
+  "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0xc0a456a9e3ea8211a285f52ac60d62ea3951154a77b57ff41976c3fb4e3d8a6a",
   "bounty_title": "Build a Mobile Open-World Game Prototype (GTA-Style, Original City)",
   "task_title": "Build a Mobile Open-World Game Prototype (GTA-Style, Original City)",
   "display_title": "Build a Mobile Open-World Game Prototype (GTA-Style, Original City)",
   "activity_log": [
     {
-      "time": "2026-12-26T15:38:32.275Z",
-      "message": "$ id; sudo -n true 2>&1 && echo \"sudo ok\" || echo \"no sudo\"; curl -s https://api.github.com/repos/godotengine/godot/releases/tags/4.3-stable | python3 -c \"import sys,json; d=json.load(sys.stdin); print([(a['name'], round(a['size']/1e6,1)) for a in d['assets'] if 'linux.x86_64' in a['name'] or 'export_templates' in a['name']])\""
+      "time": "2026-12-26T15:38:45.422Z",
+      "message": "Gradle 9.9.4"
     },
     {
-      "time": "2026-12-26T15:38:32.275Z",
-      "message": "uid=1001(runner) gid=1001(runner) groups=1001(runner),4(adm),100(users),112(docker),999(systemd-journal)"
+      "time": "2026-12-26T15:38:45.422Z",
+      "message": "------------------------------------------------------------"
     },
     {
-      "time": "2026-12-26T15:38:32.275Z",
-      "message": "sudo ok"
+      "time": "2026-12-26T15:38:45.423Z",
+      "message": "Build time:    2026-12-10 13:31:58 UTC"
     },
     {
-      "time": "2026-12-26T15:38:32.276Z",
-      "message": "[('Godot_v4.3-stable_export_templates.tpz', 1073.2), ('Godot_v4.3-stable_linux.x86_64.zip', 50.3), ('Godot_v4.3-stable_mono_export_templates.tpz', 1002.3)]"
+      "time": "2026-12-26T15:38:45.423Z",
+      "message": "Revision:      2ba2e7612d71111c28a471d1c68e0a7bf8605a7c"
     },
     {
-      "time": "2026-12-26T15:38:32.276Z",
-      "message": "$ mkdir -p /tmp/opencode/godot && cd /tmp/opencode/godot && curl -L --retry 3 -o godot.zip https://github.com/godotengine/godot/releases/download/4.3-stable/Godot_v4.3-stable_linux.x86_64.zip && unzip -q -o godot.zip && chmod +x Godot_v4.3-stable_linux.x86_64 && ./Godot_v4.3-stable_linux.x86_64 --version"
+      "time": "2026-12-26T15:38:45.423Z",
+      "message": "Kotlin:        2.4.21"
     },
     {
-      "time": "2026-12-26T15:38:32.276Z",
-      "message": "% Total    % Received % Xferd  Average Speed  Time    Time    Time   Current"
+      "time": "2026-12-26T15:38:45.423Z",
+      "message": "Groovy:        4.0.33"
     },
     {
-      "time": "2026-12-26T15:38:32.277Z",
-      "message": "Dload  Upload  Total   Spent   Left   Speed"
+      "time": "2026-12-26T15:38:45.424Z",
+      "message": "$ curl -s --max-time 30 \"https://api.github.com/repos/godotengine/godot/releases/tags/4.4.1-stable\" | python3 -c \"import sys,json; d=json.load(sys.stdin); print(d.get('tag_name')); [print(a['name'], a['size']//1048576, 'MB') for a in d.get('assets',[]) if 'linux.x86_64.zip' in a['name'] or 'export_templates' in a['name']]\""
     },
     {
-      "time": "2026-12-26T15:38:32.278Z",
-      "message": "0      0   0      0   0      0      0      0                              0\r  0      0   0      0   0      0      0      0                              0\r  0      0   0      0   0      0      0      0                              0"
+      "time": "2026-12-26T15:38:45.424Z",
+      "message": "4.4.1-stable"
     },
     {
-      "time": "2026-12-26T15:38:32.278Z",
-      "message": "0      0   0      0   0      0      0      0                              0\r100 47.94M 100 47.94M   0      0 174.0M      0                              0\r100 47.94M 100 47.94M   0      0 173.9M      0                              0\r100 47.94M 100 47.94M   0      0 173.8M      0                              0"
+      "time": "2026-12-26T15:38:45.424Z",
+      "message": "Godot_v4.4.1-stable_export_templates.tpz 1150 MB"
     },
     {
-      "time": "2026-12-26T15:38:32.278Z",
-      "message": "4.3.stable.official.77dcf97d8"
+      "time": "2026-12-26T15:38:45.424Z",
+      "message": "Godot_v4.4.1-stable_linux.x86_64.zip 59 MB"
     },
     {
-      "time": "2026-12-26T15:38:39.363Z",
-      "message": "🤖 OpenCode شروع شد؛ در حال اجرای بونتی…"
+      "time": "2026-12-26T15:38:45.425Z",
+      "message": "Godot_v4.4.1-stable_mono_export_templates.tpz 1070 MB"
     },
     {
-      "time": "2026-12-26T15:38:39.465Z",
-      "message": "📦 در حال بررسی فایل‌های خروجی و آماده‌سازی ارسال…"
+      "time": "2026-12-26T15:38:45.425Z",
+      "message": "🧪 ساخت راه‌حل تمام شد؛ آماده بررسی خروجی و ارسال."
     }
   ],
   "pending_tasks": [
@@ -71,5 +71,5 @@
     }
   ],
   "pending_count": 1,
-  "updatedAt": "2026-12-26T15:38:39.465Z"
+  "updatedAt": "2026-12-26T15:38:45.425Z"
 }
