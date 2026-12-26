@@ -4,7 +4,7 @@
   "title": "🎄 A Myceli Christmas",
   "reward_usd": 5,
   "phase": "working",
-  "current_action": "+#*##+:         -%%%%#%@@@@@@@*+...:*%+=*-::#%%%@%%#--+@@%%%=",
+  "current_action": "rembg ok",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0xb785a628fdcd534ffe5221f89a41c4a5df45480f367e97b0f2b558f32e785a8f",
@@ -12,18 +12,6 @@
   "task_title": "🎄 A Myceli Christmas",
   "display_title": "🎄 A Myceli Christmas",
   "activity_log": [
-    {
-      "time": "2026-12-26T18:43:29.874Z",
-      "message": ":**:    +%#%%%@@% -%@@%-+*-*%%%%%@@%%%%%%%@@%%@@@@%%#+"
-    },
-    {
-      "time": "2026-12-26T18:43:29.874Z",
-      "message": "+%###%%%%+ #@@@=   =@@%%%%%%##%%%%%%%%@@@@@%#@*."
-    },
-    {
-      "time": "2026-12-26T18:43:29.874Z",
-      "message": "+@%##%%%%%.-%%#=  :*%%%%%%#####*#%##%%%#@@@@@##*-"
-    },
     {
       "time": "2026-12-26T18:43:29.875Z",
       "message": "*%###%%%%# *@#.  -%%%%%%######*##*#######@@%%#**#+"
@@ -59,6 +47,18 @@
     {
       "time": "2026-12-26T18:43:29.877Z",
       "message": "+#*##+:         -%%%%#%@@@@@@@*+...:*%+=*-::#%%%@%%#--+@@%%%="
+    },
+    {
+      "time": "2026-12-26T18:44:13.275Z",
+      "message": "$ pip install --quiet \"rembg[cpu]\" 2>&1 | tail -5; python3 -c \"from rembg import remove, new_session; print('rembg ok')\""
+    },
+    {
+      "time": "2026-12-26T18:44:13.344Z",
+      "message": "2026-12-26 18:43:42.730194118 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at \"/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171\" because filename \"5620e0c7-8062-4dce-aeb7-520c7ef76171\" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+"
+    },
+    {
+      "time": "2026-12-26T18:44:13.460Z",
+      "message": "rembg ok"
     }
   ],
   "pending_tasks": [
@@ -72,5 +72,5 @@
   ],
   "pending_count": 1,
   "failed_bounties": [],
-  "updatedAt": "2026-12-26T18:43:29.877Z"
+  "updatedAt": "2026-12-26T18:44:13.461Z"
 }
