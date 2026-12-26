@@ -88,7 +88,7 @@ Rules:
 2. Work only inside this workspace.
 3. Build the actual deliverable, not an explanation of how to build it.
 4. Run relevant tests/checks when possible.
-5. Put a concise human-readable summary in DELIVERABLE.md.
+5. Put a concise human-readable summary in DELIVERABLE.md.\n6. If the task asks for a screenshot, visual, chart, diagram, UI, or game, create the requested visual artifact. For HTML/UI/game work, create a runnable index.html. For charts, prefer a PNG/SVG chart plus the source data. If a screenshot is useful, use `npx playwright screenshot file://$PWD/index.html screenshot.png` after creating the page.\n7. Use the available worker tools: Node/HTML/JS, Python (including matplotlib/Pillow when available), and Playwright Chromium for screenshots.\n8. Keep visual artifacts in the workspace with clear names such as screenshot.png, chart.png, diagram.png, or index.html.
 6. Keep all files needed by the requester inside this workspace.
 7. Do not use credentials, private keys, or hidden environment values.
 8. When the task is impossible to complete reliably, exit non-zero rather than fabricating a result.
@@ -150,16 +150,57 @@ function publishWorktree(workDir, task) {
   return { branch, url, capture };
 }
 
+function acceptedArtifacts(task) {
+  return task.acceptedArtifacts || task.accepted_artifacts || task.deliverable?.artifacts || [];
+}
+
+function artifactKinds(task) {
+  return acceptedArtifacts(task).map(a => a.kind || a.type).filter(Boolean);
+}
+
+function acceptedFileTypes(task) {
+  return acceptedArtifacts(task)
+    .filter(a => (a.kind || a.type) === "file")
+    .flatMap(a => a.types || []);
+}
+
+function findVisual(workDir) {
+  const candidates = ["screenshot.png", "chart.png", "diagram.png", "game.png", "preview.png", "index.png"];
+  for (const f of candidates) if (existsSync(join(workDir, f))) return join(workDir, f);
+  return null;
+}
+
 function submitDeliverable(task, workDir) {
   const manifest = makeJsonManifest(workDir, task);
-  const published = publishWorktree(workDir, task);
-  return cli([
-    "task", "submit", task.id,
-    "--file", manifest,
-    "--link", published.url,
-    "--capture", published.capture,
-    "--role", "final"
-  ]);
+  const kinds = artifactKinds(task);
+  const fileTypes = acceptedFileTypes(task);
+  const args = ["task", "submit", task.id];
+  const fileRequired = acceptedArtifacts(task).some(a => (a.kind || a.type) === "file" && a.required !== false);
+  const imageAllowed = fileTypes.includes("image");
+  const jsonAllowed = fileTypes.includes("json");
+  const visual = findVisual(workDir);
+
+  // A file artifact is required by some tasks. Match the task's accepted file types exactly.
+  if (fileRequired || jsonAllowed) {
+    if (jsonAllowed) args.push("--file", manifest);
+    else if (imageAllowed && visual) args.push("--file", visual);
+    else if (fileRequired) throw new Error("Task requires a file artifact, but no accepted file type was produced.");
+  }
+  if (imageAllowed && visual && !args.includes(visual)) {
+    args.push("--file", visual);
+  }
+
+  if (kinds.includes("web_link")) {
+    const published = publishWorktree(workDir, task);
+    args.push("--link", published.url, "--capture", published.capture);
+  }
+
+  if (!args.includes("--file") && !kinds.includes("web_link")) {
+    throw new Error("No compatible accepted artifact was produced for this task.");
+  }
+
+  args.push("--role", "final");
+  return cli(args);
 }
 
 async function workClaim(task) {
