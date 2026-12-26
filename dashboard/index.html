@@ -18,7 +18,7 @@ button{border:0;border-radius:9px;padding:8px 11px;background:#253149;color:#fff
 a{color:#72b7ff;text-decoration:none}.addrbox{display:flex;gap:7px;align-items:stretch;margin-top:8px}
 .addrbox .small{flex:1;background:#0d1119;border:1px solid #30394a;border-radius:9px;padding:9px}
 .statgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(145px,1fr));gap:8px;margin-top:9px}.mini{background:#0d1119;border-radius:11px;padding:10px}.mini b{font-size:19px}
-.taskdesc{white-space:pre-wrap;line-height:1.65;max-height:430px;overflow:auto;background:#0d1119;border-radius:11px;padding:12px;margin-top:10px}
+
 details{margin-top:10px}summary{cursor:pointer;color:#aab3c2;font-size:13px}
 </style></head>
 <body><main>
@@ -39,8 +39,8 @@ details{margin-top:10px}summary{cursor:pointer;color:#aab3c2;font-size:13px}
 </section>
 
 <section class="card">
-<div class="row"><div><div class="label">📋 جزئیات کامل تسک فعال</div><div id="taskMeta" class="small">در حال دریافت…</div></div></div>
-<div id="taskDescription" class="taskdesc">در حال دریافت جزئیات…</div>
+<div class="label">📋 تسک در حال کار</div>
+<div id="taskMeta" class="value" style="font-size:16px">—</div>
 </section>
 
 <div class="grid">
@@ -113,11 +113,10 @@ async function load(){
  const c=candidates.find(x=>x.id===taskId)||{};
  const mode=a.mode||c.mode||"";
  const title=a.title||c.title||"تسک فعالی نیست";
- const desc=a.description||c.description||"جزئیات کامل این تسک هنوز در داشبورد منتشر نشده است.";
+ 
  $("currentTask").textContent=title;
  $("mode").textContent=mode==="claim"?"Claim":mode==="bounty"?"Bounty":"—";
- $("taskMeta").innerHTML=taskId?(("نوع: <b>"+escapeHtml(mode||"—")+"</b> · پاداش: <b>$"+fa(a.reward_usd??c.reward_usd)+"</b> · مرحله: <b>"+escapeHtml(a.stage||s.stage||"—")+"</b><br><span class='small'>"+escapeHtml(taskId)+"</span>")):"تسک فعالی نیست";
- $("taskDescription").textContent=taskId?desc:"در حال حاضر تسک فعالی وجود ندارد.";
+ $("taskMeta").textContent=title;
  const stage=String(a.stage||s.stage||"").toLowerCase();
  let current=s.stage_fa||"در حال اجرای Agent…";
  if(mode==="bounty"&&stage==="building")current="در حال ساخت راه‌حل Bounty";
