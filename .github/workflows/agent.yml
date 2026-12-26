@@ -1,4 +1,4 @@
-# Taskmarket Income Agent workflow
+# Taskmarket Income Agent
 name: Taskmarket Income Agent
 on:
   workflow_dispatch:
@@ -133,7 +133,7 @@ jobs:
           CI: "1"
         run: npm run monitor
       - name: Execute claimed task
-        if: hashFiles('dashboard/active-task.json') != ''
+        if: hashFiles('dashboard/active-task.json') != '' || hashFiles('dashboard/claim-task.json') != ''
         run: node scripts/run-agent.mjs
       - name: Monitor after execution
         if: always()
@@ -159,9 +159,6 @@ jobs:
           if git diff --cached --quiet; then exit 0; fi
           git commit -m "chore: update multi-network Taskmarket dashboard"
           git fetch origin main
-          # Dashboard JSON is generated state. Rebase can conflict when another
-          # scheduled run updated the same files, so refresh onto the latest main
-          # and commit the current generated dashboard as a fresh snapshot.
           git reset --soft origin/main
           git reset -- dashboard/*.json 2>/dev/null || true
           git add dashboard/*.json
