@@ -4,7 +4,7 @@
   "title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
   "reward_usd": 5,
   "phase": "working",
-  "current_action": "4 failed, 7 passed in 2.65s",
+  "current_action": ")",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x2798981204004ccc1fad2b0b89e2ca9190e64cac0083d436452e279cd49f8896",
@@ -13,52 +13,52 @@
   "display_title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
   "activity_log": [
     {
-      "time": "2026-12-26T21:52:12.584Z",
-      "message": "File \"<frozen runpy>\", line 88, in _run_code"
+      "time": "2026-12-26T21:52:32.809Z",
+      "message": "+++ /home/runner/work/taskmarket-income-agent/taskmarket-income-agent/audio_suite/src/audio_suite/batch.py"
     },
     {
-      "time": "2026-12-26T21:52:12.584Z",
-      "message": "File \"/home/runner/work/taskmarket-income-agent/taskmarket-income-agent/audio_suite/src/audio_suite/cli.py\", line 13, in <module>"
+      "time": "2026-12-26T21:52:32.809Z",
+      "message": "@@ -63,8 +63,10 @@"
     },
     {
-      "time": "2026-12-26T21:52:12.584Z",
-      "message": "import numpy as np"
+      "time": "2026-12-26T21:52:32.809Z",
+      "message": "if \"pipeline\" in clean and clean[\"pipeline\"]:"
     },
     {
-      "time": "2026-12-26T21:52:12.584Z",
-      "message": "ModuleNotFoundError: No module named 'numpy'"
+      "time": "2026-12-26T21:52:32.809Z",
+      "message": "row_pipeline = str(clean[\"pipeline\"]).strip().lower()"
     },
     {
-      "time": "2026-12-26T21:52:12.585Z",
-      "message": "assert 1 == 0"
+      "time": "2026-12-26T21:52:32.809Z",
+      "message": "else:"
     },
     {
-      "time": "2026-12-26T21:52:12.585Z",
-      "message": "+  where 1 = CompletedProcess(args=['/usr/bin/python3', '-m', 'audio_suite.cli', 'generate', '--batch', '/home/runner/work/taskmark...c/audio_suite/cli.py\", line 13, in <module>\\n    import numpy as np\\nModuleNotFoundError: No module named \\'numpy\\'\\n').returncode"
+      "time": "2026-12-26T21:52:32.810Z",
+      "message": "row_pipeline = pipeline"
     },
     {
-      "time": "2026-12-26T21:52:12.585Z",
-      "message": "FAILED tests/test_suite.py::test_music_loop_seam_is_smooth - assert 0.2516818046569824 < 0.03546152450144291"
+      "time": "2026-12-26T21:52:32.810Z",
+      "message": "+if not row_pipeline:"
     },
     {
-      "time": "2026-12-26T21:52:12.585Z",
-      "message": "+  where 0.03546152450144291 = max(0.02, (0.005910254083573818 * 6))"
+      "time": "2026-12-26T21:52:32.810Z",
+      "message": "+    raise BatchError(f\"row {index}: missing 'pipeline' field (or pass --pipeline on the CLI)\")"
     },
     {
-      "time": "2026-12-26T21:52:12.585Z",
-      "message": "FAILED tests/test_suite.py::test_deterministic_with_same_seed - assert not True"
+      "time": "2026-12-26T21:52:32.810Z",
+      "message": "if row_pipeline not in VALID_PIPELINES:"
     },
     {
-      "time": "2026-12-26T21:52:12.586Z",
-      "message": "+  where True = <function array_equal at 0x7ff360b105f0>(array([0.0000000e+00, 7.4511045e-05, 2.9649647e-04, ..., 3.8718161e-05,\\n       1.6367319e-05, 0.0000000e+00], shape=(57600,), dtype=float32), array([0.0000000e+00, 7.4511045e-05, 2.9649647e-04, ..., 3.8718161e-05,\\n       1.6367319e-05, 0.0000000e+00], shape=(57600,), dtype=float32))"
+      "time": "2026-12-26T21:52:32.810Z",
+      "message": "raise BatchError("
     },
     {
-      "time": "2026-12-26T21:52:12.586Z",
-      "message": "+    where <function array_equal at 0x7ff360b105f0> = np.array_equal"
+      "time": "2026-12-26T21:52:32.811Z",
+      "message": "f\"row {index}: unknown pipeline {row_pipeline!r}; expected one of {', '.join(VALID_PIPELINES)}\""
     },
     {
-      "time": "2026-12-26T21:52:12.586Z",
-      "message": "4 failed, 7 passed in 2.65s"
+      "time": "2026-12-26T21:52:32.811Z",
+      "message": ")"
     }
   ],
   "pending_tasks": [
@@ -74,5 +74,5 @@
   "failed_bounties": [
     "0x58493eed2040a50698a5f218e82d3df94dbaa1ff7934a94a5d7d50544e5bc545"
   ],
-  "updatedAt": "2026-12-26T21:52:12.586Z"
+  "updatedAt": "2026-12-26T21:52:32.811Z"
 }
