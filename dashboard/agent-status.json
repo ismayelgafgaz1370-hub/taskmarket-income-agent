@@ -4,7 +4,7 @@
   "title": "😂 Recreate Your Favorite Meme with Myceli",
   "reward_usd": 5,
   "phase": "working",
-  "current_action": "myceli_blinking_guy_clean.png (2000, 2000) RGB",
+  "current_action": "tesseract: None",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x58493eed2040a50698a5f218e82d3df94dbaa1ff7934a94a5d7d50544e5bc545",
@@ -12,30 +12,6 @@
   "task_title": "😂 Recreate Your Favorite Meme with Myceli",
   "display_title": "😂 Recreate Your Favorite Meme with Myceli",
   "activity_log": [
-    {
-      "time": "2026-12-26T21:42:16.601Z",
-      "message": "stroke-linejoin=\"round\" opacity=\"0.85\"/>"
-    },
-    {
-      "time": "2026-12-26T21:42:16.601Z",
-      "message": "<path d=\"M880 1180 L1000 1330 L1120 1180\" fill=\"none\" stroke=\"{BROWN_DK}\" stroke-width=\"6\""
-    },
-    {
-      "time": "2026-12-26T21:42:16.601Z",
-      "message": "stroke-linejoin=\"round\"/>"
-    },
-    {
-      "time": "2026-12-26T21:42:16.601Z",
-      "message": "<path d=\"M730 1530 L1270 1530 L1280 1595 L720 1595 Z\" fill=\"{BROWN_DK}\" stroke=\"#2E2118\" stroke-width=\"7\"/>"
-    },
-    {
-      "time": "2026-12-26T21:42:27.868Z",
-      "message": "$ python3 - <<'PY'"
-    },
-    {
-      "time": "2026-12-26T21:42:27.868Z",
-      "message": "from PIL import Image"
-    },
     {
       "time": "2026-12-26T21:42:27.868Z",
       "message": "for name in ['myceli_blinking_guy_captioned.png','myceli_blinking_guy_clean.png']:"
@@ -59,6 +35,30 @@
     {
       "time": "2026-12-26T21:42:27.869Z",
       "message": "myceli_blinking_guy_clean.png (2000, 2000) RGB"
+    },
+    {
+      "time": "2026-12-26T21:42:28.593Z",
+      "message": "$ cd /home/runner/work/taskmarket-income-agent/taskmarket-income-agent && python3 -c \""
+    },
+    {
+      "time": "2026-12-26T21:42:28.594Z",
+      "message": "# quick sanity: check clean image has no obvious text by sampling - but easier to use tesseract if present"
+    },
+    {
+      "time": "2026-12-26T21:42:28.594Z",
+      "message": "import shutil, subprocess"
+    },
+    {
+      "time": "2026-12-26T21:42:28.594Z",
+      "message": "print('tesseract:', shutil.which('tesseract'))"
+    },
+    {
+      "time": "2026-12-26T21:42:28.595Z",
+      "message": "\""
+    },
+    {
+      "time": "2026-12-26T21:42:28.595Z",
+      "message": "tesseract: None"
     }
   ],
   "pending_tasks": [
@@ -72,5 +72,5 @@
   ],
   "pending_count": 1,
   "failed_bounties": [],
-  "updatedAt": "2026-12-26T21:42:27.869Z"
+  "updatedAt": "2026-12-26T21:42:28.595Z"
 }
