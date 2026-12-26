@@ -4,7 +4,7 @@
   "title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
   "reward_usd": 5,
   "phase": "working",
-  "current_action": "⏳ OpenCode هنوز در حال کار است؛ 0 دقیقه از آخرین خروجی گذشته…",
+  "current_action": "}",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x2798981204004ccc1fad2b0b89e2ca9190e64cac0083d436452e279cd49f8896",
@@ -13,52 +13,52 @@
   "display_title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
   "activity_log": [
     {
-      "time": "2026-12-26T21:54:52.870Z",
-      "message": "warm_start = time.perf_counter()"
+      "time": "2026-12-26T21:55:18.991Z",
+      "message": "{"
     },
     {
-      "time": "2026-12-26T21:54:52.870Z",
-      "message": "audio2, sr2 = backends.generate_tts(text, \"kokoro-82m-v1.0-onnx\", 42, models_dir)"
-    },
-    {
-      "time": "2026-12-26T21:54:52.870Z",
-      "message": "warm = time.perf_counter() - warm_start"
-    },
-    {
-      "time": "2026-12-26T21:54:52.870Z",
-      "message": "+norm_start = time.perf_counter()"
-    },
-    {
-      "time": "2026-12-26T21:54:52.870Z",
-      "message": "normalized, before, after = loudness.normalize_lufs(audio2, sr2, -14.0)"
-    },
-    {
-      "time": "2026-12-26T21:54:52.870Z",
-      "message": "-warm_total = warm + (time.perf_counter() - warm_start - warm)"
-    },
-    {
-      "time": "2026-12-26T21:54:52.871Z",
-      "message": "+warm_total = warm + (time.perf_counter() - norm_start)"
-    },
-    {
-      "time": "2026-12-26T21:54:52.871Z",
-      "message": "results.append({"
-    },
-    {
-      "time": "2026-12-26T21:54:52.871Z",
+      "time": "2026-12-26T21:55:18.991Z",
       "message": "\"pipeline\": \"tts (kokoro-82m-v1.0-onnx, warm synthesis + LUFS norm)\","
     },
     {
-      "time": "2026-12-26T21:54:52.871Z",
-      "message": "\"audio_seconds\": round(len(normalized) / sr2, 2),"
+      "time": "2026-12-26T21:55:18.992Z",
+      "message": "\"audio_seconds\": 14.91,"
     },
     {
-      "time": "2026-12-26T21:54:52.871Z",
-      "message": "\"generation_seconds\": round(warm, 3),"
+      "time": "2026-12-26T21:55:18.992Z",
+      "message": "\"generation_seconds\": 10.241,"
     },
     {
-      "time": "2026-12-26T21:55:08.295Z",
-      "message": "⏳ OpenCode هنوز در حال کار است؛ 0 دقیقه از آخرین خروجی گذشته…"
+      "time": "2026-12-26T21:55:18.992Z",
+      "message": "\"total_seconds\": 10.286,"
+    },
+    {
+      "time": "2026-12-26T21:55:18.992Z",
+      "message": "\"seconds_per_minute_of_audio\": 41.39,"
+    },
+    {
+      "time": "2026-12-26T21:55:18.992Z",
+      "message": "\"realtime_factor\": 1.45,"
+    },
+    {
+      "time": "2026-12-26T21:55:18.993Z",
+      "message": "\"loudness_before\": -21.89,"
+    },
+    {
+      "time": "2026-12-26T21:55:18.993Z",
+      "message": "\"loudness_after\": -14.04"
+    },
+    {
+      "time": "2026-12-26T21:55:18.993Z",
+      "message": "}"
+    },
+    {
+      "time": "2026-12-26T21:55:18.993Z",
+      "message": "]"
+    },
+    {
+      "time": "2026-12-26T21:55:18.993Z",
+      "message": "}"
     }
   ],
   "pending_tasks": [
@@ -74,5 +74,5 @@
   "failed_bounties": [
     "0x58493eed2040a50698a5f218e82d3df94dbaa1ff7934a94a5d7d50544e5bc545"
   ],
-  "updatedAt": "2026-12-26T21:55:08.295Z"
+  "updatedAt": "2026-12-26T21:55:18.993Z"
 }
