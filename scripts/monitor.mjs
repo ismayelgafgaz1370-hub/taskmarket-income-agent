@@ -40,10 +40,28 @@ if(existsSync(activePath)){
     const actions=task.pendingActions??[];
     const settle=actions.find(a=>["settle_lapsed_review","settle"].includes(a.action));
     const submit=actions.find(a=>a.action==="submit"&&a.role==="worker");
-    if(settle) save(activePath,{...active,network,status:"paid_or_settled",stage:"settled",settlement:(cli(network,["task","settle",active.task_id]).data??{}),updatedAt:new Date().toISOString()});
-    else save(activePath,{...active,network,status:task.status??active.status,stage:submit?"claimed_ready_to_execute":"submitted_waiting_review",pendingActions:actions,reward_usd:Number(task.reward??0)/1e6,updatedAt:new Date().toISOString()});
-  }catch(e){save("dashboard/agent-status.json",{stage:"monitor_error",stage_fa:"خطا در پایش تسک فعال",task_id:active.task_id,network,error:String(e.message??e),updatedAt:new Date().toISOString()});}
-  process.exit(0);
+    const submitted=active.status==="submitted"||active.status==="submitted_waiting_review"||active.submittedAt;
+    if(settle){
+      save(activePath,{...active,network,status:"paid_or_settled",stage:"settled",settlement:(cli(network,["task","settle",active.task_id]).data??{}),updatedAt:new Date().toISOString()});
+    }else if(submitted && !submit){
+      // A submitted task is now a waiting/settlement slot, not the active worker slot.
+      // Keep tracking it, but immediately free the worker slot for the next task.
+      const p="dashboard/submitted-tasks.json";
+      let list=[];
+      try{list=JSON.parse(readFileSync(p,"utf8")); if(!Array.isArray(list)) list=[];}catch{}
+      const item={...active,network,status:"submitted_waiting_review",stage:"waiting_for_review_or_payment",pendingActions:actions,reward_usd:Number(task.reward??active.reward_usd??0)/1e6,updatedAt:new Date().toISOString()};
+      list=[...list.filter(x=>x.task_id!==active.task_id),item];
+      save(p,list);
+      writeFileSync(activePath,"",{flag:"w"});
+      // Continue into the normal scan below instead of exiting: the next task
+      // can be selected in this same workflow cycle.
+      tryClaimWhileBusy();
+    }else{
+      save(activePath,{...active,network,status:task.status??active.status,stage:submit?"claimed_ready_to_execute":"submitted_waiting_review",pendingActions:actions,reward_usd:Number(task.reward??0)/1e6,updatedAt:new Date().toISOString()});
+      process.exit(0);
+    }
+  }catch(e){save("dashboard/agent-status.json",{stage:"monitor_error",stage_fa:"خطا در پایش تسک فعال",task_id:active.task_id,network,error:String(e.message??e),updatedAt:new Date().toISOString()}); process.exit(1);}
+  if(existsSync(activePath)) process.exit(0);
 }
 
 execFileSync("node",["src/scan.mjs"],{stdio:"inherit",env:process.env});
