@@ -48,6 +48,11 @@ function tryClaimWhileBusy(){
 
 if(existsSync(activePath)){
   const active=JSON.parse(readFileSync(activePath,"utf8"));
+  // Release stale state for tasks already marked unrecoverable.
+  if(failedIds().has(active.task_id)) {
+    unlinkSync(activePath);
+    save("dashboard/agent-status.json",{stage:"released_failed_task",stage_fa:"تسک ناموفق آزاد شد؛ جستجوی تسک بعدی",task_id:active.task_id,updatedAt:new Date().toISOString()});
+  } else {
   tryClaimWhileBusy();
   const network=active.network??"base";
   try{
@@ -83,6 +88,7 @@ if(existsSync(activePath)){
     }
   }catch(e){save("dashboard/agent-status.json",{stage:"monitor_error",stage_fa:"خطا در پایش تسک فعال",task_id:active.task_id,network,error:String(e.message??e),updatedAt:new Date().toISOString()}); process.exit(1);}
   if(existsSync(activePath)) process.exit(0);
+  }
 }
 
 execFileSync("node",["src/scan.mjs"],{stdio:"inherit",env:process.env});
