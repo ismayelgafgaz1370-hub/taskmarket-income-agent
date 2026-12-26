@@ -3,19 +3,15 @@
   "mode": "bounty",
   "title": "Keep a small shop open for three days",
   "reward_usd": 2,
-  "phase": "working",
-  "current_action": "> build · big-pickle",
-  "stage": "building",
-  "stage_fa": "در حال ساخت راه‌حل…",
+  "phase": "failed",
+  "current_action": "⏭️ بیش از ۱۰ دقیقه هیچ پیشرفتی از OpenCode دریافت نشد؛ این بونتی گیر کرده، متوقف و از صف رد می‌شود.",
+  "stage": "execution_error",
+  "stage_fa": "اجرای تسک با خطا متوقف شد",
   "task_id": "0xa431d6ed770a7f9f9238101ff1cef0cd51869e09ed83f02e94cf79cb0fbedea1",
   "bounty_title": "Keep a small shop open for three days",
   "task_title": "Keep a small shop open for three days",
   "display_title": "Keep a small shop open for three days",
   "activity_log": [
-    {
-      "time": "2026-12-26T19:15:59.733Z",
-      "message": "published gain dB @1k 0.6977043960894278"
-    },
     {
       "time": "2026-12-26T19:26:01.233Z",
       "message": "⏭️ بیش از ۱۰ دقیقه هیچ پیشرفتی از OpenCode دریافت نشد؛ این بونتی گیر کرده، متوقف و از صف رد می‌شود."
@@ -59,6 +55,10 @@
     {
       "time": "2026-12-26T19:47:13.193Z",
       "message": "> build · big-pickle"
+    },
+    {
+      "time": "2026-12-26T19:57:42.294Z",
+      "message": "⏭️ بیش از ۱۰ دقیقه هیچ پیشرفتی از OpenCode دریافت نشد؛ این بونتی گیر کرده، متوقف و از صف رد می‌شود."
     }
   ],
   "pending_tasks": [
@@ -76,5 +76,5 @@
     "0x58493eed2040a50698a5f218e82d3df94dbaa1ff7934a94a5d7d50544e5bc545",
     "0x2798981204004ccc1fad2b0b89e2ca9190e64cac0083d436452e279cd49f8896"
   ],
-  "updatedAt": "2026-12-26T19:47:13.193Z"
+  "updatedAt": "2026-12-26T19:57:42.294Z"
 }
