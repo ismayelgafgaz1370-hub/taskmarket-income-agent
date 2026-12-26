@@ -4,7 +4,7 @@
   "title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
   "reward_usd": 5,
   "phase": "working",
-  "current_action": "pipe = AceStepPipeline.from_pretrained(source, dtype=dtype)",
+  "current_action": "pipe = MossSoundEffectPipeline.from_pretrained(source, torch_dtype=dtype, device=device)",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x2798981204004ccc1fad2b0b89e2ca9190e64cac0083d436452e279cd49f8896",
@@ -13,52 +13,52 @@
   "display_title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
   "activity_log": [
     {
-      "time": "2026-12-26T21:56:01.902Z",
+      "time": "2026-12-26T21:56:09.581Z",
       "message": "+++ /home/runner/work/taskmarket-income-agent/taskmarket-income-agent/audio_suite/src/audio_suite/backends.py"
     },
     {
-      "time": "2026-12-26T21:56:01.902Z",
-      "message": "@@ -67,9 +67,9 @@"
+      "time": "2026-12-26T21:56:09.582Z",
+      "message": "@@ -99,9 +99,9 @@"
     },
     {
-      "time": "2026-12-26T21:56:01.902Z",
-      "message": "raise ModelError("
+      "time": "2026-12-26T21:56:09.582Z",
+      "message": "\"moss-soundeffect-v2.0 requires optional packages (torch and the official \""
     },
     {
-      "time": "2026-12-26T21:56:01.903Z",
-      "message": "\"acestep-v15-turbo requires optional packages: pip install 'torch' 'diffusers>=0.43.0' 'accelerate'. \""
+      "time": "2026-12-26T21:56:09.582Z",
+      "message": "\"moss_soundeffect_v2 package from https://github.com/OpenMOSS/MOSS-TTS). \""
     },
     {
-      "time": "2026-12-26T21:56:01.903Z",
-      "message": "\"Alternatively use --model dsp-music-v1 (no weights, CPU-only).\""
+      "time": "2026-12-26T21:56:09.582Z",
+      "message": "\"Alternatively use --model dsp-sfx-v1 (no weights, CPU-only).\""
     },
     {
-      "time": "2026-12-26T21:56:01.903Z",
+      "time": "2026-12-26T21:56:09.582Z",
       "message": ") from exc"
     },
     {
-      "time": "2026-12-26T21:56:01.903Z",
-      "message": "-local = models_dir_for(\"acestep\") / \"acestep-v15-turbo\""
+      "time": "2026-12-26T21:56:09.583Z",
+      "message": "-local = models_dir_for(\"moss\") / \"MOSS-SoundEffect-v2.0\""
     },
     {
-      "time": "2026-12-26T21:56:01.903Z",
-      "message": "+local = (models_dir or default_models_dir()) / \"acestep-v15-turbo\""
+      "time": "2026-12-26T21:56:09.583Z",
+      "message": "+local = (models_dir or default_models_dir()) / \"MOSS-SoundEffect-v2.0\""
     },
     {
-      "time": "2026-12-26T21:56:01.904Z",
-      "message": "source = str(local) if (local / \"model_index.json\").is_file() else os.environ.get("
+      "time": "2026-12-26T21:56:09.583Z",
+      "message": "source = str(local) if (local / \"config.json\").is_file() else \"OpenMOSS-Team/MOSS-SoundEffect-v2.0\""
     },
     {
-      "time": "2026-12-26T21:56:01.904Z",
-      "message": "\"AUDIO_SUITE_ACESTEP_REPO\", \"ACE-Step/acestep-v15-turbo\")"
+      "time": "2026-12-26T21:56:09.583Z",
+      "message": "device = \"cuda\" if torch.cuda.is_available() else \"cpu\""
     },
     {
-      "time": "2026-12-26T21:56:01.904Z",
-      "message": "dtype = torch.float32 if not torch.cuda.is_available() else torch.bfloat16"
+      "time": "2026-12-26T21:56:09.583Z",
+      "message": "dtype = torch.bfloat16 if device == \"cuda\" else torch.float32"
     },
     {
-      "time": "2026-12-26T21:56:01.904Z",
-      "message": "pipe = AceStepPipeline.from_pretrained(source, dtype=dtype)"
+      "time": "2026-12-26T21:56:09.584Z",
+      "message": "pipe = MossSoundEffectPipeline.from_pretrained(source, torch_dtype=dtype, device=device)"
     }
   ],
   "pending_tasks": [
@@ -74,5 +74,5 @@
   "failed_bounties": [
     "0x58493eed2040a50698a5f218e82d3df94dbaa1ff7934a94a5d7d50544e5bc545"
   ],
-  "updatedAt": "2026-12-26T21:56:01.904Z"
+  "updatedAt": "2026-12-26T21:56:09.584Z"
 }
