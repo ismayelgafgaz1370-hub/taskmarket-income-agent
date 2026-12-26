@@ -4,7 +4,7 @@
   "title": "😂 Recreate Your Favorite Meme with Myceli",
   "reward_usd": 5,
   "phase": "working",
-  "current_action": "/bin/bash: -c: line 1: `curl -sL \"https://www.myceliumfinance.com/\" | grep -ioE 'https?://[^\"\\' ]+\\.(png|jpg|svg|webp)[^\"\\' ]*' | sort -u | head -20'",
+  "current_action": "https://www.myceliumfinance.com/og-image.jpg?v=2\\",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x58493eed2040a50698a5f218e82d3df94dbaa1ff7934a94a5d7d50544e5bc545",
@@ -13,52 +13,52 @@
   "display_title": "😂 Recreate Your Favorite Meme with Myceli",
   "activity_log": [
     {
-      "time": "2026-12-26T21:28:07.413Z",
-      "message": "# try to extract any embedded text metadata"
+      "time": "2026-12-26T21:28:15.416Z",
+      "message": "# re.findall gives partials; better do full match"
     },
     {
-      "time": "2026-12-26T21:28:07.414Z",
-      "message": "from PIL import Image"
+      "time": "2026-12-26T21:28:15.417Z",
+      "message": "urls = re.findall(r'''((?:https?://|/)[^\\s\"'()]+\\.(?:png|jpg|jpeg|svg|webp)(?:\\?[^\\s\"'()]*)?)''', html, re.I)"
     },
     {
-      "time": "2026-12-26T21:28:07.414Z",
-      "message": "img=Image.open('/tmp/myceli_branding_guide.png')"
+      "time": "2026-12-26T21:28:15.417Z",
+      "message": "for u in sorted(set(urls))[:30]:"
     },
     {
-      "time": "2026-12-26T21:28:07.415Z",
-      "message": "print(img.info.keys())"
+      "time": "2026-12-26T21:28:15.418Z",
+      "message": "print(u)"
     },
     {
-      "time": "2026-12-26T21:28:07.416Z",
+      "time": "2026-12-26T21:28:15.419Z",
       "message": "PY"
     },
     {
-      "time": "2026-12-26T21:28:07.417Z",
-      "message": "dict_keys([])"
+      "time": "2026-12-26T21:28:15.419Z",
+      "message": "/_next/image?url=%2Fbrand%2Fmyc_logo.png"
     },
     {
-      "time": "2026-12-26T21:28:10.857Z",
-      "message": "$ curl -sL \"https://www.myceliumfinance.com/brand\" | grep -ioE 'https?://[^\"\\' ]+\\.(png|jpg|svg|webp)[^\"\\' ]*|/[^\"\\' ]+\\.(png|jpg|svg|webp)[^\"\\' ]*' | head -30"
+      "time": "2026-12-26T21:28:15.420Z",
+      "message": "/apple-touch-icon.png"
     },
     {
-      "time": "2026-12-26T21:28:10.858Z",
-      "message": "/bin/bash: -c: line 1: syntax error near unexpected token `('"
+      "time": "2026-12-26T21:28:15.421Z",
+      "message": "/brand/hero-forest.webp"
     },
     {
-      "time": "2026-12-26T21:28:10.858Z",
-      "message": "/bin/bash: -c: line 1: `curl -sL \"https://www.myceliumfinance.com/brand\" | grep -ioE 'https?://[^\"\\' ]+\\.(png|jpg|svg|webp)[^\"\\' ]*|/[^\"\\' ]+\\.(png|jpg|svg|webp)[^\"\\' ]*' | head -30'"
+      "time": "2026-12-26T21:28:15.421Z",
+      "message": "/icon-192.png"
     },
     {
-      "time": "2026-12-26T21:28:11.675Z",
-      "message": "$ curl -sL \"https://www.myceliumfinance.com/\" | grep -ioE 'https?://[^\"\\' ]+\\.(png|jpg|svg|webp)[^\"\\' ]*' | sort -u | head -20"
+      "time": "2026-12-26T21:28:15.422Z",
+      "message": "/icon-32.png"
     },
     {
-      "time": "2026-12-26T21:28:11.676Z",
-      "message": "/bin/bash: -c: line 1: syntax error near unexpected token `('"
+      "time": "2026-12-26T21:28:15.422Z",
+      "message": "https://www.myceliumfinance.com/og-image.jpg?v=2"
     },
     {
-      "time": "2026-12-26T21:28:11.677Z",
-      "message": "/bin/bash: -c: line 1: `curl -sL \"https://www.myceliumfinance.com/\" | grep -ioE 'https?://[^\"\\' ]+\\.(png|jpg|svg|webp)[^\"\\' ]*' | sort -u | head -20'"
+      "time": "2026-12-26T21:28:15.423Z",
+      "message": "https://www.myceliumfinance.com/og-image.jpg?v=2\\"
     }
   ],
   "pending_tasks": [
@@ -72,5 +72,5 @@
   ],
   "pending_count": 1,
   "failed_bounties": [],
-  "updatedAt": "2026-12-26T21:28:11.677Z"
+  "updatedAt": "2026-12-26T21:28:15.423Z"
 }
