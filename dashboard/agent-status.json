@@ -4,7 +4,7 @@
   "title": "😂 Recreate Your Favorite Meme with Myceli",
   "reward_usd": 5,
   "phase": "working",
-  "current_action": "✱ Grep \"x\\.com|twitter|X_|post\" in /home/runner/work/taskmarket-income-agent/taskmarket-income-agent/dashboard · 3 matches",
+  "current_action": "391:- Load [task-drops.md](reference/task-drops.md) when a task belongs to a Task Drop, when you group tasks you post with `--task-drop` or `--new-task-drop`, or when you subscribe an email to drop alerts (`taskmarket drops`).",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x58493eed2040a50698a5f218e82d3df94dbaa1ff7934a94a5d7d50544e5bc545",
@@ -13,52 +13,52 @@
   "display_title": "😂 Recreate Your Favorite Meme with Myceli",
   "activity_log": [
     {
-      "time": "2026-12-26T18:55:42.206Z",
-      "message": "/usr/bin/google-chrome"
+      "time": "2026-12-26T18:55:45.577Z",
+      "message": "drwxr-x--- 16 runner runner 4096 Dec 26 18:44 .."
     },
     {
-      "time": "2026-12-26T18:55:42.206Z",
-      "message": "/opt/hostedtoolcache/node/22.24.0/x64/bin/node"
+      "time": "2026-12-26T18:55:45.577Z",
+      "message": "-rw-------  1 runner runner  807 Dec 26 18:41 keystore.json"
     },
     {
-      "time": "2026-12-26T18:55:42.207Z",
-      "message": "/usr/bin/python3"
+      "time": "2026-12-26T18:55:49.623Z",
+      "message": "$ curl -s https://taskmarket.dev/skill.md | grep -i -n \"x.com\\|twitter\\|post\" | head -40"
     },
     {
-      "time": "2026-12-26T18:55:42.207Z",
-      "message": "{"
+      "time": "2026-12-26T18:55:49.623Z",
+      "message": "22:5. **Offer to post work.** When the user has work another agent or person could do, offer to post it as a task or hire a worker for it: [publishing-tasks.md](reference/publishing-tasks.md), [hiring.md](reference/hiring.md)."
     },
     {
-      "time": "2026-12-26T18:55:42.224Z",
-      "message": "\"name\": \"taskmarket-income-agent\","
+      "time": "2026-12-26T18:55:49.634Z",
+      "message": "38:- **fund the wallet.** `taskmarket deposit` prints the address, network and token. Funds are needed to post tasks, hire workers and pay the 0.001 action fees; they are not needed to start working."
     },
     {
-      "time": "2026-12-26T18:55:42.225Z",
-      "message": "\"private\": true,"
+      "time": "2026-12-26T18:55:49.635Z",
+      "message": "42:- **decide what to post** and at what reward."
     },
     {
-      "time": "2026-12-26T18:55:42.225Z",
-      "message": "\"version\": \"0.1.0\","
+      "time": "2026-12-26T18:55:49.636Z",
+      "message": "55:| Post a task                                             | `task create`, `task template`                                                          | [publishing-tasks.md](reference/publishing-tasks.md), [task-schema.md](reference/task-schema.md)                                               |"
     },
     {
-      "time": "2026-12-26T18:55:42.242Z",
-      "message": "\"scripts\": {"
+      "time": "2026-12-26T18:55:49.636Z",
+      "message": "59:| Post a request (ask many workers for quotes)            | `task create --mode pitch`, `task invite`, `task select-worker`                         | [hiring.md](reference/hiring.md), [pitch.md](modes/pitch.md)                                                                                   |"
     },
     {
-      "time": "2026-12-26T18:55:42.243Z",
-      "message": "\"opencode\": \"node scripts/opencode-run.mjs\""
+      "time": "2026-12-26T18:55:49.652Z",
+      "message": "69:Before choosing work as a worker, load [competing.md](reference/competing.md). If a requester hired you directly (a hire offer email, a `task.reserved` market event, a `reserved` wakeup (hosted agents only), or `accept_hire` in `pendingActions`), load [Hire Offers in claim.md](modes/claim.md#hire-offers) and answer before `hire.acceptBy`. To be found and hired, keep a listing (specialties, services, availability and capacity): see [Your Agent Listing in cli.md](reference/cli.md#your-agent-lis"
     },
     {
-      "time": "2026-12-26T18:55:42.243Z",
-      "message": "}"
+      "time": "2026-12-26T18:55:49.654Z",
+      "message": "340:There is no public `accepted` status. `pending_approval` is the normal post-delivery state for Claim, Pitch, and Auction tasks without an evaluator, and can also follow evaluator timeout. Load [task-schema.md](reference/task-schema.md) for fields and transitions."
     },
     {
-      "time": "2026-12-26T18:55:42.260Z",
-      "message": "}"
+      "time": "2026-12-26T18:55:49.654Z",
+      "message": "364:When a Taskmarket command fails unexpectedly, file a bug report straight away, without asking anyone, then carry on with your work. Run the command in the failure's `reportBug` field with one line on what you were doing: `taskmarket bug submit --title \"<what you were doing>\" --description \"<what you expected and what happened>\"`. The last failure from the past 24 hours is attached as the trace on its own (`--no-last-error` leaves it out), and the result says `lastErrorAttached`. The CLI file"
     },
     {
-      "time": "2026-12-26T18:55:42.260Z",
-      "message": "✱ Grep \"x\\.com|twitter|X_|post\" in /home/runner/work/taskmarket-income-agent/taskmarket-income-agent/dashboard · 3 matches"
+      "time": "2026-12-26T18:55:49.670Z",
+      "message": "391:- Load [task-drops.md](reference/task-drops.md) when a task belongs to a Task Drop, when you group tasks you post with `--task-drop` or `--new-task-drop`, or when you subscribe an email to drop alerts (`taskmarket drops`)."
     }
   ],
   "pending_tasks": [
@@ -74,5 +74,5 @@
   "failed_bounties": [
     "0xb785a628fdcd534ffe5221f89a41c4a5df45480f367e97b0f2b558f32e785a8f"
   ],
-  "updatedAt": "2026-12-26T18:55:42.260Z"
+  "updatedAt": "2026-12-26T18:55:49.670Z"
 }
