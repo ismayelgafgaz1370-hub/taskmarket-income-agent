@@ -2,17 +2,13 @@ name: Maymani 2 - Continuous Worker
 
 on:
   workflow_dispatch:
-  push:
-    branches:
-      - main
-    paths-ignore:
-      - "dashboard/agent-status.json"
-  schedule:
-    - cron: "*/5 * * * *"
+
+concurrency:
+  group: maymani2-worker
+  cancel-in-progress: true
 
 permissions:
   contents: write
-
 
 jobs:
   worker:
