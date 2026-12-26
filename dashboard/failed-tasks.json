@@ -86,8 +86,8 @@
         "targetWorker": null
       }
     ],
-    "updatedAt": "2026-12-26T05:30:25.754Z",
+    "updatedAt": "2026-12-26T07:24:23.054Z",
     "error": "Command failed: taskmarket --network tempo task submit 0x52216b94d98feb1b9f715f4a70ddbdd8bb5fca340a26e1843a6bbb0053b20b7c --file /home/runner/work/taskmarket-income-agent/taskmarket-income-agent/work/0x52216b94d98feb1b9f715f4a70ddbdd8bb5fca340a26e1843a6bbb0053b20b7c/submission.json\n{\"ok\":false,\"error\":\"This task requires a web_link artifact. This task accepts: file (required; types image, json), web_link (required; domain github.com).\",\"code\":\"artifact_required\",\"reason\":\"artifact_required\",\"acceptedArtifacts\":[{\"types\":[\"image\",\"json\"],\"kind\":\"file\",\"required\":true},{\"domain\":\"github.com\",\"kind\":\"web_link\",\"required\":true}]}\n",
-    "failedAt": "2026-12-26T08:47:06.991Z"
+    "failedAt": "2026-12-26T08:44:53.909Z"
   }
 ]
