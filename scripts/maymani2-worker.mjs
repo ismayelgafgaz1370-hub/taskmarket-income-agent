@@ -127,11 +127,20 @@ async function settleAndWithdraw(pending, baselineBalance) {
               reward_usd: delta,
               note: `جایزه ${delta.toFixed(6)} دریافت و به آدرس برداشت ثبت‌شده منتقل شد`
             });
-            baselineBalance = after - delta;
+            baselineBalance = after;
+            pending.delete(taskId);
           }
+        } else {
+          saveState({
+            phase: "waiting",
+            taskId,
+            mode: item.mode,
+            title: item.title,
+            reward_usd: delta,
+            note: `جایزه ${delta.toFixed(6)} دریافت شد؛ آدرس برداشت هنوز ثبت نشده است.`
+          });
         }
       }
-      pending.delete(taskId);
     } catch (e) {
       console.error("Settlement monitor error:", e?.message || e);
     }
