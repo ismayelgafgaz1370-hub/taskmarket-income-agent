@@ -45,6 +45,7 @@ function saveState(state) {
     task_id: state.taskId || null,
     bounty_title: state.title || null,
     task_title: state.title || null,
+    display_title: taskTitle({ title: state.title }) || null,
     reward_usd: state.reward_usd ?? null,
     updatedAt: new Date().toISOString()
   }, null, 2));
