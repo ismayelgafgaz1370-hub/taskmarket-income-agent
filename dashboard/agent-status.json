@@ -4,7 +4,7 @@
   "title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
   "reward_usd": 5,
   "phase": "working",
-  "current_action": "/bin/bash: line 1: ffmpeg: command not found",
+  "current_action": "2",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x2798981204004ccc1fad2b0b89e2ca9190e64cac0083d436452e279cd49f8896",
@@ -12,42 +12,6 @@
   "task_title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
   "display_title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
   "activity_log": [
-    {
-      "time": "2026-12-26T21:50:36.262Z",
-      "message": "Manifest: samples/outputs/sfx_manifest.json"
-    },
-    {
-      "time": "2026-12-26T21:50:36.262Z",
-      "message": "[1/1] tts_000_hello_from_the_offline_mock_voice.wav  3.44s  LUFS -15.473 -> -14.085"
-    },
-    {
-      "time": "2026-12-26T21:50:36.262Z",
-      "message": "Manifest: samples/outputs/mock/manifest.json"
-    },
-    {
-      "time": "2026-12-26T21:50:39.724Z",
-      "message": "$ which ffmpeg || echo \"no ffmpeg\""
-    },
-    {
-      "time": "2026-12-26T21:50:39.724Z",
-      "message": "no ffmpeg"
-    },
-    {
-      "time": "2026-12-26T21:50:44.359Z",
-      "message": "$ apt-get update -qq 2>&1 | tail -3 && DEBIAN_FRONTEND=noninteractive apt-get install -y -qq ffmpeg 2>&1 | tail -5 && ffmpeg -version | head -2"
-    },
-    {
-      "time": "2026-12-26T21:50:44.360Z",
-      "message": "E: Unable to lock directory /var/lib/apt/lists/"
-    },
-    {
-      "time": "2026-12-26T21:50:44.360Z",
-      "message": "W: Problem unlinking the file /var/cache/apt/pkgcache.bin - RemoveCaches (13: Permission denied)"
-    },
-    {
-      "time": "2026-12-26T21:50:44.360Z",
-      "message": "W: Problem unlinking the file /var/cache/apt/srcpkgcache.bin - RemoveCaches (13: Permission denied)"
-    },
     {
       "time": "2026-12-26T21:50:44.360Z",
       "message": "E: Could not open lock file /var/lib/dpkg/lock-frontend - open (13: Permission denied)"
@@ -59,6 +23,42 @@
     {
       "time": "2026-12-26T21:50:44.361Z",
       "message": "/bin/bash: line 1: ffmpeg: command not found"
+    },
+    {
+      "time": "2026-12-26T21:50:51.156Z",
+      "message": "$ python3 -m pip install --break-system-packages imageio-ffmpeg 2>&1 | tail -5; python3 -c \"import imageio_ffmpeg; print(imageio_ffmpeg.get_ffmpeg_exe())\""
+    },
+    {
+      "time": "2026-12-26T21:50:51.156Z",
+      "message": "Downloading imageio_ffmpeg-0.8.2-py3-none-manylinux_2_28_x86_64.whl.metadata (1.5 kB)"
+    },
+    {
+      "time": "2026-12-26T21:50:51.156Z",
+      "message": "Downloading imageio_ffmpeg-0.8.2-py3-none-manylinux_2_28_x86_64.whl (68.0 MB)"
+    },
+    {
+      "time": "2026-12-26T21:50:51.157Z",
+      "message": "━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 68.0/68.0 MB 137.8 MB/s eta 0:00:00"
+    },
+    {
+      "time": "2026-12-26T21:50:51.157Z",
+      "message": "Installing collected packages: imageio-ffmpeg"
+    },
+    {
+      "time": "2026-12-26T21:50:51.157Z",
+      "message": "Successfully installed imageio-ffmpeg-0.8.2"
+    },
+    {
+      "time": "2026-12-26T21:50:51.157Z",
+      "message": "/home/runner/.local/lib/python3.14/site-packages/imageio_ffmpeg/binaries/ffmpeg-linux-x86_64-v9.0.2"
+    },
+    {
+      "time": "2026-12-26T21:50:55.686Z",
+      "message": "$ python3 -c \"import imageio_ffmpeg,subprocess; p=imageio_ffmpeg.get_ffmpeg_exe(); print(subprocess.run([p,'-encoders'],capture_output=True,text=True).stdout.count('libmp3lame'))\""
+    },
+    {
+      "time": "2026-12-26T21:50:55.686Z",
+      "message": "2"
     }
   ],
   "pending_tasks": [
@@ -74,5 +74,5 @@
   "failed_bounties": [
     "0x58493eed2040a50698a5f218e82d3df94dbaa1ff7934a94a5d7d50544e5bc545"
   ],
-  "updatedAt": "2026-12-26T21:50:44.361Z"
+  "updatedAt": "2026-12-26T21:50:55.686Z"
 }
