@@ -4,7 +4,7 @@
   "title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
   "reward_usd": 5,
   "phase": "working",
-  "current_action": "['2.4.3', '2.4.4', '2.4.5', '2.4.6', '2.5.0', '2.5.0rc1', '2.5.1', '2.5.2', '2.5.3', '2.5.4', '2.5.5', '2.6.0rc1']",
+  "current_action": "g2p ('həlˈO wˈɜɹld, ðɪs ɪz ɐ tˈɛst.', [MToken(text='Hello', tag='UH', whitespace=' ', is_head=True, alias=None, phonemes='həlˈO', stress=None, currency=None, num_flags='', prespace=False, rating=4, start_ts=None, end_ts=None), MToken(text='world', tag='NN', whitespace='', is_head=True, alias=None, phonemes='wˈɜɹld', stress=None, currency=None, num_flags='', prespace=False, rating=4, start_ts=None, end_ts=None), MToken(text=',', tag=',', whitespace=' ', is_head=True, alias=None, phonemes=',', stress=None, currency=None, num_flags='', prespace=False, rating=4, start_ts=None, end_ts=None), MToken(text='this', tag='DT', whitespace=' ', is_head=True, alias=None, phonemes='ðɪs', stress=None, currency=None, num_flags='', prespace=False, rating=4, start_ts=None, end_ts=None), MToken(text='is', tag='VBZ', whitespace=' ', is_head=True, alias=None, phonemes='ɪz', stress=None, currency=None, num_flags='', prespace=False, rating=4, start_ts=None, end_ts=None), MToken(text='a', tag='DT', whitespace=' ', is_head=True, alias=None, phonemes='ɐ', stress=None, currency=None, num_flags='', prespace=False, rating=4, start_ts=None, end_ts=None), MToken(text='test', tag='NN', whitespace='', is_head=True, alias=None, phonemes='tˈɛst', stress=None, currency=None, num_flags='', prespace=False, rating=4, start_ts=None, end_ts=None), MToken(text='.', tag='.', whitespace='', is_head=True, alias=None, phonemes='.', stress=None, currency=None, num_flags='', prespace=False, rating=4, start_ts=None, end_ts=None)])",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x2798981204004ccc1fad2b0b89e2ca9190e64cac0083d436452e279cd49f8896",
@@ -13,52 +13,52 @@
   "display_title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
   "activity_log": [
     {
-      "time": "2026-12-26T19:08:38.989Z",
-      "message": "spacy (3.8.21)"
+      "time": "2026-12-26T19:08:57.096Z",
+      "message": "Successfully installed en-core-web-sm-3.8.0"
     },
     {
-      "time": "2026-12-26T19:08:38.989Z",
-      "message": "Available versions: 3.8.21, 3.8.18, 3.8.17, 3.8.16, 3.8.13, 3.8.11, 3.8.10, 3.8.2, 3.7.5, 3.7.4, 3.7.2, 3.7.1, 3.7.0, 3.6.1, 3.6.0, 3.5.4, 3.5.3, 3.5.2, 3.5.1, 3.5.0, 3.4.4, 3.4.3, 3.4.2, 3.4.1, 3.4.0, 3.3.3, 3.3.2, 3.3.1, 3.3.0, 3.2.6, 3.2.5, 3.2.4, 3.2.3, 3.2.2, 3.2.1, 3.2.0, 3.1.7, 3.1.6, 3.1.5, 3.1.4, 3.1.3, 3.1.2, 3.1.1, 3.1.0, 3.0.9, 3.0.8, 3.0.7, 3.0.6, 3.0.5, 3.0.4, 3.0.3, 3.0.2, 3.0.1, 3.0.0, 2.3.9, 2.3.8, 2.3.7, 2.3.6, 2.3.5, 2.3.4, 2.3.3, 2.3.2, 2.3.1, 2.3.0, 2.2.4, 2.2.3, 2.2.2, 2.2."
+      "time": "2026-12-26T19:08:57.096Z",
+      "message": "Traceback (most recent call last):"
     },
     {
-      "time": "2026-12-26T19:08:45.609Z",
-      "message": "$ python3 -m pip index versions blis 2>/dev/null | head -3; python3 -m pip index versions thinc 2>/dev/null | head -3; python3 -c \""
+      "time": "2026-12-26T19:08:57.097Z",
+      "message": "File \"<string>\", line 6, in <module>"
     },
     {
-      "time": "2026-12-26T19:08:45.610Z",
-      "message": "import urllib.request,json"
+      "time": "2026-12-26T19:08:57.097Z",
+      "message": "import kokoro.pipeline; print('kokoro ok')"
     },
     {
-      "time": "2026-12-26T19:08:45.610Z",
-      "message": "d=json.load(urllib.request.urlopen('https://pypi.org/pypi/numpy/json',timeout=10))"
+      "time": "2026-12-26T19:08:57.097Z",
+      "message": "^^^^^^^^^^^^^^^^^^^^^^"
     },
     {
-      "time": "2026-12-26T19:08:45.610Z",
-      "message": "print(sorted([v for v in d['releases'] if v.startswith('2.')])[-12:])"
+      "time": "2026-12-26T19:08:57.097Z",
+      "message": "File \"/home/runner/.local/lib/python3.14/site-packages/kokoro/__init__.py\", line 3, in <module>"
     },
     {
-      "time": "2026-12-26T19:08:45.611Z",
-      "message": "\""
+      "time": "2026-12-26T19:08:57.103Z",
+      "message": "from loguru import logger"
     },
     {
-      "time": "2026-12-26T19:08:45.611Z",
-      "message": "blis (1.3.4)"
+      "time": "2026-12-26T19:08:57.103Z",
+      "message": "ModuleNotFoundError: No module named 'loguru'"
     },
     {
-      "time": "2026-12-26T19:08:45.611Z",
-      "message": "Available versions: 1.3.4, 1.3.3, 1.3.2, 1.0.2, 1.0.1, 1.0.0, 0.9.1, 0.9.0, 0.7.11, 0.7.10, 0.7.9, 0.7.8, 0.7.7, 0.7.6, 0.7.5, 0.7.4, 0.7.3, 0.7.2, 0.7.1, 0.7.0, 0.4.1, 0.4.0, 0.3.1, 0.2.4, 0.2.3, 0.2.2, 0.2.1, 0.2.0, 0.1.0, 0.0.16, 0.0.13, 0.0.12, 0.0.10, 0.0.8, 0.0.6, 0.0.5, 0.0.4, 0.0.3, 0.0.2, 0.0.1"
+      "time": "2026-12-26T19:08:57.103Z",
+      "message": "spacy 3.8.21"
     },
     {
-      "time": "2026-12-26T19:08:45.611Z",
-      "message": "thinc (10.0.0)"
+      "time": "2026-12-26T19:08:57.103Z",
+      "message": "✔ Download and installation successful"
     },
     {
-      "time": "2026-12-26T19:08:45.612Z",
-      "message": "Available versions: 10.0.0, 9.1.1, 9.1.0, 9.0.0, 8.3.14, 8.3.13, 8.3.12, 8.3.11, 8.3.10, 8.3.9, 8.3.2, 8.3.1, 8.3.0, 8.2.5, 8.2.4, 8.2.3, 8.2.2, 8.2.1, 8.2.0, 8.1.12, 8.1.11, 8.1.10, 8.1.9, 8.1.8, 8.1.7, 8.1.6, 8.1.5, 8.1.4, 8.1.3, 8.1.2, 8.1.1, 8.1.0, 8.0.17, 8.0.16, 8.0.15, 8.0.14, 8.0.13, 8.0.12, 8.0.11, 8.0.10, 8.0.9, 8.0.8, 8.0.7, 8.0.6, 8.0.5, 8.0.4, 8.0.3, 8.0.2, 8.0.1, 8.0.0, 7.4.6, 7.4.5, 7.4.3, 7.4.2, 7.4.1, 7.4.0, 7.3.1, 7.3.0, 7.2.0, 7.1.1, 7.1.0, 7.0.8, 7.0.7, 7.0.6, 7.0.5, 7.0.4, 7"
+      "time": "2026-12-26T19:08:57.104Z",
+      "message": "You can now load the package via spacy.load('en_core_web_sm')"
     },
     {
-      "time": "2026-12-26T19:08:45.612Z",
-      "message": "['2.4.3', '2.4.4', '2.4.5', '2.4.6', '2.5.0', '2.5.0rc1', '2.5.1', '2.5.2', '2.5.3', '2.5.4', '2.5.5', '2.6.0rc1']"
+      "time": "2026-12-26T19:08:57.104Z",
+      "message": "g2p ('həlˈO wˈɜɹld, ðɪs ɪz ɐ tˈɛst.', [MToken(text='Hello', tag='UH', whitespace=' ', is_head=True, alias=None, phonemes='həlˈO', stress=None, currency=None, num_flags='', prespace=False, rating=4, start_ts=None, end_ts=None), MToken(text='world', tag='NN', whitespace='', is_head=True, alias=None, phonemes='wˈɜɹld', stress=None, currency=None, num_flags='', prespace=False, rating=4, start_ts=None, end_ts=None), MToken(text=',', tag=',', whitespace=' ', is_head=True, alias=None, phonemes=',', str"
     }
   ],
   "pending_tasks": [
@@ -75,5 +75,5 @@
     "0xb785a628fdcd534ffe5221f89a41c4a5df45480f367e97b0f2b558f32e785a8f",
     "0x58493eed2040a50698a5f218e82d3df94dbaa1ff7934a94a5d7d50544e5bc545"
   ],
-  "updatedAt": "2026-12-26T19:08:45.612Z"
+  "updatedAt": "2026-12-26T19:08:57.104Z"
 }
