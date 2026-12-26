@@ -4,7 +4,7 @@
   "title": "🎄 A Myceli Christmas",
   "reward_usd": 5,
   "phase": "working",
-  "current_action": "+BBBBRR+BBB+BBB.      ......GG.+.   ...+++.+B++..BBB++.+++RPPPPPPCCP. .. .......     ....+",
+  "current_action": "if (!args.includes(\"--file\") && !kinds.includes(\"web_link\")) {",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0xb785a628fdcd534ffe5221f89a41c4a5df45480f367e97b0f2b558f32e785a8f",
@@ -13,52 +13,52 @@
   "display_title": "🎄 A Myceli Christmas",
   "activity_log": [
     {
-      "time": "2026-12-26T17:48:50.211Z",
-      "message": "PPB+BBBBPBBBBBBBB+BBBBB++.....   .....GGGG+G.  ..++++++..++BBR+++.B+B++++ .B+BBBBBBBBB..++"
+      "time": "2026-12-26T17:48:56.994Z",
+      "message": "if (jsonAllowed) args.push(\"--file\", manifest);"
     },
     {
-      "time": "2026-12-26T17:48:50.212Z",
-      "message": "PPPBBBBBBBBBBBBPBB++BB+....     ......GGG++  ....+++BB++.++BBBBB++BBBBB.B.+++++++++++B+.++"
+      "time": "2026-12-26T17:48:56.994Z",
+      "message": "else if (imageAllowed && visual) args.push(\"--file\", visual);"
     },
     {
-      "time": "2026-12-26T17:48:50.212Z",
-      "message": "RBB+BBBB+BBBBBBPBBBBB.....     ......GGGG  ..+++++++++B+.+B+BBBBBBPPCCCRB++++++++++..++.++"
+      "time": "2026-12-26T17:48:56.995Z",
+      "message": "else if (fileRequired) throw new Error(\"Task requires a file artifact, but no accepted file type was produced.\");"
     },
     {
-      "time": "2026-12-26T17:48:50.212Z",
-      "message": ".+.+++BB++BBBBBBBBBB...    .  ......GGG+. ..++BBBBBBBB++ +R+RBBCCCCCCPPPBB+++++++B+++...++"
+      "time": "2026-12-26T17:48:56.995Z",
+      "message": "}"
     },
     {
-      "time": "2026-12-26T17:48:50.212Z",
-      "message": "...+B+BB++BBBBBBB+..         ......GGG.  ..+BBBBBB+BBBB+.+++BPCCCPCCCPB++B+++++++BBBBB+.+B"
+      "time": "2026-12-26T17:48:56.995Z",
+      "message": "if (imageAllowed && visual && !args.includes(visual)) {"
     },
     {
-      "time": "2026-12-26T17:48:50.213Z",
-      "message": "++++BBBRBBBBBBB+           .....+.GGG+  ..++BB+++++++.BBBBBBPCCPPPCCPB.+++++++++++++++B.++"
+      "time": "2026-12-26T17:48:56.995Z",
+      "message": "args.push(\"--file\", visual);"
     },
     {
-      "time": "2026-12-26T17:48:50.213Z",
-      "message": "B++++CPBBBBBB+             .......++.   .++BB+++BBBBBBBBBBBBPPPPPCCPB++++++++++++++..+. B+"
+      "time": "2026-12-26T17:48:56.995Z",
+      "message": "}"
     },
     {
-      "time": "2026-12-26T17:48:50.213Z",
-      "message": "U+RRBBB++BB+             ......G.G+.   .++++++BBBB++BBBBRB+PCPPPPCCPB.++++++++++BB++.  .++"
+      "time": "2026-12-26T17:48:56.996Z",
+      "message": "if (kinds.includes(\"web_link\")) {"
     },
     {
-      "time": "2026-12-26T17:48:50.214Z",
-      "message": "RPBPB+.+B.  ...         .......GGG+    .+++..BBB+.+BBBB+BBBCCPPPPPCP+.++++++++++++++B+ .++"
+      "time": "2026-12-26T17:48:56.996Z",
+      "message": "const published = publishWorktree(workDir, task);"
     },
     {
-      "time": "2026-12-26T17:48:50.214Z",
-      "message": "+B.+BBB.+.......       .......+++G.  ..+++..+BB+++RBBBBBB+BPPPPPPCCP+.+..+++++..++++++...+"
+      "time": "2026-12-26T17:48:56.996Z",
+      "message": "args.push(\"--link\", published.url, \"--capture\", published.capture);"
     },
     {
-      "time": "2026-12-26T17:48:50.214Z",
-      "message": "+B+BBBB++++++..       .......G+++.   ..+++ +BB++.+BB+B++++BPPPPPCCPP..+.......... ... ...+"
+      "time": "2026-12-26T17:48:56.997Z",
+      "message": "}"
     },
     {
-      "time": "2026-12-26T17:48:50.215Z",
-      "message": "+BBBBRR+BBB+BBB.      ......GG.+.   ...+++.+B++..BBB++.+++RPPPPPPCCP. .. .......     ....+"
+      "time": "2026-12-26T17:48:56.997Z",
+      "message": "if (!args.includes(\"--file\") && !kinds.includes(\"web_link\")) {"
     }
   ],
   "pending_tasks": [
@@ -71,5 +71,5 @@
     }
   ],
   "pending_count": 1,
-  "updatedAt": "2026-12-26T17:48:50.215Z"
+  "updatedAt": "2026-12-26T17:48:56.997Z"
 }
