@@ -4,7 +4,7 @@
   "title": "🎄 A Myceli Christmas",
   "reward_usd": 5,
   "phase": "working",
-  "current_action": "['.gitattributes', 'README.md', 'epcert_cfg_test_blip.json', 'model_config.json', 'split_0.onnx', 'split_1.onnx']",
+  "current_action": "https://huggingface.co/Salesforce/blip-image-captioning-base",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0xb785a628fdcd534ffe5221f89a41c4a5df45480f367e97b0f2b558f32e785a8f",
@@ -13,52 +13,52 @@
   "display_title": "🎄 A Myceli Christmas",
   "activity_log": [
     {
-      "time": "2026-12-26T18:12:08.649Z",
-      "message": "location: /api/resolve-cache/models/Salesforce/blip-image-captioning-base/82a37760796d32b1411fe092ab5d4e227313294b/config.json?%2FSalesforce%2Fblip-image-captioning-base%2Fresolve%2Fmain%2Fconfig.json=&etag=%22097cf86f841795297c18434d5753a83bd0eecdb1%22"
+      "time": "2026-12-26T18:12:15.843Z",
+      "message": "['.gitattributes', 'README.md', 'epcert_cfg_test_blip.json', 'model_config.json', 'split_0.onnx', 'split_1.onnx']"
     },
     {
-      "time": "2026-12-26T18:12:08.649Z",
-      "message": "x-powered-by: huggingface-moon"
+      "time": "2026-12-26T18:12:18.859Z",
+      "message": "$ curl -s \"https://huggingface.co/api/models/onnx-community/Salesforce_blip-image-captioning-base/resolve/main/README.md\" | head -80"
     },
     {
-      "time": "2026-12-26T18:12:08.650Z",
-      "message": "x-request-id: Root=1-6b300378-6d4ffa163fb38a05003a3715"
+      "time": "2026-12-26T18:12:18.860Z",
+      "message": "{\"error\":\"Sorry, we can't find the page you are looking for.\"}"
     },
     {
-      "time": "2026-12-26T18:12:08.650Z",
-      "message": "ratelimit: \"resolvers\";r=2999;t=272"
+      "time": "2026-12-26T18:12:22.272Z",
+      "message": "$ curl -sL \"https://huggingface.co/onnx-community/Salesforce_blip-image-captioning-base/raw/main/README.md\" | head -60"
     },
     {
-      "time": "2026-12-26T18:12:12.056Z",
-      "message": "$ curl -s \"https://huggingface.co/api/models?search=blip-image-captioning&filter=onnx&limit=10\" | python3 -c \"import sys,json; [print(x['id']) for x in json.load(sys.stdin)]\"; echo ---; curl -s \"https://huggingface.co/api/models?search=SmolVLM-256M-Instruct-onnx&limit=5\" | python3 -c \"import sys,json; [print(x['id']) for x in json.load(sys.stdin)]\""
-    },
-    {
-      "time": "2026-12-26T18:12:12.056Z",
-      "message": "Duckq/blip-image-captioning-onnx"
-    },
-    {
-      "time": "2026-12-26T18:12:12.057Z",
-      "message": "onnx-community/Salesforce_blip-image-captioning-base"
-    },
-    {
-      "time": "2026-12-26T18:12:12.057Z",
-      "message": "ningpp/blip-image-captioning-large-ONNX"
-    },
-    {
-      "time": "2026-12-26T18:12:12.058Z",
-      "message": "ningpp/blip-image-captioning-base-ONNX"
-    },
-    {
-      "time": "2026-12-26T18:12:12.058Z",
+      "time": "2026-12-26T18:12:22.273Z",
       "message": "---"
     },
     {
-      "time": "2026-12-26T18:12:15.842Z",
-      "message": "$ curl -s \"https://huggingface.co/api/models/onnx-community/Salesforce_blip-image-captioning-base\" | python3 -c \"import sys,json; d=json.load(sys.stdin); print([s['rfilename'] for s in d.get('siblings',[])])\""
+      "time": "2026-12-26T18:12:22.273Z",
+      "message": "license: bsd-3-clause"
     },
     {
-      "time": "2026-12-26T18:12:15.843Z",
-      "message": "['.gitattributes', 'README.md', 'epcert_cfg_test_blip.json', 'model_config.json', 'split_0.onnx', 'split_1.onnx']"
+      "time": "2026-12-26T18:12:22.274Z",
+      "message": "---"
+    },
+    {
+      "time": "2026-12-26T18:12:22.274Z",
+      "message": "Model split into two vision_model and text_decoder."
+    },
+    {
+      "time": "2026-12-26T18:12:22.275Z",
+      "message": "Run the vision model once and capture the outputs encoder_hidden_states and encoder_attention_mask."
+    },
+    {
+      "time": "2026-12-26T18:12:22.276Z",
+      "message": "Feed them as inputs to the text decoder and generate the image caption."
+    },
+    {
+      "time": "2026-12-26T18:12:22.276Z",
+      "message": "converted to onnx from source:"
+    },
+    {
+      "time": "2026-12-26T18:12:22.277Z",
+      "message": "https://huggingface.co/Salesforce/blip-image-captioning-base"
     }
   ],
   "pending_tasks": [
@@ -72,5 +72,5 @@
   ],
   "pending_count": 1,
   "failed_bounties": [],
-  "updatedAt": "2026-12-26T18:12:15.843Z"
+  "updatedAt": "2026-12-26T18:12:22.277Z"
 }
