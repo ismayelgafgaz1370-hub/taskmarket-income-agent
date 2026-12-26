@@ -107,8 +107,8 @@ function updateTaskmarketMoneyFlow(earned,hasWallet,completed){
  $("tmMoneyFlowNote").className="small "+(hasWallet?"ok":earned>0?"warn":"run");
 }
 async function load(){
- const [s,a,sc,wb,wt,sb,st]=await Promise.all([j("agent-status.json"),j("active-task.json"),j("scan-status.json"),j("wallet-status-base.json"),j("wallet-status-tempo.json"),j("stats-status-base.json"),j("stats-status-tempo.json")]);
- const taskId=a.task_id||s.task_id||"";
+ const [s,a,sc,wb,wt,sb,st,sub]=await Promise.all([j("agent-status.json"),j("active-task.json"),j("scan-status.json"),j("wallet-status-base.json"),j("wallet-status-tempo.json"),j("stats-status-base.json"),j("stats-status-tempo.json"),j("submitted-tasks.json")]);
+ const submittedList=Array.isArray(sub)?sub:[]; const latestSubmitted=submittedList.at(-1)||{}; const active=a.task_id?a:latestSubmitted;\n const taskId=active.task_id||s.task_id||"";
  const candidates=Array.isArray(sc.candidates)?sc.candidates:[];
  const c=candidates.find(x=>x.id===taskId)||{};
  const mode=a.mode||c.mode||"";
@@ -117,7 +117,7 @@ async function load(){
  $("currentTask").textContent=title;
  $("mode").textContent=mode==="claim"?"Claim":mode==="bounty"?"Bounty":"—";
  $("taskMeta").textContent=title;
- const stage=String(a.stage||s.stage||"").toLowerCase();
+ const stage=String(active.stage||s.stage||"").toLowerCase();
  let current=s.stage_fa||"در حال اجرای Agent…";
  if(mode==="bounty"&&stage==="building")current="در حال ساخت راه‌حل Bounty";
  if(mode==="claim"&&stage==="building")current="در حال ساخت راه‌حل Claim";
@@ -125,7 +125,7 @@ async function load(){
  $("current").textContent=current;
  $("badge").textContent=stage==="submitted"||stage==="waiting_review"?"منتظر نتیجه":stage==="failed"?"متوقف شد":mode==="bounty"?"Bounty · در حال اجرا":"Claim · در حال اجرا";
  $("badge").className="status "+(stage==="failed"?"bad":stage==="submitted"||stage==="waiting_review"?"warn":"run");
- $("note").textContent=(a.updatedAt||s.updatedAt)?"آخرین بروزرسانی: "+new Date(a.updatedAt||s.updatedAt).toLocaleString("fa-IR"):"وضعیت زنده Agent";
+ $("note").textContent=(active.updatedAt||s.updatedAt)?"آخرین بروزرسانی: "+new Date(active.updatedAt||s.updatedAt).toLocaleString("fa-IR"):"وضعیت زنده Agent";
  setStages(stage,mode);
  $("scanned").textContent=fa(sc.scanned);$("eligible").textContent=fa(sc.eligible);
  const claims=candidates.filter(x=>x.mode==="claim").length,bounties=candidates.filter(x=>x.mode==="bounty").length;
