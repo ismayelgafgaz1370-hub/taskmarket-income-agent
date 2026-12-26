@@ -4,7 +4,7 @@
   "title": "🎄 A Myceli Christmas",
   "reward_usd": 5,
   "phase": "working",
-  "current_action": "Xylolabs/Qwen3-VL-4B-Instruct-QC",
+  "current_action": "Node.js v22.24.0",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0xb785a628fdcd534ffe5221f89a41c4a5df45480f367e97b0f2b558f32e785a8f",
@@ -13,52 +13,52 @@
   "display_title": "🎄 A Myceli Christmas",
   "activity_log": [
     {
-      "time": "2026-12-26T18:16:17.622Z",
-      "message": "A:  The white and black color scheme is used to differentiate the mascot from the background."
+      "time": "2026-12-26T18:16:41.832Z",
+      "message": "loaded"
     },
     {
-      "time": "2026-12-26T18:16:21.350Z",
-      "message": "$ curl -s \"https://huggingface.co/api/models?author=onnx-community&search=Qwen2.5-VL-3B-Instruct&limit=10\" | python3 -c \"import sys,json; [print(x['id']) for x in json.load(sys.stdin)]\"; echo ---; curl -s \"https://huggingface.co/api/models?search=Qwen3-VL-4B-Instruct&filter=onnx&limit=10\" | python3 -c \"import sys,json; [print(x['id']) for x in json.load(sys.stdin)]\""
+      "time": "2026-12-26T18:16:41.833Z",
+      "message": "file:///home/runner/work/taskmarket-income-agent/taskmarket-income-agent/node_modules/onnxruntime-common/dist/esm/tensor-impl.js:232"
     },
     {
-      "time": "2026-12-26T18:16:21.350Z",
-      "message": "onnx-community/Qwen2.5-VL-3B-Instruct-ONNX"
+      "time": "2026-12-26T18:16:41.833Z",
+      "message": "throw new Error(`Tensor's size(${size}) does not match data length(${this.cpuData.length}).`);"
     },
     {
-      "time": "2026-12-26T18:16:21.351Z",
-      "message": "---"
+      "time": "2026-12-26T18:16:41.834Z",
+      "message": "^"
     },
     {
-      "time": "2026-12-26T18:16:21.351Z",
-      "message": "begetan/qwen3-vl-4b-instruct-rkllm-rk3588"
+      "time": "2026-12-26T18:16:41.835Z",
+      "message": "Error: Tensor's size(921984) does not match data length(960000)."
     },
     {
-      "time": "2026-12-26T18:16:21.352Z",
-      "message": "onnx-community/Qwen3-VL-4B-Instruct-ONNX"
+      "time": "2026-12-26T18:16:41.835Z",
+      "message": "at new Tensor (file:///home/runner/work/taskmarket-income-agent/taskmarket-income-agent/node_modules/onnxruntime-common/dist/esm/tensor-impl.js:232:23)"
     },
     {
-      "time": "2026-12-26T18:16:21.352Z",
-      "message": "amd/Qwen3-VL-4B-Instruct_rai_1.8.0_npu_16K"
+      "time": "2026-12-26T18:16:41.836Z",
+      "message": "at new _Tensor (file:///home/runner/work/taskmarket-income-agent/taskmarket-income-agent/node_modules/@huggingface/transformers/dist/transformers.node.mjs:14001:25)"
     },
     {
-      "time": "2026-12-26T18:16:21.353Z",
-      "message": "Saktsant/Qwen3-VL-4B-Instruct-int4-awq.onnx"
+      "time": "2026-12-26T18:16:41.836Z",
+      "message": "at Proxy.view (file:///home/runner/work/taskmarket-income-agent/taskmarket-income-agent/node_modules/@huggingface/transformers/dist/transformers.node.mjs:14545:12)"
     },
     {
-      "time": "2026-12-26T18:16:21.354Z",
-      "message": "Saktsant/Qwen3-VL-4B-Instruct-AWQ.onnx"
+      "time": "2026-12-26T18:16:41.837Z",
+      "message": "at Function._call (file:///home/runner/work/taskmarket-income-agent/taskmarket-income-agent/node_modules/@huggingface/transformers/dist/transformers.node.mjs:20745:37)"
     },
     {
-      "time": "2026-12-26T18:16:21.354Z",
-      "message": "Saktsant/Qwen3-VL-4B-Instruct-AWQ-ONNX"
+      "time": "2026-12-26T18:16:41.837Z",
+      "message": "at async Function._call (file:///home/runner/work/taskmarket-income-agent/taskmarket-income-agent/node_modules/@huggingface/transformers/dist/transformers.node.mjs:22092:22)"
     },
     {
-      "time": "2026-12-26T18:16:21.355Z",
-      "message": "amd/Qwen3-VL-4B-Instruct_rai_1.9.0_npu"
+      "time": "2026-12-26T18:16:41.838Z",
+      "message": "at async file:///home/runner/work/taskmarket-income-agent/taskmarket-income-agent/scripts/vlm2.mjs:17:18"
     },
     {
-      "time": "2026-12-26T18:16:21.355Z",
-      "message": "Xylolabs/Qwen3-VL-4B-Instruct-QC"
+      "time": "2026-12-26T18:16:41.838Z",
+      "message": "Node.js v22.24.0"
     }
   ],
   "pending_tasks": [
@@ -72,5 +72,5 @@
   ],
   "pending_count": 1,
   "failed_bounties": [],
-  "updatedAt": "2026-12-26T18:16:21.355Z"
+  "updatedAt": "2026-12-26T18:16:41.838Z"
 }
