@@ -4,7 +4,7 @@
   "title": "🎄 A Myceli Christmas",
   "reward_usd": 5,
   "phase": "working",
-  "current_action": "}",
+  "current_action": "submission: sign in to save\" disabled=\"\">",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0xb785a628fdcd534ffe5221f89a41c4a5df45480f367e97b0f2b558f32e785a8f",
@@ -13,52 +13,52 @@
   "display_title": "🎄 A Myceli Christmas",
   "activity_log": [
     {
-      "time": "2026-12-26T16:00:54.307Z",
-      "message": "const n = Number(raw);"
+      "time": "2026-12-26T16:01:05.279Z",
+      "message": "Submission from 0x2e4d...6a2B\" class=\"grid h-full min-w-0 content-start overflow-hidden rounded-lg border border-border/58 bg-background/34 shadow-[var(--shadow-soft)] transition-colors hover:border-primary/54\">"
     },
     {
-      "time": "2026-12-26T16:00:54.307Z",
-      "message": "return Number.isFinite(n) ? n : 0;"
+      "time": "2026-12-26T16:01:05.279Z",
+      "message": "submission-previews/a10cc900-3d38-4263-bb3b-9bc3460c4f35-640.webp?X-Amz-Algorithm=AWS4-HMAC-SHA256&amp;X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&amp;X-Amz-Credential=ac3f56a3df969766f798332b7b73b01e%2F20261226%2Fauto%2Fs3%2Faws4_request&amp;X-Amz-Date=20261226T155743Z&amp;X-Amz-Expires=3600&amp;X-Amz-Signature=734fc7659c2ebb86a805c66f33a1de0c26ef18eb14515538d3b805ca48f0839d&amp;X-Amz-SignedHeaders=host&amp;x-amz-checksum-mode=ENABLED&amp;x-id=GetObject\" srcSet=\"https://taskmarket.05176d1643896a390ad"
     },
     {
-      "time": "2026-12-26T16:00:54.307Z",
-      "message": "}"
+      "time": "2026-12-26T16:01:05.279Z",
+      "message": "submission: sign in to save\" disabled=\"\">"
     },
     {
-      "time": "2026-12-26T16:00:54.308Z",
-      "message": "const n = Number(raw);"
+      "time": "2026-12-26T16:01:05.280Z",
+      "message": "submission links.txt\">Myceli Christmas submission links.txt"
     },
     {
-      "time": "2026-12-26T16:00:54.308Z",
-      "message": "return Number.isFinite(n) ? n / 1e6 : 0;"
+      "time": "2026-12-26T16:01:05.280Z",
+      "message": "submission\" class=\"relative grid min-w-0 gap-3 rounded-xl transition-shadow\" data-testid=\"submitter-group-0xc09a84a9dc161b37122a48b095b9c61583ef1f80\" role=\"group\">"
     },
     {
-      "time": "2026-12-26T16:00:54.308Z",
-      "message": "}"
+      "time": "2026-12-26T16:01:05.282Z",
+      "message": "Submission from FracturedHazeRunner\" class=\"grid h-full min-w-0 content-start overflow-hidden rounded-lg border border-border/58 bg-background/34 shadow-[var(--shadow-soft)] transition-colors hover:border-primary/54\">"
     },
     {
-      "time": "2026-12-26T16:00:54.308Z",
-      "message": "function listTasks(mode, minReward) {"
+      "time": "2026-12-26T16:01:05.283Z",
+      "message": "submission-previews/4a2aaf81-82a7-49c4-8945-f6b25a27fc7e-640.webp?X-Amz-Algorithm=AWS4-HMAC-SHA256&amp;X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&amp;X-Amz-Credential=ac3f56a3df969766f798332b7b73b01e%2F20261226%2Fauto%2Fs3%2Faws4_request&amp;X-Amz-Date=20261226T155743Z&amp;X-Amz-Expires=3600&amp;X-Amz-Signature=13eaea2160b3182c8bc041ef206db360436948277714fefc8df67d4d0fabd2dc&amp;X-Amz-SignedHeaders=host&amp;x-amz-checksum-mode=ENABLED&amp;x-id=GetObject\" srcSet=\"https://taskmarket.05176d1643896a390ad"
     },
     {
-      "time": "2026-12-26T16:00:54.309Z",
-      "message": "const args = [\"task\", \"list\", \"--status\", \"open\", \"--mode\", mode, \"--limit\", \"50\", \"--sort\", \"reward_desc\"];"
+      "time": "2026-12-26T16:01:05.284Z",
+      "message": "submission: sign in to save\" disabled=\"\">"
     },
     {
-      "time": "2026-12-26T16:00:54.309Z",
-      "message": "if (minReward) args.push(\"--reward-min\", minReward);"
+      "time": "2026-12-26T16:01:05.284Z",
+      "message": "submission-xmas.txt\">submission-xmas.txt"
     },
     {
-      "time": "2026-12-26T16:00:54.309Z",
-      "message": "const r = cli(args);"
+      "time": "2026-12-26T16:01:05.284Z",
+      "message": "submission\" class=\"relative grid min-w-0 gap-3 rounded-xl transition-shadow\" data-testid=\"submitter-group-0xfeb4de44d75779c351754b42768616f002b642ef\" role=\"group\">"
     },
     {
-      "time": "2026-12-26T16:00:54.309Z",
-      "message": "return r?.data?.tasks || r?.data || [];"
+      "time": "2026-12-26T16:01:05.285Z",
+      "message": "Submission from Cotejo Code &amp; Research\" class=\"grid h-full min-w-0 content-start overflow-hidden rounded-lg border border-border/58 bg-background/34 shadow-[var(--shadow-soft)] transition-colors hover:border-primary/54\">"
     },
     {
-      "time": "2026-12-26T16:00:54.310Z",
-      "message": "}"
+      "time": "2026-12-26T16:01:05.285Z",
+      "message": "submission: sign in to save\" disabled=\"\">"
     }
   ],
   "pending_tasks": [
@@ -71,5 +71,5 @@
     }
   ],
   "pending_count": 1,
-  "updatedAt": "2026-12-26T16:00:54.310Z"
+  "updatedAt": "2026-12-26T16:01:05.285Z"
 }
