@@ -4,7 +4,7 @@
   "title": "🎄 A Myceli Christmas",
   "reward_usd": 5,
   "phase": "working",
-  "current_action": "-rw-r--r-- 1 runner runner 227K Dec 26 18:13 vocab.txt",
+  "current_action": "OUT logits ['Addlogits_dim_0', 'Addlogits_dim_1', 30524] tensor(float)",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0xb785a628fdcd534ffe5221f89a41c4a5df45480f367e97b0f2b558f32e785a8f",
@@ -13,52 +13,52 @@
   "display_title": "🎄 A Myceli Christmas",
   "activity_log": [
     {
-      "time": "2026-12-26T18:12:56.994Z",
-      "message": "blip_vision_encoder.onnx content-length: 344590705"
+      "time": "2026-12-26T18:13:11.547Z",
+      "message": "print('==',f)"
     },
     {
-      "time": "2026-12-26T18:12:56.995Z",
-      "message": "blip_text_decoder.onnx content-length: 645815945"
+      "time": "2026-12-26T18:13:11.547Z",
+      "message": "for i in s.get_inputs(): print(' IN ',i.name,i.shape,i.type)"
     },
     {
-      "time": "2026-12-26T18:13:06.642Z",
-      "message": "$ mkdir -p /tmp/opencode/blip && cd /tmp/opencode/blip && for f in blip_vision_encoder.onnx blip_text_decoder.onnx config.json preprocessor_config.json special_tokens_map.json tokenizer.json tokenizer_config.json vocab.txt; do curl -sL \"https://huggingface.co/ningpp/blip-image-captioning-base-ONNX/resolve/main/$f\" -o \"$f\"; done && ls -lh"
+      "time": "2026-12-26T18:13:11.548Z",
+      "message": "for o in s.get_outputs(): print(' OUT',o.name,o.shape,o.type)"
     },
     {
-      "time": "2026-12-26T18:13:06.643Z",
-      "message": "total 946M"
+      "time": "2026-12-26T18:13:11.548Z",
+      "message": "PY"
     },
     {
-      "time": "2026-12-26T18:13:06.644Z",
-      "message": "-rw-r--r-- 1 runner runner 616M Dec 26 18:13 blip_text_decoder.onnx"
+      "time": "2026-12-26T18:13:11.549Z",
+      "message": "2026-12-26 18:13:09.868693235 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at \"/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171\" because filename \"5620e0c7-8062-4dce-aeb7-520c7ef76171\" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+"
     },
     {
-      "time": "2026-12-26T18:13:06.644Z",
-      "message": "-rw-r--r-- 1 runner runner 329M Dec 26 18:13 blip_vision_encoder.onnx"
+      "time": "2026-12-26T18:13:11.549Z",
+      "message": "== /tmp/opencode/blip/blip_vision_encoder.onnx"
     },
     {
-      "time": "2026-12-26T18:13:06.645Z",
-      "message": "-rw-r--r-- 1 runner runner 4.5K Dec 26 18:13 config.json"
+      "time": "2026-12-26T18:13:11.550Z",
+      "message": "IN  pixel_values ['batch_size', 3, 384, 384] tensor(float)"
     },
     {
-      "time": "2026-12-26T18:13:06.645Z",
-      "message": "-rw-r--r-- 1 runner runner  287 Dec 26 18:13 preprocessor_config.json"
+      "time": "2026-12-26T18:13:11.550Z",
+      "message": "OUT encoder_hidden_states ['Addencoder_hidden_states_dim_0', 'Addencoder_hidden_states_dim_1', 768] tensor(float)"
     },
     {
-      "time": "2026-12-26T18:13:06.646Z",
-      "message": "-rw-r--r-- 1 runner runner  125 Dec 26 18:13 special_tokens_map.json"
+      "time": "2026-12-26T18:13:11.551Z",
+      "message": "== /tmp/opencode/blip/blip_text_decoder.onnx"
     },
     {
-      "time": "2026-12-26T18:13:06.646Z",
-      "message": "-rw-r--r-- 1 runner runner 695K Dec 26 18:13 tokenizer.json"
+      "time": "2026-12-26T18:13:11.551Z",
+      "message": "IN  input_ids ['batch_size', 'sequence_length'] tensor(int64)"
     },
     {
-      "time": "2026-12-26T18:13:06.647Z",
-      "message": "-rw-r--r-- 1 runner runner  506 Dec 26 18:13 tokenizer_config.json"
+      "time": "2026-12-26T18:13:11.552Z",
+      "message": "IN  encoder_hidden_states ['batch_size', 'visual_sequence_length', 768] tensor(float)"
     },
     {
-      "time": "2026-12-26T18:13:06.647Z",
-      "message": "-rw-r--r-- 1 runner runner 227K Dec 26 18:13 vocab.txt"
+      "time": "2026-12-26T18:13:11.552Z",
+      "message": "OUT logits ['Addlogits_dim_0', 'Addlogits_dim_1', 30524] tensor(float)"
     }
   ],
   "pending_tasks": [
@@ -72,5 +72,5 @@
   ],
   "pending_count": 1,
   "failed_bounties": [],
-  "updatedAt": "2026-12-26T18:13:06.647Z"
+  "updatedAt": "2026-12-26T18:13:11.552Z"
 }
