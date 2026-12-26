@@ -126,7 +126,7 @@ jobs:
         run: npm install -g opencode-ai --no-audit --no-fund
       - name: Run agent cycle
         env:
-          TASKMARKET_MIN_REWARD_USD: "0"
+          TASKMARKET_MIN_REWARD_USD: "0.02"
           TASKMARKET_MAX_STAKE_USD: "0"
           TASKMARKET_MAX_TASKS_PER_SCAN: "30"
           OPENCODE_NONINTERACTIVE: "1"
@@ -138,7 +138,7 @@ jobs:
       - name: Monitor after execution
         if: always()
         env:
-          TASKMARKET_MIN_REWARD_USD: "0"
+          TASKMARKET_MIN_REWARD_USD: "0.02"
           TASKMARKET_MAX_STAKE_USD: "0"
         run: npm run monitor
       - name: Publish wallet and earnings
