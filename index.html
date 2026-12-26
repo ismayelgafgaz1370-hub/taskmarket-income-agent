@@ -113,8 +113,15 @@ function updateMoneyFlow(){
 }
 async function submissions(){
  try{
-  const r=await fetch(CFG.submissions+"?t="+Date.now(),{cache:"no-store"});if(!r.ok)throw Error();
-  const d=await r.json();const entries=Array.isArray(d.entries)?d.entries:[];window.__prizeCount=Array.isArray(d.prizes)?d.prizes.length:0;updateMoneyFlow();const live=entries.filter(e=>e.status!=="superseded");
+  let d={entries:[],prizes:[]};
+  try{const r=await fetch(CFG.submissions+"?t="+Date.now(),{cache:"no-store"});if(r.ok)d=await r.json();}catch(e){}
+  let agent={pending_tasks:[]};
+  try{const r=await fetch(selectedUrl+"?t="+Date.now(),{cache:"no-store"});if(r.ok)agent=await r.json();}catch(e){}
+  const entries=Array.isArray(d.entries)?d.entries:[];window.__prizeCount=Array.isArray(d.prizes)?d.prizes.length:0;updateMoneyFlow();
+  const durable=Array.isArray(agent.pending_tasks)?agent.pending_tasks.map(e=>({...e,status:e.status||"waiting_for_review_or_payment"})):[];
+  const byKey=new Map();
+  [...entries,...durable].forEach(e=>{if(e.status==="superseded")return;const key=e.submission_id||e.submissionId||e.task_id||e.taskId||e.id;if(key)byKey.set(key,e);});
+  const live=[...byKey.values()];
   const wins=live.filter(e=>["won","winner","paid","rewarded"].includes(String(e.status||"").toLowerCase())).length+(Array.isArray(d.prizes)?d.prizes.length:0);
   const pending=live.filter(e=>!["won","winner","paid","rewarded","rejected","failed","cancelled"].includes(String(e.status||"").toLowerCase()));
   $("submitted").textContent=fa(live.length);$("wins").textContent=fa(wins);
