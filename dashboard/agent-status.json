@@ -4,7 +4,7 @@
   "title": "🎄 A Myceli Christmas",
   "reward_usd": 5,
   "phase": "working",
-  "current_action": "/tmp/opencode/verify2.png: PNG image data, 1920 x 1080, 8-bit/color RGB, non-interlaced",
+  "current_action": "HTTP 401",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0xb785a628fdcd534ffe5221f89a41c4a5df45480f367e97b0f2b558f32e785a8f",
@@ -12,18 +12,6 @@
   "task_title": "🎄 A Myceli Christmas",
   "display_title": "🎄 A Myceli Christmas",
   "activity_log": [
-    {
-      "time": "2026-12-26T18:50:24.051Z",
-      "message": "$ curl -sSL --max-time 30 -o /tmp/opencode/verify.png \"https://tmpfiles.org/dl/wHAmNEIyQWuu/myceli_krakow_szopka.png\" -w \"final %{url_effective} code %{http_code} type %{content_type} size %{size_download}\\n\"; file /tmp/opencode/verify.png"
-    },
-    {
-      "time": "2026-12-26T18:50:24.051Z",
-      "message": "final https://tmpfiles.org/wHAmNEIyQWuu/myceli_krakow_szopka.png code 200 type text/html; charset=utf-8 size 3142"
-    },
-    {
-      "time": "2026-12-26T18:50:24.051Z",
-      "message": "/tmp/opencode/verify.png: HTML document, ASCII text, with very long lines (768)"
-    },
     {
       "time": "2026-12-26T18:50:27.960Z",
       "message": "$ python3 - <<'EOF'"
@@ -59,6 +47,18 @@
     {
       "time": "2026-12-26T18:50:32.007Z",
       "message": "/tmp/opencode/verify2.png: PNG image data, 1920 x 1080, 8-bit/color RGB, non-interlaced"
+    },
+    {
+      "time": "2026-12-26T18:50:36.924Z",
+      "message": "$ curl -sS --max-time 60 -F \"file=@myceli_krakow_szopka.png\" \"https://pixeldrain.com/api/file\" -w \"\\nHTTP %{http_code}\\n\""
+    },
+    {
+      "time": "2026-12-26T18:50:36.925Z",
+      "message": "{\"success\":false,\"value\":\"authentication_required\",\"message\":\"This request requires API authentication. Please provide an API key in the password field of HTTP Basic Access Authentication\"}"
+    },
+    {
+      "time": "2026-12-26T18:50:36.925Z",
+      "message": "HTTP 401"
     }
   ],
   "pending_tasks": [
@@ -72,5 +72,5 @@
   ],
   "pending_count": 1,
   "failed_bounties": [],
-  "updatedAt": "2026-12-26T18:50:32.007Z"
+  "updatedAt": "2026-12-26T18:50:36.925Z"
 }
