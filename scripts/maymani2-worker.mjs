@@ -12,8 +12,8 @@ const STATE_FILE = join(WORK_ROOT, "state.json");
 
 function taskTitle(task) {
   const raw = task?.title || task?.name || task?.description || "";
-  const firstLine = String(raw).split(/\r?\n/)[0].trim();
-  return firstLine || null;
+  const title = String(raw).replace(/[\r\n]+/g, " ").replace(/\s+Goal\b[\s\S]*$/i, "").trim();
+  return title || null;
 }
 
 mkdirSync(WORK_ROOT, { recursive: true });
