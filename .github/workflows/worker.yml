@@ -11,9 +11,6 @@ on:
 permissions:
   contents: write
 
-concurrency:
-  group: maymani2-worker
-  cancel-in-progress: false
 
 jobs:
   worker:
