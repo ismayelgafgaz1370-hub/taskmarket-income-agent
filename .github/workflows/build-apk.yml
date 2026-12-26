@@ -1,4 +1,5 @@
 name: Build Maymani 2 APK
+# trigger: verify latest APK build
 
 on:
   push:
