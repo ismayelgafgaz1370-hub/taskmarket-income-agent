@@ -10,7 +10,9 @@
     "tap_not_verified": 3,
     "low_reward": 24
   },
-  "network_errors": {},
+  "network_errors": {
+    "base": "Command failed: taskmarket --network base task list --status open --mode claim --sort reward_desc --limit 30\n{\"ok\":false,\"error\":\"GET /api/tasks?chainId=8453&sort=reward_desc&status=open&mode=claim&limit=30 failed (429): {\\\"message\\\":\\\"Public read capacity reached; retry shortly\\\",\\\"code\\\":\\\"TOO_MANY_REQUESTS\\\",\\\"data\\\":{\\\"code\\\":\\\"TOO_MANY_REQUESTS\\\",\\\"httpStatus\\\":429,\\\"path\\\":\\\"tasks.list\\\",\\\"taskmarket\\\":{\\\"reason\\\":\\\"rate_limited\\\"}},\\\"error\\\":\\\"Public read capacity reached; retry shortly\\\",\\\"taskmarket\\\":{\\\"reason\\\":\\\"rate_limited\\\"}}\",\"status\":429,\"reason\":\"rate_limited\",\"pending\":false,\"reportBug\":\"taskmarket bug submit --title \\\"<what you were doing>\\\" --description \\\"<what you expected and what happened>\\\"\"}\n"
+  },
   "tap_status": {
     "configured": false,
     "verified": false,
@@ -22,7 +24,7 @@
   "bounty_count": 11,
   "min_reward_usd": 1,
   "max_stake_usd": 0,
-  "generatedAt": "2026-12-26T00:03:54.684Z",
+  "generatedAt": "2026-12-26T00:37:00.470Z",
   "candidates": [
     {
       "id": "0xe0d2384e0129b9b1e8123bd606a6c87da0b1b4bb6c3990f252a06a03cf6973eb",
