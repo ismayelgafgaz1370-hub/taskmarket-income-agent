@@ -1,5 +1,5 @@
 import { execFileSync, spawnSync } from "node:child_process";
-import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
+import { existsSync, mkdirSync, readFileSync, unlinkSync, writeFileSync } from "node:fs";
 import { resolve } from "node:path";
 
 function cli(network,args){
@@ -9,6 +9,16 @@ function cli(network,args){
 function save(path,data){
   mkdirSync("dashboard",{recursive:true});
   writeFileSync(path,JSON.stringify(data,null,2)+"\n");
+}
+function releaseFailed(state,error){
+  const path="dashboard/failed-tasks.json";
+  let list=[];
+  if(existsSync(path)){
+    try{ const v=JSON.parse(readFileSync(path,"utf8")); if(Array.isArray(v)) list=v; }catch{}
+  }
+  list=list.filter(x=>x.task_id!==state.task_id);
+  list.push({...state,status:"failed_unrecoverable",stage:"failed_unrecoverable",error:String(error?.message??error),failedAt:new Date().toISOString()});
+  save(path,list);
 }
 
 function executeTask(state,statePath){
@@ -126,7 +136,9 @@ if(existsSync(claimPath)){
   try{
     executeTask(claim,claimPath);
   }catch(e){
-    save("dashboard/claim-task.json",{...claim,status:"execution_error",stage:"execution_error",error:String(e.message??e),updatedAt:new Date().toISOString()});
+    releaseFailed(claim,e);
+    save("dashboard/agent-status.json",{stage:"failed_unrecoverable",stage_fa:"خطا قابل ادامه نیست؛ تسک کنار گذاشته شد و جستجوی بعدی شروع می‌شود",task_id:claim.task_id,error:String(e.message??e),updatedAt:new Date().toISOString()});
+    try{unlinkSync(claimPath)}catch{}
   }
 }
 
@@ -136,11 +148,15 @@ if(existsSync(activePath)){
   if(active.mode==="claim" && !existsSync(claimPath)){
     // Backward compatibility with older single-task state.
     try{ executeTask(active,activePath); }catch(e){
-      save("dashboard/agent-status.json",{stage:"execution_error",stage_fa:"خطا در اجرای Claim",task_id:active.task_id,error:String(e.message??e),updatedAt:new Date().toISOString()});
+      releaseFailed(active,e);
+      save("dashboard/agent-status.json",{stage:"failed_unrecoverable",stage_fa:"خطا قابل ادامه نیست؛ تسک کنار گذاشته شد و جستجوی بعدی شروع می‌شود",task_id:active.task_id,error:String(e.message??e),updatedAt:new Date().toISOString()});
+      try{unlinkSync(activePath)}catch{}
     }
   }else if(active.mode!=="claim"){
     try{ executeTask(active,activePath); }catch(e){
-      save("dashboard/agent-status.json",{stage:"execution_error",stage_fa:"خطا در اجرای Bounty",task_id:active.task_id,error:String(e.message??e),updatedAt:new Date().toISOString()});
+      releaseFailed(active,e);
+      save("dashboard/agent-status.json",{stage:"failed_unrecoverable",stage_fa:"خطا قابل ادامه نیست؛ تسک کنار گذاشته شد و جستجوی بونتی بعدی شروع می‌شود",task_id:active.task_id,error:String(e.message??e),updatedAt:new Date().toISOString()});
+      try{unlinkSync(activePath)}catch{}
     }
   }
 }
