@@ -4,7 +4,7 @@
   "title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
   "reward_usd": 5,
   "phase": "working",
-  "current_action": "source=\"Built into this repository (original Python DSP code, no external weights)\",",
+  "current_action": "key = options.get(\"key\")",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x2798981204004ccc1fad2b0b89e2ca9190e64cac0083d436452e279cd49f8896",
@@ -13,52 +13,52 @@
   "display_title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
   "activity_log": [
     {
-      "time": "2026-12-26T21:55:45.126Z",
-      "message": "+                 \"is Apache-2.0; Qwen3 text encoder is Apache-2.0. Commercial use, modification \""
+      "time": "2026-12-26T21:55:58.641Z",
+      "message": "==================================================================="
     },
     {
-      "time": "2026-12-26T21:55:45.126Z",
-      "message": "+                 \"and redistribution are allowed without revenue caps or registration.\","
+      "time": "2026-12-26T21:55:58.641Z",
+      "message": "--- /home/runner/work/taskmarket-income-agent/taskmarket-income-agent/audio_suite/src/audio_suite/backends.py"
     },
     {
-      "time": "2026-12-26T21:55:45.126Z",
-      "message": "+    description=\"Optional 1.3B flow-matching DiT SFX model (48 kHz, up to 30 s) for realistic foley; \""
+      "time": "2026-12-26T21:55:58.641Z",
+      "message": "+++ /home/runner/work/taskmarket-income-agent/taskmarket-income-agent/audio_suite/src/audio_suite/backends.py"
     },
     {
-      "time": "2026-12-26T21:55:45.126Z",
-      "message": "+                \"requires torch + the official moss_soundeffect_v2 package and ~5 GB of weights. \""
+      "time": "2026-12-26T21:55:58.641Z",
+      "message": "@@ -50,9 +50,9 @@"
     },
     {
-      "time": "2026-12-26T21:55:45.127Z",
-      "message": "+                \"Not benchmarked on the CPU-only test machine; default dsp-sfx-v1 is used instead.\","
+      "time": "2026-12-26T21:55:58.641Z",
+      "message": "raise ModelError(f\"unsupported TTS backend: {model_name}\")"
     },
     {
-      "time": "2026-12-26T21:55:45.127Z",
-      "message": "+    download_hint=\"pip install 'torch' from https://github.com/OpenMOSS/MOSS-TTS (moss_soundeffect_v2); \""
+      "time": "2026-12-26T21:55:58.642Z",
+      "message": "def generate_music(prompt: str, duration: float, seed: int, model_name: str,"
     },
     {
-      "time": "2026-12-26T21:55:45.127Z",
-      "message": "+                  \"weights are fetched from the official Hugging Face repo on first use.\","
+      "time": "2026-12-26T21:55:58.642Z",
+      "message": "-                   **options: object) -> tuple[np.ndarray, int]:"
     },
     {
-      "time": "2026-12-26T21:55:45.127Z",
-      "message": "+),"
+      "time": "2026-12-26T21:55:58.642Z",
+      "message": "+                   models_dir: Path | None = None, **options: object) -> tuple[np.ndarray, int]:"
     },
     {
-      "time": "2026-12-26T21:55:45.127Z",
-      "message": "\"dsp-sfx-v1\": ModelSpec("
+      "time": "2026-12-26T21:55:58.642Z",
+      "message": "spec = get_model(model_name, \"music\")"
     },
     {
-      "time": "2026-12-26T21:55:45.128Z",
-      "message": "name=\"dsp-sfx-v1\","
+      "time": "2026-12-26T21:55:58.643Z",
+      "message": "if spec.name == \"dsp-music-v1\":"
     },
     {
-      "time": "2026-12-26T21:55:45.128Z",
-      "message": "pipeline=\"sfx\","
+      "time": "2026-12-26T21:55:58.643Z",
+      "message": "tempo = options.get(\"tempo\")"
     },
     {
-      "time": "2026-12-26T21:55:45.128Z",
-      "message": "source=\"Built into this repository (original Python DSP code, no external weights)\","
+      "time": "2026-12-26T21:55:58.643Z",
+      "message": "key = options.get(\"key\")"
     }
   ],
   "pending_tasks": [
@@ -74,5 +74,5 @@
   "failed_bounties": [
     "0x58493eed2040a50698a5f218e82d3df94dbaa1ff7934a94a5d7d50544e5bc545"
   ],
-  "updatedAt": "2026-12-26T21:55:45.128Z"
+  "updatedAt": "2026-12-26T21:55:58.643Z"
 }
