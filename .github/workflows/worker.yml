@@ -56,7 +56,7 @@ jobs:
       - name: Initialize dashboard state
         run: |
           mkdir -p /tmp/maymani2-work
-          printf '%s\n' '{"phase":"starting","stage":"starting","stage_fa":"در حال راه‌اندازی مایمانی ۲…","bounty_title":null,"task_title":null,"display_title":null,"reward_usd":null,"updatedAt":"'"$(date -u +%Y-%m-%dT%H:%M:%SZ)'"}' > /tmp/maymani2-work/state.json
+          node -e 'const fs=require("fs"); const state={phase:"starting",stage:"starting",stage_fa:"در حال راه‌اندازی مایمانی ۲…",bounty_title:null,task_title:null,display_title:null,reward_usd:null,updatedAt:new Date().toISOString()}; fs.writeFileSync("/tmp/maymani2-work/state.json", JSON.stringify(state,null,2));'
           cp /tmp/maymani2-work/state.json dashboard/agent-status.json
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
