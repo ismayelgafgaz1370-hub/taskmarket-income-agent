@@ -4,7 +4,7 @@
   "title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
   "reward_usd": 5,
   "phase": "working",
-  "current_action": "sfx dsp-sfx-v1 wav 1.2 -12.297 -> -14.0",
+  "current_action": "licenses (Apache-2.0 for Kokoro-82M, MIT for ACE-Step 1.5, Apache-2.0 for MOSS-SoundEffect v2.0).",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x2798981204004ccc1fad2b0b89e2ca9190e64cac0083d436452e279cd49f8896",
@@ -13,52 +13,52 @@
   "display_title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
   "activity_log": [
     {
-      "time": "2026-12-26T21:58:57.272Z",
-      "message": "m=json.load(open('audio_suite/samples/outputs/manifest.json'))"
+      "time": "2026-12-26T21:59:08.298Z",
+      "message": "```bash"
     },
     {
-      "time": "2026-12-26T21:58:57.272Z",
-      "message": "print(len(m['items']))"
+      "time": "2026-12-26T21:59:08.298Z",
+      "message": "cd audio_suite"
     },
     {
-      "time": "2026-12-26T21:58:57.272Z",
-      "message": "for i in m['items']:"
+      "time": "2026-12-26T21:59:08.298Z",
+      "message": "python3 -m pytest -q"
     },
     {
-      "time": "2026-12-26T21:58:57.272Z",
-      "message": "print(i['pipeline'], i['model'], i['format'], i['duration_seconds'], i['loudness']['before_lufs'], '->', i['loudness']['after_lufs'])"
+      "time": "2026-12-26T21:59:08.299Z",
+      "message": "```"
     },
     {
-      "time": "2026-12-26T21:58:57.273Z",
-      "message": "PY"
+      "time": "2026-12-26T21:59:08.299Z",
+      "message": "Covers batch parsing (JSON/CSV and clear errors), manifest fields, -14 LUFS tolerance on synthetic audio,"
     },
     {
-      "time": "2026-12-26T21:58:57.273Z",
-      "message": "6"
+      "time": "2026-12-26T21:59:08.299Z",
+      "message": "missing-model and bad-input CLI errors, commercial-safety/license registry audit, loop seam continuity,"
     },
     {
-      "time": "2026-12-26T21:58:57.273Z",
-      "message": "tts kokoro-82m-v1.0-onnx wav 4.6507 -22.241 -> -14.034"
+      "time": "2026-12-26T21:59:08.299Z",
+      "message": "determinism, MP3/WAV sample verification, and a full three-pipeline run with `AUDIO_SUITE_MODELS_DIR`"
     },
     {
-      "time": "2026-12-26T21:58:57.273Z",
-      "message": "music dsp-music-v1 wav 22.8571 -12.918 -> -14.0"
+      "time": "2026-12-26T21:59:08.299Z",
+      "message": "pointing at an empty directory (fully offline, no downloads)."
     },
     {
-      "time": "2026-12-26T21:58:57.273Z",
-      "message": "music dsp-music-v1 mp3 22.8571 -12.918 -> -14.263"
+      "time": "2026-12-26T21:59:08.299Z",
+      "message": "## 7. License"
     },
     {
-      "time": "2026-12-26T21:58:57.274Z",
-      "message": "sfx dsp-sfx-v1 wav 1.0 -13.215 -> -14.0"
+      "time": "2026-12-26T21:59:08.300Z",
+      "message": "This submission (code, DSP generators, tests, and generated sample audio) is released under the MIT License;"
     },
     {
-      "time": "2026-12-26T21:58:57.274Z",
-      "message": "sfx dsp-sfx-v1 wav 1.5 -20.243 -> -14.177"
+      "time": "2026-12-26T21:59:08.300Z",
+      "message": "see `LICENSE`. Third-party model weights are never bundled here and are governed by their own upstream"
     },
     {
-      "time": "2026-12-26T21:58:57.274Z",
-      "message": "sfx dsp-sfx-v1 wav 1.2 -12.297 -> -14.0"
+      "time": "2026-12-26T21:59:08.300Z",
+      "message": "licenses (Apache-2.0 for Kokoro-82M, MIT for ACE-Step 1.5, Apache-2.0 for MOSS-SoundEffect v2.0)."
     }
   ],
   "pending_tasks": [
@@ -74,5 +74,5 @@
   "failed_bounties": [
     "0x58493eed2040a50698a5f218e82d3df94dbaa1ff7934a94a5d7d50544e5bc545"
   ],
-  "updatedAt": "2026-12-26T21:58:57.274Z"
+  "updatedAt": "2026-12-26T21:59:08.300Z"
 }
