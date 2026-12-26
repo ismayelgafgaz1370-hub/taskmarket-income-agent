@@ -4,7 +4,7 @@
   "title": "Build a Mobile Open-World Game Prototype (GTA-Style, Original City)",
   "reward_usd": 10,
   "phase": "working",
-  "current_action": "> build · big-pickle",
+  "current_action": "Swap:          3.0Gi          0B       3.0Gi",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0xc0a456a9e3ea8211a285f52ac60d62ea3951154a77b57ff41976c3fb4e3d8a6a",
@@ -13,28 +13,52 @@
   "display_title": "Build a Mobile Open-World Game Prototype (GTA-Style, Original City)",
   "activity_log": [
     {
-      "time": "2026-12-26T15:31:37.912Z",
-      "message": "🤖 OpenCode شروع شد؛ در حال اجرای بونتی…"
+      "time": "2026-12-26T15:32:00.319Z",
+      "message": "/usr/bin/python"
     },
     {
-      "time": "2026-12-26T15:31:37.918Z",
-      "message": "📦 در حال بررسی فایل‌های خروجی و آماده‌سازی ارسال…"
+      "time": "2026-12-26T15:32:00.319Z",
+      "message": "/opt/hostedtoolcache/node/22.24.0/x64/bin/node"
     },
     {
-      "time": "2026-12-26T15:31:39.740Z",
-      "message": "> build · big-pickle"
+      "time": "2026-12-26T15:32:00.319Z",
+      "message": "/opt/hostedtoolcache/node/22.24.0/x64/bin/npm"
     },
     {
-      "time": "2026-12-26T15:31:47.628Z",
-      "message": "🤖 OpenCode شروع شد؛ در حال اجرای بونتی…"
+      "time": "2026-12-26T15:32:00.319Z",
+      "message": "/usr/bin/java"
     },
     {
-      "time": "2026-12-26T15:31:47.631Z",
-      "message": "📦 در حال بررسی فایل‌های خروجی و آماده‌سازی ارسال…"
+      "time": "2026-12-26T15:32:00.320Z",
+      "message": "/usr/bin/javac"
     },
     {
-      "time": "2026-12-26T15:31:50.106Z",
-      "message": "> build · big-pickle"
+      "time": "2026-12-26T15:32:00.740Z",
+      "message": "$ df -h . | head -5 && echo \"===\" && free -h | head -3"
+    },
+    {
+      "time": "2026-12-26T15:32:00.742Z",
+      "message": "Filesystem      Size  Used Avail Use% Mounted on"
+    },
+    {
+      "time": "2026-12-26T15:32:00.743Z",
+      "message": "/dev/root       145G   62G   84G  43% /"
+    },
+    {
+      "time": "2026-12-26T15:32:00.744Z",
+      "message": "==="
+    },
+    {
+      "time": "2026-12-26T15:32:00.744Z",
+      "message": "total        used        free      shared  buff/cache   available"
+    },
+    {
+      "time": "2026-12-26T15:32:00.744Z",
+      "message": "Mem:            15Gi       3.3Gi       8.1Gi        46Mi       4.6Gi        12Gi"
+    },
+    {
+      "time": "2026-12-26T15:32:00.745Z",
+      "message": "Swap:          3.0Gi          0B       3.0Gi"
     }
   ],
   "pending_tasks": [
@@ -47,5 +71,5 @@
     }
   ],
   "pending_count": 1,
-  "updatedAt": "2026-12-26T15:31:50.106Z"
+  "updatedAt": "2026-12-26T15:32:00.745Z"
 }
