@@ -8,7 +8,7 @@ on:
 
 concurrency:
   group: maymani2-worker
-  cancel-in-progress: true
+  cancel-in-progress: false
 
 permissions:
   contents: write
