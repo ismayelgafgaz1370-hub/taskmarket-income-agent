@@ -1,5 +1,5 @@
 import { execFileSync } from "node:child_process";
-import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
+import { existsSync, mkdirSync, readFileSync, unlinkSync, writeFileSync } from "node:fs";
 
 function cli(network,args){
   const out=execFileSync("taskmarket",["--network",network,...args],{encoding:"utf8",env:process.env,timeout:30000,maxBuffer:10*1024*1024});
@@ -52,7 +52,7 @@ if(existsSync(activePath)){
       const item={...active,network,status:"submitted_waiting_review",stage:"waiting_for_review_or_payment",pendingActions:actions,reward_usd:Number(task.reward??active.reward_usd??0)/1e6,updatedAt:new Date().toISOString()};
       list=[...list.filter(x=>x.task_id!==active.task_id),item];
       save(p,list);
-      writeFileSync(activePath,"",{flag:"w"});
+      unlinkSync(activePath);
       // Continue into the normal scan below instead of exiting: the next task
       // can be selected in this same workflow cycle.
       tryClaimWhileBusy();
