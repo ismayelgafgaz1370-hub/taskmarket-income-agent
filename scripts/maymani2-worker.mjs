@@ -7,6 +7,7 @@ const NETWORK = process.env.TASKMARKET_NETWORK || "base";
 const INTERVAL_MS = 5000;
 const MIN_BOUNTY = "0.01";
 const MODEL = process.env.OPENCODE_MODEL || "opencode/big-pickle";
+const OPENCODE_TIMEOUT_MS = 180 * 60 * 1000;
 const BLOCKED_BOUNTY_TITLE = "Build a Mobile Open-World Game Prototype (GTA-Style, Original City)";
 const WORK_ROOT = join(tmpdir(), "maymani2-work");
 const STATE_FILE = join(WORK_ROOT, "state.json");
@@ -247,10 +248,10 @@ Rules:
     child.stdout.on("data", onData);
     child.stderr.on("data", onData);
     const timer = setTimeout(() => {
-      reportActivity("⏱️ زمان اجرای OpenCode به سقف ۵۵ دقیقه رسید؛ در حال توقف ایمن…", { taskId: task.id, mode: task.mode, title: taskTitle(task), reward_usd: taskReward(task), phase: "failed" });
+      reportActivity("⏱️ زمان اجرای OpenCode به سقف ۱۸۰ دقیقه رسید؛ در حال توقف ایمن…", { taskId: task.id, mode: task.mode, title: taskTitle(task), reward_usd: taskReward(task), phase: "failed" });
       child.kill("SIGTERM");
       setTimeout(() => child.kill("SIGKILL"), 10000).unref();
-    }, 55 * 60 * 1000);
+    }, OPENCODE_TIMEOUT_MS);
     child.on("close", (status, signal) => {
       clearTimeout(timer);
       if (buffer.trim()) onData(buffer + "\n");
@@ -284,14 +285,32 @@ Rules:
 
   let r = await runOnce();
   let retry = 0;
-  while (r.status !== 0 && retry < 2 && installMissingPythonModule(r.output)) {
-    retry++;
-    r = await runOnce();
+  while (r.status !== 0 && retry < 2) {
+    if (installMissingPythonModule(r.output)) {
+      retry++;
+      r = await runOnce();
+      continue;
+    }
+    // A transient OpenCode failure must not immediately abandon a valuable bounty.
+    // Retry once even when the failure is not a missing Python module.
+    if (retry === 0) {
+      retry++;
+      reportActivity("🔁 OpenCode با خطای موقت متوقف شد؛ یک بار دیگر از ابتدا ادامه می‌دهم…", { taskId: task.id, mode: task.mode, title: taskTitle(task), reward_usd: taskReward(task) });
+      r = await runOnce();
+      continue;
+    }
+    break;
   }
 
-  const ok = r.status === 0;
-  reportActivity(ok ? "🧪 ساخت راه‌حل تمام شد؛ آماده بررسی خروجی و ارسال." : "❌ OpenCode با خطا متوقف شد؛ خروجی برای بررسی نگه داشته شد.", { taskId: task.id, mode: task.mode, title: taskTitle(task), reward_usd: taskReward(task), phase: ok ? "working" : "failed" });
-  return ok;
+  const hasDeliverable = existsSync(join(workDir, "DELIVERABLE.md"));
+  const ok = r.status === 0 && hasDeliverable;
+  if (r.status === 0 && !hasDeliverable) {
+    reportActivity("⚠️ OpenCode تمام شد اما DELIVERABLE.md ساخته نشده؛ یک بار دیگر تلاش می‌کنم.", { taskId: task.id, mode: task.mode, title: taskTitle(task), reward_usd: taskReward(task) });
+    r = await runOnce();
+  }
+  const finalOk = r.status === 0 && existsSync(join(workDir, "DELIVERABLE.md"));
+  reportActivity(finalOk ? "🧪 ساخت راه‌حل تمام شد؛ آماده بررسی خروجی و ارسال." : "❌ OpenCode با خطا/خروجی ناقص متوقف شد؛ ارسال انجام نمی‌شود.", { taskId: task.id, mode: task.mode, title: taskTitle(task), reward_usd: taskReward(task), phase: finalOk ? "working" : "failed" });
+  return finalOk;
 }
 
 function makeJsonManifest(workDir, task) {
