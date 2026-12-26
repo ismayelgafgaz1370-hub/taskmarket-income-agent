@@ -13,18 +13,6 @@
   "display_title": "🎄 A Myceli Christmas",
   "activity_log": [
     {
-      "time": "2026-12-26T18:49:58.664Z",
-      "message": "Set-Cookie: PHPSESSID=b74a9a78fd78969939dab4489faf66c4; path=/"
-    },
-    {
-      "time": "2026-12-26T18:49:58.665Z",
-      "message": "Expires: Thu, 19 Nov 1981 08:52:00 GMT"
-    },
-    {
-      "time": "2026-12-26T18:49:58.665Z",
-      "message": "---"
-    },
-    {
       "time": "2026-12-26T18:49:58.666Z",
       "message": "HTTP/2 500"
     },
@@ -59,6 +47,18 @@
     {
       "time": "2026-12-26T18:50:03.780Z",
       "message": "HTTP 412"
+    },
+    {
+      "time": "2026-12-26T18:50:08.258Z",
+      "message": "$ curl -sS --max-time 60 -A \"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Safari/537.36\" -F \"reqtype=fileupload\" -F \"fileToUpload=@myceli_krakow_szopka.png;type=image/png\" \"https://catbox.moe/user/api.php\" -w \"\\nHTTP %{http_code}\\n\""
+    },
+    {
+      "time": "2026-12-26T18:50:08.259Z",
+      "message": "Invalid uploader"
+    },
+    {
+      "time": "2026-12-26T18:50:08.259Z",
+      "message": "HTTP 412"
     }
   ],
   "pending_tasks": [
@@ -72,5 +72,5 @@
   ],
   "pending_count": 1,
   "failed_bounties": [],
-  "updatedAt": "2026-12-26T18:50:03.780Z"
+  "updatedAt": "2026-12-26T18:50:08.259Z"
 }
