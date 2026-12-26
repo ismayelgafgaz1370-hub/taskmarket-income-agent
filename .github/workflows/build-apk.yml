@@ -8,7 +8,7 @@ on:
   workflow_dispatch:
 
 permissions:
-  contents: write
+  contents: read
 
 jobs:
   build:
@@ -53,19 +53,13 @@ jobs:
         working-directory: android
         run: gradle --no-daemon assembleRelease
 
-      - name: Publish APK as stable GitHub Release
-        env:
-          GH_TOKEN: ${{ github.token }}
-        run: |
-          set -e
-          test -s android/app/build/outputs/apk/release/app-release.apk
-          cp android/app/build/outputs/apk/release/app-release.apk /tmp/maymani2.apk
-          if gh release view maymani2-latest >/dev/null 2>&1; then
-            gh release upload maymani2-latest /tmp/maymani2.apk#maymani2.apk --clobber
-          else
-            gh release create maymani2-latest /tmp/maymani2.apk#maymani2.apk               --title "مایمانی ۲ - آخرین APK"               --notes "آخرین نسخه قابل نصب مایمانی ۲"
-          fi
-          test -s /tmp/maymani2.apk
+      - name: Upload APK artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: maymani2-apk
+          path: android/app/build/outputs/apk/release/app-release.apk
+          if-no-files-found: error
+          retention-days: 90
 
       - name: Verify APK
         run: test -s android/app/build/outputs/apk/release/app-release.apk
