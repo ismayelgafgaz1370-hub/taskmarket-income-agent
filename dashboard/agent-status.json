@@ -4,7 +4,7 @@
   "title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
   "reward_usd": 5,
   "phase": "working",
-  "current_action": "\"calm\": (\"soft\", \"gentle\", \"relaxing\", \"study\", \"peaceful\", \"slow\", \"meditation\"),",
+  "current_action": "sfx (44100,) 44100 gen 0.01 s 26.017 -14.0 -42.51 False",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x2798981204004ccc1fad2b0b89e2ca9190e64cac0083d436452e279cd49f8896",
@@ -13,52 +13,52 @@
   "display_title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
   "activity_log": [
     {
-      "time": "2026-12-26T19:14:32.981Z",
-      "message": "def _parse_music_prompt(prompt: str, rng: np.random.Generator) -> dict:"
+      "time": "2026-12-26T19:14:38.277Z",
+      "message": "import time"
     },
     {
-      "time": "2026-12-26T19:14:32.981Z",
-      "message": "words = set(re.findall(r\"[a-z]+\", prompt.lower()))"
+      "time": "2026-12-26T19:14:38.277Z",
+      "message": "for p, inp in [('tts','Hello world.'),('music','calm ambient pad loop'),('sfx','bright chime notification')]:"
     },
     {
-      "time": "2026-12-26T19:14:32.981Z",
-      "message": "for mood in MOODS:"
+      "time": "2026-12-26T19:14:38.277Z",
+      "message": "spec=resolve_model(p)"
     },
     {
-      "time": "2026-12-26T19:14:32.982Z",
-      "message": "if mood in words:"
+      "time": "2026-12-26T19:14:38.278Z",
+      "message": "b=build_backend(spec)"
     },
     {
-      "time": "2026-12-26T19:14:32.982Z",
-      "message": "-            return dict(MOODS[mood])"
+      "time": "2026-12-26T19:14:38.279Z",
+      "message": "item=BatchItem(id='t', pipeline=p, text=inp if p=='tts' else None, prompt=inp if p!='tts' else None, duration=20.0 if p=='music' else 1.0, seed=1)"
     },
     {
-      "time": "2026-12-26T19:14:32.982Z",
-      "message": "+            cfg = dict(MOODS[mood])"
+      "time": "2026-12-26T19:14:38.279Z",
+      "message": "t0=time.perf_counter(); r=b.generate(item); g=time.perf_counter()-t0"
     },
     {
-      "time": "2026-12-26T19:14:32.983Z",
-      "message": "+            cfg[\"mood\"] = mood"
+      "time": "2026-12-26T19:14:38.280Z",
+      "message": "y,rep=normalize_loudness(r.audio,r.sample_rate)"
     },
     {
-      "time": "2026-12-26T19:14:32.983Z",
-      "message": "+            return cfg"
+      "time": "2026-12-26T19:14:38.280Z",
+      "message": "print(p, r.audio.shape, r.sample_rate, 'gen',round(g,2),'s', rep['before_lufs'], rep['after_lufs'], rep['after_true_peak_dbtp'], rep['peak_limiter_engaged'])"
     },
     {
-      "time": "2026-12-26T19:14:32.983Z",
-      "message": "# Soft keyword scoring so free-form prompts still land near the requested feel."
+      "time": "2026-12-26T19:14:38.280Z",
+      "message": "\""
     },
     {
-      "time": "2026-12-26T19:14:32.983Z",
-      "message": "scores = {name: 0 for name in MOODS}"
+      "time": "2026-12-26T19:14:38.281Z",
+      "message": "tts (34843,) 44100 gen 0.01 s 29.644 -14.0 -46.715 False"
     },
     {
-      "time": "2026-12-26T19:14:32.984Z",
-      "message": "cues = {"
+      "time": "2026-12-26T19:14:38.281Z",
+      "message": "music (882000, 2) 44100 gen 0.46 s 29.563 -14.0 -47.299 False"
     },
     {
-      "time": "2026-12-26T19:14:32.984Z",
-      "message": "\"calm\": (\"soft\", \"gentle\", \"relaxing\", \"study\", \"peaceful\", \"slow\", \"meditation\"),"
+      "time": "2026-12-26T19:14:38.281Z",
+      "message": "sfx (44100,) 44100 gen 0.01 s 26.017 -14.0 -42.51 False"
     }
   ],
   "pending_tasks": [
@@ -75,5 +75,5 @@
     "0xb785a628fdcd534ffe5221f89a41c4a5df45480f367e97b0f2b558f32e785a8f",
     "0x58493eed2040a50698a5f218e82d3df94dbaa1ff7934a94a5d7d50544e5bc545"
   ],
-  "updatedAt": "2026-12-26T19:14:32.984Z"
+  "updatedAt": "2026-12-26T19:14:38.281Z"
 }
