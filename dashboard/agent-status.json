@@ -1,64 +1,64 @@
 {
-  "phase": "working",
   "taskId": "0x2798981204004ccc1fad2b0b89e2ca9190e64cac0083d436452e279cd49f8896",
   "mode": "bounty",
   "title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
   "reward_usd": 5,
+  "phase": "working",
+  "current_action": "./.git/hooks/pre-merge-commit.sample",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x2798981204004ccc1fad2b0b89e2ca9190e64cac0083d436452e279cd49f8896",
   "bounty_title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
   "task_title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
   "display_title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
-  "current_action": null,
   "activity_log": [
     {
-      "time": "2026-12-26T21:45:35.930Z",
-      "message": "})();"
+      "time": "2026-12-26T21:46:12.613Z",
+      "message": "./.git/HEAD"
     },
     {
-      "time": "2026-12-26T21:45:35.930Z",
-      "message": "'"
+      "time": "2026-12-26T21:46:12.613Z",
+      "message": "./.git/hooks/post-update.sample"
     },
     {
-      "time": "2026-12-26T21:45:35.931Z",
-      "message": "[ 2135.400390625, 1745.60546875 ]"
+      "time": "2026-12-26T21:46:12.613Z",
+      "message": "./.git/hooks/sendemail-validate.sample"
     },
     {
-      "time": "2026-12-26T21:45:51.964Z",
-      "message": "$ cd /home/runner/work/taskmarket-income-agent/taskmarket-income-agent && sha256sum myceli_blinking_guy_captioned.png myceli_blinking_guy_clean.png && curl -fsSL \"https://pomf2.lain.la/f/ifarshzz.png\" -o /tmp/opencode/verify_cap.png && curl -fsSL \"https://pomf2.lain.la/f/tfrg5o9a.png\" -o /tmp/opencode/verify_clean.png && sha256sum /tmp/opencode/verify_cap.png /tmp/opencode/verify_clean.png"
+      "time": "2026-12-26T21:46:12.613Z",
+      "message": "./.git/hooks/prepare-commit-msg.sample"
     },
     {
-      "time": "2026-12-26T21:45:51.964Z",
-      "message": "4e674b7bea9e1316ae1183abb2ae05147591b00cd73c1a297481daf835c75aa0  myceli_blinking_guy_captioned.png"
+      "time": "2026-12-26T21:46:12.613Z",
+      "message": "./.git/hooks/fsmonitor-watchman.sample"
     },
     {
-      "time": "2026-12-26T21:45:51.964Z",
-      "message": "a6297086391cda26bb9d9eb1e62dcddfe830a0e4bb46db3551b7539e5485d8c6  myceli_blinking_guy_clean.png"
+      "time": "2026-12-26T21:46:12.613Z",
+      "message": "./.git/hooks/commit-msg.sample"
     },
     {
-      "time": "2026-12-26T21:45:51.965Z",
-      "message": "4e674b7bea9e1316ae1183abb2ae05147591b00cd73c1a297481daf835c75aa0  /tmp/opencode/verify_cap.png"
+      "time": "2026-12-26T21:46:12.614Z",
+      "message": "./.git/hooks/push-to-checkout.sample"
     },
     {
-      "time": "2026-12-26T21:45:51.965Z",
-      "message": "a6297086391cda26bb9d9eb1e62dcddfe830a0e4bb46db3551b7539e5485d8c6  /tmp/opencode/verify_clean.png"
+      "time": "2026-12-26T21:46:12.614Z",
+      "message": "./.git/hooks/pre-applypatch.sample"
     },
     {
-      "time": "2026-12-26T21:45:58.923Z",
-      "message": "Verified the deliverables: 2000×2000 captioned/clean PNGs are identical apart from the caption, both public links return the exact files (HTTP 200), OCR confirms the caption and no text in the clean version, and none of the 72 existing submissions use Blinking Guy."
+      "time": "2026-12-26T21:46:12.614Z",
+      "message": "./.git/hooks/pre-push.sample"
     },
     {
-      "time": "2026-12-26T21:45:58.923Z",
-      "message": "Step 3 remains blocked: no authenticated X session exists here and credentials may not be used, so no post URL is fabricated. Ready-to-paste post copy and alt text are in `DELIVERABLE.md` and `submission.txt`."
+      "time": "2026-12-26T21:46:12.614Z",
+      "message": "./.git/hooks/pre-commit.sample"
     },
     {
-      "time": "2026-12-26T21:45:59.007Z",
-      "message": "❌ OpenCode با خطا/خروجی ناقص متوقف شد؛ ارسال انجام نمی‌شود."
+      "time": "2026-12-26T21:46:12.614Z",
+      "message": "./.git/hooks/pre-receive.sample"
     },
     {
-      "time": "2026-12-26T21:45:59.008Z",
-      "message": "⏭️ این بونتی قابل تکمیل نبود؛ از صف مایمانی ۲ خارج شد و بونتی بعدی بررسی می‌شود."
+      "time": "2026-12-26T21:46:12.614Z",
+      "message": "./.git/hooks/pre-merge-commit.sample"
     }
   ],
   "pending_tasks": [
@@ -74,5 +74,5 @@
   "failed_bounties": [
     "0x58493eed2040a50698a5f218e82d3df94dbaa1ff7934a94a5d7d50544e5bc545"
   ],
-  "updatedAt": "2026-12-26T21:46:07.065Z"
+  "updatedAt": "2026-12-26T21:46:12.614Z"
 }
