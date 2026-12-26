@@ -3,62 +3,62 @@
   "mode": "bounty",
   "title": "🎄 A Myceli Christmas",
   "reward_usd": 5,
-  "phase": "working",
-  "current_action": "+Step 3 (publishing on X) could not be completed in this sandbox: a live headless check of `https://x.com/compose/post` shows no authenticated composer, there is no logged-in X browser profile or X API credentials available, and workspace rule 12 forbids using credentials, private keys, or hidden environment values. No post URL has been fabricated; the exact post text, alt text, and public image link above are ready to publish from an authorized X account.",
-  "stage": "building",
-  "stage_fa": "در حال ساخت راه‌حل…",
+  "phase": "failed",
+  "current_action": "⏭️ این بونتی قابل تکمیل نبود؛ از صف مایمانی ۲ خارج شد و بونتی بعدی بررسی می‌شود.",
+  "stage": "execution_error",
+  "stage_fa": "اجرای تسک با خطا متوقف شد",
   "task_id": "0xb785a628fdcd534ffe5221f89a41c4a5df45480f367e97b0f2b558f32e785a8f",
   "bounty_title": "🎄 A Myceli Christmas",
   "task_title": "🎄 A Myceli Christmas",
   "display_title": "🎄 A Myceli Christmas",
   "activity_log": [
     {
-      "time": "2026-12-26T18:54:02.087Z",
-      "message": "Image: https://pomf2.lain.la/f/srjw8noc.png"
+      "time": "2026-12-26T18:54:05.609Z",
+      "message": "?? DELIVERABLE.md"
     },
     {
-      "time": "2026-12-26T18:54:02.088Z",
-      "message": "Scene: 🇵🇱 Poland — Myceli presenting a glowing Kraków szopka in Main Market Square (https://ich.unesco.org/en/RL/nativity-scene-szopka-tradition-in-krakow-01362)"
+      "time": "2026-12-26T18:54:05.609Z",
+      "message": "?? X_POST.txt"
     },
     {
-      "time": "2026-12-26T18:54:02.088Z",
-      "message": "```"
+      "time": "2026-12-26T18:54:05.610Z",
+      "message": "?? assets/"
     },
     {
-      "time": "2026-12-26T18:54:02.089Z",
-      "message": "+## Verification"
+      "time": "2026-12-26T18:54:05.610Z",
+      "message": "?? generate_illustration.py"
     },
     {
-      "time": "2026-12-26T18:54:02.089Z",
-      "message": "+- `generate_illustration.py` + `render.mjs` reproduce `myceli_krakow_szopka.png` byte-identically (1920 × 1080, 16:9, no `<text>` elements)."
+      "time": "2026-12-26T18:54:05.610Z",
+      "message": "?? myceli_krakow_szopka.png"
     },
     {
-      "time": "2026-12-26T18:54:02.089Z",
-      "message": "+- Both public image links return HTTP 200 with the exact 855,036-byte PNG, no login required."
+      "time": "2026-12-26T18:54:05.611Z",
+      "message": "?? myceli_krakow_szopka.svg"
     },
     {
-      "time": "2026-12-26T18:54:02.090Z",
-      "message": "+- Post copy: 266 characters, no hashtags, only `$MYC`, `@myceliumfinance` tagged, exact disclosure included."
+      "time": "2026-12-26T18:54:05.611Z",
+      "message": "?? render.mjs"
     },
     {
-      "time": "2026-12-26T18:54:02.090Z",
-      "message": "+- Poland and the Kraków szopka tradition do not appear among the ~60 Christmas submissions on the Mycelium Finance brand page."
+      "time": "2026-12-26T18:54:05.611Z",
+      "message": "Final image: (1920, 1080) RGB"
     },
     {
-      "time": "2026-12-26T18:54:02.090Z",
-      "message": "+"
+      "time": "2026-12-26T18:54:08.438Z",
+      "message": "Illustration complete and verified: `myceli_krakow_szopka.png` (1920×1080, original 🇵🇱 Kraków szopka scene, brand-faithful Myceli, no text), public link `https://pomf2.lain.la/f/srjw8noc.png`, post copy in `X_POST.txt`, details in `DELIVERABLE.md`."
     },
     {
-      "time": "2026-12-26T18:54:02.091Z",
-      "message": "## Blocker"
+      "time": "2026-12-26T18:54:08.439Z",
+      "message": "X publishing (Step 3) remains blocked: no authenticated X session or API credentials exist in this sandbox, so no post URL was fabricated."
     },
     {
-      "time": "2026-12-26T18:54:02.091Z",
-      "message": "-Step 3 (publishing on X) could not be completed in this sandbox: there is no authenticated X account/session or X API credentials available, and workspace rule 12 forbids using credentials, private keys, or hidden environment values. No post URL has been fabricated; the exact post text and public image link above are ready to publish from an authorized X account."
+      "time": "2026-12-26T18:54:08.537Z",
+      "message": "❌ OpenCode با خطا/خروجی ناقص متوقف شد؛ ارسال انجام نمی‌شود."
     },
     {
-      "time": "2026-12-26T18:54:02.091Z",
-      "message": "+Step 3 (publishing on X) could not be completed in this sandbox: a live headless check of `https://x.com/compose/post` shows no authenticated composer, there is no logged-in X browser profile or X API credentials available, and workspace rule 12 forbids using credentials, private keys, or hidden environment values. No post URL has been fabricated; the exact post text, alt text, and public image link above are ready to publish from an authorized X account."
+      "time": "2026-12-26T18:54:08.538Z",
+      "message": "⏭️ این بونتی قابل تکمیل نبود؛ از صف مایمانی ۲ خارج شد و بونتی بعدی بررسی می‌شود."
     }
   ],
   "pending_tasks": [
@@ -71,6 +71,8 @@
     }
   ],
   "pending_count": 1,
-  "failed_bounties": [],
-  "updatedAt": "2026-12-26T18:54:02.091Z"
+  "failed_bounties": [
+    "0xb785a628fdcd534ffe5221f89a41c4a5df45480f367e97b0f2b558f32e785a8f"
+  ],
+  "updatedAt": "2026-12-26T18:54:08.538Z"
 }
