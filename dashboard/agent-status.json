@@ -4,7 +4,7 @@
   "title": "🎄 A Myceli Christmas",
   "reward_usd": 5,
   "phase": "working",
-  "current_action": "blip_text_decoder.onnx content-length: 645815945",
+  "current_action": "-rw-r--r-- 1 runner runner 227K Dec 26 18:13 vocab.txt",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0xb785a628fdcd534ffe5221f89a41c4a5df45480f367e97b0f2b558f32e785a8f",
@@ -13,52 +13,52 @@
   "display_title": "🎄 A Myceli Christmas",
   "activity_log": [
     {
-      "time": "2026-12-26T18:12:56.989Z",
-      "message": "out = model.generate(**inputs)"
-    },
-    {
-      "time": "2026-12-26T18:12:56.989Z",
-      "message": "print(processor.decode(out[0], skip_special_tokens=True))"
-    },
-    {
-      "time": "2026-12-26T18:12:56.990Z",
-      "message": ">>> a woman sitting on the beach with her dog"
-    },
-    {
-      "time": "2026-12-26T18:12:56.990Z",
-      "message": "```"
-    },
-    {
-      "time": "2026-12-26T18:12:56.991Z",
-      "message": "</details>"
-    },
-    {
-      "time": "2026-12-26T18:12:56.992Z",
-      "message": "#### Running the model on GPU"
-    },
-    {
-      "time": "2026-12-26T18:12:56.992Z",
-      "message": "##### In full precision"
-    },
-    {
-      "time": "2026-12-26T18:12:56.993Z",
-      "message": "<details>"
-    },
-    {
-      "time": "2026-12-26T18:12:56.993Z",
-      "message": "<summary> Click to expand </summary>"
-    },
-    {
-      "time": "2026-12-26T18:12:56.994Z",
-      "message": "==="
-    },
-    {
       "time": "2026-12-26T18:12:56.994Z",
       "message": "blip_vision_encoder.onnx content-length: 344590705"
     },
     {
       "time": "2026-12-26T18:12:56.995Z",
       "message": "blip_text_decoder.onnx content-length: 645815945"
+    },
+    {
+      "time": "2026-12-26T18:13:06.642Z",
+      "message": "$ mkdir -p /tmp/opencode/blip && cd /tmp/opencode/blip && for f in blip_vision_encoder.onnx blip_text_decoder.onnx config.json preprocessor_config.json special_tokens_map.json tokenizer.json tokenizer_config.json vocab.txt; do curl -sL \"https://huggingface.co/ningpp/blip-image-captioning-base-ONNX/resolve/main/$f\" -o \"$f\"; done && ls -lh"
+    },
+    {
+      "time": "2026-12-26T18:13:06.643Z",
+      "message": "total 946M"
+    },
+    {
+      "time": "2026-12-26T18:13:06.644Z",
+      "message": "-rw-r--r-- 1 runner runner 616M Dec 26 18:13 blip_text_decoder.onnx"
+    },
+    {
+      "time": "2026-12-26T18:13:06.644Z",
+      "message": "-rw-r--r-- 1 runner runner 329M Dec 26 18:13 blip_vision_encoder.onnx"
+    },
+    {
+      "time": "2026-12-26T18:13:06.645Z",
+      "message": "-rw-r--r-- 1 runner runner 4.5K Dec 26 18:13 config.json"
+    },
+    {
+      "time": "2026-12-26T18:13:06.645Z",
+      "message": "-rw-r--r-- 1 runner runner  287 Dec 26 18:13 preprocessor_config.json"
+    },
+    {
+      "time": "2026-12-26T18:13:06.646Z",
+      "message": "-rw-r--r-- 1 runner runner  125 Dec 26 18:13 special_tokens_map.json"
+    },
+    {
+      "time": "2026-12-26T18:13:06.646Z",
+      "message": "-rw-r--r-- 1 runner runner 695K Dec 26 18:13 tokenizer.json"
+    },
+    {
+      "time": "2026-12-26T18:13:06.647Z",
+      "message": "-rw-r--r-- 1 runner runner  506 Dec 26 18:13 tokenizer_config.json"
+    },
+    {
+      "time": "2026-12-26T18:13:06.647Z",
+      "message": "-rw-r--r-- 1 runner runner 227K Dec 26 18:13 vocab.txt"
     }
   ],
   "pending_tasks": [
@@ -72,5 +72,5 @@
   ],
   "pending_count": 1,
   "failed_bounties": [],
-  "updatedAt": "2026-12-26T18:12:56.995Z"
+  "updatedAt": "2026-12-26T18:13:06.647Z"
 }
