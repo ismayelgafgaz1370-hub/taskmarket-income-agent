@@ -4,7 +4,7 @@
   "title": "Build a Mobile Open-World Game Prototype (GTA-Style, Original City)",
   "reward_usd": 10,
   "phase": "working",
-  "current_action": "drwxrwxrwx 11 root root 4096 Dec 14 21:42 sdk",
+  "current_action": "209083432  2025-03-26 07:39   templates/android_source.zip",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0xc0a456a9e3ea8211a285f52ac60d62ea3951154a77b57ff41976c3fb4e3d8a6a",
@@ -13,52 +13,52 @@
   "display_title": "Build a Mobile Open-World Game Prototype (GTA-Style, Original City)",
   "activity_log": [
     {
-      "time": "2026-12-26T15:37:27.409Z",
-      "message": "drwxrwxrwx+  4 root   root   4096 Dec 14 21:25 microsoft"
+      "time": "2026-12-26T15:37:30.737Z",
+      "message": "Revision:      2ba2e7612d71111c28a471d1c68e0a7bf8605a7c"
     },
     {
-      "time": "2026-12-26T15:37:27.409Z",
-      "message": "drwxrwxrwx+  2 root   root   4096 Dec 14 22:20 pipelinesagent-cache"
+      "time": "2026-12-26T15:37:30.738Z",
+      "message": "Kotlin:        2.4.21"
     },
     {
-      "time": "2026-12-26T15:37:27.409Z",
-      "message": "drwxrwxrwx+  7 root   root   4096 Dec 14 21:47 pipx"
+      "time": "2026-12-26T15:37:30.740Z",
+      "message": "Groovy:        4.0.33"
     },
     {
-      "time": "2026-12-26T15:37:27.409Z",
-      "message": "drwxrwxrwx+  2 root   root   4096 Dec 14 21:47 pipx_bin"
+      "time": "2026-12-26T15:37:30.742Z",
+      "message": "Ant:           Apache Ant(TM) version 1.10.17 compiled on April 6 2026"
     },
     {
-      "time": "2026-12-26T15:37:27.410Z",
-      "message": "drwxrwxrwx+  2 packer packer 4096 Dec 14 21:12 post-generation"
+      "time": "2026-12-26T15:37:30.742Z",
+      "message": "Launcher JVM:  25.0.5.1 (Eclipse Adoptium 25.0.5.1+2-LTS)"
     },
     {
-      "time": "2026-12-26T15:37:27.410Z",
-      "message": "drwxrwxrwx+  2 root   root   4096 Dec 14 22:19 primer"
+      "time": "2026-12-26T15:37:30.744Z",
+      "message": "Daemon JVM:    /usr/lib/jvm/temurin-25-jdk-amd64 (no Daemon JVM specified, using current Java home)"
     },
     {
-      "time": "2026-12-26T15:37:27.410Z",
-      "message": "drwxrwxrwx+  3 root   root   4096 Dec 14 22:20 runner-cache"
+      "time": "2026-12-26T15:37:30.746Z",
+      "message": "OS:            Linux 7.0.0-1024-azure amd64"
     },
     {
-      "time": "2026-12-26T15:37:27.411Z",
-      "message": "/usr/local/lib/android:"
+      "time": "2026-12-26T15:37:30.748Z",
+      "message": "> build · big-pickle"
     },
     {
-      "time": "2026-12-26T15:37:27.411Z",
-      "message": "total 12"
+      "time": "2026-12-26T15:37:32.020Z",
+      "message": "$ unzip -l /tmp/opencode/templates.tpz | grep -i android | head -40"
     },
     {
-      "time": "2026-12-26T15:37:27.411Z",
-      "message": "drwxr-xr-x  3 root root 4096 Dec 14 21:39 ."
+      "time": "2026-12-26T15:37:32.021Z",
+      "message": "123921270  2025-03-26 07:39   templates/android_debug.apk"
     },
     {
-      "time": "2026-12-26T15:37:27.412Z",
-      "message": "drwxr-xr-x  5 root root 4096 Dec 14 21:39 .."
+      "time": "2026-12-26T15:37:32.021Z",
+      "message": "104336601  2025-03-26 07:39   templates/android_release.apk"
     },
     {
-      "time": "2026-12-26T15:37:27.412Z",
-      "message": "drwxrwxrwx 11 root root 4096 Dec 14 21:42 sdk"
+      "time": "2026-12-26T15:37:32.022Z",
+      "message": "209083432  2025-03-26 07:39   templates/android_source.zip"
     }
   ],
   "pending_tasks": [
@@ -71,5 +71,5 @@
     }
   ],
   "pending_count": 1,
-  "updatedAt": "2026-12-26T15:37:27.412Z"
+  "updatedAt": "2026-12-26T15:37:32.022Z"
 }
