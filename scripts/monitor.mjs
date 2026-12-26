@@ -14,22 +14,25 @@ function detailRewardUsd(detail){
   const n=Number(detail?.reward??detail?.rewardUsdc??detail?.rewardUsd??0);
   return Number.isFinite(n) ? n/1e6 : 0;
 }
-function submittedIds(){
+function idsFromFile(path){
   const ids=new Set();
   try{
-    const list=JSON.parse(readFileSync("dashboard/submitted-tasks.json","utf8"));
+    const list=JSON.parse(readFileSync(path,"utf8"));
     for(const x of (Array.isArray(list)?list:[])) if(x?.task_id) ids.add(x.task_id);
   }catch{}
   return ids;
 }
+function submittedIds(){ return idsFromFile("dashboard/submitted-tasks.json"); }
+function failedIds(){ return idsFromFile("dashboard/failed-tasks.json"); }
 
 function tryClaimWhileBusy(){
   if(existsSync(claimPath)) return false;
+  const failed=failedIds();
   try{
     execFileSync("node",["src/scan.mjs"],{stdio:"inherit",env:process.env});
     const scan=JSON.parse(readFileSync("dashboard/scan-status.json","utf8"));
     for(const c of (scan.candidates??[])){
-      if(c.mode!=="claim"||reward(c)<minReward()) continue;
+      if(c.mode!=="claim"||reward(c)<minReward()||failed.has(c.id)) continue;
       try{
         const d=cli(c.network,["task","get",c.id]).data??{};
         if(d.status!=="open") continue;
@@ -54,9 +57,6 @@ if(existsSync(activePath)){
     const submit=actions.find(a=>a.action==="submit"&&a.role==="worker");
     const submitted=active.status==="submitted"||active.status==="submitted_waiting_review"||active.submittedAt;
     if(submitted){
-      // Once our worker submission exists, this task is no longer the active
-      // execution slot. Taskmarket may keep the worker "submit" action in
-      // pendingActions even after submission, so do NOT use !submit here.
       if(settle){
         const settlement=cli(network,["task","settle",active.task_id]).data??{};
         const p="dashboard/submitted-tasks.json";
@@ -68,7 +68,6 @@ if(existsSync(activePath)){
         unlinkSync(activePath);
         save("dashboard/agent-status.json",{stage:"settled",stage_fa:"تسک قبلی تسویه شد؛ جایگاه آزاد است",task_id:active.task_id,network,status:"paid_or_settled",updatedAt:new Date().toISOString()});
       }else{
-        // Keep the submitted task in history while freeing only the worker slot.
         const p="dashboard/submitted-tasks.json";
         let list=[];
         try{list=JSON.parse(readFileSync(p,"utf8")); if(!Array.isArray(list)) list=[];}catch{}
@@ -78,8 +77,6 @@ if(existsSync(activePath)){
         unlinkSync(activePath);
         save("dashboard/agent-status.json",{stage:"released_for_next_task",stage_fa:"تسک قبلی ارسال شده؛ در انتظار بررسی می‌ماند و جایگاه آزاد است",task_id:active.task_id,network,status:"submitted_waiting_review",updatedAt:new Date().toISOString()});
       }
-      // Never exit here: the normal scan below selects the next task in
-      // this same workflow cycle.
     }else{
       save(activePath,{...active,network,status:task.status??active.status,stage:submit?"claimed_ready_to_execute":"submitted_waiting_review",pendingActions:actions,reward_usd:Number(task.reward??0)/1e6,updatedAt:new Date().toISOString()});
       process.exit(0);
@@ -96,9 +93,9 @@ if(!candidates.length){
   process.exit(0);
 }
 
-// Claim first. Only these candidates need an RPC lookup before claiming.
+const failed=failedIds();
 for(const c of candidates){
-  if(c.mode!=="claim"||reward(c)<minReward()) continue;
+  if(c.mode!=="claim"||reward(c)<minReward()||failed.has(c.id)) continue;
   try{
     const d=cli(c.network,["task","get",c.id]).data??{};
     if(d.status!=="open") continue;
@@ -112,12 +109,9 @@ for(const c of candidates){
   }
 }
 
-// scan.mjs already filtered reward, stake and hard prerequisites.
-// Select the best fully executable Bounty directly instead of re-fetching
-// every candidate. This removes the slow RPC loop that was blocking execution.
 const submitted=submittedIds();
 const bountyCandidates=candidates
-  .filter(c=>c.mode==="bounty"&&reward(c)>=minReward()&&Number(c.feasibility_score??0)>=100&&!submitted.has(c.id));
+  .filter(c=>c.mode==="bounty"&&reward(c)>=minReward()&&Number(c.feasibility_score??0)>=100&&!submitted.has(c.id)&&!failed.has(c.id));
 let bounty=null;
 for(const c of bountyCandidates.sort((a,b)=>reward(b)-reward(a))){
   try{
