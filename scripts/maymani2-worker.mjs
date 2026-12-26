@@ -12,11 +12,10 @@ const STATE_FILE = join(WORK_ROOT, "state.json");
 
 function taskTitle(task) {
   const raw = task?.title || task?.name || task?.description || "";
-  const title = String(raw).replace(/[\r\n]+/g, " ").replace(/\s+Goal\b[\s\S]*$/i, "").trim();
+  const title = String(raw).replace(/\\r?\\n[\\s\\S]*$/, "").trim();
   return title || null;
 }
-
-mkdirSync(WORK_ROOT, { recursive: true });
+ true });
 
 function cli(args) {
   const out = execFileSync("taskmarket", ["--network", NETWORK, ...args], {
