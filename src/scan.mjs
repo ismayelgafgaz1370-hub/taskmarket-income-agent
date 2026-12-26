@@ -1,7 +1,7 @@
 import { execFileSync } from "node:child_process";
 import { mkdirSync, writeFileSync } from "node:fs";
 
-const minReward = Number(process.env.TASKMARKET_MIN_REWARD_USD ?? "1");
+const minReward = Number(process.env.TASKMARKET_MIN_REWARD_USD ?? "0.02");
 const maxStake = Number(process.env.TASKMARKET_MAX_STAKE_USD ?? "0");
 const limit = Number(process.env.TASKMARKET_MAX_TASKS_PER_SCAN ?? "30");
 const networks = ["base", "tempo"];
