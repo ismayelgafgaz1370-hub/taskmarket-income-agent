@@ -462,7 +462,7 @@ async function workBounty(task, pending) {
   try {
     const current = getTask(task.id);
     if (!current || current.status !== "open" || current.mode !== "bounty") return false;
-    if (!runOpenCode({ ...current, ...task }, dir)) return false;
+    if (!(await runOpenCode({ ...current, ...task }, dir))) return false;
 
     saveState({ phase: "submitting", taskId: task.id, mode: "bounty", title: taskTitle(task), reward_usd: taskReward(task) });
     const submitted = submitDeliverable({ ...current, ...task }, dir);
