@@ -4,7 +4,7 @@
   "title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
   "reward_usd": 5,
   "phase": "working",
-  "current_action": "Wrote file successfully.",
+  "current_action": "Manifest: samples/outputs/tts_manifest.json",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x2798981204004ccc1fad2b0b89e2ca9190e64cac0083d436452e279cd49f8896",
@@ -12,22 +12,6 @@
   "task_title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
   "display_title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
   "activity_log": [
-    {
-      "time": "2026-12-26T21:49:52.013Z",
-      "message": "Wrote file successfully."
-    },
-    {
-      "time": "2026-12-26T21:49:55.549Z",
-      "message": "← Write /home/runner/work/taskmarket-income-agent/taskmarket-income-agent/audio_suite/samples/inputs/sfx.json"
-    },
-    {
-      "time": "2026-12-26T21:49:55.549Z",
-      "message": "Wrote file successfully."
-    },
-    {
-      "time": "2026-12-26T21:49:59.920Z",
-      "message": "← Write /home/runner/work/taskmarket-income-agent/taskmarket-income-agent/audio_suite/samples/inputs/mock_tts.json"
-    },
     {
       "time": "2026-12-26T21:49:59.921Z",
       "message": "Wrote file successfully."
@@ -59,6 +43,22 @@
     {
       "time": "2026-12-26T21:50:22.525Z",
       "message": "Wrote file successfully."
+    },
+    {
+      "time": "2026-12-26T21:50:29.888Z",
+      "message": "$ cd /home/runner/work/taskmarket-income-agent/taskmarket-income-agent/audio_suite && PYTHONPATH=src python3 -m audio_suite.cli generate --pipeline tts --batch samples/inputs/tts.json --out-dir samples/outputs --models-dir /tmp/opencode/models --manifest samples/outputs/tts_manifest.json"
+    },
+    {
+      "time": "2026-12-26T21:50:29.888Z",
+      "message": "2026-12-26 21:50:27.138083872 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at \"/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171\" because filename \"5620e0c7-8062-4dce-aeb7-520c7ef76171\" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+"
+    },
+    {
+      "time": "2026-12-26T21:50:29.888Z",
+      "message": "[1/1] tts_000_welcome_to_the_local_audio_suite__ev.wav  4.65s  LUFS -22.241 -> -14.034"
+    },
+    {
+      "time": "2026-12-26T21:50:29.889Z",
+      "message": "Manifest: samples/outputs/tts_manifest.json"
     }
   ],
   "pending_tasks": [
@@ -74,5 +74,5 @@
   "failed_bounties": [
     "0x58493eed2040a50698a5f218e82d3df94dbaa1ff7934a94a5d7d50544e5bc545"
   ],
-  "updatedAt": "2026-12-26T21:50:22.525Z"
+  "updatedAt": "2026-12-26T21:50:29.889Z"
 }
