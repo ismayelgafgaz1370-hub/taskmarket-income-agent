@@ -1,7 +1,9 @@
 <!doctype html>
 <html lang="fa" dir="rtl">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0a0d13"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="apple-mobile-web-app-title" content="مایمانی ۲">
+<link rel="manifest" href="./manifest.json"><link rel="icon" href="./icon-128.webp" type="image/webp"><link rel="apple-touch-icon" href="./icon-128.webp">
 <title>مایمانی ۲</title>
 <style>
 :root{color-scheme:dark;font-family:system-ui,-apple-system,Segoe UI,sans-serif}
@@ -23,7 +25,7 @@ a{color:#72b7ff;text-decoration:none}.addrbox{display:flex;gap:7px;align-items:s
 details{margin-top:10px}summary{cursor:pointer;color:#aab3c2;font-size:13px}
 </style></head>
 <body><main>
-<div class="row"><div><h1>🤖 مایمانی ۲</h1><div class="sub">وضعیت درآمدزایی، بونتی‌ها و کیف پول</div></div><a href="https://make.fun/" target="_blank" rel="noopener">🌐 Make.fun</a></div>
+<div class="row"><div><h1>🤖 مایمانی ۲</h1><div class="sub">وضعیت درآمدزایی، بونتی‌ها و کیف پول</div></div><div style="display:flex;gap:7px;align-items:center"><button id="installApp" style="display:none">📲 نصب اپ</button><a href="https://make.fun/" target="_blank" rel="noopener">🌐 Make.fun</a></div></div>
 
 <section class="card hero" style="margin-bottom:10px">
 <div class="label">🎯 بونتی در حال کار</div>
@@ -171,4 +173,8 @@ async function runs(){
 }
 async function refresh(){await Promise.all([wallet(),scanStats(),submissions(),runs()])}
 $("actions").href="https://github.com/"+CFG.repo+"/actions";refresh();setInterval(refresh,5000);
+let deferredInstall=null;
+window.addEventListener("beforeinstallprompt",e=>{e.preventDefault();deferredInstall=e;const b=$("installApp");if(b){b.style.display="block";b.onclick=async()=>{b.style.display="none";deferredInstall.prompt();await deferredInstall.userChoice;deferredInstall=null;};}});
+window.addEventListener("appinstalled",()=>{const b=$("installApp");if(b)b.style.display="none";});
+if("serviceWorker" in navigator){window.addEventListener("load",()=>navigator.serviceWorker.register("./sw.js").catch(()=>{}));}
 </script></body></html>
