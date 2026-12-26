@@ -136,7 +136,16 @@ async function submissions(){
    return x;
   });
   const byKey=new Map();
-  all.forEach(e=>{if(e.status==="superseded")return;const key=e.submission_id||e.submissionId||e.task_id||e.taskId||e.id;if(key)byKey.set(key,e);});
+  all.forEach(e=>{
+   if(e.status==="superseded")return;
+   const taskKey=e.task_id||e.taskId||"";
+   const submissionKey=e.submission_id||e.submissionId||(e.submission&&e.submission.submissionId)||"";
+   const key=taskKey||submissionKey||e.id;
+   if(!key)return;
+   // Prefer the full submitted-tasks record over the compact agent-status record.
+   const previous=byKey.get(key);
+   if(!previous||(!previous.submission && e.submission))byKey.set(key,e);
+  });
   const live=[...byKey.values()];
   window.__prizeCount=Array.isArray(legacy.prizes)?legacy.prizes.length:0;
   updateMoneyFlow();
