@@ -33,7 +33,9 @@ jobs:
 
       - name: Install Taskmarket CLI and OpenCode
         run: |
-          npm install -g @lucid-agents/taskmarket@latest opencode-ai --no-audit --no-fund
+          npm install -g @lucid-agents/taskmarket@latest opencode-ai playwright --no-audit --no-fund
+          npx playwright install chromium
+          python3 -m pip install --user --quiet matplotlib pillow
 
       - name: Prepare existing wallet
         run: |
