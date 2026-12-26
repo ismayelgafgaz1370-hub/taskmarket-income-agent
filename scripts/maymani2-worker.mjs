@@ -7,6 +7,7 @@ const NETWORK = process.env.TASKMARKET_NETWORK || "base";
 const INTERVAL_MS = 5000;
 const MIN_BOUNTY = "0.01";
 const MODEL = process.env.OPENCODE_MODEL || "opencode/big-pickle";
+const BLOCKED_BOUNTY_TITLE = "Build a Mobile Open-World Game Prototype (GTA-Style, Original City)";
 const WORK_ROOT = join(tmpdir(), "maymani2-work");
 const STATE_FILE = join(WORK_ROOT, "state.json");
 const DASHBOARD_STATE_FILE = join(process.cwd(), "dashboard", "agent-status.json");
@@ -502,7 +503,7 @@ async function main() {
       const bounties = listTasks("bounty", MIN_BOUNTY)
         .filter(t => t.status === "open" && taskReward(t) >= 0.01)
         .sort((a,b) => taskReward(b) - taskReward(a));
-      const bounty = bounties[0];
+      const bounty = bounties.find(t => taskTitle(t) !== BLOCKED_BOUNTY_TITLE);
       if (bounty) {
         await workBounty(bounty, pending);
         await sleep(INTERVAL_MS);
