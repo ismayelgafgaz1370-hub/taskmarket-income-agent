@@ -4,7 +4,7 @@
   "title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
   "reward_usd": 5,
   "phase": "working",
-  "current_action": "-rw-r--r-- 1 runner runner 328K Dec 26 21:54 tts_000_welcome_to_the_local_audio_suite__ev.wav",
+  "current_action": "13 passed in 4.17s",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x2798981204004ccc1fad2b0b89e2ca9190e64cac0083d436452e279cd49f8896",
@@ -12,18 +12,6 @@
   "task_title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
   "display_title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
   "activity_log": [
-    {
-      "time": "2026-12-26T21:59:08.300Z",
-      "message": "This submission (code, DSP generators, tests, and generated sample audio) is released under the MIT License;"
-    },
-    {
-      "time": "2026-12-26T21:59:08.300Z",
-      "message": "see `LICENSE`. Third-party model weights are never bundled here and are governed by their own upstream"
-    },
-    {
-      "time": "2026-12-26T21:59:08.300Z",
-      "message": "licenses (Apache-2.0 for Kokoro-82M, MIT for ACE-Step 1.5, Apache-2.0 for MOSS-SoundEffect v2.0)."
-    },
     {
       "time": "2026-12-26T21:59:16.432Z",
       "message": "$ cd /home/runner/work/taskmarket-income-agent/taskmarket-income-agent && ls -lh audio_suite/samples/outputs/ | head -20"
@@ -59,6 +47,18 @@
     {
       "time": "2026-12-26T21:59:16.433Z",
       "message": "-rw-r--r-- 1 runner runner 328K Dec 26 21:54 tts_000_welcome_to_the_local_audio_suite__ev.wav"
+    },
+    {
+      "time": "2026-12-26T21:59:20.987Z",
+      "message": "$ cd /home/runner/work/taskmarket-income-agent/taskmarket-income-agent/audio_suite && PYTHONPATH=src python3 -m pytest -q 2>&1 | tail -10"
+    },
+    {
+      "time": "2026-12-26T21:59:20.988Z",
+      "message": ".............                                                            [100%]"
+    },
+    {
+      "time": "2026-12-26T21:59:20.988Z",
+      "message": "13 passed in 4.17s"
     }
   ],
   "pending_tasks": [
@@ -74,5 +74,5 @@
   "failed_bounties": [
     "0x58493eed2040a50698a5f218e82d3df94dbaa1ff7934a94a5d7d50544e5bc545"
   ],
-  "updatedAt": "2026-12-26T21:59:16.433Z"
+  "updatedAt": "2026-12-26T21:59:20.988Z"
 }
