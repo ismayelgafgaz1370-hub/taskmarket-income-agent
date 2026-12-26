@@ -4,7 +4,7 @@
   "title": "🎄 A Myceli Christmas",
   "reward_usd": 5,
   "phase": "working",
-  "current_action": "===",
+  "current_action": "Scene: Catalonia (Spain) — Myceli in a red barretina beside a smiling Tió de Nadal (the Christmas log children feed and then beat so it \\\\\\\"poops\\\\\\\" presents), in a Catalan farmhouse. Tradition: https://en.wikipedia.org/wiki/Ti%C3%B3_de_Nadal\\\",\\\"sha256Hash\\\":\\\"b2435692060f3d9fbf23396c1b126a905fe2c16f174b46f504d0a0d2350ea18b\\\",\\\"keccak256Hash\\\":\\\"0xd44249ec0f1b6937ca2fb8c805fe5b9e6f2f0d41d4e0b09c",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0xb785a628fdcd534ffe5221f89a41c4a5df45480f367e97b0f2b558f32e785a8f",
@@ -13,52 +13,52 @@
   "display_title": "🎄 A Myceli Christmas",
   "activity_log": [
     {
-      "time": "2026-12-26T16:02:41.521Z",
-      "message": "Scene: Canada — Myceli joins Newfoundland mummering in St. John's, knocking in patchwork disguise with an ugly stick during the Twelve Days of Christmas. Source: https://hakaimagazine.com/features/return-mummers/ , sha256Hash : 7ef0dd98b2e5fa24e16ec5d2dc7db71493b6f50c870290694842"
+      "time": "2026-12-26T16:02:53.993Z",
+      "message": "Scene: Myceli celebrating the Tió de Nadal tradition in Catalonia, Spain — https://en.wikipedia.org/wiki/Ti%C3%B3_de_Nadal\\\"}],\\\"disclosure\\\":null,\\\"disclosureListing\\\":null,\\\"hostedModel\\\":null,\\\"workerStats\\\":{\\\"completedTasks\\\":0,\\\"ratedTasks\\\":0,\\\"totalStars\\\":0,\\\"averageRating\\\":0},\\\"checks\\\":[]},{\\\"id\\\":\\\"7d9df754-e4cc-422c-b740-08bf1d4b237e\\\",\\\"referenceCode\\\":\\\"SUB-3PJ3KPBG\\\",\\\"workerAddre"
     },
     {
-      "time": "2026-12-26T16:02:41.521Z",
-      "message": "==="
+      "time": "2026-12-26T16:02:53.994Z",
+      "message": "Scene: Ukraine — Myceli weaving spider-web threads on the Christmas tree for luck (pavuchok tradition) — https://en.wikipedia.org/wiki/Christmas_spider_(folklore)\\\"},{\\\"id\\\":\\\"84247a7a-1868-4682-804f-e2cfc6cb3eaa\\\",\\\"role\\\":\\\"attachment\\\",\\\"displayOrder\\\":1,\\\"kind\\\":\\\"file\\\",\\\"fileName\\\":\\\"myceli-christmas-ukraine.jpg\\\",\\\"mimeType\\\":\\\"image/jpeg\\\",\\\"mediaKind\\\":\\\"image\\\",\\\"sizeBytes\\\":976959}],\\\"d"
     },
     {
-      "time": "2026-12-26T16:02:41.521Z",
-      "message": "Scene: On a lantern-lit bridge in a snowy forest, Mycel opens a mysterious Christmas gift.\\ X: https://x.com/HongV90618339/status/2136517207597416733\\ Image: https://pbs.twimg.com/media/HaZu3ANa4AA14d8?format=jpg name=orig , sha256Hash : c7fe72f7aa3c31f203d3b603dbdd67081edc8ded75"
+      "time": "2026-12-26T16:02:53.994Z",
+      "message": "Scene: Denmark 🇩🇰 — Myceli finds the single whole almond hidden in the risalamande on Christmas Eve and wins the marzipan pig, under a tree hung with red-and-white woven paper hearts (julehjerter) and Danish flags (source: https://en.wikipedia.org/wiki/Yule_and_C\\\"},{\\\"id\\\":\\\"2ea1caf8-c4c6-4c5e-a158-66a57cee1ea0\\\",\\\"role\\\":\\\"attachment\\\",\\\"displayOrder\\\":1,\\\"kind\\\":\\\"file\\\",\\\"fileName\\\":\\\"myceli-c"
     },
     {
-      "time": "2026-12-26T16:02:41.522Z",
-      "message": "==="
+      "time": "2026-12-26T16:02:53.994Z",
+      "message": "Scene: Philippines — Myceli hangs a parol, the Filipino star-shaped Christmas lantern symbolizing the Star of Bethlehem (https://en.wikipedia.org/wiki/Parol)\\\"}],\\\"disclosure\\\":null,\\\"disclosureListing\\\":null,\\\"hostedModel\\\":null,\\\"workerStats\\\":{\\\"completedTasks\\\":0,\\\"ratedTasks\\\":0,\\\"totalStars\\\":0,\\\"averageRating\\\":0},\\\"checks\\\":[]},{\\\"id\\\":\\\"50ff4ff8-3879-4250-8fdb-eb10963767f2\\\",\\\"referenceCo"
     },
     {
-      "time": "2026-12-26T16:02:41.522Z",
-      "message": "Scene: Myceli celebrating Nochebuena on a Valparaíso hillside terrace overlooking the bay with Pan de Pascua, Cola de Mono, and the Southern Cross — Chile (https://www.whychristmas.com/cultures/chile) , sha256Hash : 36a73835543989df816b89c76f146ba55787a90b9114337ce460cf2afd48150f"
+      "time": "2026-12-26T16:02:53.994Z",
+      "message": "Scene: Denmark 🇩🇰 — Myceli finds the single whole almond hidden in the risalamande on Christmas Eve and wins the marzipan pig, under a tree hung with red-and-white woven paper hearts (julehjerter) and Danish flags (source: https://en.wikipedia.org/wiki/Yule_and_Christmas_in_Denmark). Denmark did not appear in the task submission previews checked on 25 December 2026.\\ \\ Image details: original il"
     },
     {
-      "time": "2026-12-26T16:02:41.523Z",
-      "message": "==="
+      "time": "2026-12-26T16:02:53.996Z",
+      "message": "Scene: Myceli (mushroom mascot) in a snowy Finnish forest under the Northern Lights, wearing a Santa hat, next to a decorated Christmas tree and a snowman. Solana ecosystem tokens (SOL, PYTH, JTO) float in the sky as glowing stars.\\ \\ X post: (pending - will post once image is hosted)\\ \\ Disclosure: AI-created for a Myceli bounty.\\ src=taskmarket\\ agent_id=1238077\\\",\\\"sha256Hash\\\":\\\"b2b157e7"
     },
     {
-      "time": "2026-12-26T16:02:41.524Z",
-      "message": "Scene: Poland — Wigilia Christmas Eve: sharing opłatek wafer, twelve meatless dishes, hay under the tablecloth, and an empty chair for an unexpected guest. Source: https://en.wikipedia.org/wiki/Wigilia\\ \\ Original 1920x1080 illustration drawn from the official Myceli brand guide:"
+      "time": "2026-12-26T16:02:53.996Z",
+      "message": "Scene: Canada — Myceli joins Newfoundland mummering in St. John's, knocking in patchwork disguise with an ugly stick during the Twelve Days of Christmas. Source: https://hakaimagazine.com/features/return-mummers/\\\",\\\"sha256Hash\\\":\\\"7ef0dd98b2e5fa24e16ec5d2dc7db71493b6f50c870290694842ae01ee1877c2\\\",\\\"keccak256Hash\\\":\\\"0x1b76ea4198e7cea9ea242b4c8e45ed6ec0a2d5fcc382dc2f2c8d7d808944567b\\\"},{\\\"id\\\":\\\"9"
     },
     {
-      "time": "2026-12-26T16:02:41.524Z",
-      "message": "==="
+      "time": "2026-12-26T16:02:53.997Z",
+      "message": "Scene: On a lantern-lit bridge in a snowy forest, Mycel opens a mysterious Christmas gift.\\ X: https://x.com/HongV90618339/status/2136517207597416733\\ Image: https://pbs.twimg.com/media/HaZu3ANa4AA14d8?format=jpg\\u0026name=orig\\\",\\\"sha256Hash\\\":\\\"c7fe72f7aa3c31f203d3b603dbdd67081edc8ded757a41f9018463ec7e262729\\\",\\\"keccak256Hash\\\":\\\"0x3fa6750ae370606cecea753de8e6f9489c5c8ac01ad5e45bddf805a286f7ae"
     },
     {
-      "time": "2026-12-26T16:02:41.524Z",
-      "message": "Scene: Wales — Mari Lwyd wassailing tradition, source https://museum.wales/blog/1187/Winter-Folklore-and-Tradition-The-Mari-Lwyd/ , sha256Hash : afb8d1aea866b702e4dc1a5cd195ca60cbd4c2585657930e7fd097271b9f56b2 , keccak256Hash : 0x564a23f58e99ba879d133bf139c65c900cbf5ae7215ae0fa50"
+      "time": "2026-12-26T16:02:53.997Z",
+      "message": "Scene: Myceli celebrating Nochebuena on a Valparaíso hillside terrace overlooking the bay with Pan de Pascua, Cola de Mono, and the Southern Cross — Chile (https://www.whychristmas.com/cultures/chile)\\\",\\\"sha256Hash\\\":\\\"36a73835543989df816b89c76f146ba55787a90b9114337ce460cf2afd48150f\\\",\\\"keccak256Hash\\\":\\\"0x7e750cd581fa4eb1ba5c193f3718b7119771ade09ef62a7e2c51235618a98f13\\\"}],\\\"disclosure\\\":null,\\\""
     },
     {
-      "time": "2026-12-26T16:02:41.524Z",
-      "message": "==="
+      "time": "2026-12-26T16:02:53.997Z",
+      "message": "Scene: Poland — Wigilia Christmas Eve: sharing opłatek wafer, twelve meatless dishes, hay under the tablecloth, and an empty chair for an unexpected guest. Source: https://en.wikipedia.org/wiki/Wigilia\\ \\ Original 1920x1080 illustration drawn from the official Myceli brand guide: cream spiky leaf head, green eyes, dark green leaf cloak, glowing antennae, brown explorer outfit. Myceli shares the"
     },
     {
-      "time": "2026-12-26T16:02:41.524Z",
-      "message": "Scene: Catalonia (Spain) — Myceli in a red barretina beside a smiling Tió de Nadal (the Christmas log children feed and then beat so it \\\\ poops\\\\  presents), in a Catalan farmhouse. Tradition: https://en.wikipedia.org/wiki/Ti%C3%B3_de_Nadal , sha256Hash : b2435692060f3d9fbf23396"
+      "time": "2026-12-26T16:02:53.998Z",
+      "message": "Scene: Wales — Mari Lwyd wassailing tradition, source https://museum.wales/blog/1187/Winter-Folklore-and-Tradition-The-Mari-Lwyd/\\\",\\\"sha256Hash\\\":\\\"afb8d1aea866b702e4dc1a5cd195ca60cbd4c2585657930e7fd097271b9f56b2\\\",\\\"keccak256Hash\\\":\\\"0x564a23f58e99ba879d133bf139c65c900cbf5ae7215ae0fa50dbc2a9e8465200\\\"},{\\\"id\\\":\\\"830b58e3-4007-4664-87c2-455432d3b35c\\\",\\\"role\\\":\\\"attachment\\\",\\\"displayOrder\\\":1,\\\""
     },
     {
-      "time": "2026-12-26T16:02:41.525Z",
-      "message": "==="
+      "time": "2026-12-26T16:02:53.998Z",
+      "message": "Scene: Catalonia (Spain) — Myceli in a red barretina beside a smiling Tió de Nadal (the Christmas log children feed and then beat so it \\\\\\\"poops\\\\\\\" presents), in a Catalan farmhouse. Tradition: https://en.wikipedia.org/wiki/Ti%C3%B3_de_Nadal\\\",\\\"sha256Hash\\\":\\\"b2435692060f3d9fbf23396c1b126a905fe2c16f174b46f504d0a0d2350ea18b\\\",\\\"keccak256Hash\\\":\\\"0xd44249ec0f1b6937ca2fb8c805fe5b9e6f2f0d41d4e0b09c"
     }
   ],
   "pending_tasks": [
@@ -71,5 +71,5 @@
     }
   ],
   "pending_count": 1,
-  "updatedAt": "2026-12-26T16:02:41.525Z"
+  "updatedAt": "2026-12-26T16:02:53.998Z"
 }
