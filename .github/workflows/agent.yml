@@ -36,6 +36,7 @@ jobs:
             ~/.gradle/caches
             ~/.gradle/wrapper
             ~/godot
+            ~/.local/share/godot
           key: ${{ runner.os }}-taskmarket-tools-v2-${{ hashFiles('package.json') }}
           restore-keys: |
             ${{ runner.os }}-taskmarket-tools-v2-
@@ -62,6 +63,24 @@ jobs:
           fi
           echo "$HOME/godot" >> "$GITHUB_PATH"
           "$HOME/godot/godot" --version
+      - name: Prepare Android export environment
+        run: |
+          set -euo pipefail
+          if [ -d /usr/local/lib/android/sdk ]; then
+            echo "ANDROID_HOME=/usr/local/lib/android/sdk" >> "$GITHUB_ENV"
+            echo "ANDROID_SDK_ROOT=/usr/local/lib/android/sdk" >> "$GITHUB_ENV"
+            echo "/usr/local/lib/android/sdk/platform-tools" >> "$GITHUB_PATH"
+            echo "/usr/local/lib/android/sdk/cmdline-tools/latest/bin" >> "$GITHUB_PATH"
+          fi
+          mkdir -p "$HOME/.local/share/godot/export_templates/4.5.1"
+          if [ ! -f "$HOME/.local/share/godot/export_templates/4.5.1/android_source.zip" ]; then
+            cd "$RUNNER_TEMP"
+            curl -L --fail --retry 3 -o godot-templates.tpz "https://github.com/godotengine/godot/releases/download/4.5.1-stable/Godot_v4.5.1-stable_export_templates.tpz"
+            unzip -q -o godot-templates.tpz -d "$RUNNER_TEMP/godot-templates"
+            mkdir -p "$HOME/.local/share/godot/export_templates/4.5.1"
+            cp -R "$RUNNER_TEMP/godot-templates/templates/." "$HOME/.local/share/godot/export_templates/4.5.1/"
+          fi
+          ls -la "$HOME/.local/share/godot/export_templates/4.5.1"
       - name: Install Taskmarket CLI
         run: npm install -g @lucid-agents/taskmarket@latest --no-audit --no-fund
       - name: Prepare wallet
