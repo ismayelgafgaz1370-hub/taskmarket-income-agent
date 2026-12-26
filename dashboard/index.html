@@ -150,8 +150,10 @@ async function submissions(){
  try{
   const r=await fetch(CFG.submissions+"?t="+Date.now(),{cache:"no-store"});if(!r.ok)throw Error();
   const arr=await r.json(); const entries=Array.isArray(arr)?arr:[];
-  window.__prizeCount=entries.filter(e=>["won","winner","paid","rewarded"].includes(String(e.status||"").toLowerCase())).length; updateMoneyFlow();
-  const live=entries.filter(e=>e.status!=="superseded");
+  let durable=[]; try{const sr=await fetch(selectedUrl+"?t="+Date.now(),{cache:"no-store"}); if(sr.ok){const sd=await sr.json(); durable=Array.isArray(sd.pending_tasks)?sd.pending_tasks:[];}}catch(e){}
+  const merged=[...entries]; for(const d of durable){const key=String(d.task_id||d.submission_id||""); if(key && merged.some(e=>String(e.task_id||e.submission_id||"")===key)) continue; merged.push({...d,status:d.status||"waiting_for_review_or_payment",stage:d.stage||"waiting_for_review_or_payment"});}
+  window.__prizeCount=merged.filter(e=>["won","winner","paid","rewarded"].includes(String(e.status||"").toLowerCase())).length; updateMoneyFlow();
+  const live=merged.filter(e=>e.status!=="superseded");
   const wins=live.filter(e=>["won","winner","paid","rewarded"].includes(String(e.status||"").toLowerCase())).length;
   const pending=live.filter(e=>!["won","winner","paid","rewarded","rejected","failed","cancelled"].includes(String(e.status||"").toLowerCase()));
   $("submitted").textContent=fa(live.length);$("wins").textContent=fa(wins);
