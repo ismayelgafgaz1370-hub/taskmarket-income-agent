@@ -168,11 +168,11 @@ Rules:
 4. Run relevant tests/checks when possible.
 5. Put a concise human-readable summary in DELIVERABLE.md.
 6. If the task asks for a screenshot, visual, chart, diagram, UI, or game, create the requested visual artifact. For HTML/UI/game work, create a runnable index.html. For charts, prefer a PNG/SVG chart plus the source data. If a screenshot is useful, use the Playwright screenshot command after creating the page.
-7. Use the available worker tools: Node/HTML/JS, Python (including matplotlib/Pillow when available), and Playwright Chromium for screenshots.
-8. Keep visual artifacts in the workspace with clear names such as screenshot.png, chart.png, diagram.png, or index.html.
-9. Keep all files needed by the requester inside this workspace.
-10. Do not use credentials, private keys, or hidden environment values.
-11. When the task is impossible to complete reliably, exit non-zero rather than fabricating a result.
+7. Use the available worker tools: Node/HTML/JS, Python (including matplotlib/Pillow when available), and Playwright Chromium for screenshots.\n8. If the task requires a tool, runtime, CLI, library, SDK, browser, engine, compiler, or package that is not already installed, install/download it automatically before continuing. Prefer the smallest practical install and install only what the task actually needs. Use npm for Node packages, pip for Python packages, Playwright for browsers, and apt-get when a system package is genuinely required and available. For game/engine tasks, install a suitable command-line/runtime package when available; do not abandon the task merely because an optional tool is missing. Verify the installed tool before using it. Never install credentials, private keys, or unrelated software.\n9. If a required download/install fails, try one reasonable alternative before giving up, then exit non-zero if the required tool still cannot be used.
+10. Keep visual artifacts in the workspace with clear names such as screenshot.png, chart.png, diagram.png, or index.html.
+11. Keep all files needed by the requester inside this workspace.
+12. Do not use credentials, private keys, or hidden environment values.
+13. When the task is impossible to complete reliably, exit non-zero rather than fabricating a result.
 `;
 
   const r = spawnSync("opencode", ["run", "--model", MODEL, brief], {
