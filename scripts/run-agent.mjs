@@ -63,7 +63,7 @@ function executeTask(state,statePath){
     "If a gameplay video is required and a video tool is available, create a short real gameplay capture; otherwise document the limitation honestly rather than fabricating one.",
     "Before submission, verify required files exist, inspect the project, and run relevant local checks.",
     "Create submission.zip at the task root containing the complete deliverable and documentation.",
-    "Also create result.md with a concise manifest, test results, and known limitations."
+    "Also create result.md with a concise manifest, test results, and known limitations.",
     "Never include secrets in any artifact."
   ].join("\n");
 
