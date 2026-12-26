@@ -48,6 +48,52 @@ const uniqueTasks = [...new Map(tasks.map(t => [t._network + ":" + t.id, t])).va
 const rejected = {};
 const eligible = [];
 
+function commandAvailable(command) {
+  try { execFileSync("bash", ["-lc", `command -v ${command}`], { stdio: "ignore" }); return true; }
+  catch { return false; }
+}
+
+const capabilities = {
+  node: commandAvailable("node"),
+  python: commandAvailable("python3") || commandAvailable("python"),
+  git: commandAvailable("git"),
+  zip: commandAvailable("zip"),
+  ffmpeg: commandAvailable("ffmpeg"),
+  gradle: commandAvailable("gradle"),
+  godot: commandAvailable("godot") || commandAvailable("godot4"),
+  unity: commandAvailable("unity-editor") || commandAvailable("unity"),
+};
+
+function feasibility(task, detail) {
+  const text = JSON.stringify({
+    title: detail.title ?? detail.name ?? "",
+    description: detail.description ?? "",
+    deliverable: detail.deliverable ?? {},
+  }).toLowerCase();
+  const artifacts = detail.deliverable?.artifacts ?? [];
+  const reasons = [];
+  const requireVideo = artifacts.some(a => /video|mp4|mov|webm|screen.?record/i.test(JSON.stringify(a))) || /gameplay video|video capture|screen recording|mp4|mov|webm/.test(text);
+  const requireAndroid = artifacts.some(a => /apk|aab|android/i.test(JSON.stringify(a))) || /android apk|installable apk|\.apk\b|android build/.test(text);
+  const requireGodot = /godot\s*4|godot project/.test(text);
+  const requireUnity = /unity\s*(202\d|editor)|unity project/.test(text);
+  const requireDevice = /physical device|real device|on-device|test on (an )?android device|fps on device/.test(text);
+  const requireHuman = /personal visa|bank card|phone verification|manual identity|in-person|physical card|human must|requires human/.test(text);
+  const requireNetworkExternal = /log in to|create an account|personal account|send an email|call|phone number/.test(text);
+
+  if (requireHuman) reasons.push("human_or_personal_action_required");
+  if (requireDevice) reasons.push("physical_device_required");
+  if (requireVideo && !capabilities.ffmpeg) reasons.push("video_tool_unavailable");
+  if (requireAndroid && !capabilities.gradle && !capabilities.godot) reasons.push("android_build_tool_unavailable");
+  if (requireGodot && !capabilities.godot) reasons.push("godot_unavailable");
+  if (requireUnity && !capabilities.unity) reasons.push("unity_unavailable");
+  if (requireNetworkExternal) reasons.push("external_account_or_human_interaction");
+
+  // A task is selected only when every detected hard requirement is available.
+  // This is a conservative preflight, not a claim that success is mathematically guaranteed.
+  const score = reasons.length === 0 ? 100 : 0;
+  return { score, reasons, requireVideo, requireAndroid, requireGodot, requireUnity, requireDevice };
+}
+
 for (const task of uniqueTasks) {
   const reward = rewardUsd(task);
   if (reward < minReward) { rejected.low_reward=(rejected.low_reward??0)+1; continue; }
@@ -79,6 +125,12 @@ for (const task of uniqueTasks) {
   const artifacts=t.deliverable?.artifacts??[];
   if (artifacts.some(a=>a.kind==="pull_request")) { rejected.pull_request=(rejected.pull_request??0)+1; continue; }
 
+  const feasibilityResult = feasibility(task, t);
+  if (feasibilityResult.score < 100) {
+    rejected.not_fully_executable=(rejected.not_fully_executable??0)+1;
+    continue;
+  }
+
   eligible.push({
     id:t.id,
     title:t.title??t.name??String(t.description??"").slice(0,100),
@@ -89,11 +141,14 @@ for (const task of uniqueTasks) {
     deliverable:t.deliverable??null,
     pendingActions:t.pendingActions??[],
     mode:t.mode??task._mode,
-    network:task._network
+    network:task._network,
+    feasibility_score:feasibilityResult.score,
+    feasibility:feasibilityResult
   });
 }
 
 eligible.sort((a,b) => {
+  if (a.feasibility_score !== b.feasibility_score) return b.feasibility_score - a.feasibility_score;
   if (a.mode !== b.mode) return a.mode === "claim" ? -1 : 1;
   return b.reward_usd - a.reward_usd;
 });
@@ -111,6 +166,7 @@ writeFileSync("dashboard/scan-status.json",JSON.stringify({
   bounty_count:eligible.filter(x=>x.mode==="bounty").length,
   min_reward_usd:minReward,
   max_stake_usd:maxStake,
+  capabilities,
   generatedAt:new Date().toISOString(),
   candidates:eligible.slice(0,20)
 },null,2)+"\n");
