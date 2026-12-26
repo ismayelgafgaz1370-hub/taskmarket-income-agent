@@ -16,7 +16,7 @@ concurrency:
 jobs:
   agent:
     runs-on: ubuntu-latest
-    timeout-minutes: 55
+    timeout-minutes: 120
     env:
       TASKMARKET_NETWORK: base
       TASKMARKET_API_URL: https://api.taskmarket.dev
@@ -103,5 +103,12 @@ jobs:
           if git diff --cached --quiet; then exit 0; fi
           git commit -m "chore: update multi-network Taskmarket dashboard"
           git fetch origin main
-          git rebase origin/main
+          # Dashboard JSON is generated state. Rebase can conflict when another
+          # scheduled run updated the same files, so refresh onto the latest main
+          # and commit the current generated dashboard as a fresh snapshot.
+          git reset --soft origin/main
+          git reset -- dashboard/*.json 2>/dev/null || true
+          git add dashboard/*.json
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m "chore: update multi-network Taskmarket dashboard"
           git push origin HEAD:main
