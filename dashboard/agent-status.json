@@ -1,64 +1,64 @@
 {
-  "phase": "working",
   "taskId": "0xc0a456a9e3ea8211a285f52ac60d62ea3951154a77b57ff41976c3fb4e3d8a6a",
   "mode": "bounty",
   "title": "Build a Mobile Open-World Game Prototype (GTA-Style, Original City)",
   "reward_usd": 10,
+  "phase": "working",
+  "current_action": "> build · big-pickle",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0xc0a456a9e3ea8211a285f52ac60d62ea3951154a77b57ff41976c3fb4e3d8a6a",
   "bounty_title": "Build a Mobile Open-World Game Prototype (GTA-Style, Original City)",
   "task_title": "Build a Mobile Open-World Game Prototype (GTA-Style, Original City)",
   "display_title": "Build a Mobile Open-World Game Prototype (GTA-Style, Original City)",
-  "current_action": null,
   "activity_log": [
     {
-      "time": "2026-12-26T15:32:52.363Z",
-      "message": "Candidate: 2:21.1.22-1ubuntu1.3"
+      "time": "2026-12-26T15:33:05.819Z",
+      "message": "main{max-width:980px;margin:auto;padding:18px}"
     },
     {
-      "time": "2026-12-26T15:32:52.363Z",
-      "message": "Version table:"
+      "time": "2026-12-26T15:33:05.820Z",
+      "message": "h1{font-size:25px;margin:0}.sub{color:#8e98a8;margin:4px 0 18px;font-size:13px}"
     },
     {
-      "time": "2026-12-26T15:32:52.363Z",
-      "message": "*** 2:21.1.22-1ubuntu1.3 500"
+      "time": "2026-12-26T15:33:05.822Z",
+      "message": ".grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:10px}"
     },
     {
-      "time": "2026-12-26T15:32:52.363Z",
-      "message": "500 mirror+file:/etc/apt/apt-mirrors.txt resolute-updates/universe amd64v3 Packages"
+      "time": "2026-12-26T15:33:05.825Z",
+      "message": ".card{background:#121722;border:1px solid #252d3b;border-radius:16px;padding:15px}"
     },
     {
-      "time": "2026-12-26T15:32:52.363Z",
-      "message": "100 /var/lib/dpkg/status"
+      "time": "2026-12-26T15:33:05.826Z",
+      "message": ".label{color:#8e98a8;font-size:12px;margin-bottom:6px}.value{font-size:22px;font-weight:750}"
     },
     {
-      "time": "2026-12-26T15:32:52.364Z",
-      "message": "2:21.1.22-1ubuntu1 500"
+      "time": "2026-12-26T15:33:05.826Z",
+      "message": ".small{font-size:12px;color:#aab3c2;word-break:break-word}"
     },
     {
-      "time": "2026-12-26T15:32:52.364Z",
-      "message": "500 mirror+file:/etc/apt/apt-mirrors.txt resolute/universe amd64v3 Packages"
+      "time": "2026-12-26T15:33:05.827Z",
+      "message": ".ok{color:#5ee6a8}.run{color:#65a9ff}.bad{color:#ff7373}.warn{color:#ffd166}"
     },
     {
-      "time": "2026-12-26T15:32:54.390Z",
+      "time": "2026-12-26T15:33:05.827Z",
+      "message": ".steps{display:grid;gap:7px;margin-top:12px}.step{display:flex;justify-content:space-between;gap:10px;padding:9px 10px;border-radius:10px;background:#0d1119}.pending-scroll{max-height:230px;overflow-y:auto;padding-left:3px;scrollbar-width:thin}"
+    },
+    {
+      "time": "2026-12-26T15:33:05.827Z",
+      "message": "button{border:0;border-radius:9px;padding:8px 11px;background:#253149;color:#fff;font-weight:650}"
+    },
+    {
+      "time": "2026-12-26T15:33:05.827Z",
+      "message": "a{color:#72b7ff;text-decoration:none}.addrbox{display:flex;gap:7px;align-items:stretch;margin-top:8px}.addrbox .small{flex:1;background:#0d1119;border:1px solid #30394a;border-radius:9px;padding:9px}"
+    },
+    {
+      "time": "2026-12-26T15:33:05.827Z",
+      "message": ".statgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(145px,1fr));gap:8px;margin-top"
+    },
+    {
+      "time": "2026-12-26T15:33:06.135Z",
       "message": "> build · big-pickle"
-    },
-    {
-      "time": "2026-12-26T15:32:54.700Z",
-      "message": "$ apt-get install -y -qq ffmpeg >/tmp/opencode/apt-ffmpeg.log 2>&1; ffmpeg -version | head -2"
-    },
-    {
-      "time": "2026-12-26T15:32:54.701Z",
-      "message": "/bin/bash: line 1: ffmpeg: command not found"
-    },
-    {
-      "time": "2026-12-26T15:32:55.932Z",
-      "message": "$ cd /tmp/opencode/godot && unzip -oq Godot_v4.8-stable_linux.x86_64.zip && chmod +x Godot_v4.8-stable_linux.x86_64 && ./Godot_v4.8-stable_linux.x86_64 --version"
-    },
-    {
-      "time": "2026-12-26T15:32:55.933Z",
-      "message": "4.8.stable.official.6b1d9928d"
     }
   ],
   "pending_tasks": [
@@ -71,5 +71,5 @@
     }
   ],
   "pending_count": 1,
-  "updatedAt": "2026-12-26T15:33:01.801Z"
+  "updatedAt": "2026-12-26T15:33:06.135Z"
 }
