@@ -4,7 +4,7 @@
   "title": "🎄 A Myceli Christmas",
   "reward_usd": 5,
   "phase": "working",
-  "current_action": "HTTP 401",
+  "current_action": "HTTP 000",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0xb785a628fdcd534ffe5221f89a41c4a5df45480f367e97b0f2b558f32e785a8f",
@@ -13,52 +13,52 @@
   "display_title": "🎄 A Myceli Christmas",
   "activity_log": [
     {
-      "time": "2026-12-26T18:50:27.960Z",
-      "message": "$ python3 - <<'EOF'"
+      "time": "2026-12-26T18:51:22.371Z",
+      "message": "echo \"== $cmd\"; eval \"$cmd\" | head -4; done"
     },
     {
-      "time": "2026-12-26T18:50:27.960Z",
-      "message": "s=open('/tmp/opencode/verify.png').read()"
+      "time": "2026-12-26T18:51:22.372Z",
+      "message": "== curl -sS --max-time 40 -F \"fileToUpload=@myceli_krakow_szopka.png\" \"https://pomf2.lain.la/upload.php\" -w \"\\nHTTP %{http_code}\\n\""
     },
     {
-      "time": "2026-12-26T18:50:27.961Z",
-      "message": "import re"
+      "time": "2026-12-26T18:51:22.372Z",
+      "message": "{"
     },
     {
-      "time": "2026-12-26T18:50:27.961Z",
-      "message": "print([u for u in re.findall(r'https?://[^\"\\'\\s<>]+', s) if 'png' in u or 'download' in u or 'dl' in u][:20])"
+      "time": "2026-12-26T18:51:22.372Z",
+      "message": "\"success\": false,"
     },
     {
-      "time": "2026-12-26T18:50:27.961Z",
-      "message": "EOF"
+      "time": "2026-12-26T18:51:22.373Z",
+      "message": "\"errorcode\": 400,"
     },
     {
-      "time": "2026-12-26T18:50:27.961Z",
-      "message": "['https://tmpfiles.org/dl/1798311323.49bc5d6668b2d879/wHAmNEIyQWuu/myceli_krakow_szopka.png', 'https://tmpfiles.org/dl/1798311323.49bc5d6668b2d879/wHAmNEIyQWuu/myceli_krakow_szopka.png']"
+      "time": "2026-12-26T18:51:22.373Z",
+      "message": "\"description\": \"No input file(s)\""
     },
     {
-      "time": "2026-12-26T18:50:32.006Z",
-      "message": "$ curl -sSL --max-time 30 -o /tmp/opencode/verify2.png \"https://tmpfiles.org/dl/1798311323.49bc5d6668b2d879/wHAmNEIyQWuu/myceli_krakow_szopka.png\" -w \"final %{url_effective} code %{http_code} type %{content_type} size %{size_download}\\n\"; file /tmp/opencode/verify2.png"
+      "time": "2026-12-26T18:51:22.373Z",
+      "message": "== curl -sS --max-time 40 --upload-file \"myceli_krakow_szopka.png\" \"https://transfer.sh/myceli_krakow_szopka.png\" -w \"\\nHTTP %{http_code}\\n\""
     },
     {
-      "time": "2026-12-26T18:50:32.007Z",
-      "message": "final https://tmpfiles.org/dl/1798311323.49bc5d6668b2d879/wHAmNEIyQWuu/myceli_krakow_szopka.png code 200 type image/png size 855036"
+      "time": "2026-12-26T18:51:22.374Z",
+      "message": "curl: (28) Connection timed out after 40002 milliseconds"
     },
     {
-      "time": "2026-12-26T18:50:32.007Z",
-      "message": "/tmp/opencode/verify2.png: PNG image data, 1920 x 1080, 8-bit/color RGB, non-interlaced"
+      "time": "2026-12-26T18:51:22.374Z",
+      "message": "HTTP 000"
     },
     {
-      "time": "2026-12-26T18:50:36.924Z",
-      "message": "$ curl -sS --max-time 60 -F \"file=@myceli_krakow_szopka.png\" \"https://pixeldrain.com/api/file\" -w \"\\nHTTP %{http_code}\\n\""
+      "time": "2026-12-26T18:51:22.374Z",
+      "message": "== curl -sS --max-time 40 --upload-file \"myceli_krakow_szopka.png\" \"https://bashupload.com/myceli_krakow_szopka.png\" -w \"\\nHTTP %{http_code}\\n\""
     },
     {
-      "time": "2026-12-26T18:50:36.925Z",
-      "message": "{\"success\":false,\"value\":\"authentication_required\",\"message\":\"This request requires API authentication. Please provide an API key in the password field of HTTP Basic Access Authentication\"}"
+      "time": "2026-12-26T18:51:22.374Z",
+      "message": "curl: (6) Could not resolve host: bashupload.com"
     },
     {
-      "time": "2026-12-26T18:50:36.925Z",
-      "message": "HTTP 401"
+      "time": "2026-12-26T18:51:22.375Z",
+      "message": "HTTP 000"
     }
   ],
   "pending_tasks": [
@@ -72,5 +72,5 @@
   ],
   "pending_count": 1,
   "failed_bounties": [],
-  "updatedAt": "2026-12-26T18:50:36.925Z"
+  "updatedAt": "2026-12-26T18:51:22.375Z"
 }
