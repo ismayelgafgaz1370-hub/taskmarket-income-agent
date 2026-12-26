@@ -13,51 +13,51 @@
   "display_title": "😂 Recreate Your Favorite Meme with Myceli",
   "activity_log": [
     {
-      "time": "2026-12-26T18:59:07.883Z",
-      "message": "200 3144 https://tmpfiles.org/dl/w2AsNyFgU9jw/myceli_pointing_clean.png"
+      "time": "2026-12-26T18:59:15.891Z",
+      "message": "BODY:"
     },
     {
-      "time": "2026-12-26T18:59:15.888Z",
+      "time": "2026-12-26T18:59:25.975Z",
       "message": "$ node -e \""
     },
     {
-      "time": "2026-12-26T18:59:15.888Z",
+      "time": "2026-12-26T18:59:25.975Z",
       "message": "const {chromium}=require('/opt/hostedtoolcache/node/22.24.0/x64/lib/node_modules/playwright');"
     },
     {
-      "time": "2026-12-26T18:59:15.889Z",
-      "message": "(async()=>{const b=await chromium.launch({headless:true}); const p=await b.newPage();"
+      "time": "2026-12-26T18:59:25.976Z",
+      "message": "(async()=>{const b=await chromium.launch({headless:true}); const p=await b.newPage({userAgent:'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36'});"
     },
     {
-      "time": "2026-12-26T18:59:15.889Z",
-      "message": "try{await p.goto('https://x.com/compose/post',{waitUntil:'domcontentloaded',timeout:20000}); await p.waitForTimeout(3000);"
+      "time": "2026-12-26T18:59:25.976Z",
+      "message": "try{const r=await p.goto('https://x.com/compose/post',{waitUntil:'load',timeout:25000}); console.log('STATUS',r&&r.status()); await p.waitForTimeout(4000);"
     },
     {
-      "time": "2026-12-26T18:59:15.889Z",
-      "message": "console.log('URL:',p.url()); console.log('TITLE:',await p.title());"
+      "time": "2026-12-26T18:59:25.976Z",
+      "message": "console.log('URL:',p.url(),'TITLE:',await p.title());"
     },
     {
-      "time": "2026-12-26T18:59:15.890Z",
-      "message": "console.log('BODY:',(await p.locator('body').innerText()).slice(0,500).replace(/\\n+/g,' | '));"
+      "time": "2026-12-26T18:59:25.976Z",
+      "message": "console.log('BODY:',(await p.locator('body').innerText()).slice(0,600).replace(/\\n+/g,' | '));"
     },
     {
-      "time": "2026-12-26T18:59:15.890Z",
-      "message": "}catch(e){console.log('ERR',e.message.slice(0,200))} await b.close()})();"
+      "time": "2026-12-26T18:59:25.977Z",
+      "message": "}catch(e){console.log('ERR',e.message.slice(0,250))} await b.close()})();"
     },
     {
-      "time": "2026-12-26T18:59:15.890Z",
+      "time": "2026-12-26T18:59:25.977Z",
       "message": "\""
     },
     {
-      "time": "2026-12-26T18:59:15.890Z",
-      "message": "URL: https://x.com/compose/post"
+      "time": "2026-12-26T18:59:25.977Z",
+      "message": "STATUS 403"
     },
     {
-      "time": "2026-12-26T18:59:15.891Z",
-      "message": "TITLE:"
+      "time": "2026-12-26T18:59:25.978Z",
+      "message": "URL: https://x.com/compose/post TITLE:"
     },
     {
-      "time": "2026-12-26T18:59:15.891Z",
+      "time": "2026-12-26T18:59:25.978Z",
       "message": "BODY:"
     }
   ],
@@ -74,5 +74,5 @@
   "failed_bounties": [
     "0xb785a628fdcd534ffe5221f89a41c4a5df45480f367e97b0f2b558f32e785a8f"
   ],
-  "updatedAt": "2026-12-26T18:59:15.891Z"
+  "updatedAt": "2026-12-26T18:59:25.978Z"
 }
