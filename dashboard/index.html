@@ -92,6 +92,10 @@ details{margin-top:10px}summary{cursor:pointer;color:#aab3c2;font-size:13px}
 const CFG={repo:"ismayelgafgaz1370-hub/taskmarket-income-agent",payout:"",wallet:"",walletBase:"https://raw.githubusercontent.com/ismayelgafgaz1370-hub/taskmarket-income-agent/main/dashboard/wallet-status-base.json",walletTempo:"https://raw.githubusercontent.com/ismayelgafgaz1370-hub/taskmarket-income-agent/main/dashboard/wallet-status-tempo.json",statsBase:"https://raw.githubusercontent.com/ismayelgafgaz1370-hub/taskmarket-income-agent/main/dashboard/stats-status-base.json",scan:"https://raw.githubusercontent.com/ismayelgafgaz1370-hub/taskmarket-income-agent/main/dashboard/scan-status.json",submissions:"https://raw.githubusercontent.com/ismayelgafgaz1370-hub/taskmarket-income-agent/main/dashboard/submitted-tasks.json"};
 const api="https://api.github.com/repos/"+CFG.repo,selectedUrl="https://raw.githubusercontent.com/ismayelgafgaz1370-hub/taskmarket-income-agent/main/dashboard/agent-status.json",$=id=>document.getElementById(id);
 function fa(n){return Number(n||0).toLocaleString("fa-IR")} function stat(n){return n===null||n===undefined?"—":fa(n)}
+function onlyTitle(value){
+  const first=String(value||"").split(/\r?\n/).map(x=>x.trim()).find(Boolean)||"";
+  return first.replace(/^[-•*]\s*/,"").replace(/^(?:Title|Task title|Bounty title)\s*:\s*/i,"").trim()||"هیچ تسکی در حال کار نیست";
+}
 function label(s){return({success:"موفق",failure:"ناموفق",cancelled:"لغو شد",in_progress:"در حال اجرا",queued:"در صف",skipped:"رد شده"}[s]||s||"نامشخص")}
 function cls(s){return s==="success"?"ok":s==="failure"||s==="cancelled"?"bad":s==="in_progress"||s==="queued"?"run":"warn"}
 async function gh(path){const r=await fetch(api+path,{headers:{Accept:"application/vnd.github+json"}});if(!r.ok)throw Error("GitHub "+r.status);return r.json()}
@@ -160,7 +164,7 @@ async function runs(){
  try{
   const r=await fetch(selectedUrl+"?t="+Date.now(),{cache:"no-store"});if(!r.ok)throw Error("وضعیت Agent هنوز منتشر نشده است");
   const d=await r.json();$("actions").href="https://github.com/"+CFG.repo+"/actions";
-  const stage=String(d.stage||"").toLowerCase(); const titleRaw=String(d.bounty_title||d.task_title||d.bounty_slug||"").trim(); const title=titleRaw.replace(/[\s\S]*?^(?:\s*[-•*]?\s*(?:Title|Task title|Bounty title)\s*:\s*)/i,"").split(/\r?\n/)[0].replace(/^\s*(?:Goal|Required features|Hard constraints|Deliverable|License|Judging)\s*:.*$/i,"").trim()||"هیچ تسکی در حال کار نیست"; $("currentBounty").textContent=title;
+  const stage=String(d.stage||"").toLowerCase(); const title=onlyTitle(d.bounty_title||d.task_title||d.bounty_slug); $("currentBounty").textContent=title;
   const map={scanning:1,selected:2,claiming:2,building:2,build:2,qa:3,testing:3,submitting:4,submitted:5,waiting:5,monitoring:5,completed:5,failed:2,execution_error:2,no_eligible_bounty:1},active=map[stage]||0;
   for(let i=1;i<=5;i++){const e=$("stage"+i);const done=active?i<active:false;e.textContent=done?"✅":"⬜";e.className=done?"ok":"warn";}
   if(active){$("stage"+active).textContent=stage==="completed"?"✅":"🔵";$("stage"+active).className=stage==="completed"?"ok":"run";}
