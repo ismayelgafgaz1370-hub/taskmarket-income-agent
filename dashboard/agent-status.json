@@ -4,7 +4,7 @@
   "title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
   "reward_usd": 5,
   "phase": "working",
-  "current_action": "voices/af_heart.pt 523425 0ab5709b8ffab19b",
+  "current_action": "TypeError: KPipeline.__init__() got an unexpected keyword argument 'repo_id'",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x2798981204004ccc1fad2b0b89e2ca9190e64cac0083d436452e279cd49f8896",
@@ -13,52 +13,52 @@
   "display_title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
   "activity_log": [
     {
-      "time": "2026-12-26T19:09:25.864Z",
-      "message": "import hashlib, shutil, os"
+      "time": "2026-12-26T19:09:33.684Z",
+      "message": "t0=time.perf_counter()"
     },
     {
-      "time": "2026-12-26T19:09:25.864Z",
-      "message": "dest = os.path.expanduser('~/.cache/local_audio_suite/kokoro')"
+      "time": "2026-12-26T19:09:33.684Z",
+      "message": "pipe = KPipeline(lang_code='a', repo_id=p)"
     },
     {
-      "time": "2026-12-26T19:09:25.865Z",
-      "message": "os.makedirs(dest, exist_ok=True)"
+      "time": "2026-12-26T19:09:33.685Z",
+      "message": "print('init', round(time.perf_counter()-t0,2),'s')"
     },
     {
-      "time": "2026-12-26T19:09:25.865Z",
-      "message": "for fn in ['kokoro-v1_0.pth', 'config.json', 'voices/af_heart.pt']:"
+      "time": "2026-12-26T19:09:33.685Z",
+      "message": "t0=time.perf_counter()"
     },
     {
-      "time": "2026-12-26T19:09:25.865Z",
-      "message": "p = hf_hub_download('hexgrad/Kokoro-82M', fn, local_dir=dest)"
+      "time": "2026-12-26T19:09:33.701Z",
+      "message": "gs, ps, audio = next(pipe('Welcome to the local audio suite.', voice='af_heart'))"
     },
     {
-      "time": "2026-12-26T19:09:25.866Z",
-      "message": "h = hashlib.sha256(open(p,'rb').read()).hexdigest()"
+      "time": "2026-12-26T19:09:33.705Z",
+      "message": "a = audio.numpy()"
     },
     {
-      "time": "2026-12-26T19:09:25.866Z",
-      "message": "print(fn, os.path.getsize(p), h[:16])"
+      "time": "2026-12-26T19:09:33.706Z",
+      "message": "print('gen', round(time.perf_counter()-t0,2),'s', a.shape, a.min(), a.max(), ps)"
     },
     {
-      "time": "2026-12-26T19:09:25.866Z",
+      "time": "2026-12-26T19:09:33.706Z",
       "message": "\""
     },
     {
-      "time": "2026-12-26T19:09:25.867Z",
-      "message": "Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads."
+      "time": "2026-12-26T19:09:33.706Z",
+      "message": "Traceback (most recent call last):"
     },
     {
-      "time": "2026-12-26T19:09:25.867Z",
-      "message": "kokoro-v1_0.pth 327212226 496dba118d1a58f5"
+      "time": "2026-12-26T19:09:33.707Z",
+      "message": "File \"<string>\", line 6, in <module>"
     },
     {
-      "time": "2026-12-26T19:09:25.867Z",
-      "message": "config.json 2351 5abb01e2403b072b"
+      "time": "2026-12-26T19:09:33.707Z",
+      "message": "pipe = KPipeline(lang_code='a', repo_id=p)"
     },
     {
-      "time": "2026-12-26T19:09:25.867Z",
-      "message": "voices/af_heart.pt 523425 0ab5709b8ffab19b"
+      "time": "2026-12-26T19:09:33.707Z",
+      "message": "TypeError: KPipeline.__init__() got an unexpected keyword argument 'repo_id'"
     }
   ],
   "pending_tasks": [
@@ -75,5 +75,5 @@
     "0xb785a628fdcd534ffe5221f89a41c4a5df45480f367e97b0f2b558f32e785a8f",
     "0x58493eed2040a50698a5f218e82d3df94dbaa1ff7934a94a5d7d50544e5bc545"
   ],
-  "updatedAt": "2026-12-26T19:09:25.867Z"
+  "updatedAt": "2026-12-26T19:09:33.707Z"
 }
