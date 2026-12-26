@@ -4,7 +4,7 @@
   "title": "😂 Recreate Your Favorite Meme with Myceli",
   "reward_usd": 5,
   "phase": "working",
-  "current_action": "..----CCCC---W--CCCC-WGG--CCCC-G.---CCCC-....--CCCC--.C--CCC",
+  "current_action": "LISTEN 0      4096            [::]:22           [::]:*",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x58493eed2040a50698a5f218e82d3df94dbaa1ff7934a94a5d7d50544e5bc545",
@@ -13,52 +13,52 @@
   "display_title": "😂 Recreate Your Favorite Meme with Myceli",
   "activity_log": [
     {
-      "time": "2026-12-26T21:45:04.587Z",
-      "message": "CCCWG..BCCCCCCCCCCCCCCCC-..BCCCCCCCCBCCCCCCCC--.BCCCBCCCCBCB"
-    },
-    {
-      "time": "2026-12-26T21:45:04.587Z",
-      "message": "CCC--.BCCCCWBCCBCCCCCCC-GG.BCCCW-BCC-CBBCCCCBCB.BBCCCBBBC-BB"
-    },
-    {
-      "time": "2026-12-26T21:45:04.587Z",
-      "message": "CCCC--.BBBCCCCCBCCCCCCCCW---BBBBBBCCBCCCCCCCCBBBBBBB-BB-.BBB"
-    },
-    {
-      "time": "2026-12-26T21:45:04.587Z",
-      "message": "CCCCWC-...-.-.BCCCCCCCCCCCWG..BBBBCCBCCCCCCCCC-BBBCCB...B-.."
-    },
-    {
-      "time": "2026-12-26T21:45:04.587Z",
-      "message": "CCCCCCG..BCB..BBCCCCCCCCC-G..BBBBBBBB--CCCCCCCCG...BBBBBB..."
-    },
-    {
-      "time": "2026-12-26T21:45:04.588Z",
-      "message": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC"
-    },
-    {
-      "time": "2026-12-26T21:45:04.588Z",
-      "message": "------------------------------------------------------------"
-    },
-    {
-      "time": "2026-12-26T21:45:04.588Z",
+      "time": "2026-12-26T21:45:09.713Z",
       "message": "............................................................"
     },
     {
-      "time": "2026-12-26T21:45:04.588Z",
-      "message": "......---.....------..................................-BBBBB"
+      "time": "2026-12-26T21:45:09.713Z",
+      "message": "............................................................"
     },
     {
-      "time": "2026-12-26T21:45:04.588Z",
-      "message": "...--------..-W-----C-.GGGG-.-G.....--.-......------..CCB---"
+      "time": "2026-12-26T21:45:09.714Z",
+      "message": "............................................................"
     },
     {
-      "time": "2026-12-26T21:45:04.588Z",
-      "message": "..--.GCCC----C.GCCC--C.G.GCCC--G..-GCCC--....-G-WC---.C-.-CC"
+      "time": "2026-12-26T21:45:09.714Z",
+      "message": "............................................................"
     },
     {
-      "time": "2026-12-26T21:45:04.588Z",
-      "message": "..----CCCC---W--CCCC-WGG--CCCC-G.---CCCC-....--CCCC--.C--CCC"
+      "time": "2026-12-26T21:45:09.714Z",
+      "message": "............................................................"
+    },
+    {
+      "time": "2026-12-26T21:45:09.714Z",
+      "message": "............................................................"
+    },
+    {
+      "time": "2026-12-26T21:45:14.128Z",
+      "message": "$ ss -ltnp 2>/dev/null | head -30"
+    },
+    {
+      "time": "2026-12-26T21:45:14.128Z",
+      "message": "State  Recv-Q Send-Q Local Address:Port Peer Address:PortProcess"
+    },
+    {
+      "time": "2026-12-26T21:45:14.129Z",
+      "message": "LISTEN 0      4096      127.0.0.54:53        0.0.0.0:*"
+    },
+    {
+      "time": "2026-12-26T21:45:14.129Z",
+      "message": "LISTEN 0      4096         0.0.0.0:22        0.0.0.0:*"
+    },
+    {
+      "time": "2026-12-26T21:45:14.129Z",
+      "message": "LISTEN 0      4096   127.0.0.53%lo:53        0.0.0.0:*"
+    },
+    {
+      "time": "2026-12-26T21:45:14.129Z",
+      "message": "LISTEN 0      4096            [::]:22           [::]:*"
     }
   ],
   "pending_tasks": [
@@ -72,5 +72,5 @@
   ],
   "pending_count": 1,
   "failed_bounties": [],
-  "updatedAt": "2026-12-26T21:45:04.588Z"
+  "updatedAt": "2026-12-26T21:45:14.129Z"
 }
