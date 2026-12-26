@@ -14,10 +14,26 @@ const STATE_FILE = join(WORK_ROOT, "state.json");
 const DASHBOARD_STATE_FILE = join(process.cwd(), "dashboard", "agent-status.json");
 let pendingRef = new Map();
 let activityLog = [];
-// Bounties that failed after being selected are skipped for the rest of this worker run.
+// Bounties that failed after being selected are persisted in dashboard state so a
+// worker restart does not immediately pick the same broken bounty again.
 // A bounty task is not owned/claimable by the worker, so there is no worker-side cancel action;
 // skipping it is the safe equivalent and lets the scanner move to the next bounty.
 const failedBounties = new Set();
+
+function loadFailedBounties() {
+  try {
+    const raw = JSON.parse(readFileSync(DASHBOARD_STATE_FILE, "utf8"));
+    const ids = Array.isArray(raw?.failed_bounties) ? raw.failed_bounties : [];
+    return ids.filter(Boolean).map(String);
+  } catch {
+    return [];
+  }
+}
+
+function persistFailedBounty(taskId) {
+  if (!taskId) return;
+  failedBounties.add(String(taskId));
+}
 
 function pendingSnapshot() {
   return [...pendingRef.entries()].map(([taskId, item]) => ({
@@ -99,6 +115,7 @@ function saveState(state) {
     activity_log: activityLog,
     pending_tasks: pendingSnapshot(),
     pending_count: pendingRef.size,
+    failed_bounties: [...failedBounties],
     updatedAt: new Date().toISOString()
   }, null, 2));
 }
@@ -486,7 +503,7 @@ async function workBounty(task, pending) {
     const current = getTask(task.id);
     if (!current || current.status !== "open" || current.mode !== "bounty") return false;
     if (!(await runOpenCode({ ...current, ...task }, dir))) {
-      failedBounties.add(task.id);
+      persistFailedBounty(task.id);
       saveState({ phase: "failed", taskId: task.id, mode: "bounty", title: taskTitle(task), reward_usd: taskReward(task), note: "این بونتی با خطا متوقف شد؛ Agent آن را رها کرد و سراغ بونتی بعدی می‌رود." });
       reportActivity("⏭️ این بونتی قابل تکمیل نبود؛ از صف مایمانی ۲ خارج شد و بونتی بعدی بررسی می‌شود.", { taskId: task.id, mode: "bounty", title: taskTitle(task), reward_usd: taskReward(task), phase: "failed" });
       return false;
@@ -495,7 +512,7 @@ async function workBounty(task, pending) {
     saveState({ phase: "submitting", taskId: task.id, mode: "bounty", title: taskTitle(task), reward_usd: taskReward(task) });
     const submitted = submitDeliverable({ ...current, ...task }, dir);
     if (!submitted?.ok) {
-      failedBounties.add(task.id);
+      persistFailedBounty(task.id);
       saveState({ phase: "failed", taskId: task.id, mode: "bounty", title: taskTitle(task), reward_usd: taskReward(task), note: "ارسال این بونتی ناموفق بود؛ Agent آن را رها کرد و سراغ بونتی بعدی می‌رود." });
       reportActivity("⏭️ ارسال بونتی ناموفق بود؛ این بونتی دیگر در همین اجرا انتخاب نمی‌شود.", { taskId: task.id, mode: task.mode, title: taskTitle(task), reward_usd: taskReward(task), phase: "failed" });
       return false;
@@ -514,6 +531,7 @@ async function main() {
   console.log(`مایمانی ۲ worker started: network=${NETWORK}, interval=5s, bountyMin=${MIN_BOUNTY}`);
   const pending = loadPending();
   pendingRef = pending;
+  for (const id of loadFailedBounties()) failedBounties.add(id);
   let baselineBalance = 0;
   try { baselineBalance = walletBalance(); } catch {}
 
