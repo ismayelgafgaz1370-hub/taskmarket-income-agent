@@ -13,51 +13,51 @@
   "display_title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
   "activity_log": [
     {
-      "time": "2026-12-26T21:55:39.602Z",
-      "message": "+                 \"licensed, royalty-free/public-domain and synthetic data; no revenue cap or \""
+      "time": "2026-12-26T21:55:45.126Z",
+      "message": "+                 \"is Apache-2.0; Qwen3 text encoder is Apache-2.0. Commercial use, modification \""
     },
     {
-      "time": "2026-12-26T21:55:39.602Z",
-      "message": "+                 \"non-commercial restriction. Text encoder Qwen3-Embedding-0.6B is Apache-2.0.\","
+      "time": "2026-12-26T21:55:45.126Z",
+      "message": "+                 \"and redistribution are allowed without revenue caps or registration.\","
     },
     {
-      "time": "2026-12-26T21:55:39.603Z",
-      "message": "+    description=\"Optional 2B DiT music model (8-step turbo) for higher-fidelity music on a <=4 GB VRAM GPU \""
+      "time": "2026-12-26T21:55:45.126Z",
+      "message": "+    description=\"Optional 1.3B flow-matching DiT SFX model (48 kHz, up to 30 s) for realistic foley; \""
     },
     {
-      "time": "2026-12-26T21:55:39.604Z",
-      "message": "+                \"with CPU offload; requires torch + diffusers and ~5 GB of weights. Not benchmarked on \""
+      "time": "2026-12-26T21:55:45.126Z",
+      "message": "+                \"requires torch + the official moss_soundeffect_v2 package and ~5 GB of weights. \""
     },
     {
-      "time": "2026-12-26T21:55:39.604Z",
-      "message": "+                \"the CPU-only test machine; default dsp-music-v1 is used instead.\","
+      "time": "2026-12-26T21:55:45.127Z",
+      "message": "+                \"Not benchmarked on the CPU-only test machine; default dsp-sfx-v1 is used instead.\","
     },
     {
-      "time": "2026-12-26T21:55:39.604Z",
-      "message": "+    download_hint=\"pip install 'torch' 'diffusers>=0.43.0' 'accelerate'; set AUDIO_SUITE_ACESTEP_REPO \""
+      "time": "2026-12-26T21:55:45.127Z",
+      "message": "+    download_hint=\"pip install 'torch' from https://github.com/OpenMOSS/MOSS-TTS (moss_soundeffect_v2); \""
     },
     {
-      "time": "2026-12-26T21:55:39.604Z",
-      "message": "+                  \"to the official repo id or place weights in --models-dir/acestep-v15-turbo.\","
+      "time": "2026-12-26T21:55:45.127Z",
+      "message": "+                  \"weights are fetched from the official Hugging Face repo on first use.\","
     },
     {
-      "time": "2026-12-26T21:55:39.605Z",
+      "time": "2026-12-26T21:55:45.127Z",
       "message": "+),"
     },
     {
-      "time": "2026-12-26T21:55:39.605Z",
-      "message": "\"dsp-music-v1\": ModelSpec("
+      "time": "2026-12-26T21:55:45.127Z",
+      "message": "\"dsp-sfx-v1\": ModelSpec("
     },
     {
-      "time": "2026-12-26T21:55:39.605Z",
-      "message": "name=\"dsp-music-v1\","
+      "time": "2026-12-26T21:55:45.128Z",
+      "message": "name=\"dsp-sfx-v1\","
     },
     {
-      "time": "2026-12-26T21:55:39.606Z",
-      "message": "pipeline=\"music\","
+      "time": "2026-12-26T21:55:45.128Z",
+      "message": "pipeline=\"sfx\","
     },
     {
-      "time": "2026-12-26T21:55:39.606Z",
+      "time": "2026-12-26T21:55:45.128Z",
       "message": "source=\"Built into this repository (original Python DSP code, no external weights)\","
     }
   ],
@@ -74,5 +74,5 @@
   "failed_bounties": [
     "0x58493eed2040a50698a5f218e82d3df94dbaa1ff7934a94a5d7d50544e5bc545"
   ],
-  "updatedAt": "2026-12-26T21:55:39.606Z"
+  "updatedAt": "2026-12-26T21:55:45.128Z"
 }
