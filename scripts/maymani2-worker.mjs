@@ -1,5 +1,5 @@
 import { execFileSync, spawnSync } from "node:child_process";
-import { mkdirSync, rmSync, writeFileSync, existsSync } from "node:fs";
+import { mkdirSync, rmSync, writeFileSync, existsSync, readdirSync, statSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 import { tmpdir } from "node:os";
 
@@ -103,14 +103,62 @@ Rules:
   return !r.error && r.status === 0;
 }
 
-function makeArchive(workDir) {
-  const archive = join(WORK_ROOT, "deliverable.zip");
-  if (existsSync(archive)) rmSync(archive);
-  execFileSync("zip", ["-qr", archive, "."], {
-    cwd: workDir,
-    maxBuffer: 1024 * 1024
-  });
-  return archive;
+function makeJsonManifest(workDir, task) {
+  const manifest = join(WORK_ROOT, "submission.json");
+  const files = [];
+  function walk(dir, prefix = "") {
+    for (const name of readdirSync(dir, { withFileTypes: true })) {
+      if (name === ".git") continue;
+      const full = join(dir, name);
+      const rel = prefix ? join(prefix, name) : name;
+      if (name === "submission.json" || name === "github-capture.html") continue;
+      if (name === "DELIVERABLE.md") {
+        files.push({ path: rel, size: statSync(full).size, summary: readFileSync(full, "utf8").slice(0, 12000) });
+      } else if (name !== "node_modules") {
+        if (name.isDirectory?.()) walk(full, rel);
+        else files.push({ path: rel, size: statSync(full).size });
+      }
+    }
+  }
+  walk(workDir);
+  writeFileSync(manifest, JSON.stringify({
+    taskId: task.id,
+    mode: task.mode,
+    reward_usd: taskReward(task),
+    generatedBy: "OpenCode via Maymani 2",
+    files
+  }, null, 2));
+  return manifest;
+}
+
+function publishWorktree(workDir, task) {
+  const branch = `taskmarket/${task.id.replace(/^0x/, "").toLowerCase()}-${Date.now()}`;
+  const target = join(process.cwd(), "taskmarket-submissions", task.id.replace(/^0x/, "").toLowerCase());
+  rmSync(target, { recursive: true, force: true });
+  mkdirSync(target, { recursive: true });
+  execFileSync("cp", ["-a", workDir + "/.", target], { maxBuffer: 1024 * 1024 });
+  execFileSync("git", ["checkout", "-B", branch], { stdio: "inherit" });
+  execFileSync("git", ["config", "user.name", "maymani-2"], { stdio: "inherit" });
+  execFileSync("git", ["config", "user.email", "41898282+github-actions[bot]@users.noreply.github.com"], { stdio: "inherit" });
+  execFileSync("git", ["add", target], { stdio: "inherit" });
+  execFileSync("git", ["commit", "-m", `taskmarket: deliver ${task.id}`], { stdio: "inherit" });
+  execFileSync("git", ["push", "origin", `${branch}:${branch}`], { stdio: "inherit", maxBuffer: 1024 * 1024 });
+  const url = `https://github.com/${process.env.GITHUB_REPOSITORY}/tree/${branch}/taskmarket-submissions/${task.id.replace(/^0x/, "").toLowerCase()}`;
+  const capture = join(WORK_ROOT, "github-capture.html");
+  execFileSync("curl", ["-fsSL", url, "-o", capture], { maxBuffer: 1024 * 1024 });
+  return { branch, url, capture };
+}
+
+function submitDeliverable(task, workDir) {
+  const manifest = makeJsonManifest(workDir, task);
+  const published = publishWorktree(workDir, task);
+  return cli([
+    "task", "submit", task.id,
+    "--file", manifest,
+    "--link", published.url,
+    "--capture", published.capture,
+    "--role", "final"
+  ]);
 }
 
 async function workClaim(task) {
@@ -140,9 +188,8 @@ async function workClaim(task) {
       return false;
     }
 
-    const archive = makeArchive(dir);
     saveState({ phase: "submitting", taskId: task.id, mode: "claim", title: task.description, reward_usd: taskReward(task) });
-    const submitted = cli(["task", "submit", task.id, "--file", archive]);
+    const submitted = submitDeliverable({ ...current, ...task }, dir);
     if (!submitted?.ok) {
       try { cli(["task", "release", task.id]); } catch {}
       return false;
@@ -169,9 +216,8 @@ async function workBounty(task) {
     if (!current || current.status !== "open" || current.mode !== "bounty") return false;
     if (!runOpenCode({ ...current, ...task }, dir)) return false;
 
-    const archive = makeArchive(dir);
     saveState({ phase: "submitting", taskId: task.id, mode: "bounty", title: task.description, reward_usd: taskReward(task) });
-    const submitted = cli(["task", "submit", task.id, "--file", archive]);
+    const submitted = submitDeliverable({ ...current, ...task }, dir);
     if (!submitted?.ok) return false;
 
     saveState({ phase: "completed", taskId: task.id, mode: "bounty", title: task.description, reward_usd: taskReward(task) });
