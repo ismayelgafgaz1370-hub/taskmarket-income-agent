@@ -11,6 +11,7 @@ const WORK_ROOT = join(tmpdir(), "maymani2-work");
 const STATE_FILE = join(WORK_ROOT, "state.json");
 const DASHBOARD_STATE_FILE = join(process.cwd(), "dashboard", "agent-status.json");
 let pendingRef = new Map();
+let activityLog = [];
 
 function pendingSnapshot() {
   return [...pendingRef.entries()].map(([taskId, item]) => ({
@@ -59,6 +60,14 @@ function cli(args) {
   return JSON.parse(line);
 }
 
+function reportActivity(message, extra = {}) {
+  const text = String(message || "").replace(/\x1b\[[0-?]*[ -\/]*[@-~]/g, "").trim();
+  if (!text) return;
+  activityLog.push({ time: new Date().toISOString(), message: text.slice(0, 500) });
+  activityLog = activityLog.slice(-12);
+  saveState({ ...extra, phase: extra.phase || "working", current_action: text });
+}
+
 function saveState(state) {
   const phase = String(state.phase || "scanning");
   const stageMap = {
@@ -80,6 +89,8 @@ function saveState(state) {
     task_title: state.title || null,
     display_title: taskTitle({ title: state.title }) || null,
     reward_usd: state.reward_usd ?? null,
+    current_action: state.current_action || null,
+    activity_log: activityLog,
     pending_tasks: pendingSnapshot(),
     pending_count: pendingRef.size,
     updatedAt: new Date().toISOString()
@@ -184,7 +195,7 @@ async function settleAndWithdraw(pending, baselineBalance) {
   return baselineBalance;
 }
 
-function runOpenCode(task, workDir) {
+async function runOpenCode(task, workDir) {
   const brief = `You are the implementation agent for Taskmarket.
 
 Task ID: ${task.id}
@@ -203,20 +214,54 @@ Rules:
 4. Run relevant tests/checks when possible.
 5. Put a concise human-readable summary in DELIVERABLE.md.
 6. If the task asks for a screenshot, visual, chart, diagram, UI, or game, create the requested visual artifact. For HTML/UI/game work, create a runnable index.html. For charts, prefer a PNG/SVG chart plus the source data. If a screenshot is useful, use the Playwright screenshot command after creating the page.
-7. Use the available worker tools: Node/HTML/JS, Python (including matplotlib/Pillow when available), and Playwright Chromium for screenshots.\n8. If the task requires a tool, runtime, CLI, library, SDK, browser, engine, compiler, or package that is not already installed, install/download it automatically before continuing. Prefer the smallest practical install and install only what the task actually needs. Use npm for Node packages, pip for Python packages, Playwright for browsers, and apt-get when a system package is genuinely required and available. For game/engine tasks, install a suitable command-line/runtime package when available; do not abandon the task merely because an optional tool is missing. Verify the installed tool before using it. Never install credentials, private keys, or unrelated software.\n9. If a required download/install fails, try one reasonable alternative before giving up, then exit non-zero if the required tool still cannot be used.
+7. Use the available worker tools: Node/HTML/JS, Python (including matplotlib/Pillow when available), and Playwright Chromium for screenshots.
+8. If the task requires a tool, runtime, CLI, library, SDK, browser, engine, compiler, or package that is not already installed, install/download it automatically before continuing. Prefer the smallest practical install and install only what the task actually needs. Use npm for Node packages, pip for Python packages, Playwright for browsers, and apt-get when a system package is genuinely required and available. For game/engine tasks, install a suitable command-line/runtime package when available; do not abandon the task merely because an optional tool is missing. Verify the installed tool before using it. Never install credentials, private keys, or unrelated software.
+9. If a required download/install fails, try one reasonable alternative before giving up, then exit non-zero if the required tool still cannot be used.
 10. Keep visual artifacts in the workspace with clear names such as screenshot.png, chart.png, diagram.png, or index.html.
 11. Keep all files needed by the requester inside this workspace.
 12. Do not use credentials, private keys, or hidden environment values.
 13. When the task is impossible to complete reliably, exit non-zero rather than fabricating a result.
-`;
+14. As you work, print short progress updates describing the current action (for example: installing a tool, creating a file, running tests, fixing an error, packaging an artifact). Do not print secrets.`;
 
-  const r = spawnSync("opencode", ["run", "--model", MODEL, brief], {
-    cwd: workDir,
-    stdio: "inherit",
-    env: { ...process.env, CI: "1", OPENCODE_NONINTERACTIVE: "1" },
-    timeout: 55 * 60 * 1000
+  reportActivity("🤖 OpenCode شروع شد؛ در حال اجرای بونتی…", { taskId: task.id, mode: task.mode, title: taskTitle(task), reward_usd: taskReward(task) });
+
+  const r = await new Promise(resolve => {
+    const child = require("node:child_process").spawn("opencode", ["run", "--model", MODEL, brief], {
+      cwd: workDir,
+      stdio: ["ignore", "pipe", "pipe"],
+      env: { ...process.env, CI: "1", OPENCODE_NONINTERACTIVE: "1" }
+    });
+    let buffer = "";
+    const onData = chunk => {
+      buffer += String(chunk);
+      const lines = buffer.split(/\r?\n/);
+      buffer = lines.pop() || "";
+      for (const line of lines) {
+        const clean = line.trim();
+        if (clean) reportActivity(clean, { taskId: task.id, mode: task.mode, title: taskTitle(task), reward_usd: taskReward(task) });
+      }
+    };
+    child.stdout.on("data", onData);
+    child.stderr.on("data", onData);
+    const timer = setTimeout(() => {
+      reportActivity("⏱️ زمان اجرای OpenCode به سقف ۵۵ دقیقه رسید؛ در حال توقف ایمن…", { taskId: task.id, mode: task.mode, title: taskTitle(task), reward_usd: taskReward(task), phase: "failed" });
+      child.kill("SIGTERM");
+      setTimeout(() => child.kill("SIGKILL"), 10000).unref();
+    }, 55 * 60 * 1000);
+    child.on("close", (status, signal) => {
+      clearTimeout(timer);
+      if (buffer.trim()) onData(buffer + "\n");
+      resolve({ status, signal });
+    });
+    child.on("error", error => {
+      clearTimeout(timer);
+      reportActivity("❌ اجرای OpenCode شکست خورد: " + (error.message || error), { taskId: task.id, mode: task.mode, title: taskTitle(task), reward_usd: taskReward(task), phase: "failed" });
+      resolve({ status: -1, signal: null });
+    });
   });
-  return !r.error && r.status === 0;
+  const ok = r.status === 0;
+  reportActivity(ok ? "🧪 ساخت راه‌حل تمام شد؛ آماده بررسی خروجی و ارسال." : "❌ OpenCode با خطا متوقف شد؛ خروجی برای بررسی نگه داشته شد.", { taskId: task.id, mode: task.mode, title: taskTitle(task), reward_usd: taskReward(task), phase: ok ? "working" : "failed" });
+  return ok;
 }
 
 function makeJsonManifest(workDir, task) {
@@ -298,6 +343,7 @@ function findVisual(workDir) {
 }
 
 function submitDeliverable(task, workDir) {
+  reportActivity("📦 در حال بررسی فایل‌های خروجی و آماده‌سازی ارسال…", { taskId: task.id, mode: task.mode, title: taskTitle(task), reward_usd: taskReward(task), phase: "submitting" });
   const manifest = makeJsonManifest(workDir, task);
   const kinds = artifactKinds(task);
   const fileTypes = acceptedFileTypes(task);
@@ -358,6 +404,8 @@ async function workClaim(task, pending) {
     }
 
     saveState({ phase: "submitting", taskId: task.id, mode: "claim", title: taskTitle(task), reward_usd: taskReward(task) });
+    reportActivity("📤 در حال ارسال نتیجه Claim…", { taskId: task.id, mode: "claim", title: taskTitle(task), reward_usd: taskReward(task), phase: "submitting" });
+    reportActivity("📤 در حال ارسال نتیجه Bounty…", { taskId: task.id, mode: "bounty", title: taskTitle(task), reward_usd: taskReward(task), phase: "submitting" });
     const submitted = submitDeliverable({ ...current, ...task }, dir);
     if (!submitted?.ok) {
       try { cli(["task", "release", task.id]); } catch {}
