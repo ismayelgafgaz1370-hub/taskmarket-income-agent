@@ -14,6 +14,10 @@ const STATE_FILE = join(WORK_ROOT, "state.json");
 const DASHBOARD_STATE_FILE = join(process.cwd(), "dashboard", "agent-status.json");
 let pendingRef = new Map();
 let activityLog = [];
+// Bounties that failed after being selected are skipped for the rest of this worker run.
+// A bounty task is not owned/claimable by the worker, so there is no worker-side cancel action;
+// skipping it is the safe equivalent and lets the scanner move to the next bounty.
+const failedBounties = new Set();
 
 function pendingSnapshot() {
   return [...pendingRef.entries()].map(([taskId, item]) => ({
@@ -481,11 +485,21 @@ async function workBounty(task, pending) {
   try {
     const current = getTask(task.id);
     if (!current || current.status !== "open" || current.mode !== "bounty") return false;
-    if (!(await runOpenCode({ ...current, ...task }, dir))) return false;
+    if (!(await runOpenCode({ ...current, ...task }, dir))) {
+      failedBounties.add(task.id);
+      saveState({ phase: "failed", taskId: task.id, mode: "bounty", title: taskTitle(task), reward_usd: taskReward(task), note: "این بونتی با خطا متوقف شد؛ Agent آن را رها کرد و سراغ بونتی بعدی می‌رود." });
+      reportActivity("⏭️ این بونتی قابل تکمیل نبود؛ از صف مایمانی ۲ خارج شد و بونتی بعدی بررسی می‌شود.", { taskId: task.id, mode: "bounty", title: taskTitle(task), reward_usd: taskReward(task), phase: "failed" });
+      return false;
+    }
 
     saveState({ phase: "submitting", taskId: task.id, mode: "bounty", title: taskTitle(task), reward_usd: taskReward(task) });
     const submitted = submitDeliverable({ ...current, ...task }, dir);
-    if (!submitted?.ok) return false;
+    if (!submitted?.ok) {
+      failedBounties.add(task.id);
+      saveState({ phase: "failed", taskId: task.id, mode: "bounty", title: taskTitle(task), reward_usd: taskReward(task), note: "ارسال این بونتی ناموفق بود؛ Agent آن را رها کرد و سراغ بونتی بعدی می‌رود." });
+      reportActivity("⏭️ ارسال بونتی ناموفق بود؛ این بونتی دیگر در همین اجرا انتخاب نمی‌شود.", { taskId: task.id, mode: task.mode, title: taskTitle(task), reward_usd: taskReward(task), phase: "failed" });
+      return false;
+    }
 
     pending.set(task.id, { mode: "bounty", title: taskTitle(task), reward_usd: taskReward(task) });
     saveState({ phase: "waiting", taskId: task.id, mode: "bounty", title: taskTitle(task), reward_usd: taskReward(task), note: "ارسال شد؛ منتظر داوری و جایزه هستم. هم‌زمان جستجوی تسک جدید ادامه دارد." });
@@ -522,7 +536,7 @@ async function main() {
       const bounties = listTasks("bounty", MIN_BOUNTY)
         .filter(t => t.status === "open" && taskReward(t) >= 0.01 && !pending.has(t.id))
         .sort((a,b) => taskReward(b) - taskReward(a));
-      const bounty = bounties.find(t => taskTitle(t) !== BLOCKED_BOUNTY_TITLE);
+      const bounty = bounties.find(t => taskTitle(t) !== BLOCKED_BOUNTY_TITLE && !failedBounties.has(t.id));
       if (bounty) {
         await workBounty(bounty, pending);
         await sleep(INTERVAL_MS);
