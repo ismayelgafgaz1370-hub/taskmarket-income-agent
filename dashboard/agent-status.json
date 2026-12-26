@@ -4,7 +4,7 @@
   "title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
   "reward_usd": 5,
   "phase": "working",
-  "current_action": "./.git/hooks/pre-merge-commit.sample",
+  "current_action": "raise SystemExit(main())",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x2798981204004ccc1fad2b0b89e2ca9190e64cac0083d436452e279cd49f8896",
@@ -13,52 +13,52 @@
   "display_title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
   "activity_log": [
     {
-      "time": "2026-12-26T21:58:12.882Z",
-      "message": "./.git/HEAD"
+      "time": "2026-12-26T21:58:17.624Z",
+      "message": "manifest_path = Path(args.manifest) if args.manifest else out_dir / \"manifest.json\""
     },
     {
-      "time": "2026-12-26T21:58:12.882Z",
-      "message": "./.git/hooks/post-update.sample"
+      "time": "2026-12-26T21:58:17.624Z",
+      "message": "manifest_path.parent.mkdir(parents=True, exist_ok=True)"
     },
     {
-      "time": "2026-12-26T21:58:12.883Z",
-      "message": "./.git/hooks/sendemail-validate.sample"
+      "time": "2026-12-26T21:58:17.624Z",
+      "message": "manifest_path.write_text(json.dumps(manifest, indent=2) + \"\\n\", encoding=\"utf-8\")"
     },
     {
-      "time": "2026-12-26T21:58:12.883Z",
-      "message": "./.git/hooks/prepare-commit-msg.sample"
+      "time": "2026-12-26T21:58:17.624Z",
+      "message": "print(f\"Manifest: {manifest_path}\")"
     },
     {
-      "time": "2026-12-26T21:58:12.883Z",
-      "message": "./.git/hooks/fsmonitor-watchman.sample"
+      "time": "2026-12-26T21:58:17.624Z",
+      "message": "return 0"
     },
     {
-      "time": "2026-12-26T21:58:12.883Z",
-      "message": "./.git/hooks/commit-msg.sample"
+      "time": "2026-12-26T21:58:17.624Z",
+      "message": "def main(argv: list[str] | None = None) -> int:"
     },
     {
-      "time": "2026-12-26T21:58:12.883Z",
-      "message": "./.git/hooks/push-to-checkout.sample"
+      "time": "2026-12-26T21:58:17.625Z",
+      "message": "args = build_parser().parse_args(argv)"
     },
     {
-      "time": "2026-12-26T21:58:12.883Z",
-      "message": "./.git/hooks/pre-applypatch.sample"
+      "time": "2026-12-26T21:58:17.625Z",
+      "message": "if args.command == \"models\":"
     },
     {
-      "time": "2026-12-26T21:58:12.883Z",
-      "message": "./.git/hooks/pre-push.sample"
+      "time": "2026-12-26T21:58:17.625Z",
+      "message": "return cmd_models(args)"
     },
     {
-      "time": "2026-12-26T21:58:12.884Z",
-      "message": "./.git/hooks/pre-commit.sample"
+      "time": "2026-12-26T21:58:17.625Z",
+      "message": "return cmd_generate(args)"
     },
     {
-      "time": "2026-12-26T21:58:12.884Z",
-      "message": "./.git/hooks/pre-receive.sample"
+      "time": "2026-12-26T21:58:17.625Z",
+      "message": "if __name__ == \"__main__\":"
     },
     {
-      "time": "2026-12-26T21:58:12.884Z",
-      "message": "./.git/hooks/pre-merge-commit.sample"
+      "time": "2026-12-26T21:58:17.625Z",
+      "message": "raise SystemExit(main())"
     }
   ],
   "pending_tasks": [
@@ -74,5 +74,5 @@
   "failed_bounties": [
     "0x58493eed2040a50698a5f218e82d3df94dbaa1ff7934a94a5d7d50544e5bc545"
   ],
-  "updatedAt": "2026-12-26T21:58:12.884Z"
+  "updatedAt": "2026-12-26T21:58:17.625Z"
 }
