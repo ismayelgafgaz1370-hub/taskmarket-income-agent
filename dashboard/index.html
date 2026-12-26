@@ -29,7 +29,7 @@ details{margin-top:10px}summary{cursor:pointer;color:#aab3c2;font-size:13px}
 <div class="label">🎯 بونتی در حال کار</div>
 <div id="currentBounty" class="value" style="font-size:19px;margin-bottom:12px">در حال دریافت…</div>
 <div class="row"><div><div class="label">⚡ وضعیت فعلی Agent</div><div id="current" class="value" style="font-size:18px">در حال بررسی…</div></div><div id="agentBadge" class="status run">در حال بررسی</div></div>
-<div id="currentNote" class="small" style="margin-top:7px">وضعیت زنده هر ۲۰ ثانیه به‌روزرسانی می‌شود.</div>
+<div id="currentNote" class="small" style="margin-top:7px">گزارش زنده Agent؛ وضعیت هر ۵ ثانیه تازه می‌شود.</div>
 <div id="liveStages" class="steps" style="margin-top:10px">
 <div class="step"><span>۱. بررسی و انتخاب بونتی</span><b id="stage1" class="warn">⬜</b></div>
 <div class="step"><span>۲. ساخت راه‌حل</span><b id="stage2" class="warn">⬜</b></div>
@@ -158,17 +158,17 @@ async function runs(){
  try{
   const r=await fetch(selectedUrl+"?t="+Date.now(),{cache:"no-store"});if(!r.ok)throw Error("وضعیت Agent هنوز منتشر نشده است");
   const d=await r.json();$("actions").href="https://github.com/"+CFG.repo+"/actions";
-  const stage=String(d.stage||"").toLowerCase(); const title=String(d.bounty_title||d.task_title||d.bounty_slug||"").trim()||"هیچ تسکی در حال کار نیست"; $("currentBounty").textContent=title;
+  const stage=String(d.stage||"").toLowerCase(); const titleRaw=String(d.bounty_title||d.task_title||d.bounty_slug||"").trim(); const title=titleRaw.split("\n")[0].trim()||"هیچ تسکی در حال کار نیست"; $("currentBounty").textContent=title;
   const map={scanning:1,selected:2,claiming:2,building:2,build:2,qa:3,testing:3,submitting:4,submitted:5,waiting:5,monitoring:5,completed:5,failed:2,execution_error:2,no_eligible_bounty:1},active=map[stage]||0;
   for(let i=1;i<=5;i++){const e=$("stage"+i);const done=active?i<active:false;e.textContent=done?"✅":"⬜";e.className=done?"ok":"warn";}
   if(active){$("stage"+active).textContent=stage==="completed"?"✅":"🔵";$("stage"+active).className=stage==="completed"?"ok":"run";}
   $("current").textContent=d.stage_fa||({scanning:"در حال جستجوی Claim و Bounty…",claiming:"در حال گرفتن Claim…",building:"در حال ساخت راه‌حل…",qa:"در حال آزمایش و کنترل کیفیت…",submitting:"در حال ارسال نتیجه…",submitted:"ارسال شد؛ منتظر داوری…",waiting:"منتظر داوری…",completed:"تسک تکمیل شد",execution_error:"اجرای تسک با خطا متوقف شد",no_eligible_bounty:"هیچ تسک واجد شرایطی پیدا نشد"}[stage]||"در حال اجرای Agent…");
   $("agentBadge").textContent=stage==="waiting"?"منتظر داوری":stage==="execution_error"||stage==="failed"?"متوقف شد":stage==="scanning"?"در حال جستجو":"در حال اجرا";
   $("agentBadge").className="status "+(stage==="execution_error"||stage==="failed"?"bad":stage==="waiting"||stage==="no_eligible_bounty"?"warn":"run");
-  $("currentNote").textContent=(d.updatedAt||d.updated_at)?"آخرین بروزرسانی: "+new Date(d.updatedAt||d.updated_at).toLocaleString("fa-IR"):(d.error||"وضعیت Agent");
+  $("currentNote").textContent=(d.updatedAt||d.updated_at)?"🟢 گزارش زنده · آخرین اقدام: "+(d.stage_fa||stage)+" · "+new Date(d.updatedAt||d.updated_at).toLocaleTimeString("fa-IR"):(d.error||"وضعیت Agent");
   $("technical").textContent=(d.task_id?"Task: "+d.task_id+" · ":"")+(d.mode?"Mode: "+d.mode+" · ":"")+(d.error?"خطا: "+d.error:"وضعیت از Agent خوانده شد.");
  }catch(e){$("current").textContent="وضعیت Agent فعلاً منتشر نشده است";$("agentBadge").textContent="در انتظار بروزرسانی";$("agentBadge").className="status warn";$("currentNote").textContent=e.message}
 }
 async function refresh(){await Promise.all([wallet(),scanStats(),submissions(),runs()])}
-$("actions").href="https://github.com/"+CFG.repo+"/actions";refresh();setInterval(refresh,20000);
+$("actions").href="https://github.com/"+CFG.repo+"/actions";refresh();setInterval(refresh,5000);
 </script></body></html>
