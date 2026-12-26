@@ -63,7 +63,7 @@ function executeTask(state,statePath){
     "If a gameplay video is required and a video tool is available, create a short real gameplay capture; otherwise document the limitation honestly rather than fabricating one.",
     "Before submission, verify required files exist, inspect the project, and run relevant local checks.",
     "Create submission.zip at the task root containing the complete deliverable and documentation.",
-    "Also create result.md with a concise manifest, test results, known limitations, and the exact contents of submission.zip.",
+    "Also create result.md with a concise manifest, test results, and known limitations."
     "Never include secrets in any artifact."
   ].join("\n");
 
@@ -85,8 +85,18 @@ function executeTask(state,statePath){
     "\nIf a GitHub web_link is required, ensure the final source/deliverable is also represented in the repository workspace and record the repository URL in result.md."+
     "\nFor this task, create a concise final JSON artifact (for example submission.json) containing the actual railway design/solution data, score calculation, and reproducibility instructions when JSON is accepted."+
     "\nIf an image artifact is accepted and useful, create a real PNG/JPEG visualization of the railway design too.";
-  const r=spawnSync("opencode",["run","--model","opencode/big-pickle",promptWithContract],{cwd:work,env:{...process.env,CI:"1",OPENCODE_NONINTERACTIVE:"1"},stdio:"inherit",timeout:0});
-  if(r.error) throw r.error;
+  // Never let an autonomous task hold the GitHub worker forever. A task that
+  // cannot finish within the execution budget is treated as unrecoverable and
+  // released so the monitor can select another opportunity.
+  const executionTimeoutMs=Number(process.env.TASKMARKET_EXECUTION_TIMEOUT_MS??20*60*1000);
+  const r=spawnSync("opencode",["run","--model","opencode/big-pickle",promptWithContract],{
+    cwd:work,
+    env:{...process.env,CI:"1",OPENCODE_NONINTERACTIVE:"1"},
+    stdio:"inherit",
+    timeout:executionTimeoutMs,
+    killSignal:"SIGTERM"
+  });
+  if(r.error){\n    if(r.error.code==="ETIMEDOUT") throw new Error("OpenCode execution timed out after "+Math.round(executionTimeoutMs/60000)+" minutes.");\n    throw r.error;\n  }
   if(r.status!==0) throw new Error("OpenCode failed with status "+r.status);
 
   if(!existsSync(resolve(work,"result.md"))) throw new Error("No result.md was produced.");
