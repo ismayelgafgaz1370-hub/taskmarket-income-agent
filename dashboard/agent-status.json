@@ -4,7 +4,7 @@
   "title": "🎄 A Myceli Christmas",
   "reward_usd": 5,
   "phase": "working",
-  "current_action": "<ellipse cx=\"858\" cy=\"525\" rx=\"50\" ry=\"86\" fill=\"url(#bodyRim)\" opacity=\"0.8\"/>",
+  "current_action": "ground std 30.3 mean 213.8",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0xb785a628fdcd534ffe5221f89a41c4a5df45480f367e97b0f2b558f32e785a8f",
@@ -13,52 +13,52 @@
   "display_title": "🎄 A Myceli Christmas",
   "activity_log": [
     {
-      "time": "2026-12-26T18:49:22.473Z",
-      "message": "==================================================================="
+      "time": "2026-12-26T18:49:28.827Z",
+      "message": "# basic checks: non-blank regions"
     },
     {
-      "time": "2026-12-26T18:49:22.473Z",
-      "message": "--- /home/runner/work/taskmarket-income-agent/taskmarket-income-agent/generate_illustration.py"
+      "time": "2026-12-26T18:49:28.827Z",
+      "message": "for name,box in [('sky',(0,0,1920,200)),('szopka',(960,150,1300,880)),('myceli',(560,350,940,950)),('ground',(0,900,1920,1080))]:"
     },
     {
-      "time": "2026-12-26T18:49:22.473Z",
-      "message": "+++ /home/runner/work/taskmarket-income-agent/taskmarket-income-agent/generate_illustration.py"
+      "time": "2026-12-26T18:49:28.827Z",
+      "message": "x0,y0,x1,y1=box; reg=a[y0:y1,x0:x1]"
     },
     {
-      "time": "2026-12-26T18:49:22.474Z",
-      "message": "@@ -482,8 +482,9 @@"
+      "time": "2026-12-26T18:49:28.827Z",
+      "message": "print(name, 'std', reg.std().round(1), 'mean', reg.mean().round(1))"
     },
     {
-      "time": "2026-12-26T18:49:22.474Z",
-      "message": "<!-- The Krakow szopka, glowing with candlelight -->"
+      "time": "2026-12-26T18:49:28.828Z",
+      "message": "EOF"
     },
     {
-      "time": "2026-12-26T18:49:22.474Z",
-      "message": "{szopka()}"
+      "time": "2026-12-26T18:49:28.828Z",
+      "message": "Wrote myceli_krakow_szopka.svg 336235 bytes"
     },
     {
-      "time": "2026-12-26T18:49:22.475Z",
-      "message": "<!-- Myceli presenting the szopka -->"
+      "time": "2026-12-26T18:49:28.828Z",
+      "message": "Rendered myceli_krakow_szopka.png 1920x1080"
     },
     {
-      "time": "2026-12-26T18:49:22.475Z",
-      "message": "+<circle cx=\"747\" cy=\"523\" r=\"215\" fill=\"url(#headHalo)\"/>"
+      "time": "2026-12-26T18:49:28.829Z",
+      "message": "size (1920, 1080) mean [115.8 107.5  99.1] unique colors 46320"
     },
     {
-      "time": "2026-12-26T18:49:22.475Z",
-      "message": "{myceli_body()}"
+      "time": "2026-12-26T18:49:28.829Z",
+      "message": "sky std 15.5 mean 27.2"
     },
     {
-      "time": "2026-12-26T18:49:22.477Z",
-      "message": "<image href=\"{HEAD_URI}\" x=\"582\" y=\"358\" width=\"330\" height=\"330\" filter=\"url(#warmRim)\"/>"
+      "time": "2026-12-26T18:49:28.829Z",
+      "message": "szopka std 62.1 mean 98.1"
     },
     {
-      "time": "2026-12-26T18:49:22.477Z",
-      "message": "<!-- warm golden bounce light on Myceli's right cheek from the szopka -->"
+      "time": "2026-12-26T18:49:28.829Z",
+      "message": "myceli std 81.2 mean 113.3"
     },
     {
-      "time": "2026-12-26T18:49:22.479Z",
-      "message": "<ellipse cx=\"858\" cy=\"525\" rx=\"50\" ry=\"86\" fill=\"url(#bodyRim)\" opacity=\"0.8\"/>"
+      "time": "2026-12-26T18:49:28.830Z",
+      "message": "ground std 30.3 mean 213.8"
     }
   ],
   "pending_tasks": [
@@ -72,5 +72,5 @@
   ],
   "pending_count": 1,
   "failed_bounties": [],
-  "updatedAt": "2026-12-26T18:49:22.479Z"
+  "updatedAt": "2026-12-26T18:49:28.830Z"
 }
