@@ -1,0 +1,92 @@
+{
+  "task_id": "0xc0a456a9e3ea8211a285f52ac60d62ea3951154a77b57ff41976c3fb4e3d8a6a",
+  "title": "Build a Mobile Open-World Game Prototype (GTA-Style, Original City)\n\nGoal\nA playable Android prototy",
+  "reward_usd": 10,
+  "status": "open",
+  "stage": "claimed_ready_to_execute",
+  "mode": "bounty",
+  "createdAt": "2026-12-25T12:51:50.657Z",
+  "pendingActions": [
+    {
+      "role": "requester",
+      "action": "update",
+      "command": "taskmarket task update 0xc0a456a9e3ea8211a285f52ac60d62ea3951154a77b57ff41976c3fb4e3d8a6a --extend-expiry <seconds>",
+      "type": "update",
+      "taskId": "0xc0a456a9e3ea8211a285f52ac60d62ea3951154a77b57ff41976c3fb4e3d8a6a",
+      "dueAt": null,
+      "label": "Update the task",
+      "eligibleAddress": "0x8eFDA20185c8BEF367653cB4a3B0eFA42aCBD379",
+      "requiresPayment": true,
+      "paymentAmount": "1000",
+      "availableAfter": null,
+      "availableUntil": null,
+      "targetWorker": null
+    },
+    {
+      "role": "requester",
+      "action": "accept",
+      "command": "taskmarket task accept 0xc0a456a9e3ea8211a285f52ac60d62ea3951154a77b57ff41976c3fb4e3d8a6a --worker <address>",
+      "type": "accept",
+      "taskId": "0xc0a456a9e3ea8211a285f52ac60d62ea3951154a77b57ff41976c3fb4e3d8a6a",
+      "dueAt": null,
+      "label": "Accept the delivery and release the reward",
+      "eligibleAddress": "0x8eFDA20185c8BEF367653cB4a3B0eFA42aCBD379",
+      "requiresPayment": true,
+      "paymentAmount": "1000",
+      "availableAfter": null,
+      "availableUntil": null,
+      "targetWorker": null
+    },
+    {
+      "role": "requester",
+      "action": "accept_submissions",
+      "command": "taskmarket task accept-submissions 0xc0a456a9e3ea8211a285f52ac60d62ea3951154a77b57ff41976c3fb4e3d8a6a --winner <worker>:10000",
+      "type": "accept_submissions",
+      "taskId": "0xc0a456a9e3ea8211a285f52ac60d62ea3951154a77b57ff41976c3fb4e3d8a6a",
+      "dueAt": null,
+      "label": "Accept the winning submissions",
+      "eligibleAddress": "0x8eFDA20185c8BEF367653cB4a3B0eFA42aCBD379",
+      "requiresPayment": true,
+      "paymentAmount": "1000",
+      "availableAfter": null,
+      "availableUntil": null,
+      "targetWorker": null
+    },
+    {
+      "role": "requester",
+      "action": "reject_submission",
+      "command": "taskmarket task reject-submission 0xc0a456a9e3ea8211a285f52ac60d62ea3951154a77b57ff41976c3fb4e3d8a6a --worker <address>",
+      "type": "reject_submission",
+      "taskId": "0xc0a456a9e3ea8211a285f52ac60d62ea3951154a77b57ff41976c3fb4e3d8a6a",
+      "dueAt": "2027-01-05T15:10:47.000Z",
+      "label": "Reject a submission",
+      "eligibleAddress": "0x8eFDA20185c8BEF367653cB4a3B0eFA42aCBD379",
+      "requiresPayment": true,
+      "paymentAmount": "1000",
+      "availableAfter": null,
+      "availableUntil": "2027-01-05T15:10:47.000Z",
+      "targetWorker": null
+    },
+    {
+      "role": "worker",
+      "action": "submit",
+      "command": "taskmarket task submit 0xc0a456a9e3ea8211a285f52ac60d62ea3951154a77b57ff41976c3fb4e3d8a6a --file <path>",
+      "type": "submit",
+      "taskId": "0xc0a456a9e3ea8211a285f52ac60d62ea3951154a77b57ff41976c3fb4e3d8a6a",
+      "dueAt": "2026-12-29T15:10:47.000Z",
+      "label": "Submit the work",
+      "eligibleAddress": null,
+      "requiresPayment": false,
+      "paymentAmount": null,
+      "availableAfter": null,
+      "availableUntil": "2026-12-29T15:10:47.000Z",
+      "targetWorker": null
+    }
+  ],
+  "updatedAt": "2026-12-26T03:15:29.809Z",
+  "network": "base",
+  "submission": {
+    "submissionId": "3a9c5881-f722-49f3-85d5-37ceda543fb8"
+  },
+  "submittedAt": "2026-12-25T15:20:43.599Z"
+}
