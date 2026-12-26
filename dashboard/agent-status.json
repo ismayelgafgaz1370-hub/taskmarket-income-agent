@@ -4,7 +4,7 @@
   "title": "🎄 A Myceli Christmas",
   "reward_usd": 5,
   "phase": "working",
-  "current_action": "HTTP 000",
+  "current_action": "HTTP 200",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0xb785a628fdcd534ffe5221f89a41c4a5df45480f367e97b0f2b558f32e785a8f",
@@ -13,52 +13,52 @@
   "display_title": "🎄 A Myceli Christmas",
   "activity_log": [
     {
-      "time": "2026-12-26T18:51:22.371Z",
-      "message": "echo \"== $cmd\"; eval \"$cmd\" | head -4; done"
-    },
-    {
-      "time": "2026-12-26T18:51:22.372Z",
-      "message": "== curl -sS --max-time 40 -F \"fileToUpload=@myceli_krakow_szopka.png\" \"https://pomf2.lain.la/upload.php\" -w \"\\nHTTP %{http_code}\\n\""
-    },
-    {
-      "time": "2026-12-26T18:51:22.372Z",
+      "time": "2026-12-26T18:51:29.324Z",
       "message": "{"
     },
     {
-      "time": "2026-12-26T18:51:22.372Z",
-      "message": "\"success\": false,"
+      "time": "2026-12-26T18:51:29.324Z",
+      "message": "\"success\": true,"
     },
     {
-      "time": "2026-12-26T18:51:22.373Z",
-      "message": "\"errorcode\": 400,"
+      "time": "2026-12-26T18:51:29.325Z",
+      "message": "\"files\": ["
     },
     {
-      "time": "2026-12-26T18:51:22.373Z",
-      "message": "\"description\": \"No input file(s)\""
+      "time": "2026-12-26T18:51:29.325Z",
+      "message": "{"
     },
     {
-      "time": "2026-12-26T18:51:22.373Z",
-      "message": "== curl -sS --max-time 40 --upload-file \"myceli_krakow_szopka.png\" \"https://transfer.sh/myceli_krakow_szopka.png\" -w \"\\nHTTP %{http_code}\\n\""
+      "time": "2026-12-26T18:51:29.325Z",
+      "message": "\"hash\": \"40033d9cc246d884693b121307c0e284babdf30d\","
     },
     {
-      "time": "2026-12-26T18:51:22.374Z",
-      "message": "curl: (28) Connection timed out after 40002 milliseconds"
+      "time": "2026-12-26T18:51:29.326Z",
+      "message": "\"name\": \"myceli_krakow_szopka.png\","
     },
     {
-      "time": "2026-12-26T18:51:22.374Z",
-      "message": "HTTP 000"
+      "time": "2026-12-26T18:51:29.326Z",
+      "message": "\"url\": \"https:\\/\\/pomf2.lain.la\\/f\\/srjw8noc.png\","
     },
     {
-      "time": "2026-12-26T18:51:22.374Z",
-      "message": "== curl -sS --max-time 40 --upload-file \"myceli_krakow_szopka.png\" \"https://bashupload.com/myceli_krakow_szopka.png\" -w \"\\nHTTP %{http_code}\\n\""
+      "time": "2026-12-26T18:51:29.326Z",
+      "message": "\"size\": 855036"
     },
     {
-      "time": "2026-12-26T18:51:22.374Z",
-      "message": "curl: (6) Could not resolve host: bashupload.com"
+      "time": "2026-12-26T18:51:29.327Z",
+      "message": "}"
     },
     {
-      "time": "2026-12-26T18:51:22.375Z",
-      "message": "HTTP 000"
+      "time": "2026-12-26T18:51:29.327Z",
+      "message": "]"
+    },
+    {
+      "time": "2026-12-26T18:51:29.327Z",
+      "message": "}"
+    },
+    {
+      "time": "2026-12-26T18:51:29.327Z",
+      "message": "HTTP 200"
     }
   ],
   "pending_tasks": [
@@ -72,5 +72,5 @@
   ],
   "pending_count": 1,
   "failed_bounties": [],
-  "updatedAt": "2026-12-26T18:51:22.375Z"
+  "updatedAt": "2026-12-26T18:51:29.327Z"
 }
