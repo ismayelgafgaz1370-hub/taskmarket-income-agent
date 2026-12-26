@@ -4,7 +4,7 @@
   "title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
   "reward_usd": 5,
   "phase": "working",
-  "current_action": "Manifest: samples/outputs/mock/manifest.json",
+  "current_action": "/bin/bash: line 1: ffmpeg: command not found",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x2798981204004ccc1fad2b0b89e2ca9190e64cac0083d436452e279cd49f8896",
@@ -12,42 +12,6 @@
   "task_title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
   "display_title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
   "activity_log": [
-    {
-      "time": "2026-12-26T21:50:29.888Z",
-      "message": "2026-12-26 21:50:27.138083872 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at \"/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171\" because filename \"5620e0c7-8062-4dce-aeb7-520c7ef76171\" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+"
-    },
-    {
-      "time": "2026-12-26T21:50:29.888Z",
-      "message": "[1/1] tts_000_welcome_to_the_local_audio_suite__ev.wav  4.65s  LUFS -22.241 -> -14.034"
-    },
-    {
-      "time": "2026-12-26T21:50:29.889Z",
-      "message": "Manifest: samples/outputs/tts_manifest.json"
-    },
-    {
-      "time": "2026-12-26T21:50:36.260Z",
-      "message": "$ cd /home/runner/work/taskmarket-income-agent/taskmarket-income-agent/audio_suite && PYTHONPATH=src python3 -m audio_suite.cli generate --pipeline music --batch samples/inputs/music.csv --out-dir samples/outputs --manifest samples/outputs/music_manifest.json && PYTHONPATH=src python3 -m audio_suite.cli generate --pipeline sfx --batch samples/inputs/sfx.json --out-dir samples/outputs --manifest samples/outputs/sfx_manifest.json && PYTHONPATH=src python3 -m audio_suite.cli generate --pipeline tts"
-    },
-    {
-      "time": "2026-12-26T21:50:36.260Z",
-      "message": "[1/1] music_000_warm_lo-fi_chill_study_beat_with_sof.wav  20.00s  LUFS -17.166 -> -14.138"
-    },
-    {
-      "time": "2026-12-26T21:50:36.261Z",
-      "message": "Manifest: samples/outputs/music_manifest.json"
-    },
-    {
-      "time": "2026-12-26T21:50:36.261Z",
-      "message": "[1/3] sfx_000_bright_magical_notification_chime_wi.wav  1.00s  LUFS -12.887 -> -14.0"
-    },
-    {
-      "time": "2026-12-26T21:50:36.261Z",
-      "message": "[2/3] sfx_001_cinematic_low_impact_boom_with_a_sho.wav  1.50s  LUFS -20.243 -> -14.177"
-    },
-    {
-      "time": "2026-12-26T21:50:36.261Z",
-      "message": "[3/3] sfx_002_quick_airy_whoosh_sweep_passing_by.wav  1.20s  LUFS -12.297 -> -14.0"
-    },
     {
       "time": "2026-12-26T21:50:36.262Z",
       "message": "Manifest: samples/outputs/sfx_manifest.json"
@@ -59,6 +23,42 @@
     {
       "time": "2026-12-26T21:50:36.262Z",
       "message": "Manifest: samples/outputs/mock/manifest.json"
+    },
+    {
+      "time": "2026-12-26T21:50:39.724Z",
+      "message": "$ which ffmpeg || echo \"no ffmpeg\""
+    },
+    {
+      "time": "2026-12-26T21:50:39.724Z",
+      "message": "no ffmpeg"
+    },
+    {
+      "time": "2026-12-26T21:50:44.359Z",
+      "message": "$ apt-get update -qq 2>&1 | tail -3 && DEBIAN_FRONTEND=noninteractive apt-get install -y -qq ffmpeg 2>&1 | tail -5 && ffmpeg -version | head -2"
+    },
+    {
+      "time": "2026-12-26T21:50:44.360Z",
+      "message": "E: Unable to lock directory /var/lib/apt/lists/"
+    },
+    {
+      "time": "2026-12-26T21:50:44.360Z",
+      "message": "W: Problem unlinking the file /var/cache/apt/pkgcache.bin - RemoveCaches (13: Permission denied)"
+    },
+    {
+      "time": "2026-12-26T21:50:44.360Z",
+      "message": "W: Problem unlinking the file /var/cache/apt/srcpkgcache.bin - RemoveCaches (13: Permission denied)"
+    },
+    {
+      "time": "2026-12-26T21:50:44.360Z",
+      "message": "E: Could not open lock file /var/lib/dpkg/lock-frontend - open (13: Permission denied)"
+    },
+    {
+      "time": "2026-12-26T21:50:44.361Z",
+      "message": "E: Unable to acquire the dpkg frontend lock (/var/lib/dpkg/lock-frontend), are you root?"
+    },
+    {
+      "time": "2026-12-26T21:50:44.361Z",
+      "message": "/bin/bash: line 1: ffmpeg: command not found"
     }
   ],
   "pending_tasks": [
@@ -74,5 +74,5 @@
   "failed_bounties": [
     "0x58493eed2040a50698a5f218e82d3df94dbaa1ff7934a94a5d7d50544e5bc545"
   ],
-  "updatedAt": "2026-12-26T21:50:36.262Z"
+  "updatedAt": "2026-12-26T21:50:44.361Z"
 }
