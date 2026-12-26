@@ -4,7 +4,7 @@
   "title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
   "reward_usd": 5,
   "phase": "working",
-  "current_action": "assert not np.array_equal(a, c)",
+  "current_action": "sfx dsp-sfx-v1 wav 1.2 -12.297 -> -14.0",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x2798981204004ccc1fad2b0b89e2ca9190e64cac0083d436452e279cd49f8896",
@@ -13,52 +13,52 @@
   "display_title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
   "activity_log": [
     {
-      "time": "2026-12-26T21:58:47.498Z",
-      "message": "generate = parser._subparsers._group_actions[0].choices[\"generate\"]"
+      "time": "2026-12-26T21:58:57.272Z",
+      "message": "m=json.load(open('audio_suite/samples/outputs/manifest.json'))"
     },
     {
-      "time": "2026-12-26T21:58:47.498Z",
-      "message": "flags = {opt for action in generate._actions for opt in action.option_strings}"
+      "time": "2026-12-26T21:58:57.272Z",
+      "message": "print(len(m['items']))"
     },
     {
-      "time": "2026-12-26T21:58:47.498Z",
-      "message": "assert not any(\"clone\" in flag or \"ref\" in flag for flag in flags)"
+      "time": "2026-12-26T21:58:57.272Z",
+      "message": "for i in m['items']:"
     },
     {
-      "time": "2026-12-26T21:58:47.499Z",
-      "message": "readme = (ROOT / \"README.md\").read_text(encoding=\"utf-8\")"
+      "time": "2026-12-26T21:58:57.272Z",
+      "message": "print(i['pipeline'], i['model'], i['format'], i['duration_seconds'], i['loudness']['before_lufs'], '->', i['loudness']['after_lufs'])"
     },
     {
-      "time": "2026-12-26T21:58:47.499Z",
-      "message": "assert \"consent\" in readme.lower() and \"voice cloning\" in readme.lower()"
+      "time": "2026-12-26T21:58:57.273Z",
+      "message": "PY"
     },
     {
-      "time": "2026-12-26T21:58:47.499Z",
-      "message": "def test_deterministic_with_same_seed():"
+      "time": "2026-12-26T21:58:57.273Z",
+      "message": "6"
     },
     {
-      "time": "2026-12-26T21:58:47.499Z",
-      "message": "a, sr1 = dsp.generate_sfx(\"bright chime\", 1.2, 77)"
+      "time": "2026-12-26T21:58:57.273Z",
+      "message": "tts kokoro-82m-v1.0-onnx wav 4.6507 -22.241 -> -14.034"
     },
     {
-      "time": "2026-12-26T21:58:47.499Z",
-      "message": "b, sr2 = dsp.generate_sfx(\"bright chime\", 1.2, 77)"
+      "time": "2026-12-26T21:58:57.273Z",
+      "message": "music dsp-music-v1 wav 22.8571 -12.918 -> -14.0"
     },
     {
-      "time": "2026-12-26T21:58:47.499Z",
-      "message": "assert sr1 == sr2 == 48000"
+      "time": "2026-12-26T21:58:57.273Z",
+      "message": "music dsp-music-v1 mp3 22.8571 -12.918 -> -14.263"
     },
     {
-      "time": "2026-12-26T21:58:47.500Z",
-      "message": "assert np.array_equal(a, b)"
+      "time": "2026-12-26T21:58:57.274Z",
+      "message": "sfx dsp-sfx-v1 wav 1.0 -13.215 -> -14.0"
     },
     {
-      "time": "2026-12-26T21:58:47.500Z",
-      "message": "c, _ = dsp.generate_sfx(\"bright chime\", 1.2, 78)"
+      "time": "2026-12-26T21:58:57.274Z",
+      "message": "sfx dsp-sfx-v1 wav 1.5 -20.243 -> -14.177"
     },
     {
-      "time": "2026-12-26T21:58:47.500Z",
-      "message": "assert not np.array_equal(a, c)"
+      "time": "2026-12-26T21:58:57.274Z",
+      "message": "sfx dsp-sfx-v1 wav 1.2 -12.297 -> -14.0"
     }
   ],
   "pending_tasks": [
@@ -74,5 +74,5 @@
   "failed_bounties": [
     "0x58493eed2040a50698a5f218e82d3df94dbaa1ff7934a94a5d7d50544e5bc545"
   ],
-  "updatedAt": "2026-12-26T21:58:47.500Z"
+  "updatedAt": "2026-12-26T21:58:57.274Z"
 }
