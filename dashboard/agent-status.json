@@ -4,7 +4,7 @@
   "title": "🎄 A Myceli Christmas",
   "reward_usd": 5,
   "phase": "working",
-  "current_action": "OK",
+  "current_action": "ValueError: Unknown format code 'f' for object of type 'str'",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0xb785a628fdcd534ffe5221f89a41c4a5df45480f367e97b0f2b558f32e785a8f",
@@ -13,52 +13,52 @@
   "display_title": "🎄 A Myceli Christmas",
   "activity_log": [
     {
-      "time": "2026-12-26T18:10:25.543Z",
-      "message": "-......-+#######+++++++++++##################+:.....:-"
+      "time": "2026-12-26T18:10:46.719Z",
+      "message": "res, el=ocr('refs/myceli_branding_guide.png')"
     },
     {
-      "time": "2026-12-26T18:10:25.543Z",
-      "message": "+:......:-+###+++++++++++##############+-:......:+"
+      "time": "2026-12-26T18:10:46.719Z",
+      "message": "print('result', res is None, el)"
     },
     {
-      "time": "2026-12-26T18:10:25.544Z",
-      "message": "-:........:--++##############++--:.......::+"
+      "time": "2026-12-26T18:10:46.720Z",
+      "message": "if res:"
     },
     {
-      "time": "2026-12-26T18:10:25.544Z",
-      "message": "-::.............::::.............::-"
+      "time": "2026-12-26T18:10:46.720Z",
+      "message": "for box, txt, conf in res:"
     },
     {
-      "time": "2026-12-26T18:10:25.559Z",
-      "message": "+--::..................::--+"
+      "time": "2026-12-26T18:10:46.721Z",
+      "message": "xs=[p[0] for p in box]; ys=[p[1] for p in box]"
     },
     {
-      "time": "2026-12-26T18:10:25.560Z",
-      "message": "+-------++"
+      "time": "2026-12-26T18:10:46.721Z",
+      "message": "print(f\"({int(min(xs))},{int(min(ys))}) [{conf:.2f}] {txt}\")"
     },
     {
-      "time": "2026-12-26T18:10:30.683Z",
-      "message": "$ apt-get update -qq && apt-get install -y -qq tesseract-ocr >/tmp/opencode/tess_install.log 2>&1; which tesseract && tesseract --version | head -2"
+      "time": "2026-12-26T18:10:46.722Z",
+      "message": "PY"
     },
     {
-      "time": "2026-12-26T18:10:30.683Z",
-      "message": "E: Could not open lock file /var/lib/apt/lists/lock - open (13: Permission denied)"
+      "time": "2026-12-26T18:10:46.722Z",
+      "message": "2026-12-26 18:10:45.498680102 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at \"/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171\" because filename \"5620e0c7-8062-4dce-aeb7-520c7ef76171\" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+"
     },
     {
-      "time": "2026-12-26T18:10:30.684Z",
-      "message": "E: Unable to lock directory /var/lib/apt/lists/"
+      "time": "2026-12-26T18:10:46.723Z",
+      "message": "result False [0.4453880786895752, 0.034757375717163086, 0.40929412841796875]"
     },
     {
-      "time": "2026-12-26T18:10:38.170Z",
-      "message": "$ python3 -m pip install --quiet --user rapidocr-onnxruntime 2>&1 | tail -5; python3 -c \"from rapidocr_onnxruntime import RapidOCR; print('OK')\""
+      "time": "2026-12-26T18:10:46.723Z",
+      "message": "Traceback (most recent call last):"
     },
     {
-      "time": "2026-12-26T18:10:38.171Z",
-      "message": "2026-12-26 18:10:38.109902732 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at \"/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171\" because filename \"5620e0c7-8062-4dce-aeb7-520c7ef76171\" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+"
+      "time": "2026-12-26T18:10:46.724Z",
+      "message": "File \"<stdin>\", line 8, in <module>"
     },
     {
-      "time": "2026-12-26T18:10:38.171Z",
-      "message": "OK"
+      "time": "2026-12-26T18:10:46.724Z",
+      "message": "ValueError: Unknown format code 'f' for object of type 'str'"
     }
   ],
   "pending_tasks": [
@@ -72,5 +72,5 @@
   ],
   "pending_count": 1,
   "failed_bounties": [],
-  "updatedAt": "2026-12-26T18:10:38.171Z"
+  "updatedAt": "2026-12-26T18:10:46.724Z"
 }
