@@ -5,6 +5,8 @@ on:
   push:
     branches:
       - main
+    paths-ignore:
+      - "dashboard/agent-status.json"
   schedule:
     - cron: "*/5 * * * *"
 
