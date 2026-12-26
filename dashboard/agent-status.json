@@ -4,7 +4,7 @@
   "title": "🎄 A Myceli Christmas",
   "reward_usd": 5,
   "phase": "working",
-  "current_action": "for x, w, h, rh, body, roof, gable in [",
+  "current_action": "{sprig(1900, 1030, 1.15, -1)}",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0xb785a628fdcd534ffe5221f89a41c4a5df45480f367e97b0f2b558f32e785a8f",
@@ -13,52 +13,52 @@
   "display_title": "🎄 A Myceli Christmas",
   "activity_log": [
     {
-      "time": "2026-12-26T18:48:58.968Z",
-      "message": "+      <path d=\"M864 640 Q910 580 938 546\" fill=\"none\" stroke=\"#3E7A60\" stroke-width=\"4\"/>"
+      "time": "2026-12-26T18:49:03.324Z",
+      "message": "{szopka()}"
     },
     {
-      "time": "2026-12-26T18:48:58.968Z",
-      "message": "+      <ellipse cx=\"932\" cy=\"548\" rx=\"10\" ry=\"18\" fill=\"#2E6F5E\" transform=\"rotate(35 932 548)\"/>"
+      "time": "2026-12-26T18:49:03.324Z",
+      "message": "<!-- Myceli presenting the szopka -->"
     },
     {
-      "time": "2026-12-26T18:48:58.969Z",
-      "message": "+      <ellipse cx=\"932\" cy=\"548\" rx=\"5\" ry=\"11\" fill=\"#E5B85C\" transform=\"rotate(35 932 548)\"/>"
+      "time": "2026-12-26T18:49:03.324Z",
+      "message": "{myceli_body()}"
     },
     {
-      "time": "2026-12-26T18:48:58.969Z",
-      "message": "+      <circle cx=\"866\" cy=\"640\" r=\"14\" fill=\"#B53A34\" stroke=\"#F3E4D0\" stroke-width=\"2\"/>"
+      "time": "2026-12-26T18:49:03.324Z",
+      "message": "-<image href=\"{HEAD_URI}\" x=\"576\" y=\"398\" width=\"342\" height=\"342\" filter=\"url(#warmRim)\"/>"
     },
     {
-      "time": "2026-12-26T18:48:58.969Z",
-      "message": "+      <circle cx=\"866\" cy=\"640\" r=\"5\" fill=\"#E8B95E\"/>"
+      "time": "2026-12-26T18:49:03.325Z",
+      "message": "+<image href=\"{HEAD_URI}\" x=\"582\" y=\"358\" width=\"330\" height=\"330\" filter=\"url(#warmRim)\"/>"
     },
     {
-      "time": "2026-12-26T18:48:58.969Z",
-      "message": "+    </g>'''"
+      "time": "2026-12-26T18:49:03.325Z",
+      "message": "<!-- warm golden bounce light on Myceli's right cheek from the szopka -->"
     },
     {
-      "time": "2026-12-26T18:48:58.970Z",
-      "message": "+"
+      "time": "2026-12-26T18:49:03.325Z",
+      "message": "-<ellipse cx=\"855\" cy=\"558\" rx=\"58\" ry=\"96\" fill=\"url(#bodyRim)\" opacity=\"0.85\"/>"
     },
     {
-      "time": "2026-12-26T18:48:58.970Z",
-      "message": "+"
+      "time": "2026-12-26T18:49:03.326Z",
+      "message": "+<ellipse cx=\"858\" cy=\"525\" rx=\"50\" ry=\"86\" fill=\"url(#bodyRim)\" opacity=\"0.8\"/>"
     },
     {
-      "time": "2026-12-26T18:48:58.970Z",
-      "message": "def main():"
+      "time": "2026-12-26T18:49:03.326Z",
+      "message": "+{myceli_scarf()}"
     },
     {
-      "time": "2026-12-26T18:48:58.970Z",
-      "message": "# Background houses flanking the square"
+      "time": "2026-12-26T18:49:03.326Z",
+      "message": "<!-- Foreground snowy sprigs -->"
     },
     {
-      "time": "2026-12-26T18:48:58.971Z",
-      "message": "houses = []"
+      "time": "2026-12-26T18:49:03.326Z",
+      "message": "{sprig(20, 1010, 1.25)}"
     },
     {
-      "time": "2026-12-26T18:48:58.971Z",
-      "message": "for x, w, h, rh, body, roof, gable in ["
+      "time": "2026-12-26T18:49:03.326Z",
+      "message": "{sprig(1900, 1030, 1.15, -1)}"
     }
   ],
   "pending_tasks": [
@@ -72,5 +72,5 @@
   ],
   "pending_count": 1,
   "failed_bounties": [],
-  "updatedAt": "2026-12-26T18:48:58.971Z"
+  "updatedAt": "2026-12-26T18:49:03.326Z"
 }
