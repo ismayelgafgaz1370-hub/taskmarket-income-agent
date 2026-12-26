@@ -6,7 +6,11 @@
   "stage": "claimed_ready_to_execute",
   "mode": "bounty",
   "network": "base",
-  "createdAt": "2026-12-26T03:45:59.197Z",
+  "createdAt": "2026-12-26T03:22:50.356Z",
+  "submission": {
+    "submissionId": "3ac106d8-cfb8-4263-aa32-610ce778f48f"
+  },
+  "submittedAt": "2026-12-26T03:54:18.760Z",
   "pendingActions": [
     {
       "role": "requester",
@@ -84,5 +88,5 @@
       "targetWorker": null
     }
   ],
-  "updatedAt": "2026-12-26T03:49:54.053Z"
+  "updatedAt": "2026-12-26T03:56:48.963Z"
 }

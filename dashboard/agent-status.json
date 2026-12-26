@@ -1,7 +1,11 @@
 {
-  "stage": "execution_error",
-  "stage_fa": "خطا در اجرای Bounty",
+  "stage": "submitted",
+  "stage_fa": "تسک ارسال شد؛ منتظر بررسی و تسویه",
   "task_id": "0xe0d2384e0129b9b1e8123bd606a6c87da0b1b4bb6c3990f252a06a03cf6973eb",
-  "error": "Possible secret material in result.md",
-  "updatedAt": "2026-12-26T03:46:57.370Z"
+  "network": "base",
+  "status": "submitted",
+  "submission": {
+    "submissionId": "3ac106d8-cfb8-4263-aa32-610ce778f48f"
+  },
+  "updatedAt": "2026-12-26T03:54:18.761Z"
 }
