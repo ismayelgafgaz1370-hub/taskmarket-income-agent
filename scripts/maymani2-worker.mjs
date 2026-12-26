@@ -35,10 +35,12 @@ function sleep(ms) {
 
 function taskReward(task) {
   const raw = task.rewardFormatted ?? task.rewardUsdc ?? task.reward;
+  if (typeof raw === "string" && raw.includes(".")) {
+    const n = Number(raw);
+    return Number.isFinite(n) ? n : 0;
+  }
   const n = Number(raw);
-  if (Number.isFinite(n)) return n;
-  const base = Number(task.reward);
-  return Number.isFinite(base) ? base / 1e6 : 0;
+  return Number.isFinite(n) ? n / 1e6 : 0;
 }
 
 function listTasks(mode, minReward) {
@@ -172,9 +174,10 @@ async function main() {
       const claims = listTasks("claim");
       const claim = claims.find(t => t.status === "open" && !t.claimedBy);
       if (claim) {
-        const done = await workClaim(claim);
-        if (done) continue;
-        // A claim that failed to complete is abandoned/released, then we resume searching.
+        await workClaim(claim);
+        // After every claim attempt, wait 5s before starting a new scan.
+        await sleep(INTERVAL_MS);
+        continue;
       }
 
       // Priority 2: Bounties worth at least $0.01.
@@ -185,6 +188,8 @@ async function main() {
       if (bounty) {
         // Once selected, scanning is stopped until this task is submitted or abandoned.
         await workBounty(bounty);
+        // After every bounty attempt, wait 5s before starting a new scan.
+        await sleep(INTERVAL_MS);
         continue;
       }
 
