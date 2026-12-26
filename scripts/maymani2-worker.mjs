@@ -75,6 +75,70 @@ function getTask(id) {
   return cli(["task", "get", id])?.data || null;
 }
 
+function walletBalance() {
+  const r = cli(["wallet", "balance"]);
+  const d = r?.data || r || {};
+  const raw = d.balanceUsdc ?? d.balance ?? d.freeBalanceUsdc ?? d.freeBalance;
+  const n = Number(raw);
+  return Number.isFinite(n) ? n : 0;
+}
+
+function withdrawalAddress() {
+  try {
+    const r = cli(["wallet", "get-withdrawal-address"]);
+    return r?.data?.withdrawalAddress || r?.withdrawalAddress || null;
+  } catch {
+    return null;
+  }
+}
+
+async function settleAndWithdraw(pending, baselineBalance) {
+  for (const [taskId, item] of [...pending.entries()]) {
+    try {
+      const current = getTask(taskId);
+      const status = String(current?.status || "").toLowerCase();
+      const completed = ["completed", "accepted", "settled"].includes(status);
+      if (!completed) continue;
+
+      const after = walletBalance();
+      const delta = Math.max(0, after - baselineBalance);
+      saveState({
+        phase: "waiting",
+        taskId,
+        mode: item.mode,
+        title: item.title,
+        reward_usd: item.reward_usd,
+        note: delta > 0
+          ? `جایزه دریافت شد: ${delta.toFixed(6)}؛ در حال انتقال به کیف پول`
+          : "تسک پذیرفته شد؛ در حال بررسی واریز جایزه…"
+      });
+
+      if (delta > 0) {
+        const destination = withdrawalAddress();
+        if (destination) {
+          const amount = delta.toFixed(6).replace(/\\.?0+$/, "");
+          const result = cli(["withdraw", amount]);
+          if (result?.ok) {
+            saveState({
+              phase: "completed",
+              taskId,
+              mode: item.mode,
+              title: item.title,
+              reward_usd: delta,
+              note: `جایزه ${delta.toFixed(6)} دریافت و به آدرس برداشت ثبت‌شده منتقل شد`
+            });
+            baselineBalance = after - delta;
+          }
+        }
+      }
+      pending.delete(taskId);
+    } catch (e) {
+      console.error("Settlement monitor error:", e?.message || e);
+    }
+  }
+  return baselineBalance;
+}
+
 function runOpenCode(task, workDir) {
   const brief = `You are the implementation agent for Taskmarket.
 
@@ -221,7 +285,7 @@ function submitDeliverable(task, workDir) {
   return cli(args);
 }
 
-async function workClaim(task) {
+async function workClaim(task, pending) {
   saveState({ phase: "claiming", taskId: task.id, mode: "claim", title: taskTitle(task), reward_usd: taskReward(task) });
   let claimed = false;
   try {
@@ -254,7 +318,8 @@ async function workClaim(task) {
       try { cli(["task", "release", task.id]); } catch {}
       return false;
     }
-    saveState({ phase: "completed", taskId: task.id, mode: "claim", title: taskTitle(task), reward_usd: taskReward(task) });
+    pending.set(task.id, { mode: "claim", title: taskTitle(task), reward_usd: taskReward(task) });
+    saveState({ phase: "waiting", taskId: task.id, mode: "claim", title: taskTitle(task), reward_usd: taskReward(task), note: "ارسال شد؛ منتظر داوری و جایزه هستم. هم‌زمان جستجوی تسک جدید ادامه دارد." });
     return true;
   } catch (e) {
     console.error("Claim worker error:", e?.message || e);
@@ -265,7 +330,7 @@ async function workClaim(task) {
   }
 }
 
-async function workBounty(task) {
+async function workBounty(task, pending) {
   saveState({ phase: "working", taskId: task.id, mode: "bounty", title: taskTitle(task), reward_usd: taskReward(task) });
   const dir = join(WORK_ROOT, task.id.slice(2));
   rmSync(dir, { recursive: true, force: true });
@@ -280,7 +345,8 @@ async function workBounty(task) {
     const submitted = submitDeliverable({ ...current, ...task }, dir);
     if (!submitted?.ok) return false;
 
-    saveState({ phase: "completed", taskId: task.id, mode: "bounty", title: taskTitle(task), reward_usd: taskReward(task) });
+    pending.set(task.id, { mode: "bounty", title: taskTitle(task), reward_usd: taskReward(task) });
+    saveState({ phase: "waiting", taskId: task.id, mode: "bounty", title: taskTitle(task), reward_usd: taskReward(task), note: "ارسال شد؛ منتظر داوری و جایزه هستم. هم‌زمان جستجوی تسک جدید ادامه دارد." });
     return true;
   } catch (e) {
     console.error("Bounty worker error:", e?.message || e);
@@ -290,15 +356,21 @@ async function workBounty(task) {
 
 async function main() {
   console.log(`مایمانی ۲ worker started: network=${NETWORK}, interval=5s, bountyMin=${MIN_BOUNTY}`);
+  const pending = new Map();
+  let baselineBalance = 0;
+  try { baselineBalance = walletBalance(); } catch {}
 
   while (true) {
     try {
-      // Priority 1: Claim tasks. We only move on when no workable claim is available.
+      // Submitted tasks are monitored independently. The worker does not stop
+      // scanning while a submitted task waits for judging/payment.
+      baselineBalance = await settleAndWithdraw(pending, baselineBalance);
+
+      // Priority 1: Claim tasks.
       const claims = listTasks("claim");
       const claim = claims.find(t => t.status === "open" && !t.claimedBy);
       if (claim) {
-        await workClaim(claim);
-        // After every claim attempt, wait 5s before starting a new scan.
+        await workClaim(claim, pending);
         await sleep(INTERVAL_MS);
         continue;
       }
@@ -309,14 +381,20 @@ async function main() {
         .sort((a,b) => taskReward(b) - taskReward(a));
       const bounty = bounties[0];
       if (bounty) {
-        // Once selected, scanning is stopped until this task is submitted or abandoned.
-        await workBounty(bounty);
-        // After every bounty attempt, wait 5s before starting a new scan.
+        await workBounty(bounty, pending);
         await sleep(INTERVAL_MS);
         continue;
       }
 
-      saveState({ phase: "scanning", taskId: null, mode: null, title: null });
+      saveState({
+        phase: pending.size ? "waiting" : "scanning",
+        taskId: pending.size ? [...pending.keys()][0] : null,
+        mode: pending.size ? [...pending.values()][0].mode : null,
+        title: pending.size ? [...pending.values()][0].title : null,
+        note: pending.size
+          ? `در حال انتظار داوری/جایزه برای ${pending.size} تسک؛ هم‌زمان جستجوی تسک جدید ادامه دارد.`
+          : "در حال جستجوی Claim و Bounty…"
+      });
     } catch (e) {
       console.error("Scanner error:", e?.message || e);
     }
