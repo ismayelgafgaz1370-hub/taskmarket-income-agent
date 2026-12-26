@@ -1,63 +1,63 @@
 {
-  "phase": "working",
   "taskId": "0xc0a456a9e3ea8211a285f52ac60d62ea3951154a77b57ff41976c3fb4e3d8a6a",
   "mode": "bounty",
   "title": "Build a Mobile Open-World Game Prototype (GTA-Style, Original City)",
   "reward_usd": 10,
+  "phase": "working",
+  "current_action": "> build · big-pickle",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0xc0a456a9e3ea8211a285f52ac60d62ea3951154a77b57ff41976c3fb4e3d8a6a",
   "bounty_title": "Build a Mobile Open-World Game Prototype (GTA-Style, Original City)",
   "task_title": "Build a Mobile Open-World Game Prototype (GTA-Style, Original City)",
   "display_title": "Build a Mobile Open-World Game Prototype (GTA-Style, Original City)",
-  "current_action": null,
   "activity_log": [
     {
-      "time": "2026-12-26T15:33:42.263Z",
-      "message": "/usr/bin/Xvfb"
+      "time": "2026-12-26T15:33:52.717Z",
+      "message": "==="
     },
     {
-      "time": "2026-12-26T15:33:42.266Z",
-      "message": "/usr/bin/xvfb-run"
+      "time": "2026-12-26T15:33:52.717Z",
+      "message": "total        used        free      shared  buff/cache   available"
     },
     {
-      "time": "2026-12-26T15:33:42.269Z",
-      "message": "Traceback (most recent call last):"
+      "time": "2026-12-26T15:33:52.717Z",
+      "message": "Mem:            15Gi       6.0Gi       3.3Gi        47Mi       6.7Gi       9.6Gi"
     },
     {
-      "time": "2026-12-26T15:33:42.270Z",
-      "message": "File \"<string>\", line 1, in <module>"
+      "time": "2026-12-26T15:33:52.717Z",
+      "message": "Swap:          3.0Gi          0B       3.0Gi"
     },
     {
-      "time": "2026-12-26T15:33:42.270Z",
-      "message": "import imageio_ffmpeg; print(imageio_ffmpeg.get_ffmpeg_exe())"
+      "time": "2026-12-26T15:33:53.119Z",
+      "message": "# Todos"
     },
     {
-      "time": "2026-12-26T15:33:42.270Z",
-      "message": "^^^^^^^^^^^^^^^^^^^^^"
+      "time": "2026-12-26T15:33:53.120Z",
+      "message": "[•] Install Godot 4.8-stable Linux editor + Android export templates; verify headless export works"
     },
     {
-      "time": "2026-12-26T15:33:42.270Z",
-      "message": "ModuleNotFoundError: No module named 'imageio_ffmpeg'"
+      "time": "2026-12-26T15:33:53.122Z",
+      "message": "[ ] Design and implement original city, player, vehicle, camera, NPC/traffic, mission, HUD/minimap in Godot project"
     },
     {
-      "time": "2026-12-26T15:33:42.270Z",
-      "message": "temurin-11-jdk-amd64"
+      "time": "2026-12-26T15:33:53.123Z",
+      "message": "[ ] Build Android APK from source with export presets and verify it installs/parses"
     },
     {
-      "time": "2026-12-26T15:33:42.273Z",
-      "message": "temurin-17-jdk-amd64"
+      "time": "2026-12-26T15:33:53.123Z",
+      "message": "[ ] Record 1-3 min gameplay video (on foot + driving + mission) and capture screenshots"
     },
     {
-      "time": "2026-12-26T15:33:42.274Z",
-      "message": "temurin-21-jdk-amd64"
+      "time": "2026-12-26T15:33:53.123Z",
+      "message": "[ ] Write README.md, ASSETS.md, DELIVERABLE.md, LICENSE with build steps, controls, performance, limitations"
     },
     {
-      "time": "2026-12-26T15:33:42.275Z",
-      "message": "temurin-25-jdk-amd64"
+      "time": "2026-12-26T15:33:53.123Z",
+      "message": "[ ] Verify headless smoke tests / checks, package final submission"
     },
     {
-      "time": "2026-12-26T15:33:43.562Z",
+      "time": "2026-12-26T15:33:55.422Z",
       "message": "> build · big-pickle"
     }
   ],
@@ -71,5 +71,5 @@
     }
   ],
   "pending_count": 1,
-  "updatedAt": "2026-12-26T15:33:50.616Z"
+  "updatedAt": "2026-12-26T15:33:55.422Z"
 }
