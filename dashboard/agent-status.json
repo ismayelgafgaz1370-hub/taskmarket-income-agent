@@ -4,7 +4,7 @@
   "title": "🎄 A Myceli Christmas",
   "reward_usd": 5,
   "phase": "working",
-  "current_action": "[]",
+  "current_action": "onnxruntime/cuda/cuda-int4-rtn-block-32/vision.onnx.data",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0xb785a628fdcd534ffe5221f89a41c4a5df45480f367e97b0f2b558f32e785a8f",
@@ -13,52 +13,52 @@
   "display_title": "🎄 A Myceli Christmas",
   "activity_log": [
     {
-      "time": "2026-12-26T18:25:48.669Z",
-      "message": "```bash"
+      "time": "2026-12-26T18:25:57.533Z",
+      "message": "onnxruntime/cuda/cuda-int4-rtn-block-32/config.json"
     },
     {
-      "time": "2026-12-26T18:25:48.670Z",
-      "message": "# Download the model directly using the Hugging Face CLI"
+      "time": "2026-12-26T18:25:57.534Z",
+      "message": "onnxruntime/cuda/cuda-int4-rtn-block-32/embedding.onnx"
     },
     {
-      "time": "2026-12-26T18:25:48.670Z",
-      "message": "hf download onnx-community/Qwen3-VL-4B-Instruct-ONNX --include onnxruntime/cuda/cuda-int4-rtn-block-32/* --local-dir ."
+      "time": "2026-12-26T18:25:57.534Z",
+      "message": "onnxruntime/cuda/cuda-int4-rtn-block-32/embedding.onnx.data"
     },
     {
-      "time": "2026-12-26T18:25:48.671Z",
-      "message": "# Install the CUDA package of ONNX Runtime GenAI"
+      "time": "2026-12-26T18:25:57.535Z",
+      "message": "onnxruntime/cuda/cuda-int4-rtn-block-32/genai_config.json"
     },
     {
-      "time": "2026-12-26T18:25:48.671Z",
-      "message": "pip install --pre onnxruntime-genai-cuda"
+      "time": "2026-12-26T18:25:57.536Z",
+      "message": "onnxruntime/cuda/cuda-int4-rtn-block-32/generation_config.json"
     },
     {
-      "time": "2026-12-26T18:25:48.672Z",
-      "message": "# Please adjust the model directory (-m) accordingly"
+      "time": "2026-12-26T18:25:57.536Z",
+      "message": "onnxruntime/cuda/cuda-int4-rtn-block-32/processor_config.json"
     },
     {
-      "time": "2026-12-26T18:25:48.672Z",
-      "message": "curl https://raw.githubusercontent.com/microsoft/onnxruntime-genai/main/examples/python/common.py -o common.py"
+      "time": "2026-12-26T18:25:57.537Z",
+      "message": "onnxruntime/cuda/cuda-int4-rtn-block-32/text.onnx"
     },
     {
-      "time": "2026-12-26T18:25:48.673Z",
-      "message": "curl https://raw.githubusercontent.com/microsoft/onnxruntime-genai/main/examples/python/model-mm.py -o model-mm.py"
+      "time": "2026-12-26T18:25:57.537Z",
+      "message": "onnxruntime/cuda/cuda-int4-rtn-block-32/text.onnx.data"
     },
     {
-      "time": "2026-12-26T18:25:48.674Z",
-      "message": "python model-mm.py -m onnxruntime/cuda/cuda-int4-rtn-block-32/ -e cuda"
+      "time": "2026-12-26T18:25:57.538Z",
+      "message": "onnxruntime/cuda/cuda-int4-rtn-block-32/tokenizer.json"
     },
     {
-      "time": "2026-12-26T18:25:48.674Z",
-      "message": "```"
+      "time": "2026-12-26T18:25:57.538Z",
+      "message": "onnxruntime/cuda/cuda-int4-rtn-block-32/tokenizer_config.json"
     },
     {
-      "time": "2026-12-26T18:25:48.675Z",
-      "message": "==="
+      "time": "2026-12-26T18:25:57.539Z",
+      "message": "onnxruntime/cuda/cuda-int4-rtn-block-32/vision.onnx"
     },
     {
-      "time": "2026-12-26T18:25:48.675Z",
-      "message": "[]"
+      "time": "2026-12-26T18:25:57.539Z",
+      "message": "onnxruntime/cuda/cuda-int4-rtn-block-32/vision.onnx.data"
     }
   ],
   "pending_tasks": [
@@ -72,5 +72,5 @@
   ],
   "pending_count": 1,
   "failed_bounties": [],
-  "updatedAt": "2026-12-26T18:25:48.675Z"
+  "updatedAt": "2026-12-26T18:25:57.539Z"
 }
