@@ -50,6 +50,20 @@ jobs:
       - name: Validate worker JavaScript
         run: node --check scripts/maymani2-worker.mjs
 
+      - name: Initialize dashboard state
+        run: |
+          mkdir -p /tmp/maymani2-work
+          printf '%s\n' '{"phase":"starting","stage":"starting","stage_fa":"در حال راه‌اندازی مایمانی ۲…","bounty_title":null,"task_title":null,"display_title":null,"reward_usd":null,"updatedAt":"'"$(date -u +%Y-%m-%dT%H:%M:%SZ)'"}' > /tmp/maymani2-work/state.json
+          cp /tmp/maymani2-work/state.json dashboard/agent-status.json
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git fetch origin main
+          git reset --hard origin/main
+          cp /tmp/maymani2-work/state.json dashboard/agent-status.json
+          git add dashboard/agent-status.json
+          git diff --cached --quiet || git commit -m "agent: initialize worker state"
+          git push origin HEAD:main || true
+
       - name: Run Maymani 2 worker
         run: |
           set +e
@@ -57,6 +71,8 @@ jobs:
           WORKER_PID=$!
           while kill -0 "$WORKER_PID" 2>/dev/null; do
             if [ -f /tmp/maymani2-work/state.json ]; then
+              git fetch origin main
+              git reset --hard origin/main
               cp /tmp/maymani2-work/state.json dashboard/agent-status.json
               git config user.name "github-actions[bot]"
               git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -85,6 +101,8 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           if [ -f /tmp/maymani2-work/state.json ]; then
+            git fetch origin main
+            git reset --hard origin/main
             cp /tmp/maymani2-work/state.json dashboard/agent-status.json
           fi
           git add dashboard/agent-status.json
