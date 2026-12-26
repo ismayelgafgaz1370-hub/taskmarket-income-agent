@@ -1,10 +1,7 @@
 {
-  "stage": "bounty_selected",
-  "stage_fa": "Bounty قابل‌اجرا انتخاب شد؛ آماده اجرا",
-  "task_id": "0x1aaed4c86250ec7c6f84e1594ec1a1a65872a6cb85d2ea8935002f0ed4c72e3d",
-  "task_title": null,
-  "reward_usd": 7,
-  "network": "tempo",
-  "feasibility_score": 100,
-  "updatedAt": "2026-12-26T08:48:41.615Z"
+  "stage": "execution_error",
+  "stage_fa": "خطا در اجرای Bounty",
+  "task_id": "0x52216b94d98feb1b9f715f4a70ddbdd8bb5fca340a26e1843a6bbb0053b20b7c",
+  "error": "Command failed: taskmarket --network tempo task submit 0x52216b94d98feb1b9f715f4a70ddbdd8bb5fca340a26e1843a6bbb0053b20b7c --file /home/runner/work/taskmarket-income-agent/taskmarket-income-agent/work/0x52216b94d98feb1b9f715f4a70ddbdd8bb5fca340a26e1843a6bbb0053b20b7c/submission.zip\n{\"ok\":false,\"error\":\"submission.zip is not one of the file types this task takes (image, json). This task accepts: file (required; types image, json), web_link (required; domain github.com).\",\"code\":\"artifact_option_mismatch\",\"reason\":\"artifact_option_mismatch\",\"acceptedArtifacts\":[{\"types\":[\"image\",\"json\"],\"kind\":\"file\",\"required\":true},{\"domain\":\"github.com\",\"kind\":\"web_link\",\"required\":true}]}\n",
+  "updatedAt": "2026-12-26T05:24:09.792Z"
 }
