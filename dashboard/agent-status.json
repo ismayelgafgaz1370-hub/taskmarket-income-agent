@@ -4,7 +4,7 @@
   "title": "🎄 A Myceli Christmas",
   "reward_usd": 5,
   "phase": "working",
-  "current_action": "ModuleNotFoundError: No module named 'cairosvg'",
+  "current_action": "/usr/bin/google-chrome-stable",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0xb785a628fdcd534ffe5221f89a41c4a5df45480f367e97b0f2b558f32e785a8f",
@@ -12,34 +12,6 @@
   "task_title": "🎄 A Myceli Christmas",
   "display_title": "🎄 A Myceli Christmas",
   "activity_log": [
-    {
-      "time": "2026-12-26T17:49:31.667Z",
-      "message": "$ curl -sS -L \"https://www.myceliumfinance.com/brand\" | head -c 4000"
-    },
-    {
-      "time": "2026-12-26T17:49:31.668Z",
-      "message": "<!DOCTYPE html><html lang=\"en\"><head><meta charSet=\"utf-8\"/><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"/><link rel=\"stylesheet\" href=\"/_next/static/chunks/3hhf4b7n3fn_1.css\" data-precedence=\"next\"/><link rel=\"preload\" as=\"script\" fetchPriority=\"low\" href=\"/_next/static/chunks/2zjueh7t2vecu.js\"/><script src=\"/_next/static/chunks/35p2cb_v9hg0x.js\" async=\"\"></script><script src=\"/_next/static/chunks/2syc-22v4nf9g.js\" async=\"\"></script><script src=\"/_next/static/chunks/1l7y04"
-    },
-    {
-      "time": "2026-12-26T17:49:49.022Z",
-      "message": "$ python3 -c \"from PIL import Image; print('ok')\" 2>&1 | tail -5; echo \"===\"; python3 -c \"import matplotlib; print('ok')\" 2>&1 | tail -5; echo \"===\"; python3 -c \"import cairosvg; print('ok')\" 2>&1 | tail -5"
-    },
-    {
-      "time": "2026-12-26T17:49:49.022Z",
-      "message": "ok"
-    },
-    {
-      "time": "2026-12-26T17:49:49.023Z",
-      "message": "==="
-    },
-    {
-      "time": "2026-12-26T17:49:49.023Z",
-      "message": "ok"
-    },
-    {
-      "time": "2026-12-26T17:49:49.023Z",
-      "message": "==="
-    },
     {
       "time": "2026-12-26T17:49:49.023Z",
       "message": "Traceback (most recent call last):"
@@ -59,6 +31,34 @@
     {
       "time": "2026-12-26T17:49:49.024Z",
       "message": "ModuleNotFoundError: No module named 'cairosvg'"
+    },
+    {
+      "time": "2026-12-26T17:50:26.527Z",
+      "message": "$ find /usr/share /usr/local -name '*playwright*' -type f 2>/dev/null | head -10; echo \"===\"; which google-chrome chromium-browser chromium google-chrome-stable 2>&1 | tail -10"
+    },
+    {
+      "time": "2026-12-26T17:50:26.527Z",
+      "message": "/usr/share/kotlinc/license/third_party/playwright_license.txt"
+    },
+    {
+      "time": "2026-12-26T17:50:26.528Z",
+      "message": "==="
+    },
+    {
+      "time": "2026-12-26T17:50:26.528Z",
+      "message": "/usr/bin/google-chrome"
+    },
+    {
+      "time": "2026-12-26T17:50:26.529Z",
+      "message": "/usr/bin/chromium-browser"
+    },
+    {
+      "time": "2026-12-26T17:50:26.529Z",
+      "message": "/usr/bin/chromium"
+    },
+    {
+      "time": "2026-12-26T17:50:26.529Z",
+      "message": "/usr/bin/google-chrome-stable"
     }
   ],
   "pending_tasks": [
@@ -71,5 +71,5 @@
     }
   ],
   "pending_count": 1,
-  "updatedAt": "2026-12-26T17:49:49.024Z"
+  "updatedAt": "2026-12-26T17:50:26.529Z"
 }
