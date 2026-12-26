@@ -8,10 +8,11 @@ import androidx.webkit.WebViewClientCompat;
 
 public class MainActivity extends AppCompatActivity {
     private static final String DASHBOARD = "https://ismayelgafgaz1370-hub.github.io/taskmarket-income-agent/";
+    private WebView web;
 
     @Override protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
-        WebView web = new WebView(this);
+        web = new WebView(this);
         setContentView(web);
         WebSettings s = web.getSettings();
         s.setJavaScriptEnabled(true);
@@ -23,7 +24,7 @@ public class MainActivity extends AppCompatActivity {
     }
 
     @Override public void onBackPressed() {
-        WebView web = (WebView) findViewById(android.R.id.content).getRootView().findViewById(android.R.id.content);
-        super.onBackPressed();
+        if (web != null && web.canGoBack()) web.goBack();
+        else super.onBackPressed();
     }
 }
