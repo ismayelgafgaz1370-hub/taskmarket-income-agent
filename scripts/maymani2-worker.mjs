@@ -225,15 +225,17 @@ Rules:
 
   reportActivity("🤖 OpenCode شروع شد؛ در حال اجرای بونتی…", { taskId: task.id, mode: task.mode, title: taskTitle(task), reward_usd: taskReward(task) });
 
-  const r = await new Promise(resolve => {
+  const runOnce = () => new Promise(resolve => {
     const child = spawn("opencode", ["run", "--model", MODEL, brief], {
       cwd: workDir,
       stdio: ["ignore", "pipe", "pipe"],
       env: { ...process.env, CI: "1", OPENCODE_NONINTERACTIVE: "1" }
     });
     let buffer = "";
+    let output = "";
     const onData = chunk => {
       buffer += String(chunk);
+      output += String(chunk);
       const lines = buffer.split(/\r?\n/);
       buffer = lines.pop() || "";
       for (const line of lines) {
@@ -251,7 +253,7 @@ Rules:
     child.on("close", (status, signal) => {
       clearTimeout(timer);
       if (buffer.trim()) onData(buffer + "\n");
-      resolve({ status, signal });
+      resolve({ status, signal, output });
     });
     child.on("error", error => {
       clearTimeout(timer);
@@ -259,6 +261,33 @@ Rules:
       resolve({ status: -1, signal: null });
     });
   });
+  const installMissingPythonModule = (output) => {
+    const matches = [...String(output || "").matchAll(/ModuleNotFoundError:\\s*No module named ['"]([^'"]+)['"]/g)];
+    const modules = [...new Set(matches.map(m => m[1].split(".")[0]).filter(Boolean))];
+    if (!modules.length) return false;
+    for (const module of modules.slice(0, 3)) {
+      const packageName = module === "imageio_ffmpeg" ? "imageio-ffmpeg" : module;
+      reportActivity("🛠️ کتابخانه Python «" + packageName + "» پیدا نشد؛ نصب خودکار و ادامه کار…", { taskId: task.id, mode: task.mode, title: taskTitle(task), reward_usd: taskReward(task) });
+      try {
+        execFileSync("python3", ["-m", "pip", "install", "--user", "--quiet", packageName], {
+          cwd: workDir, env: process.env, stdio: "pipe", maxBuffer: 4 * 1024 * 1024
+        });
+        reportActivity("✅ کتابخانه «" + packageName + "» نصب شد؛ اجرای بونتی دوباره شروع می‌شود.", { taskId: task.id, mode: task.mode, title: taskTitle(task), reward_usd: taskReward(task) });
+      } catch (e) {
+        reportActivity("❌ نصب خودکار «" + packageName + "» شکست خورد: " + (e?.message || e), { taskId: task.id, mode: task.mode, title: taskTitle(task), reward_usd: taskReward(task), phase: "failed" });
+        return false;
+      }
+    }
+    return true;
+  };
+
+  let r = await runOnce();
+  let retry = 0;
+  while (r.status !== 0 && retry < 2 && installMissingPythonModule(r.output)) {
+    retry++;
+    r = await runOnce();
+  }
+
   const ok = r.status === 0;
   reportActivity(ok ? "🧪 ساخت راه‌حل تمام شد؛ آماده بررسی خروجی و ارسال." : "❌ OpenCode با خطا متوقف شد؛ خروجی برای بررسی نگه داشته شد.", { taskId: task.id, mode: task.mode, title: taskTitle(task), reward_usd: taskReward(task), phase: ok ? "working" : "failed" });
   return ok;
