@@ -53,13 +53,28 @@ jobs:
         working-directory: android
         run: gradle --no-daemon assembleRelease
 
+      - name: Locate generated APK
+        shell: bash
+        run: |
+          set -e
+          echo "Generated APK files:"
+          find android -type f -name "*.apk" -print
+          APK="$(find android/app/build/outputs -type f -name "*.apk" | head -n 1)"
+          if [ -z "$APK" ]; then
+            echo "No APK was generated."
+            exit 1
+          fi
+          echo "APK_PATH=$APK" >> "$GITHUB_ENV"
+          echo "Found APK: $APK"
+          test -s "$APK"
+
       - name: Upload APK artifact
         uses: actions/upload-artifact@v4
         with:
           name: maymani2-apk
-          path: android/app/build/outputs/apk/release/app-release.apk
+          path: ${{ env.APK_PATH }}
           if-no-files-found: error
           retention-days: 90
 
       - name: Verify APK
-        run: test -s android/app/build/outputs/apk/release/app-release.apk
+        run: test -s "$APK_PATH"
