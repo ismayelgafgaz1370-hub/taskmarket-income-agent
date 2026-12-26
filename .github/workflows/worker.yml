@@ -2,6 +2,9 @@ name: Maymani 2 - Continuous Worker
 
 on:
   workflow_dispatch:
+  push:
+    paths-ignore:
+      - dashboard/agent-status.json
 
 concurrency:
   group: maymani2-worker
