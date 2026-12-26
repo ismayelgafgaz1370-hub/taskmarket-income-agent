@@ -4,7 +4,7 @@
   "title": "😂 Recreate Your Favorite Meme with Myceli",
   "reward_usd": 5,
   "phase": "working",
-  "current_action": "area=  21 center=(293,303) x=[293,293] y=[293,313]",
+  "current_action": "area=  18 center=(375,216) x=[373,378] y=[214,217]",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x58493eed2040a50698a5f218e82d3df94dbaa1ff7934a94a5d7d50544e5bc545",
@@ -13,52 +13,52 @@
   "display_title": "😂 Recreate Your Favorite Meme with Myceli",
   "activity_log": [
     {
-      "time": "2026-12-26T21:36:44.153Z",
+      "time": "2026-12-26T21:36:50.356Z",
+      "message": "for dy,dx in ((1,0),(-1,0),(0,1),(0,-1)):"
+    },
+    {
+      "time": "2026-12-26T21:36:50.357Z",
+      "message": "ny,nx=cy+dy,cx+dx"
+    },
+    {
+      "time": "2026-12-26T21:36:50.357Z",
+      "message": "if 0<=ny<h and 0<=nx<w and dark[ny,nx] and not vis[ny,nx]:"
+    },
+    {
+      "time": "2026-12-26T21:36:50.357Z",
+      "message": "vis[ny,nx]=True; q.append((ny,nx))"
+    },
+    {
+      "time": "2026-12-26T21:36:50.357Z",
+      "message": "if 5<len(pts)<4000:"
+    },
+    {
+      "time": "2026-12-26T21:36:50.357Z",
+      "message": "ar=np.array(pts)"
+    },
+    {
+      "time": "2026-12-26T21:36:50.358Z",
+      "message": "comps.append((len(pts), round(ar[:,1].mean()+box[0]), round(ar[:,0].mean()+box[1]), ar[:,1].min()+box[0], ar[:,1].max()+box[0], ar[:,0].min()+box[1], ar[:,0].max()+box[1]))"
+    },
+    {
+      "time": "2026-12-26T21:36:50.358Z",
+      "message": "for c in sorted(comps, reverse=True)[:25]:"
+    },
+    {
+      "time": "2026-12-26T21:36:50.358Z",
+      "message": "print('area=%4d center=(%d,%d) x=[%d,%d] y=[%d,%d]'%c)"
+    },
+    {
+      "time": "2026-12-26T21:36:50.358Z",
       "message": "PY"
     },
     {
-      "time": "2026-12-26T21:36:44.154Z",
-      "message": "area=1318 center=(251,117) x=[224,277] y=[100,138]"
+      "time": "2026-12-26T21:36:50.358Z",
+      "message": "area= 791 center=(339,186) x=[309,368] y=[163,206]"
     },
     {
-      "time": "2026-12-26T21:36:44.154Z",
-      "message": "area=1057 center=(269,214) x=[239,306] y=[198,228]"
-    },
-    {
-      "time": "2026-12-26T21:36:44.154Z",
-      "message": "area=1031 center=(282,82) x=[259,312] y=[66,99]"
-    },
-    {
-      "time": "2026-12-26T21:36:44.154Z",
-      "message": "area= 225 center=(307,233) x=[292,322] y=[227,238]"
-    },
-    {
-      "time": "2026-12-26T21:36:44.154Z",
-      "message": "area= 206 center=(343,196) x=[334,358] y=[184,203]"
-    },
-    {
-      "time": "2026-12-26T21:36:44.154Z",
-      "message": "area=  99 center=(234,194) x=[226,242] y=[186,201]"
-    },
-    {
-      "time": "2026-12-26T21:36:44.155Z",
-      "message": "area=  32 center=(392,290) x=[392,392] y=[274,305]"
-    },
-    {
-      "time": "2026-12-26T21:36:44.155Z",
-      "message": "area=  24 center=(320,302) x=[308,331] y=[302,302]"
-    },
-    {
-      "time": "2026-12-26T21:36:44.155Z",
-      "message": "area=  22 center=(320,278) x=[310,331] y=[278,278]"
-    },
-    {
-      "time": "2026-12-26T21:36:44.155Z",
-      "message": "area=  21 center=(318,295) x=[308,328] y=[295,295]"
-    },
-    {
-      "time": "2026-12-26T21:36:44.155Z",
-      "message": "area=  21 center=(293,303) x=[293,293] y=[293,313]"
+      "time": "2026-12-26T21:36:50.358Z",
+      "message": "area=  18 center=(375,216) x=[373,378] y=[214,217]"
     }
   ],
   "pending_tasks": [
@@ -72,5 +72,5 @@
   ],
   "pending_count": 1,
   "failed_bounties": [],
-  "updatedAt": "2026-12-26T21:36:44.155Z"
+  "updatedAt": "2026-12-26T21:36:50.358Z"
 }
