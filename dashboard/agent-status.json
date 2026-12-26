@@ -4,7 +4,7 @@
   "title": "🎄 A Myceli Christmas",
   "reward_usd": 5,
   "phase": "working",
-  "current_action": "['get_search_options', 'get_speculative_options', 'set_guidance', 'set_search_options', 'set_speculative_options']",
+  "current_action": "Images None",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0xb785a628fdcd534ffe5221f89a41c4a5df45480f367e97b0f2b558f32e785a8f",
@@ -13,52 +13,52 @@
   "display_title": "🎄 A Myceli Christmas",
   "activity_log": [
     {
-      "time": "2026-12-26T18:26:30.474Z",
-      "message": "Traceback (most recent call last):"
+      "time": "2026-12-26T18:26:33.876Z",
+      "message": "['get_search_options', 'get_speculative_options', 'set_guidance', 'set_search_options', 'set_speculative_options']"
     },
     {
-      "time": "2026-12-26T18:26:30.474Z",
-      "message": "File \"<stdin>\", line 3, in <module>"
-    },
-    {
-      "time": "2026-12-26T18:26:30.474Z",
-      "message": "AttributeError: module 'onnxruntime_genai' has no attribute 'MultimodalProcessor'. Did you mean: 'MultiModalProcessor'?"
-    },
-    {
-      "time": "2026-12-26T18:26:33.872Z",
+      "time": "2026-12-26T18:26:37.371Z",
       "message": "$ python3 - <<'PY'"
     },
     {
-      "time": "2026-12-26T18:26:33.872Z",
+      "time": "2026-12-26T18:26:37.375Z",
       "message": "import onnxruntime_genai as og"
     },
     {
-      "time": "2026-12-26T18:26:33.873Z",
-      "message": "print([x for x in dir(og.MultiModalProcessor) if not x.startswith('_')])"
+      "time": "2026-12-26T18:26:37.377Z",
+      "message": "print('Model', [x for x in dir(og.Model) if not x.startswith('_')])"
     },
     {
-      "time": "2026-12-26T18:26:33.873Z",
-      "message": "print([x for x in dir(og.Images) if not x.startswith('_')])"
+      "time": "2026-12-26T18:26:37.377Z",
+      "message": "print('Tokenizer', [x for x in dir(og.Tokenizer) if not x.startswith('_')])"
     },
     {
-      "time": "2026-12-26T18:26:33.874Z",
-      "message": "print([x for x in dir(og.GeneratorParams) if not x.startswith('_')])"
+      "time": "2026-12-26T18:26:37.378Z",
+      "message": "print('Generator', [x for x in dir(og.Generator) if not x.startswith('_')])"
     },
     {
-      "time": "2026-12-26T18:26:33.874Z",
+      "time": "2026-12-26T18:26:37.378Z",
+      "message": "print('Images', og.Images.__doc__)"
+    },
+    {
+      "time": "2026-12-26T18:26:37.379Z",
       "message": "PY"
     },
     {
-      "time": "2026-12-26T18:26:33.875Z",
-      "message": "['create_stream', 'decode']"
+      "time": "2026-12-26T18:26:37.379Z",
+      "message": "Model ['create_multimodal_processor', 'create_streaming_processor', 'device_type', 'type']"
     },
     {
-      "time": "2026-12-26T18:26:33.875Z",
-      "message": "['open', 'open_bytes']"
+      "time": "2026-12-26T18:26:37.380Z",
+      "message": "Tokenizer ['apply_chat_template', 'bor_token_id', 'bos_token_id', 'bot_token_id', 'create_stream', 'decode', 'decode_batch', 'encode', 'encode_batch', 'eor_token_id', 'eos_token_ids', 'eot_token_id', 'pad_token_id', 'to_token_id', 'update_options']"
     },
     {
-      "time": "2026-12-26T18:26:33.876Z",
-      "message": "['get_search_options', 'get_speculative_options', 'set_guidance', 'set_search_options', 'set_speculative_options']"
+      "time": "2026-12-26T18:26:37.380Z",
+      "message": "Generator ['append_tokens', 'generate_next_token', 'get_input', 'get_logits', 'get_next_tokens', 'get_output', 'get_sequence', 'get_speculative_stats', 'is_done', 'rewind_to', 'set_active_adapter', 'set_hidden_states', 'set_inputs', 'set_logits', 'set_model_input', 'set_runtime_option', 'snapshot_state', 'token_count']"
+    },
+    {
+      "time": "2026-12-26T18:26:37.381Z",
+      "message": "Images None"
     }
   ],
   "pending_tasks": [
@@ -72,5 +72,5 @@
   ],
   "pending_count": 1,
   "failed_bounties": [],
-  "updatedAt": "2026-12-26T18:26:33.876Z"
+  "updatedAt": "2026-12-26T18:26:37.381Z"
 }
