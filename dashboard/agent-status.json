@@ -4,7 +4,7 @@
   "title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
   "reward_usd": 5,
   "phase": "working",
-  "current_action": "◈ Exa Web Search \"\"stable-audio-open-1.0\" OR \"stable-audio-open-small\" license \"Apache 2.0\" OR \"Community\" weights\"",
+  "current_action": "◈ Exa Web Search \"ACE-Step 1.5 SFX sound effect model MIT license ace-step sfx\"",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x2798981204004ccc1fad2b0b89e2ca9190e64cac0083d436452e279cd49f8896",
@@ -12,14 +12,6 @@
   "task_title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
   "display_title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
   "activity_log": [
-    {
-      "time": "2026-12-26T21:47:16.796Z",
-      "message": "Downloading soundfile-0.14.0-py2.py3-none-manylinux_2_28_x86_64.whl (1.3 MB)"
-    },
-    {
-      "time": "2026-12-26T21:47:16.796Z",
-      "message": "━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.3/1.3 MB 78.5 MB/s eta 0:00:00"
-    },
     {
       "time": "2026-12-26T21:47:16.796Z",
       "message": "Downloading scipy-1.18.1-cp314-cp314-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (35.3 MB)"
@@ -59,6 +51,14 @@
     {
       "time": "2026-12-26T21:47:22.742Z",
       "message": "◈ Exa Web Search \"\"stable-audio-open-1.0\" OR \"stable-audio-open-small\" license \"Apache 2.0\" OR \"Community\" weights\""
+    },
+    {
+      "time": "2026-12-26T21:47:26.829Z",
+      "message": "◈ Exa Web Search \"ACE-Step 1.5 MIT license weights Hugging Face music generation model\""
+    },
+    {
+      "time": "2026-12-26T21:47:31.597Z",
+      "message": "◈ Exa Web Search \"ACE-Step 1.5 SFX sound effect model MIT license ace-step sfx\""
     }
   ],
   "pending_tasks": [
@@ -74,5 +74,5 @@
   "failed_bounties": [
     "0x58493eed2040a50698a5f218e82d3df94dbaa1ff7934a94a5d7d50544e5bc545"
   ],
-  "updatedAt": "2026-12-26T21:47:22.742Z"
+  "updatedAt": "2026-12-26T21:47:31.597Z"
 }
