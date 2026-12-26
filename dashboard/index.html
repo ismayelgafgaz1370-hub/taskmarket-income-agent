@@ -63,7 +63,7 @@ details{margin-top:10px}summary{cursor:pointer;color:#aab3c2;font-size:13px}
 <section class="card" style="margin-top:10px">
 <div class="row"><div><div class="label">⏳ بونتی‌های در انتظار داوری</div><div id="pendingCount" class="small">در حال دریافت…</div></div></div>
 <div id="pendingBounties" class="steps pending-scroll" style="margin-top:8px"></div>
-<div class="label" style="margin-top:14px">💾 فهرست پایدار خود Agent</div>
+<div class="row" style="margin-top:14px"><div class="label">💾 فهرست پایدار خود Agent</div><div id="persistentPendingCount" class="small">۰</div></div>
 <div id="persistentPending" class="steps pending-scroll" style="margin-top:8px"></div>
 </section>
 
@@ -172,7 +172,8 @@ async function runs(){
     const t=onlyTitle(e.title)||"تسک بدون نام"; const r=Number(e.reward_usd||0).toFixed(3);
     return '<div class="step"><span>💾 '+(i+1).toLocaleString("fa-IR")+' · '+t+' · '+r+' USDC</span><b class="warn">⏳</b></div>';
   }).join(""):'<div class="small">هیچ تسک پایداری در انتظار داوری/جایزه نیست.</div>';
-  $("pendingCount").textContent=durable.length?fa(durable.length)+" تسک پایدار · "+$("pendingCount").textContent:"۰ تسک پایدار";
+  $("persistentPendingCount").textContent=fa(durable.length)+" تسک";
+
   const map={scanning:1,selected:2,claiming:2,building:2,build:2,qa:3,testing:3,submitting:4,submitted:5,waiting:5,monitoring:5,completed:5,failed:2,execution_error:2,no_eligible_bounty:1},active=map[stage]||0;
   for(let i=1;i<=5;i++){const e=$("stage"+i);const done=active?i<active:false;e.textContent=done?"✅":"⬜";e.className=done?"ok":"warn";}
   if(active){$("stage"+active).textContent=stage==="completed"?"✅":"🔵";$("stage"+active).className=stage==="completed"?"ok":"run";}
