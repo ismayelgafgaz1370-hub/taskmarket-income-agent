@@ -2,7 +2,9 @@ import { execFileSync } from "node:child_process";
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
 
 function cli(network,args){
-  const out=execFileSync("taskmarket",["--network",network,...args],{encoding:"utf8",env:process.env});
+  const out=execFileSync("taskmarket",["--network",network,...args],{
+    encoding:"utf8",env:process.env,timeout:30000,maxBuffer:10*1024*1024
+  });
   return JSON.parse(out.trim().split("\n").filter(Boolean).at(-1));
 }
 function save(path,data){
@@ -101,28 +103,38 @@ let selectedMode=null;
 
 for(const c of candidates){
   if(c.mode!=="claim") continue;
-  const d=cli(c.network,["task","get",c.id]).data??{};
-  if(d.status!=="open") continue;
-  const tm=cli(c.network,["task","terms",c.id]).data??{};
-  const st=Number(tm.stake??tm.stakeAmount??tm.requiredStake??0)/1e6;
-  if(st>Number(process.env.TASKMARKET_MAX_STAKE_USD??"0")) continue;
-  const ca=(d.pendingActions??[]).find(a=>a.action==="claim"&&a.role==="worker");
-  if(ca){
-    selected=c; selectedDetail=d; selectedMode="claim";
-    break;
+  try {
+    const d=cli(c.network,["task","get",c.id]).data??{};
+    if(d.status!=="open") continue;
+    const tm=cli(c.network,["task","terms",c.id]).data??{};
+    const st=Number(tm.stake??tm.stakeAmount??tm.requiredStake??0)/1e6;
+    if(st>Number(process.env.TASKMARKET_MAX_STAKE_USD??"0")) continue;
+    const ca=(d.pendingActions??[]).find(a=>a.action==="claim"&&a.role==="worker");
+    if(ca){
+      selected=c; selectedDetail=d; selectedMode="claim";
+      break;
+    }
+  } catch(e) {
+    save("dashboard/claim-attempt.json",{task_id:c.id,network:c.network,status:"skipped",reason:"candidate_read_failed_continue_search",error:String(e.message??e),updatedAt:new Date().toISOString()});
+    continue;
   }
 }
 
 if(!selected){
   for(const c of candidates){
     if(c.mode!=="bounty") continue;
-    const d=cli(c.network,["task","get",c.id]).data??{};
-    if(d.status!=="open") continue;
-    const tm=cli(c.network,["task","terms",c.id]).data??{};
-    const st=Number(tm.stake??tm.stakeAmount??tm.requiredStake??0)/1e6;
-    if(st>Number(process.env.TASKMARKET_MAX_STAKE_USD??"0")) continue;
-    selected=c; selectedDetail=d; selectedMode="bounty";
-    break;
+    try {
+      const d=cli(c.network,["task","get",c.id]).data??{};
+      if(d.status!=="open") continue;
+      const tm=cli(c.network,["task","terms",c.id]).data??{};
+      const st=Number(tm.stake??tm.stakeAmount??tm.requiredStake??0)/1e6;
+      if(st>Number(process.env.TASKMARKET_MAX_STAKE_USD??"0")) continue;
+      selected=c; selectedDetail=d; selectedMode="bounty";
+      break;
+    } catch(e) {
+      save("dashboard/claim-attempt.json",{task_id:c.id,network:c.network,status:"skipped",reason:"candidate_read_failed_continue_search",error:String(e.message??e),updatedAt:new Date().toISOString()});
+      continue;
+    }
   }
 }
 
