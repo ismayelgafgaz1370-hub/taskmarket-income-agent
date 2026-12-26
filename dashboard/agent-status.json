@@ -4,7 +4,7 @@
   "title": "🎄 A Myceli Christmas",
   "reward_usd": 5,
   "phase": "working",
-  "current_action": "['onnx/decoder_model_merged.onnx', 'onnx/decoder_model_merged_bnb4.onnx', 'onnx/decoder_model_merged_fp16.onnx', 'onnx/decoder_model_merged_int8.onnx', 'onnx/decoder_model_merged_q4.onnx', 'onnx/decoder_model_merged_q4f16.onnx', 'onnx/decoder_model_merged_quantized.onnx', 'onnx/decoder_model_merged_uint8.onnx', 'onnx/embed_tokens.onnx', 'onnx/embed_tokens_bnb4.onnx', 'onnx/embed_tokens_fp16.onnx', 'onnx/embed_tokens_int8.onnx', 'onnx/embed_tokens_q4.onnx', 'onnx/embed_tokens_q4f16.onnx', 'onnx/embed_tokens_quantized.onnx', 'onnx/embed_tokens_uint8.onnx', 'onnx/vision_encoder.onnx', 'onnx/vision_encoder_bnb4.onnx', 'onnx/vision_encoder_fp16.onnx', 'onnx/vision_encoder_int8.onnx', 'onnx/vision_encoder_q4.onnx', 'onnx/vision_encoder_q4f16.onnx', 'onnx/vision_encoder_quantized.onnx', 'onnx/vision_encoder_uint8.onnx']",
+  "current_action": "Node.js v22.24.0",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0xb785a628fdcd534ffe5221f89a41c4a5df45480f367e97b0f2b558f32e785a8f",
@@ -13,52 +13,52 @@
   "display_title": "🎄 A Myceli Christmas",
   "activity_log": [
     {
-      "time": "2026-12-26T18:15:19.597Z",
-      "message": "Patricijia/smolvlm-gif-descriptor"
+      "time": "2026-12-26T18:15:31.797Z",
+      "message": "file:///home/runner/work/taskmarket-income-agent/taskmarket-income-agent/node_modules/@huggingface/transformers/dist/transformers.node.mjs:34759"
     },
     {
-      "time": "2026-12-26T18:15:19.598Z",
-      "message": "Patricijia/smolvlm-tgif-gif-descriptor"
+      "time": "2026-12-26T18:15:31.798Z",
+      "message": "throw Error(`Unsupported pipeline: ${task}. Must be one of [${Object.keys(SUPPORTED_TASKS)}]`);"
     },
     {
-      "time": "2026-12-26T18:15:19.598Z",
-      "message": "tomasaddsa/SmolVLM-256M-Instruct"
+      "time": "2026-12-26T18:15:31.798Z",
+      "message": "^"
     },
     {
-      "time": "2026-12-26T18:15:19.599Z",
-      "message": "Ares-Realm-Studios/SmolVLM2-500M-Video-Instruct"
+      "time": "2026-12-26T18:15:31.799Z",
+      "message": "Error: Unsupported pipeline: image-text-to-text. Must be one of [text-classification,token-classification,question-answering,fill-mask,summarization,translation,text2text-generation,text-generation,zero-shot-classification,audio-classification,zero-shot-audio-classification,automatic-speech-recognition,text-to-audio,image-to-text,image-classification,image-segmentation,background-removal,zero-shot-image-classification,object-detection,zero-shot-object-detection,document-question-answering,image-"
     },
     {
-      "time": "2026-12-26T18:15:19.600Z",
-      "message": "arrow-hf/SmolVLM2-500M-Video-Instruct"
+      "time": "2026-12-26T18:15:31.799Z",
+      "message": "at pipeline (file:///home/runner/work/taskmarket-income-agent/taskmarket-income-agent/node_modules/@huggingface/transformers/dist/transformers.node.mjs:34759:11)"
     },
     {
-      "time": "2026-12-26T18:15:19.600Z",
-      "message": "nttruong1007/qb-smolvlm"
+      "time": "2026-12-26T18:15:31.800Z",
+      "message": "at file:///home/runner/work/taskmarket-income-agent/taskmarket-income-agent/[eval1]:3:21"
     },
     {
-      "time": "2026-12-26T18:15:19.601Z",
-      "message": "nttruong1007/qb-smolvlm500"
+      "time": "2026-12-26T18:15:31.800Z",
+      "message": "at ModuleJob.run (node:internal/modules/esm/module_job:343:25)"
     },
     {
-      "time": "2026-12-26T18:15:19.601Z",
-      "message": "Tgdanta/SmolVLM2-500M-Video-Instruct"
+      "time": "2026-12-26T18:15:31.801Z",
+      "message": "at process.processTicksAndRejections (node:internal/process/task_queues:103:5)"
     },
     {
-      "time": "2026-12-26T18:15:24.658Z",
-      "message": "$ curl -s \"https://huggingface.co/api/models?search=SmolVLM-256M-Instruct-onnx&limit=20\" | python3 -c \"import sys,json; [print(x['id']) for x in json.load(sys.stdin)]\"; echo ---; curl -s \"https://huggingface.co/api/models?author=onnx-community&search=SmolVLM&limit=20\" | python3 -c \"import sys,json; [print(x['id']) for x in json.load(sys.stdin)]\""
+      "time": "2026-12-26T18:15:31.801Z",
+      "message": "at async onImport.tracePromise.__proto__ (node:internal/modules/esm/loader:282:26)"
     },
     {
-      "time": "2026-12-26T18:15:24.659Z",
-      "message": "---"
+      "time": "2026-12-26T18:15:31.802Z",
+      "message": "at async ModuleLoader.executeModuleJob (node:internal/modules/esm/loader:278:20)"
     },
     {
-      "time": "2026-12-26T18:15:27.715Z",
-      "message": "$ curl -s \"https://huggingface.co/api/models/HuggingFaceTB/SmolVLM-256M-Instruct\" | python3 -c \"import sys,json; d=json.load(sys.stdin); print([s['rfilename'] for s in d.get('siblings',[]) if 'onnx' in s['rfilename'] or 'ONNX' in s['rfilename']][:40])\""
+      "time": "2026-12-26T18:15:31.802Z",
+      "message": "at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:117:5)"
     },
     {
-      "time": "2026-12-26T18:15:27.716Z",
-      "message": "['onnx/decoder_model_merged.onnx', 'onnx/decoder_model_merged_bnb4.onnx', 'onnx/decoder_model_merged_fp16.onnx', 'onnx/decoder_model_merged_int8.onnx', 'onnx/decoder_model_merged_q4.onnx', 'onnx/decoder_model_merged_q4f16.onnx', 'onnx/decoder_model_merged_quantized.onnx', 'onnx/decoder_model_merged_uint8.onnx', 'onnx/embed_tokens.onnx', 'onnx/embed_tokens_bnb4.onnx', 'onnx/embed_tokens_fp16.onnx', 'onnx/embed_tokens_int8.onnx', 'onnx/embed_tokens_q4.onnx', 'onnx/embed_tokens_q4f16.onnx', 'onnx/e"
+      "time": "2026-12-26T18:15:31.803Z",
+      "message": "Node.js v22.24.0"
     }
   ],
   "pending_tasks": [
@@ -72,5 +72,5 @@
   ],
   "pending_count": 1,
   "failed_bounties": [],
-  "updatedAt": "2026-12-26T18:15:27.716Z"
+  "updatedAt": "2026-12-26T18:15:31.803Z"
 }
