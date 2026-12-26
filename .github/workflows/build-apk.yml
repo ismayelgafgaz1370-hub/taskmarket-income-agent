@@ -40,7 +40,6 @@ jobs:
             SDKMANAGER="$(command -v sdkmanager)"
           fi
           echo "$SDK_ROOT/platform-tools" >> "$GITHUB_PATH"
-          echo "Using SDK manager: $SDKMANAGER"
           "$SDKMANAGER" --version
           yes | "$SDKMANAGER" --licenses >/dev/null 2>&1 || true
           "$SDKMANAGER" "platform-tools" "platforms;android-35" "build-tools;35.0.0"
@@ -54,15 +53,19 @@ jobs:
         working-directory: android
         run: gradle --no-daemon assembleRelease
 
-      - name: Publish APK to Pages
+      - name: Publish APK as stable GitHub Release
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
+          set -e
           test -s android/app/build/outputs/apk/release/app-release.apk
-          cp android/app/build/outputs/apk/release/app-release.apk dashboard/maymani2.apk
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add dashboard/maymani2.apk
-          git diff --cached --quiet || git commit -m "build: publish Maymani 2 APK"
-          git push origin HEAD:main
+          cp android/app/build/outputs/apk/release/app-release.apk /tmp/maymani2.apk
+          if gh release view maymani2-latest >/dev/null 2>&1; then
+            gh release upload maymani2-latest /tmp/maymani2.apk#maymani2.apk --clobber
+          else
+            gh release create maymani2-latest /tmp/maymani2.apk#maymani2.apk               --title "مایمانی ۲ - آخرین APK"               --notes "آخرین نسخه قابل نصب مایمانی ۲"
+          fi
+          test -s /tmp/maymani2.apk
 
       - name: Verify APK
-        run: test -s dashboard/maymani2.apk
+        run: test -s android/app/build/outputs/apk/release/app-release.apk
