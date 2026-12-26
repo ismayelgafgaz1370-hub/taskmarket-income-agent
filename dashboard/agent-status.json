@@ -4,7 +4,7 @@
   "title": "🎄 A Myceli Christmas",
   "reward_usd": 5,
   "phase": "working",
-  "current_action": "> build · big-pickle",
+  "current_action": "}",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0xb785a628fdcd534ffe5221f89a41c4a5df45480f367e97b0f2b558f32e785a8f",
@@ -13,52 +13,52 @@
   "display_title": "🎄 A Myceli Christmas",
   "activity_log": [
     {
-      "time": "2026-12-26T16:00:50.422Z",
-      "message": "import numpy as np"
+      "time": "2026-12-26T16:00:54.307Z",
+      "message": "const n = Number(raw);"
     },
     {
-      "time": "2026-12-26T16:00:50.422Z",
-      "message": "for f in ['guide.png','christmas_berlin.jpg','coat.png']:"
+      "time": "2026-12-26T16:00:54.307Z",
+      "message": "return Number.isFinite(n) ? n : 0;"
     },
     {
-      "time": "2026-12-26T16:00:50.422Z",
-      "message": "im=Image.open('/tmp/opencode/brand/'+f)"
+      "time": "2026-12-26T16:00:54.307Z",
+      "message": "}"
     },
     {
-      "time": "2026-12-26T16:00:50.422Z",
-      "message": "print(f, im.mode, im.size)"
+      "time": "2026-12-26T16:00:54.308Z",
+      "message": "const n = Number(raw);"
     },
     {
-      "time": "2026-12-26T16:00:50.423Z",
-      "message": "if im.mode=='RGBA':"
+      "time": "2026-12-26T16:00:54.308Z",
+      "message": "return Number.isFinite(n) ? n / 1e6 : 0;"
     },
     {
-      "time": "2026-12-26T16:00:50.423Z",
-      "message": "a=np.array(im)[:,:,3]; print(' alpha: min',a.min(),'max',a.max(),'transparent frac',(a<10).mean(),'opaque frac',(a>245).mean())"
+      "time": "2026-12-26T16:00:54.308Z",
+      "message": "}"
     },
     {
-      "time": "2026-12-26T16:00:50.423Z",
-      "message": "\"; which tesseract; python3 -c \"import cv2; print('cv2 ok')\" 2>&1 | tail -1"
+      "time": "2026-12-26T16:00:54.308Z",
+      "message": "function listTasks(mode, minReward) {"
     },
     {
-      "time": "2026-12-26T16:00:50.425Z",
-      "message": "guide.png RGB (1536, 1024)"
+      "time": "2026-12-26T16:00:54.309Z",
+      "message": "const args = [\"task\", \"list\", \"--status\", \"open\", \"--mode\", mode, \"--limit\", \"50\", \"--sort\", \"reward_desc\"];"
     },
     {
-      "time": "2026-12-26T16:00:50.425Z",
-      "message": "christmas_berlin.jpg RGB (2048, 1152)"
+      "time": "2026-12-26T16:00:54.309Z",
+      "message": "if (minReward) args.push(\"--reward-min\", minReward);"
     },
     {
-      "time": "2026-12-26T16:00:50.426Z",
-      "message": "coat.png RGB (1670, 942)"
+      "time": "2026-12-26T16:00:54.309Z",
+      "message": "const r = cli(args);"
     },
     {
-      "time": "2026-12-26T16:00:50.426Z",
-      "message": "ModuleNotFoundError: No module named 'cv2'"
+      "time": "2026-12-26T16:00:54.309Z",
+      "message": "return r?.data?.tasks || r?.data || [];"
     },
     {
-      "time": "2026-12-26T16:00:52.517Z",
-      "message": "> build · big-pickle"
+      "time": "2026-12-26T16:00:54.310Z",
+      "message": "}"
     }
   ],
   "pending_tasks": [
@@ -71,5 +71,5 @@
     }
   ],
   "pending_count": 1,
-  "updatedAt": "2026-12-26T16:00:52.517Z"
+  "updatedAt": "2026-12-26T16:00:54.310Z"
 }
