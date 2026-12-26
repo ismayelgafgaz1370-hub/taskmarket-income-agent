@@ -11,7 +11,7 @@ on:
 permissions:
   contents: write
 concurrency:
-  group: taskmarket-income-agent-v1
+  group: taskmarket-income-agent-v2
   cancel-in-progress: false
 jobs:
   agent:
@@ -124,26 +124,25 @@ jobs:
           name: taskmarket-keystore-b64
           path: ${{ runner.temp }}/taskmarket-keystore.b64
           retention-days: 1
-
       - name: Install OpenCode
         run: npm install -g opencode-ai --no-audit --no-fund
       - name: Run agent cycle
         env:
           OPENCODE_NONINTERACTIVE: "1"
           CI: "1"
-        run: npm run monitor
+        run: timeout 120s npm run monitor || true
       - name: Execute claimed task
         if: hashFiles('dashboard/active-task.json') != '' || hashFiles('dashboard/claim-task.json') != ''
         run: node scripts/run-agent.mjs
       - name: Monitor after execution
         if: always()
-        run: npm run monitor
+        run: timeout 120s npm run monitor || true
       - name: Execute next task after submission
         if: success() && (hashFiles('dashboard/active-task.json') != '' || hashFiles('dashboard/claim-task.json') != '')
         run: node scripts/run-agent.mjs
       - name: Monitor after next task
         if: always()
-        run: npm run monitor
+        run: timeout 120s npm run monitor || true
       - name: Publish wallet and earnings
         if: always()
         run: |
@@ -158,9 +157,6 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          # Dashboard JSON is generated state. Preserve it, then rebuild the commit
-          # directly on the latest remote main so concurrent scheduled runs cannot
-          # leave us with a stale/rebase/conflicting local history.
           mkdir -p "$RUNNER_TEMP/dashboard-state"
           cp -a dashboard/*.json "$RUNNER_TEMP/dashboard-state/" 2>/dev/null || true
           git fetch origin main
