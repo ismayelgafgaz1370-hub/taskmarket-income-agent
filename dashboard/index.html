@@ -1,5 +1,151 @@
 <!doctype html>
 <html lang="fa" dir="rtl">
-<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>مایمانی ۲</title>
-<style>body{margin:0;font-family:system-ui;background:#0f1117;color:#fff;display:grid;place-items:center;min-height:100vh}.card{width:min(90%,560px);padding:28px;border:1px solid #292d3a;border-radius:20px;background:#171a22;box-sizing:border-box}h1{margin-top:0}p{color:#aeb4c2}</style></head>
-<body><main class="card"><h1>🤖 مایمانی ۲</h1><p>داشبورد آماده است. پروژه فعلاً در حالت اسکلت قرار دارد.</p></main></body></html>
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>مایمانی ۲</title>
+<style>
+:root{color-scheme:dark;font-family:system-ui,-apple-system,Segoe UI,sans-serif}
+*{box-sizing:border-box}body{margin:0;background:#0a0d13;color:#eef2f7}
+main{max-width:980px;margin:auto;padding:18px}
+h1{font-size:25px;margin:0}.sub{color:#8e98a8;margin:4px 0 18px;font-size:13px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:10px}
+.card{background:#121722;border:1px solid #252d3b;border-radius:16px;padding:15px}
+.label{color:#8e98a8;font-size:12px;margin-bottom:6px}.value{font-size:22px;font-weight:750}
+.small{font-size:12px;color:#aab3c2;word-break:break-word}
+.ok{color:#5ee6a8}.run{color:#65a9ff}.bad{color:#ff7373}.warn{color:#ffd166}
+.steps{display:grid;gap:7px;margin-top:12px}.step{display:flex;justify-content:space-between;gap:10px;padding:9px 10px;border-radius:10px;background:#0d1119}.pending-scroll{max-height:230px;overflow-y:auto;padding-left:3px;scrollbar-width:thin}
+button{border:0;border-radius:9px;padding:8px 11px;background:#253149;color:#fff;font-weight:650}
+a{color:#72b7ff;text-decoration:none}.addrbox{display:flex;gap:7px;align-items:stretch;margin-top:8px}.addrbox .small{flex:1;background:#0d1119;border:1px solid #30394a;border-radius:9px;padding:9px}
+.statgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(145px,1fr));gap:8px;margin-top:9px}.mini{background:#0d1119;border-radius:11px;padding:10px}.mini b{font-size:19px}
+.hero{border-color:#34435e;background:linear-gradient(180deg,#141b2a,#121722)}
+.status{display:inline-flex;align-items:center;gap:6px;border-radius:999px;padding:5px 9px;background:#0d1119;font-size:12px}
+.row{display:flex;justify-content:space-between;align-items:center;gap:10px}.muted{color:#697486}
+details{margin-top:10px}summary{cursor:pointer;color:#aab3c2;font-size:13px}
+</style></head>
+<body><main>
+<div class="row"><div><h1>🤖 مایمانی ۲</h1><div class="sub">وضعیت درآمدزایی، بونتی‌ها و کیف پول</div></div><a href="https://make.fun/" target="_blank" rel="noopener">🌐 Make.fun</a></div>
+
+<section class="card hero" style="margin-bottom:10px">
+<div class="label">🎯 بونتی در حال کار</div>
+<div id="currentBounty" class="value" style="font-size:19px;margin-bottom:12px">در حال دریافت…</div>
+<div class="row"><div><div class="label">⚡ وضعیت فعلی Agent</div><div id="current" class="value" style="font-size:18px">در حال بررسی…</div></div><div id="agentBadge" class="status run">در حال بررسی</div></div>
+<div id="currentNote" class="small" style="margin-top:7px">وضعیت زنده هر ۲۰ ثانیه به‌روزرسانی می‌شود.</div>
+<div id="liveStages" class="steps" style="margin-top:10px">
+<div class="step"><span>۱. بررسی و انتخاب بونتی</span><b id="stage1" class="warn">⬜</b></div>
+<div class="step"><span>۲. ساخت راه‌حل</span><b id="stage2" class="warn">⬜</b></div>
+<div class="step"><span>۳. آزمایش و کنترل کیفیت</span><b id="stage3" class="warn">⬜</b></div>
+<div class="step"><span>۴. ارسال بونتی</span><b id="stage4" class="warn">⬜</b></div>
+<div class="step"><span>۵. انتظار داوری</span><b id="stage5" class="warn">⬜</b></div>
+</div>
+</section>
+
+<div class="grid">
+<section class="card"><div class="label">💰 درآمد دریافت‌شده</div><div id="earned" class="value">۰ USDC</div><div id="earnedNote" class="small">هنوز جایزه‌ای ثبت نشده</div></section>
+<section class="card"><div class="label">🏆 بونتی‌های برنده</div><div id="wins" class="value">۰</div><div class="small">برنده‌شده</div></section>
+<section class="card"><div class="label">📤 ارسال‌های موفق</div><div id="submitted" class="value">۰</div><div class="small">ارسال‌های Agent</div></section>
+<section class="card"><div class="label">🔎 بونتی‌های بررسی‌شده</div><div id="scanned" class="value">۰</div><div class="small">آخرین چرخه اسکن</div></section>
+<section class="card"><div class="label">✅ قابل انجام</div><div id="eligible" class="value">۰</div><div class="small">آخرین چرخه اسکن</div></section>
+</div>
+
+<section class="card" style="margin-top:10px">
+<div class="label">💰 چرخه واقعی درآمد</div>
+<div class="steps">
+<div class="step"><span>۱. بونتی/ارسال ثبت شد</span><b id="moneyStep1" class="warn">⬜</b></div>
+<div class="step"><span>۲. نتیجه و جایزه تأیید شد</span><b id="moneyStep2" class="warn">⬜</b></div>
+<div class="step"><span>۳. پاداش قابل دریافت شد</span><b id="moneyStep3" class="warn">⬜</b></div>
+<div class="step"><span>۴. پول داخل کیف پول و قابل برداشت است</span><b id="moneyStep4" class="warn">⬜</b></div>
+</div>
+<div id="moneyFlowNote" class="small" style="margin-top:8px">مایمانی فقط بعد از مشاهده وضعیت واقعی پرداخت، مرحله را سبز می‌کند.</div>
+</section>
+
+<section class="card" style="margin-top:10px">
+<div class="row"><div><div class="label">⏳ بونتی‌های در انتظار داوری</div><div id="pendingCount" class="small">در حال دریافت…</div></div></div>
+<div id="pendingBounties" class="steps pending-scroll" style="margin-top:8px"></div>
+</section>
+
+<section class="card" style="margin-top:10px">
+<div class="row"><div><div class="label">🔎 آخرین اسکن</div><div class="value" style="font-size:17px">گزارش بونتی‌ها</div></div><div id="scanUpdated" class="small">—</div></div>
+<div class="statgrid">
+<div class="mini"><div class="small">💵 هزینه ورود</div><b id="entryFee">۰</b></div>
+<div class="mini"><div class="small">⛔ ارسال بسته</div><b id="notAccepting">۰</b></div>
+<div class="mini"><div class="small">🪪 هویتی/حضوری</div><b id="manual">۰</b></div>
+<div class="mini"><div class="small">🔒 سهمیه بسته</div><b id="quota">۰</b></div>
+</div>
+</section>
+
+<div class="grid" style="margin-top:10px">
+<section class="card"><div class="label">👛 کیف پول Agent</div><div id="balance" class="value" style="font-size:18px">—</div><div id="balanceStatus" class="small" style="margin-top:6px">—</div><div id="walletUpdated" class="small" style="margin-top:6px">—</div></section><section class="card"><div class="label">💸 موجودی آزاد و قابل برداشت</div><div id="withdrawable" class="value" style="font-size:18px">—</div><div id="withdrawableStatus" class="small" style="margin-top:6px">در حال بررسی…</div></section>
+<section class="card"><div class="label">📍 آدرس کیف پول</div><div class="addrbox"><div id="wallet" class="small"></div><button onclick="copyText(CFG.wallet,'walletMsg')">📋 کپی</button></div><div style="margin-top:8px"><a id="solscanWallet" target="_blank" rel="noopener"><button type="button">🔎 مشاهده در Solscan</button></a></div><div id="walletMsg" class="small" style="margin-top:6px"></div></section>
+<section class="card"><div class="label">💳 کیف پول مقصد جایزه</div><div id="payout" class="small"></div><div style="margin-top:8px"><button onclick="copyText(CFG.payout,'payoutMsg')">📋 کپی آدرس مقصد</button></div><div id="payoutMsg" class="small" style="margin-top:6px"></div></section>
+</div>
+
+<details class="card" style="margin-top:10px">
+<summary>⚙️ جزئیات فنی و مراحل اجرای Agent</summary>
+<div id="technical" class="small" style="margin-top:10px">—</div>
+<div id="steps" class="steps"></div>
+<div style="margin-top:10px"><a id="actions" target="_blank">مشاهده GitHub Actions</a></div>
+</details>
+</main>
+<script>
+const CFG={repo:"ismayelgafgaz1370-hub/taskmarket-income-agent",payout:"",wallet:"",status:"https://raw.githubusercontent.com/ismayelgafgaz1370-hub/taskmarket-income-agent/main/dashboard/wallet-status.json",scan:"https://raw.githubusercontent.com/ismayelgafgaz1370-hub/taskmarket-income-agent/main/dashboard/scan-status.json",submissions:"https://raw.githubusercontent.com/ismayelgafgaz1370-hub/taskmarket-income-agent/main/dashboard/submissions-status.json"};
+const api="https://api.github.com/repos/"+CFG.repo,selectedUrl="https://raw.githubusercontent.com/ismayelgafgaz1370-hub/taskmarket-income-agent/main/dashboard/agent-status.json",$=id=>document.getElementById(id);
+function fa(n){return Number(n||0).toLocaleString("fa-IR")} function stat(n){return n===null||n===undefined?"—":fa(n)}
+function label(s){return({success:"موفق",failure:"ناموفق",cancelled:"لغو شد",in_progress:"در حال اجرا",queued:"در صف",skipped:"رد شده"}[s]||s||"نامشخص")}
+function cls(s){return s==="success"?"ok":s==="failure"||s==="cancelled"?"bad":s==="in_progress"||s==="queued"?"run":"warn"}
+async function gh(path){const r=await fetch(api+path,{headers:{Accept:"application/vnd.github+json"}});if(!r.ok)throw Error("GitHub "+r.status);return r.json()}
+async function copyText(v,id){try{await navigator.clipboard.writeText(v);$(id).textContent="کپی شد ✓"}catch(e){$(id).textContent=v}}
+async function wallet(){
+ let liveWallet=CFG.wallet;
+ try{const r=await fetch(CFG.status+"?t="+Date.now(),{cache:"no-store"});if(!r.ok)throw Error("status "+r.status);const d=await r.json();const sol=d.sol==null?null:Number(d.sol),usdc=d.usdc==null?null:Number(d.usdc);window.__walletUsdc=usdc;updateMoneyFlow();const txt=sol==null?"نامشخص":sol.toFixed(6)+" SOL";const ut=usdc==null?"نامشخص":usdc.toFixed(2)+" USDC";$("balance").textContent=txt+" · "+ut;const freeUsdc=usdc===null?null:Math.max(0,usdc);$("withdrawable").textContent=freeUsdc===null?"نامشخص":freeUsdc.toFixed(2)+" USDC";$("withdrawableStatus").textContent=freeUsdc===null?"وضعیت موجودی آزاد مشخص نیست":freeUsdc>0?"🟢 پرداخت آزاد شده و قابل برداشت است":"🟡 هنوز موجودی آزاد قابل برداشت ثبت نشده";$("withdrawableStatus").className="small "+(freeUsdc===null?"warn":freeUsdc>0?"ok":"warn");$("balanceStatus").textContent=d.error?"آخرین دریافت موجودی ناموفق بود؛ تلاش بعدی در چرخه بعدی انجام می‌شود.":"موجودی از وضعیت کیف پول Agent خوانده شد ✓";$("balanceStatus").className="small "+(d.error?"warn":"ok");$("walletUpdated").textContent=d.updated_at?"آخرین بروزرسانی: "+new Date(d.updated_at).toLocaleString("fa-IR"):"—";liveWallet=d.wallet||CFG.wallet;
+ }catch(e){$("balance").textContent="نامشخص";$("balanceStatus").textContent=e.message;$("balanceStatus").className="small bad"}
+ $("wallet").textContent=liveWallet||"هنوز تنظیم نشده";$("payout").textContent=CFG.payout||"هنوز تنظیم نشده";$("solscanWallet").href=liveWallet?"https://solscan.io/account/"+liveWallet:"#";
+}
+async function scanStats(){
+ try{const r=await fetch(CFG.scan+"?t="+Date.now(),{cache:"no-store"});if(!r.ok)throw Error();const d=await r.json();$("scanned").textContent=fa(d.scanned);$("eligible").textContent=fa(d.eligible);const x=d.rejected||{};$("entryFee").textContent=fa(x.entry_fee_due??d.entry_fee_due);$("notAccepting").textContent=fa(x.not_accepting_submissions??d.not_accepting_submissions);$("manual").textContent=stat(x.manual_identity_or_physical??d.manual_identity_or_physical);$("quota").textContent=stat(x.quota_closed??d.quota_closed);$("scanUpdated").textContent=d.generatedAt?"آخرین بروزرسانی: "+new Date(d.generatedAt).toLocaleString("fa-IR"):"—";
+ }catch(e){$("scanUpdated").textContent="آمار اسکن هنوز منتشر نشده است."}
+}
+function updateMoneyFlow(){
+ const prizeCount=Number(window.__prizeCount||0), walletUsdc=window.__walletUsdc;
+ const vals=[true,prizeCount>0,prizeCount>0,Number.isFinite(walletUsdc)&&walletUsdc>0];
+ vals.forEach((v,i)=>{const e=$("moneyStep"+(i+1));if(!e)return;e.textContent=v?"✅":"⬜";e.className=v?"ok":"warn";});
+ $("moneyFlowNote").textContent=Number.isFinite(walletUsdc)&&walletUsdc>0?"🟢 پاداش/موجودی در کیف پول دیده شد و قابل برداشت است":prizeCount>0?"🟡 جایزه ثبت شده؛ منتظر مشاهده موجودی کیف پول هستیم":"🔵 هنوز جایزه‌ای تأییدشده در گزارش پرداخت دیده نشده";
+ $("moneyFlowNote").className="small "+(walletUsdc>0?"ok":prizeCount>0?"warn":"run");
+}
+async function submissions(){
+ try{
+  const r=await fetch(CFG.submissions+"?t="+Date.now(),{cache:"no-store"});if(!r.ok)throw Error();
+  const d=await r.json();const entries=Array.isArray(d.entries)?d.entries:[];window.__prizeCount=Array.isArray(d.prizes)?d.prizes.length:0;updateMoneyFlow();const live=entries.filter(e=>e.status!=="superseded");
+  const wins=live.filter(e=>["won","winner","paid","rewarded"].includes(String(e.status||"").toLowerCase())).length+(Array.isArray(d.prizes)?d.prizes.length:0);
+  const pending=live.filter(e=>!["won","winner","paid","rewarded","rejected","failed","cancelled"].includes(String(e.status||"").toLowerCase()));
+  $("submitted").textContent=fa(live.length);$("wins").textContent=fa(wins);
+  $("pendingCount").textContent=fa(pending.length)+" بونتی";
+  $("pendingBounties").innerHTML=pending.length?pending.map((e,i)=>{
+    const title=e.title||e.name||e.competition||"بونتی بدون نام";
+    const state=String(e.status||"").toLowerCase();
+    const done=["won","winner","paid","rewarded"].includes(state);
+    const status=done?"🏆 نتیجه ثبت شده":"⏳ منتظر داوری";
+    const c=[["بررسی بونتی",true],["انتخاب بونتی",true],["ساخت راه‌حل",true],["آزمایش و کنترل کیفیت",true],["ارسال بونتی",true],["داوری",done],["دریافت جایزه",["paid","rewarded"].includes(state)],["منتظر داوری",!done]];
+    const num=(i+1).toLocaleString("fa-IR");
+    return '<section class="card hero" style="margin-top:8px"><div class="row"><div><div class="label">🎯 بونتی '+num+'</div><div class="value" style="font-size:18px">'+title+'</div></div><div class="status '+(done?"ok":"warn")+'">'+status+'</div></div><div class="steps">'+c.map(([n,d])=>'<div class="step"><span>'+n+'</span><b class="'+(d?"ok":"warn")+'">'+(d?"✅":"⬜")+"</b></div>").join("")+'</div></section>';
+  }).join(""):'<div class="small">بونتی در انتظار داوری وجود ندارد.</div>';
+  if(Array.isArray(d.prizes)&&d.prizes.length){$("earned").textContent=fa(d.prizes.reduce((s,p)=>s+Number(p.amount||p.reward||0),0))+" USDC";$("earnedNote").textContent="جایزه ثبت‌شده";}else{$("earned").textContent="۰ USDC";$("earnedNote").textContent="هنوز جایزه‌ای ثبت نشده";}
+ }catch(e){$("submitted").textContent="—";$("wins").textContent="—";$("earned").textContent="—";$("earnedNote").textContent="گزارش ارسال‌ها هنوز آماده نیست"}
+}
+async function runs(){
+ try{
+  const r=await fetch(selectedUrl+"?t="+Date.now(),{cache:"no-store"});if(!r.ok)throw Error("وضعیت Agent هنوز منتشر نشده است");
+  const d=await r.json();$("actions").href="https://github.com/"+CFG.repo+"/actions";
+  const stage=String(d.stage||"").toLowerCase(), title=d.bounty_title||d.bounty_slug||"هیچ بونتی در حال کار نیست";$("currentBounty").textContent=title;
+  const map={selected:2,building:2,build:2,qa:3,testing:3,submitted:5,waiting:5,monitoring:5,failed:2},active=map[stage]||0;
+  for(let i=1;i<=5;i++){const e=$("stage"+i);const done=active?i<active:false;e.textContent=done?"✅":"⬜";e.className=done?"ok":"warn";}
+  if(stage==="waiting"){for(let i=1;i<=5;i++){$("stage"+i).textContent="✅";$("stage"+i).className="ok";}} else if(active){$("stage"+active).textContent="🔵";$("stage"+active).className="run";}
+  $("current").textContent=d.stage_fa||({selected:"بونتی انتخاب شد؛ آماده‌سازی و ساخت راه‌حل",building:"در حال ساخت راه‌حل…",qa:"در حال آزمایش و کنترل کیفیت…",submitted:"بونتی ارسال شد؛ منتظر داوری…",waiting:"منتظر داوری…",failed:"اجرای بونتی متوقف شد؛ خطا باید بررسی شود",no_eligible_bounty:"هیچ بونتی واجد شرایط نبود"}[stage]||"در حال اجرای Agent…");
+  $("agentBadge").textContent=stage==="waiting"?"منتظر داوری":stage==="failed"?"متوقف شد":stage==="no_eligible_bounty"?"بدون بونتی":"در حال اجرا";$("agentBadge").className="status "+(stage==="waiting"?"warn":stage==="failed"?"bad":stage==="no_eligible_bounty"?"warn":"run");
+  $("currentNote").textContent=(d.updated_at||d.selected_at)?"آخرین بروزرسانی: "+new Date(d.updated_at||d.selected_at).toLocaleString("fa-IR"):(d.error||"وضعیت زنده Agent");
+  $("technical").textContent=(d.run_id?"اجرای #"+d.run_id+" · ":"")+(d.error?"خطا: "+d.error:"وضعیت از داشبورد Agent خوانده شد؛ بدون وابستگی به GitHub API.");
+  $("steps").innerHTML='<div class="step"><span>وضعیت زنده Agent</span><b class="ok">✓</b></div><div class="step"><span>شناسه اجرا</span><b>'+(d.run_id||"—")+'</b></div>';
+ }catch(e){$("current").textContent="وضعیت Agent فعلاً منتشر نشده است";$("agentBadge").textContent="در انتظار بروزرسانی";$("agentBadge").className="status warn";$("currentNote").textContent=e.message}
+}
+async function refresh(){await Promise.all([wallet(),scanStats(),submissions(),runs()])}
+$("actions").href="https://github.com/"+CFG.repo+"/actions";refresh();setInterval(refresh,20000);
+</script></body></html>
