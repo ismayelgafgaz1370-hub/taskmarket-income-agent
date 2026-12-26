@@ -12,7 +12,7 @@ function save(path,data){
 }
 
 function executeTask(state,statePath){
-  if(!state?.task_id||state.status==="paid_or_settled") return;
+  if(!state?.task_id||["paid_or_settled","submitted","submitted_waiting_review"].includes(state.status)) return;
 
   const network=state.network??"base";
   function stage(stage,fa,extra={}){
