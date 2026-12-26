@@ -9,6 +9,31 @@ const MIN_BOUNTY = "0.01";
 const MODEL = process.env.OPENCODE_MODEL || "opencode/big-pickle";
 const WORK_ROOT = join(tmpdir(), "maymani2-work");
 const STATE_FILE = join(WORK_ROOT, "state.json");
+const DASHBOARD_STATE_FILE = join(process.cwd(), "dashboard", "agent-status.json");
+let pendingRef = new Map();
+
+function pendingSnapshot() {
+  return [...pendingRef.entries()].map(([taskId, item]) => ({
+    task_id: taskId,
+    mode: item.mode,
+    title: item.title,
+    reward_usd: item.reward_usd,
+    status: "waiting_for_review_or_payment"
+  }));
+}
+
+function loadPending() {
+  try {
+    const raw = JSON.parse(readFileSync(DASHBOARD_STATE_FILE, "utf8"));
+    const items = Array.isArray(raw?.pending_tasks) ? raw.pending_tasks : [];
+    return new Map(items.filter(x => x?.task_id).map(x => [
+      x.task_id,
+      { mode: x.mode || "bounty", title: x.title || null, reward_usd: Number(x.reward_usd || 0) }
+    ]));
+  } catch {
+    return new Map();
+  }
+}
 
 function taskTitle(task) {
   const raw = task?.title || task?.name || task?.description || "";
@@ -47,6 +72,8 @@ function saveState(state) {
     task_title: state.title || null,
     display_title: taskTitle({ title: state.title }) || null,
     reward_usd: state.reward_usd ?? null,
+    pending_tasks: pendingSnapshot(),
+    pending_count: pendingRef.size,
     updatedAt: new Date().toISOString()
   }, null, 2));
 }
@@ -366,7 +393,8 @@ async function workBounty(task, pending) {
 
 async function main() {
   console.log(`مایمانی ۲ worker started: network=${NETWORK}, interval=5s, bountyMin=${MIN_BOUNTY}`);
-  const pending = new Map();
+  const pending = loadPending();
+  pendingRef = pending;
   let baselineBalance = 0;
   try { baselineBalance = walletBalance(); } catch {}
 
