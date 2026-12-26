@@ -4,7 +4,7 @@
   "title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
   "reward_usd": 5,
   "phase": "working",
-  "current_action": "These were to have an enormous impact, not only because they were associated with Constantine, but also because, as in so many other areas, the decisions taken by Constantine (or in his name) were to have great significance for centuries to come. One of the main issues was the shape that Christian churches were to take, since there was not, apparently, a tradition of monumental church buildings when Constantine decided to help the Christian church build a series of truly spectacular structures. The main form that these",
+  "current_action": "ERROR: No matching distribution found for misaki>=0.7.16",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x2798981204004ccc1fad2b0b89e2ca9190e64cac0083d436452e279cd49f8896",
@@ -13,52 +13,52 @@
   "display_title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
   "activity_log": [
     {
-      "time": "2026-12-26T19:08:04.503Z",
-      "message": "import soundfile as sf"
-    },
-    {
-      "time": "2026-12-26T19:08:04.503Z",
-      "message": "import torch"
-    },
-    {
-      "time": "2026-12-26T19:08:04.503Z",
-      "message": "# 🇺🇸 'a' => American English, 🇬🇧 'b' => British English"
-    },
-    {
-      "time": "2026-12-26T19:08:04.504Z",
-      "message": "# 🇯🇵 'j' => Japanese: pip install misaki[ja]"
-    },
-    {
-      "time": "2026-12-26T19:08:04.504Z",
-      "message": "# 🇨🇳 'z' => Mandarin Chinese: pip install misaki[zh]"
-    },
-    {
-      "time": "2026-12-26T19:08:04.504Z",
-      "message": "pipeline = KPipeline(lang_code='a') # <= make sure lang_code matches voice"
-    },
-    {
-      "time": "2026-12-26T19:08:04.504Z",
-      "message": "# This text is for demonstration purposes only, unseen during training"
-    },
-    {
-      "time": "2026-12-26T19:08:04.505Z",
-      "message": "text = '''"
-    },
-    {
-      "time": "2026-12-26T19:08:04.505Z",
-      "message": "The sky above the port was the color of television, tuned to a dead channel."
-    },
-    {
-      "time": "2026-12-26T19:08:04.505Z",
-      "message": "\"It's not like I'm using,\" Case heard someone say, as he shouldered his way through the crowd around the door of the Chat. \"It's like my body's developed this massive drug deficiency.\""
-    },
-    {
-      "time": "2026-12-26T19:08:04.505Z",
-      "message": "It was a Sprawl voice and a Sprawl joke. The Chatsubo was a bar for professional expatriates; you could drink there for a week and never hear two words in Japanese."
-    },
-    {
       "time": "2026-12-26T19:08:04.506Z",
       "message": "These were to have an enormous impact, not only because they were associated with Constantine, but also because, as in so many other areas, the decisions taken by Constantine (or in his name) were to have great significance for centuries to come. One of the main issues was the shape that Christian churches were to take, since there was not, apparently, a tradition of monumental church buildings when Constantine decided to help the Christian church build a series of truly spectacular structures. "
+    },
+    {
+      "time": "2026-12-26T19:08:08.379Z",
+      "message": "Trying lean manual install of `kokoro` runtime deps (avoiding the NumPy 1.26 pin incompatible with Python 3.14)."
+    },
+    {
+      "time": "2026-12-26T19:08:09.038Z",
+      "message": "$ python3 -m pip install --quiet --no-deps /tmp/opencode/kokoro_dl/kokoro-0.7.16-py3-none-any.whl && python3 -m pip install --quiet huggingface-hub loguru \"misaki[en]>=0.7.16\" transformers && python3 -c \""
+    },
+    {
+      "time": "2026-12-26T19:08:09.039Z",
+      "message": "import kokoro, misaki"
+    },
+    {
+      "time": "2026-12-26T19:08:09.041Z",
+      "message": "print('kokoro ok, misaki', misaki.__version__ if hasattr(misaki,'__version__') else '?')"
+    },
+    {
+      "time": "2026-12-26T19:08:09.042Z",
+      "message": "from misaki import en"
+    },
+    {
+      "time": "2026-12-26T19:08:09.042Z",
+      "message": "g2p = en.G2P(trf=False, british=False, fallback=None)"
+    },
+    {
+      "time": "2026-12-26T19:08:09.042Z",
+      "message": "print('g2p ok', g2p('Hello world.'))"
+    },
+    {
+      "time": "2026-12-26T19:08:09.043Z",
+      "message": "\""
+    },
+    {
+      "time": "2026-12-26T19:08:09.043Z",
+      "message": "ERROR: Ignored the following versions that require a different python version: 0.7.10 Requires-Python <3.13,>=3.8; 0.7.11 Requires-Python <3.13,>=3.8; 0.7.12 Requires-Python <3.13,>=3.8; 0.7.13 Requires-Python <3.13,>=3.8; 0.7.14 Requires-Python <3.13,>=3.8; 0.7.15 Requires-Python <3.13,>=3.8; 0.7.16 Requires-Python <3.13,>=3.8; 0.7.17 Requires-Python <3.13,>=3.8; 0.7.5 Requires-Python <3.13,>=3.8; 0.7.6 Requires-Python <3.13,>=3.8; 0.7.7 Requires-Python <3.13,>=3.8; 0.7.8 Requires-Python <3.13,"
+    },
+    {
+      "time": "2026-12-26T19:08:09.043Z",
+      "message": "ERROR: Could not find a version that satisfies the requirement misaki>=0.7.16 (from versions: 0.1.0, 0.3.0, 0.3.5, 0.3.9, 0.4.0, 0.4.4, 0.4.5, 0.4.6, 0.4.7, 0.4.8, 0.4.9, 0.5.0, 0.5.1, 0.5.2, 0.5.3, 0.5.4, 0.5.5, 0.5.6, 0.5.7, 0.5.8, 0.5.9, 0.6.0, 0.6.1, 0.6.2, 0.6.3, 0.6.4, 0.6.5, 0.6.6, 0.6.7, 0.7.0, 0.7.1, 0.7.2, 0.7.3, 0.7.4)"
+    },
+    {
+      "time": "2026-12-26T19:08:09.043Z",
+      "message": "ERROR: No matching distribution found for misaki>=0.7.16"
     }
   ],
   "pending_tasks": [
@@ -75,5 +75,5 @@
     "0xb785a628fdcd534ffe5221f89a41c4a5df45480f367e97b0f2b558f32e785a8f",
     "0x58493eed2040a50698a5f218e82d3df94dbaa1ff7934a94a5d7d50544e5bc545"
   ],
-  "updatedAt": "2026-12-26T19:08:04.506Z"
+  "updatedAt": "2026-12-26T19:08:09.043Z"
 }
