@@ -4,7 +4,7 @@
   "title": "🎄 A Myceli Christmas",
   "reward_usd": 5,
   "phase": "working",
-  "current_action": "Node.js v22.24.0",
+  "current_action": "AudioClassificationPipeline, AutoImageProcessor, AutoModelForImageTextToText, AutoProcessor, AutomaticSpeechRecognitionPipeline, BackgroundRemovalPipeline, BitImageProcessor, CHMv2ImageProcessor, CLIPImageProcessor, ChatterboxProcessor, ClassifierFreeGuidanceLogitsProcessor, CohereAsrProcessor, ConvNextImageProcessor, DINOv3ViTImageProcessor, DPTImageProcessor, DeiTImageProcessor, DepthEstimationPipeline, DetrImageProcessor, DocumentQuestionAnsweringPipeline, DonutImageProcessor, EfficientNetImageProcessor, EmbeddingGemma2Processor, EmbeddingGemma2VideoProcessor, FeatureExtractionPipeline, FillMaskPipeline, Florence2Processor, ForcedBOSTokenLogitsProcessor, ForcedEOSTokenLogitsProcessor, Gemma3ImageProcessor, Gemma3Processor, Gemma3nProcessor, Gemma4ImageProcessor, Gemma4Processor, Glm46VImageProcessor, Glm46VProcessor, GraniteSpeechProcessor, GroundingDinoImageProcessor, GroundingDinoProcessor, Idefics3ImageProcessor, Idefics3Processor, ImageClassificationPipeline, ImageFeatureExtractionPipeline, ImageProcessor, ImageSegmentationPipeline, ImageToImagePipeline, ImageToTextPipeline, JinaCLIPImageProcessor, JinaCLIPProcessor, Lfm2VlImageProcessor, Lfm2VlProcessor, Lfm3VlImageProcessor, Lfm3VlProcessor, LlavaOnevisionImageProcessor, LlavaProcessor, LogitsProcessor, LogitsProcessorList, Mask2FormerImageProcessor, MaskFormerImageProcessor, MgpstrProcessor, MinLengthLogitsProcessor, MinNewTokensLengthLogitsProcessor, MobileNetV1ImageProcessor, MobileNetV2ImageProcessor, MobileNetV3ImageProcessor, MobileNetV4ImageProcessor, MobileViTImageProcessor, MoonshineProcessor, NoBadWordsLogitsProcessor, NoRepeatNGramLogitsProcessor, NougatImageProcessor, ObjectDetectionPipeline, OwlViTImageProcessor, OwlViTProcessor, Owlv2ImageProcessor, PaliGemmaProcessor, Phi3VImageProcessor, Phi3VProcessor, PixtralImageProcessor, PixtralProcessor, Processor, PvtImageProcessor, PyAnnoteProcessor, QuestionAnsweringPipeline, Qwen2VLImageProcessor, Qwen2VLProcessor, Qwen2_5_VLProcessor, Qwen3VLProcessor, RTDetrImageProcessor, RepetitionPenaltyLogitsProcessor, Sam2ImageProcessor, Sam2Processor, Sam2VideoProcessor, Sam3ImageProcessor, SamImageProcessor, SamProcessor, SapiensImageProcessor, SegformerImageProcessor, SiglipImageProcessor, SmolVLMForConditionalGeneration, SmolVLMImageProcessor, SmolVLMProcessor, SpeechT5Processor, SummarizationPipeline, SuppressTokensAtBeginLogitsProcessor, SuppressTokensLogitsProcessor, Swin2SRImageProcessor, Text2TextGenerationPipeline, TextClassificationPipeline, TextGenerationPipeline, TextToAudioPipeline, TokenClassificationPipeline, TranslationPipeline, UltravoxProcessor, VLChatProcessor, VLMImageProcessor, ViTImageProcessor, VitMatteImageProcessor, VitPoseImageProcessor, VoxtralProcessor, VoxtralRealtimeProcessor, Wav2Vec2Processor, Wav2Vec2ProcessorWithLM, WhisperProcessor, WhisperTimeStampLogitsProcessor, YolosImageProcessor, ZeroShotAudioClassificationPipeline, ZeroShotClassificationPipeline, ZeroShotImageClassificationPipeline, ZeroShotObjectDetectionPipeline, pipeline",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0xb785a628fdcd534ffe5221f89a41c4a5df45480f367e97b0f2b558f32e785a8f",
@@ -12,38 +12,6 @@
   "task_title": "🎄 A Myceli Christmas",
   "display_title": "🎄 A Myceli Christmas",
   "activity_log": [
-    {
-      "time": "2026-12-26T18:15:31.797Z",
-      "message": "file:///home/runner/work/taskmarket-income-agent/taskmarket-income-agent/node_modules/@huggingface/transformers/dist/transformers.node.mjs:34759"
-    },
-    {
-      "time": "2026-12-26T18:15:31.798Z",
-      "message": "throw Error(`Unsupported pipeline: ${task}. Must be one of [${Object.keys(SUPPORTED_TASKS)}]`);"
-    },
-    {
-      "time": "2026-12-26T18:15:31.798Z",
-      "message": "^"
-    },
-    {
-      "time": "2026-12-26T18:15:31.799Z",
-      "message": "Error: Unsupported pipeline: image-text-to-text. Must be one of [text-classification,token-classification,question-answering,fill-mask,summarization,translation,text2text-generation,text-generation,zero-shot-classification,audio-classification,zero-shot-audio-classification,automatic-speech-recognition,text-to-audio,image-to-text,image-classification,image-segmentation,background-removal,zero-shot-image-classification,object-detection,zero-shot-object-detection,document-question-answering,image-"
-    },
-    {
-      "time": "2026-12-26T18:15:31.799Z",
-      "message": "at pipeline (file:///home/runner/work/taskmarket-income-agent/taskmarket-income-agent/node_modules/@huggingface/transformers/dist/transformers.node.mjs:34759:11)"
-    },
-    {
-      "time": "2026-12-26T18:15:31.800Z",
-      "message": "at file:///home/runner/work/taskmarket-income-agent/taskmarket-income-agent/[eval1]:3:21"
-    },
-    {
-      "time": "2026-12-26T18:15:31.800Z",
-      "message": "at ModuleJob.run (node:internal/modules/esm/module_job:343:25)"
-    },
-    {
-      "time": "2026-12-26T18:15:31.801Z",
-      "message": "at process.processTicksAndRejections (node:internal/process/task_queues:103:5)"
-    },
     {
       "time": "2026-12-26T18:15:31.801Z",
       "message": "at async onImport.tracePromise.__proto__ (node:internal/modules/esm/loader:282:26)"
@@ -59,6 +27,38 @@
     {
       "time": "2026-12-26T18:15:31.803Z",
       "message": "Node.js v22.24.0"
+    },
+    {
+      "time": "2026-12-26T18:15:35.084Z",
+      "message": "$ node -e \"console.log(require('./node_modules/@huggingface/transformers/package.json').version)\"; npm install --silent @huggingface/transformers@latest 2>&1 | tail -3; node -e \"console.log(require('./node_modules/@huggingface/transformers/package.json').version)\""
+    },
+    {
+      "time": "2026-12-26T18:15:35.084Z",
+      "message": "4.3.2"
+    },
+    {
+      "time": "2026-12-26T18:15:35.085Z",
+      "message": "4.3.2"
+    },
+    {
+      "time": "2026-12-26T18:15:38.114Z",
+      "message": "$ node --input-type=module - <<'JS'"
+    },
+    {
+      "time": "2026-12-26T18:15:38.114Z",
+      "message": "import * as m from '@huggingface/transformers';"
+    },
+    {
+      "time": "2026-12-26T18:15:38.115Z",
+      "message": "console.log(Object.keys(m).filter(k=>/SmolVLM|ImageText|processor|Pipeline/i.test(k)).join(', '));"
+    },
+    {
+      "time": "2026-12-26T18:15:38.116Z",
+      "message": "JS"
+    },
+    {
+      "time": "2026-12-26T18:15:38.116Z",
+      "message": "AudioClassificationPipeline, AutoImageProcessor, AutoModelForImageTextToText, AutoProcessor, AutomaticSpeechRecognitionPipeline, BackgroundRemovalPipeline, BitImageProcessor, CHMv2ImageProcessor, CLIPImageProcessor, ChatterboxProcessor, ClassifierFreeGuidanceLogitsProcessor, CohereAsrProcessor, ConvNextImageProcessor, DINOv3ViTImageProcessor, DPTImageProcessor, DeiTImageProcessor, DepthEstimationPipeline, DetrImageProcessor, DocumentQuestionAnsweringPipeline, DonutImageProcessor, EfficientNetIma"
     }
   ],
   "pending_tasks": [
@@ -72,5 +72,5 @@
   ],
   "pending_count": 1,
   "failed_bounties": [],
-  "updatedAt": "2026-12-26T18:15:31.803Z"
+  "updatedAt": "2026-12-26T18:15:38.116Z"
 }
