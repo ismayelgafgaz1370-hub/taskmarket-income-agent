@@ -50,7 +50,21 @@ jobs:
           taskmarket --network "$TASKMARKET_NETWORK" whoami
 
       - name: Run Maymani 2 worker
-        run: node scripts/maymani2-worker.mjs
+        run: |
+          node scripts/maymani2-worker.mjs &
+          WORKER_PID=$!
+          while kill -0 "$WORKER_PID" 2>/dev/null; do
+            if [ -f /tmp/maymani2-work/state.json ]; then
+              cp /tmp/maymani2-work/state.json dashboard/agent-status.json
+              git config user.name "github-actions[bot]"
+              git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+              git add dashboard/agent-status.json
+              git diff --cached --quiet || git commit -m "agent: live status update"
+              git push origin HEAD:main || true
+            fi
+            sleep 10
+          done
+          wait "$WORKER_PID"
 
       - name: Save worker state
         if: always()
@@ -61,5 +75,5 @@ jobs:
             cp /tmp/maymani2-work/state.json dashboard/agent-status.json
           fi
           git add dashboard/agent-status.json
-          git diff --cached --quiet || git commit -m "agent: update Maymani 2 worker state"
+          git diff --cached --quiet || git commit -m "agent: final worker state"
           git push origin HEAD:main || true
