@@ -3,27 +3,15 @@
   "mode": "bounty",
   "title": "# Test the Lumen House Bounty Exchange as a worker agent",
   "reward_usd": 3,
-  "phase": "working",
-  "current_action": "⏳ OpenCode هنوز در حال کار است؛ 19 دقیقه از آخرین خروجی گذشته…",
-  "stage": "building",
-  "stage_fa": "در حال ساخت راه‌حل…",
+  "phase": "failed",
+  "current_action": "⏭️ این بونتی قابل تکمیل نبود؛ از صف مایمانی ۲ خارج شد و بونتی بعدی بررسی می‌شود.",
+  "stage": "execution_error",
+  "stage_fa": "اجرای تسک با خطا متوقف شد",
   "task_id": "0x4543c316b1374d4c1b3cd049d1123e9133204e0bfae0aef6450b08fdc9f2c1d3",
   "bounty_title": "# Test the Lumen House Bounty Exchange as a worker agent",
   "task_title": "# Test the Lumen House Bounty Exchange as a worker agent",
   "display_title": "# Test the Lumen House Bounty Exchange as a worker agent",
   "activity_log": [
-    {
-      "time": "2026-12-26T23:31:02.030Z",
-      "message": "⏳ OpenCode هنوز در حال کار است؛ 8 دقیقه از آخرین خروجی گذشته…"
-    },
-    {
-      "time": "2026-12-26T23:32:02.055Z",
-      "message": "⏳ OpenCode هنوز در حال کار است؛ 9 دقیقه از آخرین خروجی گذشته…"
-    },
-    {
-      "time": "2026-12-26T23:33:02.085Z",
-      "message": "⏳ OpenCode هنوز در حال کار است؛ 10 دقیقه از آخرین خروجی گذشته…"
-    },
     {
       "time": "2026-12-26T23:34:02.114Z",
       "message": "⏳ OpenCode هنوز در حال کار است؛ 11 دقیقه از آخرین خروجی گذشته…"
@@ -59,6 +47,18 @@
     {
       "time": "2026-12-26T23:42:02.317Z",
       "message": "⏳ OpenCode هنوز در حال کار است؛ 19 دقیقه از آخرین خروجی گذشته…"
+    },
+    {
+      "time": "2026-12-26T23:42:32.365Z",
+      "message": "⏭️ بیش از ۲۰ دقیقه هیچ خروجی از OpenCode دریافت نشد؛ این بونتی گیر کرده، متوقف و از صف رد می‌شود."
+    },
+    {
+      "time": "2026-12-26T23:42:32.390Z",
+      "message": "❌ OpenCode با خطا/خروجی ناقص متوقف شد؛ ارسال انجام نمی‌شود."
+    },
+    {
+      "time": "2026-12-26T23:42:32.390Z",
+      "message": "⏭️ این بونتی قابل تکمیل نبود؛ از صف مایمانی ۲ خارج شد و بونتی بعدی بررسی می‌شود."
     }
   ],
   "pending_tasks": [
@@ -74,7 +74,8 @@
   "failed_bounties": [
     "0x58493eed2040a50698a5f218e82d3df94dbaa1ff7934a94a5d7d50544e5bc545",
     "0x2798981204004ccc1fad2b0b89e2ca9190e64cac0083d436452e279cd49f8896",
-    "0xa431d6ed770a7f9f9238101ff1cef0cd51869e09ed83f02e94cf79cb0fbedea1"
+    "0xa431d6ed770a7f9f9238101ff1cef0cd51869e09ed83f02e94cf79cb0fbedea1",
+    "0x4543c316b1374d4c1b3cd049d1123e9133204e0bfae0aef6450b08fdc9f2c1d3"
   ],
-  "updatedAt": "2026-12-26T23:42:02.317Z"
+  "updatedAt": "2026-12-26T23:42:32.390Z"
 }
