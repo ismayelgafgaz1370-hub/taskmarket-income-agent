@@ -25,7 +25,15 @@ function pendingSnapshot() {
 function loadPending() {
   try {
     const raw = JSON.parse(readFileSync(DASHBOARD_STATE_FILE, "utf8"));
-    const items = Array.isArray(raw?.pending_tasks) ? raw.pending_tasks : [];
+    let items = Array.isArray(raw?.pending_tasks) ? raw.pending_tasks : [];
+    if (!items.length) {
+      try {
+        const submitted = JSON.parse(readFileSync(join(process.cwd(), "dashboard", "submitted-tasks.json"), "utf8"));
+        items = Array.isArray(submitted) ? submitted
+          .filter(x => !["won","winner","paid","rewarded","rejected","failed","cancelled"].includes(String(x?.status || "").toLowerCase()))
+          .map(x => ({ task_id:x.task_id, mode:x.mode || "bounty", title:x.title || x.name || null, reward_usd:Number(x.reward_usd || 0) })) : [];
+      } catch {}
+    }
     return new Map(items.filter(x => x?.task_id).map(x => [
       x.task_id,
       { mode: x.mode || "bounty", title: x.title || null, reward_usd: Number(x.reward_usd || 0) }
