@@ -4,7 +4,7 @@
   "title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
   "reward_usd": 5,
   "phase": "working",
-  "current_action": "-rw-r--r-- 1 runner runner 328K Dec 26 21:54 tts_000_welcome_to_the_local_audio_suite__ev.wav",
+  "current_action": "\"music\": \"dsp-music-v1\",",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x2798981204004ccc1fad2b0b89e2ca9190e64cac0083d436452e279cd49f8896",
@@ -13,52 +13,52 @@
   "display_title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
   "activity_log": [
     {
-      "time": "2026-12-26T21:57:08.303Z",
-      "message": "⏳ OpenCode هنوز در حال کار است؛ 0 دقیقه از آخرین خروجی گذشته…"
+      "time": "2026-12-26T21:57:20.080Z",
+      "message": "==================================================================="
     },
     {
-      "time": "2026-12-26T21:57:11.220Z",
-      "message": "$ cd /home/runner/work/taskmarket-income-agent/taskmarket-income-agent/audio_suite && python3 -m pytest -q && ls -lh samples/outputs"
+      "time": "2026-12-26T21:57:20.081Z",
+      "message": "--- /home/runner/work/taskmarket-income-agent/taskmarket-income-agent/audio_suite/src/audio_suite/cli.py"
     },
     {
-      "time": "2026-12-26T21:57:11.220Z",
-      "message": ".............                                                            [100%]"
+      "time": "2026-12-26T21:57:20.081Z",
+      "message": "+++ /home/runner/work/taskmarket-income-agent/taskmarket-income-agent/audio_suite/src/audio_suite/cli.py"
     },
     {
-      "time": "2026-12-26T21:57:11.221Z",
-      "message": "13 passed in 4.14s"
+      "time": "2026-12-26T21:57:20.081Z",
+      "message": "@@ -13,9 +13,9 @@"
     },
     {
-      "time": "2026-12-26T21:57:11.221Z",
-      "message": "total 7.7M"
+      "time": "2026-12-26T21:57:20.081Z",
+      "message": "import numpy as np"
     },
     {
-      "time": "2026-12-26T21:57:11.221Z",
-      "message": "-rw-r--r-- 1 runner runner 7.8K Dec 26 21:54 manifest.json"
+      "time": "2026-12-26T21:57:20.081Z",
+      "message": "import soundfile as sf"
     },
     {
-      "time": "2026-12-26T21:57:11.221Z",
-      "message": "-rw-r--r-- 1 runner runner 6.3M Dec 26 21:54 music_001_warm_lo-fi_chill_study_beat_with_sof.wav"
+      "time": "2026-12-26T21:57:20.081Z",
+      "message": "from . import backends, batch, loudness"
     },
     {
-      "time": "2026-12-26T21:57:11.221Z",
-      "message": "-rw-r--r-- 1 runner runner 538K Dec 26 21:54 music_002_warm_lo-fi_chill_study_beat_with_sof.mp3"
+      "time": "2026-12-26T21:57:20.082Z",
+      "message": "-from .models import MODELS, ModelError, models_for_pipeline"
     },
     {
-      "time": "2026-12-26T21:57:11.221Z",
-      "message": "-rw-r--r-- 1 runner runner 141K Dec 26 21:54 sfx_003_bright_magical_notification_chime_wi.wav"
+      "time": "2026-12-26T21:57:20.082Z",
+      "message": "+from .models import MODELS, ModelError, get_model, models_for_pipeline"
     },
     {
-      "time": "2026-12-26T21:57:11.222Z",
-      "message": "-rw-r--r-- 1 runner runner 211K Dec 26 21:54 sfx_004_cinematic_low_impact_boom_with_a_sho.wav"
+      "time": "2026-12-26T21:57:20.082Z",
+      "message": "PIPELINE_DEFAULTS = {"
     },
     {
-      "time": "2026-12-26T21:57:11.222Z",
-      "message": "-rw-r--r-- 1 runner runner 169K Dec 26 21:54 sfx_005_quick_airy_whoosh_sweep_passing_by.wav"
+      "time": "2026-12-26T21:57:20.082Z",
+      "message": "\"tts\": \"kokoro-82m-v1.0-onnx\","
     },
     {
-      "time": "2026-12-26T21:57:11.222Z",
-      "message": "-rw-r--r-- 1 runner runner 328K Dec 26 21:54 tts_000_welcome_to_the_local_audio_suite__ev.wav"
+      "time": "2026-12-26T21:57:20.083Z",
+      "message": "\"music\": \"dsp-music-v1\","
     }
   ],
   "pending_tasks": [
@@ -74,5 +74,5 @@
   "failed_bounties": [
     "0x58493eed2040a50698a5f218e82d3df94dbaa1ff7934a94a5d7d50544e5bc545"
   ],
-  "updatedAt": "2026-12-26T21:57:11.222Z"
+  "updatedAt": "2026-12-26T21:57:20.083Z"
 }
