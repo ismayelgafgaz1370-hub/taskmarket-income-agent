@@ -76,7 +76,7 @@ details{margin-top:10px}summary{cursor:pointer;color:#aab3c2;font-size:13px}
 <div class="grid" style="margin-top:10px">
 <section class="card"><div class="label">👛 کیف پول Agent</div><div id="balance" class="value" style="font-size:18px">—</div><div id="balanceStatus" class="small" style="margin-top:6px">—</div><div id="walletUpdated" class="small" style="margin-top:6px">—</div></section><section class="card"><div class="label">💸 موجودی آزاد و قابل برداشت</div><div id="withdrawable" class="value" style="font-size:18px">—</div><div id="withdrawableStatus" class="small" style="margin-top:6px">در حال بررسی…</div></section>
 <section class="card"><div class="label">📍 آدرس کیف پول</div><div class="addrbox"><div id="wallet" class="small"></div><button onclick="copyText(CFG.wallet,'walletMsg')">📋 کپی</button></div><div style="margin-top:8px"><a id="solscanWallet" target="_blank" rel="noopener"><button type="button">🔎 مشاهده در Solscan</button></a></div><div id="walletMsg" class="small" style="margin-top:6px"></div></section>
-<section class="card"><div class="label">💳 کیف پول مقصد جایزه</div><div id="payout" class="small"></div><div style="margin-top:8px"><button onclick="copyText(CFG.payout,'payoutMsg')">📋 کپی آدرس مقصد</button></div><div id="payoutMsg" class="small" style="margin-top:6px"></div></section>
+<section class="card"><div class="label">💳 آدرس برداشت</div><div id="withdrawAddress" class="small">در حال بررسی…</div><div id="withdrawStatus" class="small" style="margin-top:7px">—</div><div style="margin-top:8px"><a id="withdrawActions" target="_blank"><button type="button">💸 مدیریت برداشت</button></a></div></section>
 </div>
 
 <details class="card" style="margin-top:10px">
@@ -98,7 +98,12 @@ async function wallet(){
  let liveWallet=CFG.wallet;
  try{const r=await fetch(CFG.status+"?t="+Date.now(),{cache:"no-store"});if(!r.ok)throw Error("status "+r.status);const d=await r.json();const sol=d.sol==null?null:Number(d.sol),usdc=d.usdc==null?null:Number(d.usdc);window.__walletUsdc=usdc;updateMoneyFlow();const txt=sol==null?"نامشخص":sol.toFixed(6)+" SOL";const ut=usdc==null?"نامشخص":usdc.toFixed(2)+" USDC";$("balance").textContent=txt+" · "+ut;const freeUsdc=usdc===null?null:Math.max(0,usdc);$("withdrawable").textContent=freeUsdc===null?"نامشخص":freeUsdc.toFixed(2)+" USDC";$("withdrawableStatus").textContent=freeUsdc===null?"وضعیت موجودی آزاد مشخص نیست":freeUsdc>0?"🟢 پرداخت آزاد شده و قابل برداشت است":"🟡 هنوز موجودی آزاد قابل برداشت ثبت نشده";$("withdrawableStatus").className="small "+(freeUsdc===null?"warn":freeUsdc>0?"ok":"warn");$("balanceStatus").textContent=d.error?"آخرین دریافت موجودی ناموفق بود؛ تلاش بعدی در چرخه بعدی انجام می‌شود.":"موجودی از وضعیت کیف پول Agent خوانده شد ✓";$("balanceStatus").className="small "+(d.error?"warn":"ok");$("walletUpdated").textContent=d.updated_at?"آخرین بروزرسانی: "+new Date(d.updated_at).toLocaleString("fa-IR"):"—";liveWallet=d.wallet||CFG.wallet;
  }catch(e){$("balance").textContent="نامشخص";$("balanceStatus").textContent=e.message;$("balanceStatus").className="small bad"}
- $("wallet").textContent=liveWallet||"هنوز تنظیم نشده";$("payout").textContent=CFG.payout||"هنوز تنظیم نشده";$("solscanWallet").href=liveWallet?"https://solscan.io/account/"+liveWallet:"#";
+ $("wallet").textContent=liveWallet||"هنوز تنظیم نشده";
+ $("withdrawAddress").textContent=d?.withdrawal_address||"از Taskmarket خوانده نشده؛ برای تنظیم، بخش برداشت را اجرا کنید.";
+ $("withdrawStatus").textContent=d?.withdrawal_address?"🟢 آدرس برداشت ثبت شده است":"🟡 هنوز آدرس برداشت ثبت نشده";
+ $("withdrawStatus").className="small "+(d?.withdrawal_address?"ok":"warn");
+ $("withdrawActions").href="https://github.com/"+CFG.repo+"/actions/workflows/withdraw.yml";
+ $("solscanWallet").href=liveWallet?"https://basescan.org/address/"+liveWallet:"#";
 }
 async function scanStats(){
  try{const r=await fetch(CFG.scan+"?t="+Date.now(),{cache:"no-store"});if(!r.ok)throw Error();const d=await r.json();$("scanned").textContent=fa(d.scanned);$("eligible").textContent=fa(d.eligible);const x=d.rejected||{};$("entryFee").textContent=fa(x.entry_fee_due??d.entry_fee_due);$("notAccepting").textContent=fa(x.not_accepting_submissions??d.not_accepting_submissions);$("manual").textContent=stat(x.manual_identity_or_physical??d.manual_identity_or_physical);$("quota").textContent=stat(x.quota_closed??d.quota_closed);$("scanUpdated").textContent=d.generatedAt?"آخرین بروزرسانی: "+new Date(d.generatedAt).toLocaleString("fa-IR"):"—";
