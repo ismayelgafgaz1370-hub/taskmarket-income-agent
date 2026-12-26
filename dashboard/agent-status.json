@@ -4,7 +4,7 @@
   "title": "🎄 A Myceli Christmas",
   "reward_usd": 5,
   "phase": "working",
-  "current_action": "Invalid username or password.",
+  "current_action": "ratelimit: \"resolvers\";r=2999;t=272",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0xb785a628fdcd534ffe5221f89a41c4a5df45480f367e97b0f2b558f32e785a8f",
@@ -13,52 +13,52 @@
   "display_title": "🎄 A Myceli Christmas",
   "activity_log": [
     {
-      "time": "2026-12-26T18:12:01.942Z",
-      "message": "Xenova/blip-image-captioning-base ERR 401 Client Error. (Request ID: Root=1-6b300371-14fc345d5f5283ad597c5036;f103c9cb-baa1-465c-84fd-72efb8baed31)"
-    },
-    {
-      "time": "2026-12-26T18:12:01.943Z",
-      "message": "Repository Not Found for url: https://huggingface.co/api/models/Xenova/blip-image-captioning-base/tree/main?recursive=true&expand=false."
-    },
-    {
-      "time": "2026-12-26T18:12:01.943Z",
-      "message": "Please make sure you specified the correct `repo_id` and `repo_type`."
-    },
-    {
-      "time": "2026-12-26T18:12:01.944Z",
-      "message": "If you are trying to access a private or gated repo, make sure you are authenticated and your token has the required permissions."
-    },
-    {
-      "time": "2026-12-26T18:12:01.944Z",
-      "message": "For more details, see https://huggingface.co/docs/huggingface_hub/authentication"
-    },
-    {
-      "time": "2026-12-26T18:12:01.945Z",
-      "message": "Invalid username or password."
-    },
-    {
-      "time": "2026-12-26T18:12:01.945Z",
-      "message": "onnx-community/SmolVLM-256M-Instruct-onnx ERR 401 Client Error. (Request ID: Root=1-6b300371-2804589b77ad05f86d92057f;1081d5de-acc9-4f86-9c53-1935bf3522bb)"
-    },
-    {
-      "time": "2026-12-26T18:12:01.946Z",
-      "message": "Repository Not Found for url: https://huggingface.co/api/models/onnx-community/SmolVLM-256M-Instruct-onnx/tree/main?recursive=true&expand=false."
-    },
-    {
-      "time": "2026-12-26T18:12:01.946Z",
-      "message": "Please make sure you specified the correct `repo_id` and `repo_type`."
-    },
-    {
-      "time": "2026-12-26T18:12:01.947Z",
-      "message": "If you are trying to access a private or gated repo, make sure you are authenticated and your token has the required permissions."
-    },
-    {
-      "time": "2026-12-26T18:12:01.948Z",
-      "message": "For more details, see https://huggingface.co/docs/huggingface_hub/authentication"
-    },
-    {
       "time": "2026-12-26T18:12:01.948Z",
       "message": "Invalid username or password."
+    },
+    {
+      "time": "2026-12-26T18:12:05.589Z",
+      "message": "$ curl -s \"https://huggingface.co/api/models?search=blip-image-captioning-base&limit=10\" | head -c 1500"
+    },
+    {
+      "time": "2026-12-26T18:12:05.589Z",
+      "message": "[{\"_id\":\"63974666f74f697677e32689\",\"id\":\"Salesforce/blip-image-captioning-base\",\"likes\":904,\"trendingScore\":1,\"private\":false,\"downloads\":1006161,\"tags\":[\"transformers\",\"pytorch\",\"tf\",\"blip\",\"image-text-to-text\",\"image-captioning\",\"image-to-text\",\"arxiv:2201.12086\",\"license:bsd-3-clause\",\"endpoints_compatible\",\"region:us\"],\"pipeline_tag\":\"image-to-text\",\"library_name\":\"transformers\",\"createdAt\":\"2022-12-12T15:19:02.000Z\",\"modelId\":\"Salesforce/blip-image-captioning-base\"},{\"_id\":\"63c68eee44a11268"
+    },
+    {
+      "time": "2026-12-26T18:12:08.647Z",
+      "message": "$ curl -sI \"https://huggingface.co/Salesforce/blip-image-captioning-base/resolve/main/config.json\" | head -8"
+    },
+    {
+      "time": "2026-12-26T18:12:08.647Z",
+      "message": "HTTP/2 307"
+    },
+    {
+      "time": "2026-12-26T18:12:08.648Z",
+      "message": "content-type: text/plain; charset=utf-8"
+    },
+    {
+      "time": "2026-12-26T18:12:08.648Z",
+      "message": "content-length: 278"
+    },
+    {
+      "time": "2026-12-26T18:12:08.649Z",
+      "message": "date: Sat, 26 Dec 2026 18:12:08 GMT"
+    },
+    {
+      "time": "2026-12-26T18:12:08.649Z",
+      "message": "location: /api/resolve-cache/models/Salesforce/blip-image-captioning-base/82a37760796d32b1411fe092ab5d4e227313294b/config.json?%2FSalesforce%2Fblip-image-captioning-base%2Fresolve%2Fmain%2Fconfig.json=&etag=%22097cf86f841795297c18434d5753a83bd0eecdb1%22"
+    },
+    {
+      "time": "2026-12-26T18:12:08.649Z",
+      "message": "x-powered-by: huggingface-moon"
+    },
+    {
+      "time": "2026-12-26T18:12:08.650Z",
+      "message": "x-request-id: Root=1-6b300378-6d4ffa163fb38a05003a3715"
+    },
+    {
+      "time": "2026-12-26T18:12:08.650Z",
+      "message": "ratelimit: \"resolvers\";r=2999;t=272"
     }
   ],
   "pending_tasks": [
@@ -72,5 +72,5 @@
   ],
   "pending_count": 1,
   "failed_bounties": [],
-  "updatedAt": "2026-12-26T18:12:01.948Z"
+  "updatedAt": "2026-12-26T18:12:08.650Z"
 }
