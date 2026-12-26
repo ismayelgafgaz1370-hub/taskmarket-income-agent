@@ -53,21 +53,33 @@ if(existsSync(activePath)){
     const settle=actions.find(a=>["settle_lapsed_review","settle"].includes(a.action));
     const submit=actions.find(a=>a.action==="submit"&&a.role==="worker");
     const submitted=active.status==="submitted"||active.status==="submitted_waiting_review"||active.submittedAt;
-    if(settle){
-      save(activePath,{...active,network,status:"paid_or_settled",stage:"settled",settlement:(cli(network,["task","settle",active.task_id]).data??{}),updatedAt:new Date().toISOString()});
-    }else if(submitted && !submit){
-      // A submitted task is now a waiting/settlement slot, not the active worker slot.
-      // Keep tracking it, but immediately free the worker slot for the next task.
-      const p="dashboard/submitted-tasks.json";
-      let list=[];
-      try{list=JSON.parse(readFileSync(p,"utf8")); if(!Array.isArray(list)) list=[];}catch{}
-      const item={...active,network,status:"submitted_waiting_review",stage:"waiting_for_review_or_payment",pendingActions:actions,reward_usd:Number(task.reward??active.reward_usd??0)/1e6,updatedAt:new Date().toISOString()};
-      list=[...list.filter(x=>x.task_id!==active.task_id),item];
-      save(p,list);
-      unlinkSync(activePath);
-      // Continue into the normal scan below instead of exiting: the next task
-      // can be selected in this same workflow cycle.
-      tryClaimWhileBusy();
+    if(submitted){
+      // Once our worker submission exists, this task is no longer the active
+      // execution slot. Taskmarket may keep the worker "submit" action in
+      // pendingActions even after submission, so do NOT use !submit here.
+      if(settle){
+        const settlement=cli(network,["task","settle",active.task_id]).data??{};
+        const p="dashboard/submitted-tasks.json";
+        let list=[];
+        try{list=JSON.parse(readFileSync(p,"utf8")); if(!Array.isArray(list)) list=[];}catch{}
+        const item={...active,network,status:"paid_or_settled",stage:"settled",settlement,pendingActions:actions,reward_usd:Number(task.reward??active.reward_usd??0)/1e6,updatedAt:new Date().toISOString()};
+        list=[...list.filter(x=>x.task_id!==active.task_id),item];
+        save(p,list);
+        unlinkSync(activePath);
+        save("dashboard/agent-status.json",{stage:"settled",stage_fa:"تسک قبلی تسویه شد؛ جایگاه آزاد است",task_id:active.task_id,network,status:"paid_or_settled",updatedAt:new Date().toISOString()});
+      }else{
+        // Keep the submitted task in history while freeing only the worker slot.
+        const p="dashboard/submitted-tasks.json";
+        let list=[];
+        try{list=JSON.parse(readFileSync(p,"utf8")); if(!Array.isArray(list)) list=[];}catch{}
+        const item={...active,network,status:"submitted_waiting_review",stage:"waiting_for_review_or_payment",pendingActions:actions,reward_usd:Number(task.reward??active.reward_usd??0)/1e6,updatedAt:new Date().toISOString()};
+        list=[...list.filter(x=>x.task_id!==active.task_id),item];
+        save(p,list);
+        unlinkSync(activePath);
+        save("dashboard/agent-status.json",{stage:"released_for_next_task",stage_fa:"تسک قبلی ارسال شده؛ در انتظار بررسی می‌ماند و جایگاه آزاد است",task_id:active.task_id,network,status:"submitted_waiting_review",updatedAt:new Date().toISOString()});
+      }
+      // Never exit here: the normal scan below selects the next task in
+      // this same workflow cycle.
     }else{
       save(activePath,{...active,network,status:task.status??active.status,stage:submit?"claimed_ready_to_execute":"submitted_waiting_review",pendingActions:actions,reward_usd:Number(task.reward??0)/1e6,updatedAt:new Date().toISOString()});
       process.exit(0);
