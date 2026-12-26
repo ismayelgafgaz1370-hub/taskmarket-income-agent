@@ -4,7 +4,7 @@
   "title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
   "reward_usd": 5,
   "phase": "working",
-  "current_action": "if powers.size == 0 or np.mean(powers) <= 1e-20:",
+  "current_action": "normalized -14.0 -10.948 False",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x2798981204004ccc1fad2b0b89e2ca9190e64cac0083d436452e279cd49f8896",
@@ -13,52 +13,52 @@
   "display_title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
   "activity_log": [
     {
-      "time": "2026-12-26T19:15:01.532Z",
-      "message": "if y.shape[0] < block_len:"
+      "time": "2026-12-26T19:15:05.954Z",
+      "message": "for amp in [0.1, 0.36, 0.7]:"
     },
     {
-      "time": "2026-12-26T19:15:01.532Z",
-      "message": "padded = np.pad(y, ((0, block_len - y.shape[0]), (0, 0)))"
+      "time": "2026-12-26T19:15:05.954Z",
+      "message": "x=amp*np.sin(2*np.pi*1000*t)"
     },
     {
-      "time": "2026-12-26T19:15:01.532Z",
-      "message": "-    block_powers = np.array([np.sum(padded[:block_len] ** 2)], dtype=np.float64)"
+      "time": "2026-12-26T19:15:05.955Z",
+      "message": "m=measure_loudness(x,sr); print('amp',amp,'LUFS',round(m.integrated_lufs,2),'TP',round(m.true_peak_dbtp,2))"
     },
     {
-      "time": "2026-12-26T19:15:01.532Z",
-      "message": "+    block_powers = np.array([np.sum(padded[:block_len] ** 2) / block_len], dtype=np.float64)"
+      "time": "2026-12-26T19:15:05.955Z",
+      "message": "y,rep=normalize_loudness(x,sr,-14.0)"
     },
     {
-      "time": "2026-12-26T19:15:01.533Z",
-      "message": "else:"
+      "time": "2026-12-26T19:15:05.955Z",
+      "message": "print('  normalized', rep['after_lufs'], rep['after_true_peak_dbtp'], rep['peak_limiter_engaged'])"
     },
     {
-      "time": "2026-12-26T19:15:01.533Z",
-      "message": "starts = range(0, y.shape[0] - block_len + 1, hop_len)"
+      "time": "2026-12-26T19:15:05.956Z",
+      "message": "\""
     },
     {
-      "time": "2026-12-26T19:15:01.533Z",
-      "message": "block_powers = np.array("
+      "time": "2026-12-26T19:15:05.956Z",
+      "message": "amp 0.1 LUFS -23.05 TP -19.99"
     },
     {
-      "time": "2026-12-26T19:15:01.534Z",
-      "message": "-        [np.sum(y[s:s + block_len] ** 2) for s in starts], dtype=np.float64"
+      "time": "2026-12-26T19:15:05.956Z",
+      "message": "normalized -14.0 -10.948 False"
     },
     {
-      "time": "2026-12-26T19:15:01.534Z",
-      "message": "+        [np.sum(y[s:s + block_len] ** 2) / block_len for s in starts], dtype=np.float64"
+      "time": "2026-12-26T19:15:05.957Z",
+      "message": "amp 0.36 LUFS -11.92 TP -8.87"
     },
     {
-      "time": "2026-12-26T19:15:01.534Z",
-      "message": ")"
+      "time": "2026-12-26T19:15:05.957Z",
+      "message": "normalized -14.0 -10.948 False"
     },
     {
-      "time": "2026-12-26T19:15:01.534Z",
-      "message": "def to_lufs(powers: np.ndarray) -> float:"
+      "time": "2026-12-26T19:15:05.957Z",
+      "message": "amp 0.7 LUFS -6.14 TP -3.09"
     },
     {
-      "time": "2026-12-26T19:15:01.535Z",
-      "message": "if powers.size == 0 or np.mean(powers) <= 1e-20:"
+      "time": "2026-12-26T19:15:05.958Z",
+      "message": "normalized -14.0 -10.948 False"
     }
   ],
   "pending_tasks": [
@@ -75,5 +75,5 @@
     "0xb785a628fdcd534ffe5221f89a41c4a5df45480f367e97b0f2b558f32e785a8f",
     "0x58493eed2040a50698a5f218e82d3df94dbaa1ff7934a94a5d7d50544e5bc545"
   ],
-  "updatedAt": "2026-12-26T19:15:01.535Z"
+  "updatedAt": "2026-12-26T19:15:05.958Z"
 }
