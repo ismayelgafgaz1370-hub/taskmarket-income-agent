@@ -1,64 +1,64 @@
 {
-  "phase": "working",
   "taskId": "0xc0a456a9e3ea8211a285f52ac60d62ea3951154a77b57ff41976c3fb4e3d8a6a",
   "mode": "bounty",
   "title": "Build a Mobile Open-World Game Prototype (GTA-Style, Original City)",
   "reward_usd": 10,
+  "phase": "working",
+  "current_action": "4.8.stable.official.6b1d9928d",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0xc0a456a9e3ea8211a285f52ac60d62ea3951154a77b57ff41976c3fb4e3d8a6a",
   "bounty_title": "Build a Mobile Open-World Game Prototype (GTA-Style, Original City)",
   "task_title": "Build a Mobile Open-World Game Prototype (GTA-Style, Original City)",
   "display_title": "Build a Mobile Open-World Game Prototype (GTA-Style, Original City)",
-  "current_action": null,
   "activity_log": [
     {
-      "time": "2026-12-26T15:32:40.196Z",
-      "message": "------------------------------------------------------------"
+      "time": "2026-12-26T15:32:52.363Z",
+      "message": "Candidate: 2:21.1.22-1ubuntu1.3"
     },
     {
-      "time": "2026-12-26T15:32:40.196Z",
-      "message": "Gradle 9.9.4"
+      "time": "2026-12-26T15:32:52.363Z",
+      "message": "Version table:"
     },
     {
-      "time": "2026-12-26T15:32:40.196Z",
-      "message": "------------------------------------------------------------"
+      "time": "2026-12-26T15:32:52.363Z",
+      "message": "*** 2:21.1.22-1ubuntu1.3 500"
     },
     {
-      "time": "2026-12-26T15:32:40.196Z",
-      "message": "Build time:    2026-12-10 13:31:58 UTC"
+      "time": "2026-12-26T15:32:52.363Z",
+      "message": "500 mirror+file:/etc/apt/apt-mirrors.txt resolute-updates/universe amd64v3 Packages"
     },
     {
-      "time": "2026-12-26T15:32:40.197Z",
-      "message": "Revision:      2ba2e7612d71111c28a471d1c68e0a7bf8605a7c"
+      "time": "2026-12-26T15:32:52.363Z",
+      "message": "100 /var/lib/dpkg/status"
     },
     {
-      "time": "2026-12-26T15:32:40.197Z",
-      "message": "Kotlin:        2.4.21"
+      "time": "2026-12-26T15:32:52.364Z",
+      "message": "2:21.1.22-1ubuntu1 500"
     },
     {
-      "time": "2026-12-26T15:32:40.197Z",
-      "message": "Groovy:        4.0.33"
+      "time": "2026-12-26T15:32:52.364Z",
+      "message": "500 mirror+file:/etc/apt/apt-mirrors.txt resolute/universe amd64v3 Packages"
     },
     {
-      "time": "2026-12-26T15:32:40.197Z",
-      "message": "Ant:           Apache Ant(TM) version 1.10.17 compiled on April 6 2026"
-    },
-    {
-      "time": "2026-12-26T15:32:40.198Z",
-      "message": "Launcher JVM:  25.0.5.1 (Eclipse Adoptium 25.0.5.1+2-LTS)"
-    },
-    {
-      "time": "2026-12-26T15:32:40.199Z",
-      "message": "Daemon JVM:    /usr/lib/jvm/temurin-25-jdk-amd64 (no Daemon JVM specified, using current Java home)"
-    },
-    {
-      "time": "2026-12-26T15:32:40.199Z",
-      "message": "OS:            Linux 7.0.0-1024-azure amd64"
-    },
-    {
-      "time": "2026-12-26T15:32:41.827Z",
+      "time": "2026-12-26T15:32:54.390Z",
       "message": "> build · big-pickle"
+    },
+    {
+      "time": "2026-12-26T15:32:54.700Z",
+      "message": "$ apt-get install -y -qq ffmpeg >/tmp/opencode/apt-ffmpeg.log 2>&1; ffmpeg -version | head -2"
+    },
+    {
+      "time": "2026-12-26T15:32:54.701Z",
+      "message": "/bin/bash: line 1: ffmpeg: command not found"
+    },
+    {
+      "time": "2026-12-26T15:32:55.932Z",
+      "message": "$ cd /tmp/opencode/godot && unzip -oq Godot_v4.8-stable_linux.x86_64.zip && chmod +x Godot_v4.8-stable_linux.x86_64 && ./Godot_v4.8-stable_linux.x86_64 --version"
+    },
+    {
+      "time": "2026-12-26T15:32:55.933Z",
+      "message": "4.8.stable.official.6b1d9928d"
     }
   ],
   "pending_tasks": [
@@ -71,5 +71,5 @@
     }
   ],
   "pending_count": 1,
-  "updatedAt": "2026-12-26T15:32:48.848Z"
+  "updatedAt": "2026-12-26T15:32:55.933Z"
 }
