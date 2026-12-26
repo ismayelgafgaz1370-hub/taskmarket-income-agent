@@ -47,8 +47,12 @@ jobs:
           unset TASKMARKET_KEYSTORE_B64
           taskmarket --network "$TASKMARKET_NETWORK" whoami
 
+      - name: Validate worker JavaScript
+        run: node --check scripts/maymani2-worker.mjs
+
       - name: Run Maymani 2 worker
         run: |
+          set +e
           node scripts/maymani2-worker.mjs &
           WORKER_PID=$!
           while kill -0 "$WORKER_PID" 2>/dev/null; do
@@ -63,6 +67,17 @@ jobs:
             sleep 5
           done
           wait "$WORKER_PID"
+          WORKER_EXIT=$?
+          if [ "$WORKER_EXIT" -ne 0 ]; then
+            node -e 'const fs=require("fs"); fs.mkdirSync("/tmp/maymani2-work",{recursive:true}); fs.writeFileSync("/tmp/maymani2-work/state.json", JSON.stringify({phase:"execution_error", note:"Worker process crashed; automatic watchdog will restart it.", updatedAt:new Date().toISOString()}, null, 2))'
+            cp /tmp/maymani2-work/state.json dashboard/agent-status.json
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add dashboard/agent-status.json
+            git diff --cached --quiet || git commit -m "agent: worker crash state"
+            git push origin HEAD:main || true
+            exit "$WORKER_EXIT"
+          fi
 
       - name: Save worker state
         if: always()
