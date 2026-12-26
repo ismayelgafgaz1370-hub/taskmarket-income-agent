@@ -141,16 +141,27 @@ function makeJsonManifest(workDir, task) {
 
 function publishWorktree(workDir, task) {
   const branch = `taskmarket/${task.id.replace(/^0x/, "").toLowerCase()}-${Date.now()}`;
-  const target = join(process.cwd(), "taskmarket-submissions", task.id.replace(/^0x/, "").toLowerCase());
-  rmSync(target, { recursive: true, force: true });
+  const submissionRoot = join(WORK_ROOT, "published", task.id.replace(/^0x/, "").toLowerCase());
+  rmSync(submissionRoot, { recursive: true, force: true });
+  mkdirSync(submissionRoot, { recursive: true });
+  execFileSync("cp", ["-a", workDir + "/.", submissionRoot], { maxBuffer: 1024 * 1024 });
+
+  // Never checkout the submission branch in the worker's main checkout.
+  // The live-status loop commits/pushes from that checkout, so switching
+  // branches here could accidentally publish worker state to the task branch/main.
+  const tempRepo = join(WORK_ROOT, `publish-${Date.now()}-${Math.random().toString(36).slice(2)}`);
+  execFileSync("git", ["clone", "--no-local", "--branch", "main", ".", tempRepo], { stdio: "inherit", maxBuffer: 1024 * 1024 });
+  execFileSync("git", ["-C", tempRepo, "checkout", "-B", branch], { stdio: "inherit" });
+  const target = join(tempRepo, "taskmarket-submissions", task.id.replace(/^0x/, "").toLowerCase());
   mkdirSync(target, { recursive: true });
-  execFileSync("cp", ["-a", workDir + "/.", target], { maxBuffer: 1024 * 1024 });
-  execFileSync("git", ["checkout", "-B", branch], { stdio: "inherit" });
-  execFileSync("git", ["config", "user.name", "maymani-2"], { stdio: "inherit" });
-  execFileSync("git", ["config", "user.email", "41898282+github-actions[bot]@users.noreply.github.com"], { stdio: "inherit" });
-  execFileSync("git", ["add", target], { stdio: "inherit" });
-  execFileSync("git", ["commit", "-m", `taskmarket: deliver ${task.id}`], { stdio: "inherit" });
-  execFileSync("git", ["push", "origin", `${branch}:${branch}`], { stdio: "inherit", maxBuffer: 1024 * 1024 });
+  execFileSync("cp", ["-a", submissionRoot + "/.", target], { maxBuffer: 1024 * 1024 });
+  execFileSync("git", ["-C", tempRepo, "config", "user.name", "maymani-2"], { stdio: "inherit" });
+  execFileSync("git", ["-C", tempRepo, "config", "user.email", "41898282+github-actions[bot]@users.noreply.github.com"], { stdio: "inherit" });
+  execFileSync("git", ["-C", tempRepo, "add", target], { stdio: "inherit" });
+  execFileSync("git", ["-C", tempRepo, "commit", "-m", `taskmarket: deliver ${task.id}`], { stdio: "inherit" });
+  execFileSync("git", ["-C", tempRepo, "push", "origin", `${branch}:${branch}`], { stdio: "inherit", maxBuffer: 1024 * 1024 });
+  rmSync(tempRepo, { recursive: true, force: true });
+
   const url = `https://github.com/${process.env.GITHUB_REPOSITORY}/tree/${branch}/taskmarket-submissions/${task.id.replace(/^0x/, "").toLowerCase()}`;
   const capture = join(WORK_ROOT, "github-capture.html");
   execFileSync("curl", ["-fsSL", url, "-o", capture], { maxBuffer: 1024 * 1024 });
