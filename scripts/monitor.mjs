@@ -10,6 +10,18 @@ const activePath="dashboard/active-task.json";
 const claimPath="dashboard/claim-task.json";
 const reward=c=>Number(c.reward_usd??0);
 const minReward=()=>Number(process.env.TASKMARKET_MIN_REWARD_USD??"0.02");
+function detailRewardUsd(detail){
+  const n=Number(detail?.reward??detail?.rewardUsdc??detail?.rewardUsd??0);
+  return Number.isFinite(n) ? n/1e6 : 0;
+}
+function submittedIds(){
+  const ids=new Set();
+  try{
+    const list=JSON.parse(readFileSync("dashboard/submitted-tasks.json","utf8"));
+    for(const x of (Array.isArray(list)?list:[])) if(x?.task_id) ids.add(x.task_id);
+  }catch{}
+  return ids;
+}
 
 function tryClaimWhileBusy(){
   if(existsSync(claimPath)) return false;
@@ -91,22 +103,25 @@ for(const c of candidates){
 // scan.mjs already filtered reward, stake and hard prerequisites.
 // Select the best fully executable Bounty directly instead of re-fetching
 // every candidate. This removes the slow RPC loop that was blocking execution.
-const bounty=candidates.filter(c=>c.mode==="bounty"&&reward(c)>=minReward()&&Number(c.feasibility_score??0)>=100).sort((a,b)=>reward(b)-reward(a))[0];
+const submitted=submittedIds();
+const bountyCandidates=candidates
+  .filter(c=>c.mode==="bounty"&&reward(c)>=minReward()&&Number(c.feasibility_score??0)>=100&&!submitted.has(c.id));
+let bounty=null;
+for(const c of bountyCandidates.sort((a,b)=>reward(b)-reward(a))){
+  try{
+    const d=cli(c.network,["task","get",c.id]).data??{};
+    const liveReward=detailRewardUsd(d);
+    if(d.status!=="open" || liveReward<minReward()) continue;
+    bounty={candidate:c,detail:d,liveReward};
+    break;
+  }catch{}
+}
 if(!bounty){
   save("dashboard/agent-status.json",{stage:"idle",stage_fa:"Claim قابل دریافت نبود و Bounty کاملاً قابل‌اجرا پیدا نشد",networks:scan.networks??[],updatedAt:new Date().toISOString()});
   process.exit(0);
 }
 
-let detail;
-try{detail=cli(bounty.network,["task","get",bounty.id]).data??{};}
-catch(e){
-  save("dashboard/agent-status.json",{stage:"selection_error",stage_fa:"Bounty پیدا شد ولی دریافت جزئیات آن خطا داد",task_id:bounty.id,network:bounty.network,error:String(e.message??e),updatedAt:new Date().toISOString()});
-  process.exit(1);
-}
-if(detail.status!=="open"){
-  save("dashboard/agent-status.json",{stage:"selection_retry",stage_fa:"Bounty انتخاب‌شده بسته شد؛ چرخه بعدی دوباره انتخاب می‌کند",task_id:bounty.id,network:bounty.network,updatedAt:new Date().toISOString()});
-  process.exit(0);
-}
-
-save(activePath,{task_id:bounty.id,title:detail.title??detail.name??String(detail.description??"").slice(0,100),reward_usd:Number(detail.reward??bounty.reward_usd??0)/1e6,status:"open",stage:"bounty_ready_to_execute",mode:"bounty",network:bounty.network,feasibility_score:bounty.feasibility_score,createdAt:new Date().toISOString()});
-save("dashboard/agent-status.json",{stage:"bounty_selected",stage_fa:"Bounty قابل‌اجرا انتخاب شد؛ آماده اجرا",task_id:bounty.id,task_title:detail.title??detail.name??null,reward_usd:Number(detail.reward??bounty.reward_usd??0)/1e6,network:bounty.network,feasibility_score:bounty.feasibility_score,updatedAt:new Date().toISOString()});
+const detail=bounty.detail;
+const liveReward=bounty.liveReward;
+save(activePath,{task_id:bounty.candidate.id,title:detail.title??detail.name??String(detail.description??"").slice(0,100),reward_usd:liveReward,status:"open",stage:"bounty_ready_to_execute",mode:"bounty",network:bounty.candidate.network,feasibility_score:bounty.candidate.feasibility_score,createdAt:new Date().toISOString()});
+save("dashboard/agent-status.json",{stage:"bounty_selected",stage_fa:"Bounty قابل‌اجرا انتخاب شد؛ آماده اجرا",task_id:bounty.candidate.id,task_title:detail.title??detail.name??null,reward_usd:liveReward,network:bounty.candidate.network,feasibility_score:bounty.candidate.feasibility_score,updatedAt:new Date().toISOString()});
