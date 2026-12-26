@@ -1,5 +1,5 @@
 name: Build Maymani 2 APK
-# trigger: verify latest APK build
+# trigger: build installable signed APK
 
 on:
   push:
@@ -50,24 +50,29 @@ jobs:
         with:
           gradle-version: '8.7'
 
-      - name: Build release APK
+      - name: Build signed debug APK
         working-directory: android
-        run: gradle --no-daemon assembleRelease
+        run: gradle --no-daemon assembleDebug
 
       - name: Locate generated APK
         shell: bash
         run: |
           set -e
-          echo "Generated APK files:"
-          find android -type f -name "*.apk" -print
-          APK="$(find android/app/build/outputs -type f -name "*.apk" | head -n 1)"
+          APK="$(find android/app/build/outputs/apk/debug -type f -name "*.apk" | head -n 1)"
           if [ -z "$APK" ]; then
-            echo "No APK was generated."
+            echo "No debug APK was generated."
             exit 1
           fi
           echo "APK_PATH=$APK" >> "$GITHUB_ENV"
           echo "Found APK: $APK"
           test -s "$APK"
+
+      - name: Verify APK signature
+        shell: bash
+        run: |
+          set -e
+          APKSIGNER="$ANDROID_SDK_ROOT/build-tools/35.0.0/apksigner"
+          "$APKSIGNER" verify --verbose "$APK_PATH"
 
       - name: Upload APK artifact
         uses: actions/upload-artifact@v4
@@ -76,6 +81,3 @@ jobs:
           path: ${{ env.APK_PATH }}
           if-no-files-found: error
           retention-days: 90
-
-      - name: Verify APK
-        run: test -s "$APK_PATH"
