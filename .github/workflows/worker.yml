@@ -21,7 +21,7 @@ jobs:
     timeout-minutes: 350
     env:
       TASKMARKET_NETWORK: ${{ vars.TASKMARKET_NETWORK || 'base' }}
-      TASKMARKET_IMPORT_KEY: ${{ secrets.TASKMARKET_IMPORT_KEY }}
+      TASKMARKET_KEYSTORE_B64: ${{ secrets.TASKMARKET_KEYSTORE_B64 }}
       OPENCODE_MODEL: ${{ vars.OPENCODE_MODEL || 'opencode/big-pickle' }}
     steps:
       - name: Checkout
@@ -38,14 +38,16 @@ jobs:
         run: |
           npm install -g @lucid-agents/taskmarket@latest opencode-ai --no-audit --no-fund
 
-      - name: Prepare wallet
+      - name: Prepare existing wallet
         run: |
-          if [ -z "$TASKMARKET_IMPORT_KEY" ]; then
-            echo "TASKMARKET_IMPORT_KEY is not configured."
+          if [ -z "$TASKMARKET_KEYSTORE_B64" ]; then
+            echo "TASKMARKET_KEYSTORE_B64 is not configured."
             exit 1
           fi
-          taskmarket --network "$TASKMARKET_NETWORK" wallet import
-          unset TASKMARKET_IMPORT_KEY
+          mkdir -p "$HOME/.taskmarket"
+          printf "%s" "$TASKMARKET_KEYSTORE_B64" | base64 --decode > "$HOME/.taskmarket/keystore.json"
+          chmod 600 "$HOME/.taskmarket/keystore.json"
+          unset TASKMARKET_KEYSTORE_B64
           taskmarket --network "$TASKMARKET_NETWORK" whoami
 
       - name: Run Maymani 2 worker
