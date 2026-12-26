@@ -4,7 +4,7 @@
   "title": "Build a Mobile Open-World Game Prototype (GTA-Style, Original City)",
   "reward_usd": 10,
   "phase": "working",
-  "current_action": "ffmpeg-1013",
+  "current_action": "OK",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0xc0a456a9e3ea8211a285f52ac60d62ea3951154a77b57ff41976c3fb4e3d8a6a",
@@ -13,52 +13,52 @@
   "display_title": "Build a Mobile Open-World Game Prototype (GTA-Style, Original City)",
   "activity_log": [
     {
-      "time": "2026-12-26T15:38:11.857Z",
-      "message": "libvulkan.so.1 (libc6,x86-64) => /usr/lib/x86_64-linux-gnu/libvulkan.so.1"
+      "time": "2026-12-26T15:38:14.688Z",
+      "message": "x-xss-protection: 0"
     },
     {
-      "time": "2026-12-26T15:38:11.857Z",
-      "message": "libGL.so.1 (libc6,x86-64) => /usr/lib/x86_64-linux-gnu/libGL.so.1"
+      "time": "2026-12-26T15:38:14.688Z",
+      "message": "referrer-policy: no-referrer-when-downgrade"
     },
     {
-      "time": "2026-12-26T15:38:11.858Z",
-      "message": "---"
+      "time": "2026-12-26T15:38:14.689Z",
+      "message": "content-security-policy: default-src 'none'; base-uri 'self'; child-src github.githubassets.com github.com/assets-cdn/worker/ github.com/assets/ gist.github.com/assets-cdn/worker/; connect-src 'self' uploads.github.com www.githubstatus.com collector.github.com raw.githubusercontent.com api.github.com github-cloud.s3.amazonaws.com github-production-repository-file-5c1aeb.s3.amazonaws.com github-production-upload-manifest-file-7fdce7.s3.amazonaws.com github-production-user-asset-6210df.s3.amazonaw"
     },
     {
-      "time": "2026-12-26T15:38:11.858Z",
-      "message": "Traceback (most recent call last):"
+      "time": "2026-12-26T15:38:15.055Z",
+      "message": "$ apt-get update -qq && DEBIAN_FRONTEND=noninteractive apt-get install -y -qq ffmpeg > /tmp/opencode/apt.log 2>&1; ffmpeg -version | head -1"
     },
     {
-      "time": "2026-12-26T15:38:11.858Z",
-      "message": "File \"<string>\", line 1, in <module>"
+      "time": "2026-12-26T15:38:15.062Z",
+      "message": "E: Could not open lock file /var/lib/apt/lists/lock - open (13: Permission denied)"
     },
     {
-      "time": "2026-12-26T15:38:11.858Z",
-      "message": "import playwright; print('playwright python ok')"
+      "time": "2026-12-26T15:38:15.103Z",
+      "message": "E: Unable to lock directory /var/lib/apt/lists/"
     },
     {
-      "time": "2026-12-26T15:38:11.862Z",
-      "message": "^^^^^^^^^^^^^^^^^"
+      "time": "2026-12-26T15:38:15.103Z",
+      "message": "/bin/bash: line 1: ffmpeg: command not found"
     },
     {
-      "time": "2026-12-26T15:38:11.862Z",
-      "message": "ModuleNotFoundError: No module named 'playwright'"
+      "time": "2026-12-26T15:38:15.425Z",
+      "message": "$ cd /tmp/opencode/tools && curl -L --fail -o cmdline-tools.zip https://dl.google.com/android/repository/commandlinetools-linux-11076708_latest.zip && mkdir -p android-sdk/cmdline-tools && unzip -oq cmdline-tools.zip -d android-sdk/cmdline-tools && mv android-sdk/cmdline-tools/cmdline-tools android-sdk/cmdline-tools/latest && echo OK"
     },
     {
-      "time": "2026-12-26T15:38:11.862Z",
-      "message": "---"
+      "time": "2026-12-26T15:38:15.472Z",
+      "message": "% Total    % Received % Xferd  Average Speed  Time    Time    Time   Current"
     },
     {
-      "time": "2026-12-26T15:38:11.863Z",
-      "message": "chromium-1260"
+      "time": "2026-12-26T15:38:15.531Z",
+      "message": "Dload  Upload  Total   Spent   Left   Speed"
     },
     {
-      "time": "2026-12-26T15:38:11.863Z",
-      "message": "chromium_headless_shell-1260"
+      "time": "2026-12-26T15:38:15.532Z",
+      "message": "0      0   0      0   0      0      0      0                              0\r 59 146.4M  59 86.85M   0      0 83.64M      0   00:01   00:01         83.67M\r100 146.4M 100 146.4M   0      0 86.08M      0   00:01   00:01         83.67M\r100 146.4M 100 146.4M   0      0 86.07M      0   00:01   00:01         83.67M\r100 146.4M 100 146.4M   0      0 86.07M      0   00:01   00:01         83.67M"
     },
     {
-      "time": "2026-12-26T15:38:11.863Z",
-      "message": "ffmpeg-1013"
+      "time": "2026-12-26T15:38:15.591Z",
+      "message": "OK"
     }
   ],
   "pending_tasks": [
@@ -71,5 +71,5 @@
     }
   ],
   "pending_count": 1,
-  "updatedAt": "2026-12-26T15:38:11.863Z"
+  "updatedAt": "2026-12-26T15:38:15.592Z"
 }
