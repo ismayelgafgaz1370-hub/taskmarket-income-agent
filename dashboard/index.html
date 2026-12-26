@@ -87,7 +87,7 @@ details{margin-top:10px}summary{cursor:pointer;color:#aab3c2;font-size:13px}
 </details>
 </main>
 <script>
-const CFG={repo:"ismayelgafgaz1370-hub/taskmarket-income-agent",payout:"",wallet:"",status:"https://raw.githubusercontent.com/ismayelgafgaz1370-hub/taskmarket-income-agent/main/dashboard/wallet-status.json",scan:"https://raw.githubusercontent.com/ismayelgafgaz1370-hub/taskmarket-income-agent/main/dashboard/scan-status.json",submissions:"https://raw.githubusercontent.com/ismayelgafgaz1370-hub/taskmarket-income-agent/main/dashboard/submissions-status.json"};
+const CFG={repo:"ismayelgafgaz1370-hub/taskmarket-income-agent",payout:"",wallet:"",walletBase:"https://raw.githubusercontent.com/ismayelgafgaz1370-hub/taskmarket-income-agent/main/dashboard/wallet-status-base.json",walletTempo:"https://raw.githubusercontent.com/ismayelgafgaz1370-hub/taskmarket-income-agent/main/dashboard/wallet-status-tempo.json",statsBase:"https://raw.githubusercontent.com/ismayelgafgaz1370-hub/taskmarket-income-agent/main/dashboard/stats-status-base.json",scan:"https://raw.githubusercontent.com/ismayelgafgaz1370-hub/taskmarket-income-agent/main/dashboard/scan-status.json",submissions:"https://raw.githubusercontent.com/ismayelgafgaz1370-hub/taskmarket-income-agent/main/dashboard/submitted-tasks.json"};
 const api="https://api.github.com/repos/"+CFG.repo,selectedUrl="https://raw.githubusercontent.com/ismayelgafgaz1370-hub/taskmarket-income-agent/main/dashboard/agent-status.json",$=id=>document.getElementById(id);
 function fa(n){return Number(n||0).toLocaleString("fa-IR")} function stat(n){return n===null||n===undefined?"—":fa(n)}
 function label(s){return({success:"موفق",failure:"ناموفق",cancelled:"لغو شد",in_progress:"در حال اجرا",queued:"در صف",skipped:"رد شده"}[s]||s||"نامشخص")}
@@ -95,15 +95,34 @@ function cls(s){return s==="success"?"ok":s==="failure"||s==="cancelled"?"bad":s
 async function gh(path){const r=await fetch(api+path,{headers:{Accept:"application/vnd.github+json"}});if(!r.ok)throw Error("GitHub "+r.status);return r.json()}
 async function copyText(v,id){try{await navigator.clipboard.writeText(v);$(id).textContent="کپی شد ✓"}catch(e){$(id).textContent=v}}
 async function wallet(){
- let liveWallet=CFG.wallet;
- let withdrawalAddress="";
- try{const r=await fetch(CFG.status+"?t="+Date.now(),{cache:"no-store"});if(!r.ok)throw Error("status "+r.status);const d=await r.json();const sol=d.sol==null?null:Number(d.sol),usdc=d.usdc==null?null:Number(d.usdc);window.__walletUsdc=usdc;updateMoneyFlow();const txt=sol==null?"نامشخص":sol.toFixed(6)+" SOL";const ut=usdc==null?"نامشخص":usdc.toFixed(2)+" USDC";$("balance").textContent=txt+" · "+ut;const freeUsdc=usdc===null?null:Math.max(0,usdc);$("withdrawable").textContent=freeUsdc===null?"نامشخص":freeUsdc.toFixed(2)+" USDC";$("withdrawableStatus").textContent=freeUsdc===null?"وضعیت موجودی آزاد مشخص نیست":freeUsdc>0?"🟢 پرداخت آزاد شده و قابل برداشت است":"🟡 هنوز موجودی آزاد قابل برداشت ثبت نشده";$("withdrawableStatus").className="small "+(freeUsdc===null?"warn":freeUsdc>0?"ok":"warn");$("balanceStatus").textContent=d.error?"آخرین دریافت موجودی ناموفق بود؛ تلاش بعدی در چرخه بعدی انجام می‌شود.":"موجودی از وضعیت کیف پول Agent خوانده شد ✓";$("balanceStatus").className="small "+(d.error?"warn":"ok");$("walletUpdated").textContent=d.updated_at?"آخرین بروزرسانی: "+new Date(d.updated_at).toLocaleString("fa-IR"):"—";liveWallet=d.wallet||CFG.wallet;
- withdrawalAddress=d.withdrawal_address||"";
+ let liveWallet=CFG.wallet, base=null, tempo=null, stats=null;
+ try{
+  const [rb,rt,rs]=await Promise.all([
+   fetch(CFG.walletBase+"?t="+Date.now(),{cache:"no-store"}),
+   fetch(CFG.walletTempo+"?t="+Date.now(),{cache:"no-store"}),
+   fetch(CFG.statsBase+"?t="+Date.now(),{cache:"no-store"})
+  ]);
+  if(rb.ok) base=await rb.json(); if(rt.ok) tempo=await rt.json(); if(rs.ok) stats=await rs.json();
+  const bu=base?.data?.balanceUsdc, tu=tempo?.data?.balanceUsdc;
+  const addr=base?.data?.address||tempo?.data?.address||"";
+  const earned=stats?.data?.totalEarnings;
+  $("balance").textContent=(bu==null?"—":Number(bu).toFixed(2)+" USDC")+" · "+(tu==null?"—":Number(tu).toFixed(2)+" OUSD");
+  const freeBase=Number(bu||0), freeTempo=Number(tu||0);
+  const free=freeBase+freeTempo;
+  $("withdrawable").textContent=free.toFixed(2)+" USDC/OUSD";
+  $("withdrawableStatus").textContent=free>0?"🟢 موجودی واقعی کیف پول قابل برداشت است":"🟡 هنوز موجودی آزاد ثبت نشده";
+  $("withdrawableStatus").className="small "+(free>0?"ok":"warn");
+  $("balanceStatus").textContent=(base?.ok||tempo?.ok)?"موجودی از داشبورد کیف پول Agent خوانده شد ✓":"وضعیت کیف پول نامشخص";
+  $("balanceStatus").className="small "+((base?.ok||tempo?.ok)?"ok":"warn");
+  $("walletUpdated").textContent=base?.data?.updatedAt||tempo?.data?.updatedAt?"آخرین بروزرسانی ثبت‌شده":"—";
+  liveWallet=addr||CFG.wallet;
+  if(earned!=null){$("earned").textContent=Number(earned).toFixed(2)+" USDC";$("earnedNote").textContent="درآمد ثبت‌شده Taskmarket";}
+  window.__walletUsdc=free; updateMoneyFlow();
  }catch(e){$("balance").textContent="نامشخص";$("balanceStatus").textContent=e.message;$("balanceStatus").className="small bad"}
  $("wallet").textContent=liveWallet||"هنوز تنظیم نشده";
- $("withdrawAddress").textContent=withdrawalAddress||"از Taskmarket خوانده نشده؛ برای تنظیم، بخش برداشت را اجرا کنید.";
- $("withdrawStatus").textContent=withdrawalAddress?"🟢 آدرس برداشت ثبت شده است":"🟡 هنوز آدرس برداشت ثبت نشده";
- $("withdrawStatus").className="small "+(withdrawalAddress?"ok":"warn");
+ $("withdrawAddress").textContent="برای آدرس مقصد، بخش مدیریت برداشت را اجرا کنید.";
+ $("withdrawStatus").textContent="🟡 آدرس برداشت فقط بعد از تنظیم مقصد ثبت می‌شود";
+ $("withdrawStatus").className="small warn";
  $("withdrawActions").href="https://github.com/"+CFG.repo+"/actions/workflows/withdraw.yml";
  $("solscanWallet").href=liveWallet?"https://basescan.org/address/"+liveWallet:"#";
 }
@@ -121,36 +140,33 @@ function updateMoneyFlow(){
 async function submissions(){
  try{
   const r=await fetch(CFG.submissions+"?t="+Date.now(),{cache:"no-store"});if(!r.ok)throw Error();
-  const d=await r.json();const entries=Array.isArray(d.entries)?d.entries:[];window.__prizeCount=Array.isArray(d.prizes)?d.prizes.length:0;updateMoneyFlow();const live=entries.filter(e=>e.status!=="superseded");
-  const wins=live.filter(e=>["won","winner","paid","rewarded"].includes(String(e.status||"").toLowerCase())).length+(Array.isArray(d.prizes)?d.prizes.length:0);
+  const arr=await r.json(); const entries=Array.isArray(arr)?arr:[];
+  window.__prizeCount=entries.filter(e=>["won","winner","paid","rewarded"].includes(String(e.status||"").toLowerCase())).length; updateMoneyFlow();
+  const live=entries.filter(e=>e.status!=="superseded");
+  const wins=live.filter(e=>["won","winner","paid","rewarded"].includes(String(e.status||"").toLowerCase())).length;
   const pending=live.filter(e=>!["won","winner","paid","rewarded","rejected","failed","cancelled"].includes(String(e.status||"").toLowerCase()));
   $("submitted").textContent=fa(live.length);$("wins").textContent=fa(wins);
   $("pendingCount").textContent=fa(pending.length)+" بونتی";
   $("pendingBounties").innerHTML=pending.length?pending.map((e,i)=>{
-    const title=e.title||e.name||e.competition||"بونتی بدون نام";
-    const state=String(e.status||"").toLowerCase();
-    const done=["won","winner","paid","rewarded"].includes(state);
-    const status=done?"🏆 نتیجه ثبت شده":"⏳ منتظر داوری";
-    const c=[["بررسی بونتی",true],["انتخاب بونتی",true],["ساخت راه‌حل",true],["آزمایش و کنترل کیفیت",true],["ارسال بونتی",true],["داوری",done],["دریافت جایزه",["paid","rewarded"].includes(state)],["منتظر داوری",!done]];
-    const num=(i+1).toLocaleString("fa-IR");
-    return '<section class="card hero" style="margin-top:8px"><div class="row"><div><div class="label">🎯 بونتی '+num+'</div><div class="value" style="font-size:18px">'+title+'</div></div><div class="status '+(done?"ok":"warn")+'">'+status+'</div></div><div class="steps">'+c.map(([n,d])=>'<div class="step"><span>'+n+'</span><b class="'+(d?"ok":"warn")+'">'+(d?"✅":"⬜")+"</b></div>").join("")+'</div></section>';
+    const title=e.title||e.name||"بونتی بدون نام"; const done=["won","winner","paid","rewarded"].includes(String(e.status||"").toLowerCase());
+    const c=[["بررسی بونتی",true],["انتخاب بونتی",true],["ساخت راه‌حل",true],["آزمایش و کنترل کیفیت",true],["ارسال بونتی",true],["داوری",done],["دریافت جایزه",["paid","rewarded"].includes(String(e.status||"").toLowerCase())]];
+    return '<section class="card hero" style="margin-top:8px"><div class="row"><div><div class="label">🎯 بونتی '+(i+1).toLocaleString("fa-IR")+'</div><div class="value" style="font-size:18px">'+title+'</div></div><div class="status '+(done?"ok":"warn")+'">'+(done?"🏆 نتیجه ثبت شده":"⏳ منتظر داوری")+'</div></div><div class="steps">'+c.map(([n,d])=>'<div class="step"><span>'+n+'</span><b class="'+(d?"ok":"warn")+'">'+(d?"✅":"⬜")+"</b></div>").join("")+'</div></section>';
   }).join(""):'<div class="small">بونتی در انتظار داوری وجود ندارد.</div>';
-  if(Array.isArray(d.prizes)&&d.prizes.length){$("earned").textContent=fa(d.prizes.reduce((s,p)=>s+Number(p.amount||p.reward||0),0))+" USDC";$("earnedNote").textContent="جایزه ثبت‌شده";}else{$("earned").textContent="۰ USDC";$("earnedNote").textContent="هنوز جایزه‌ای ثبت نشده";}
- }catch(e){$("submitted").textContent="—";$("wins").textContent="—";$("earned").textContent="—";$("earnedNote").textContent="گزارش ارسال‌ها هنوز آماده نیست"}
+ }catch(e){$("submitted").textContent="—";$("wins").textContent="—";$("earnedNote").textContent="گزارش ارسال‌ها هنوز آماده نیست"}
 }
 async function runs(){
  try{
   const r=await fetch(selectedUrl+"?t="+Date.now(),{cache:"no-store"});if(!r.ok)throw Error("وضعیت Agent هنوز منتشر نشده است");
   const d=await r.json();$("actions").href="https://github.com/"+CFG.repo+"/actions";
-  const stage=String(d.stage||"").toLowerCase(), title=d.bounty_title||d.bounty_slug||"هیچ بونتی در حال کار نیست";$("currentBounty").textContent=title;
-  const map={selected:2,building:2,build:2,qa:3,testing:3,submitted:5,waiting:5,monitoring:5,failed:2},active=map[stage]||0;
+  const stage=String(d.stage||"").toLowerCase(), title=d.bounty_title||d.bounty_slug||d.task_title||"هیچ تسکی در حال کار نیست";$("currentBounty").textContent=title;
+  const map={scanning:1,selected:2,claiming:2,building:2,build:2,qa:3,testing:3,submitting:4,submitted:5,waiting:5,monitoring:5,completed:5,failed:2,execution_error:2,no_eligible_bounty:1},active=map[stage]||0;
   for(let i=1;i<=5;i++){const e=$("stage"+i);const done=active?i<active:false;e.textContent=done?"✅":"⬜";e.className=done?"ok":"warn";}
-  if(stage==="waiting"){for(let i=1;i<=5;i++){$("stage"+i).textContent="✅";$("stage"+i).className="ok";}} else if(active){$("stage"+active).textContent="🔵";$("stage"+active).className="run";}
-  $("current").textContent=d.stage_fa||({selected:"بونتی انتخاب شد؛ آماده‌سازی و ساخت راه‌حل",building:"در حال ساخت راه‌حل…",qa:"در حال آزمایش و کنترل کیفیت…",submitted:"بونتی ارسال شد؛ منتظر داوری…",waiting:"منتظر داوری…",failed:"اجرای بونتی متوقف شد؛ خطا باید بررسی شود",no_eligible_bounty:"هیچ بونتی واجد شرایط نبود"}[stage]||"در حال اجرای Agent…");
-  $("agentBadge").textContent=stage==="waiting"?"منتظر داوری":stage==="failed"?"متوقف شد":stage==="no_eligible_bounty"?"بدون بونتی":"در حال اجرا";$("agentBadge").className="status "+(stage==="waiting"?"warn":stage==="failed"?"bad":stage==="no_eligible_bounty"?"warn":"run");
-  $("currentNote").textContent=(d.updated_at||d.selected_at)?"آخرین بروزرسانی: "+new Date(d.updated_at||d.selected_at).toLocaleString("fa-IR"):(d.error||"وضعیت زنده Agent");
-  $("technical").textContent=(d.run_id?"اجرای #"+d.run_id+" · ":"")+(d.error?"خطا: "+d.error:"وضعیت از داشبورد Agent خوانده شد؛ بدون وابستگی به GitHub API.");
-  $("steps").innerHTML='<div class="step"><span>وضعیت زنده Agent</span><b class="ok">✓</b></div><div class="step"><span>شناسه اجرا</span><b>'+(d.run_id||"—")+'</b></div>';
+  if(active){$("stage"+active).textContent=stage==="completed"?"✅":"🔵";$("stage"+active).className=stage==="completed"?"ok":"run";}
+  $("current").textContent=d.stage_fa||({scanning:"در حال جستجوی Claim و Bounty…",claiming:"در حال گرفتن Claim…",building:"در حال ساخت راه‌حل…",qa:"در حال آزمایش و کنترل کیفیت…",submitting:"در حال ارسال نتیجه…",submitted:"ارسال شد؛ منتظر داوری…",waiting:"منتظر داوری…",completed:"تسک تکمیل شد",execution_error:"اجرای تسک با خطا متوقف شد",no_eligible_bounty:"هیچ تسک واجد شرایطی پیدا نشد"}[stage]||"در حال اجرای Agent…");
+  $("agentBadge").textContent=stage==="waiting"?"منتظر داوری":stage==="execution_error"||stage==="failed"?"متوقف شد":stage==="scanning"?"در حال جستجو":"در حال اجرا";
+  $("agentBadge").className="status "+(stage==="execution_error"||stage==="failed"?"bad":stage==="waiting"||stage==="no_eligible_bounty"?"warn":"run");
+  $("currentNote").textContent=(d.updatedAt||d.updated_at)?"آخرین بروزرسانی: "+new Date(d.updatedAt||d.updated_at).toLocaleString("fa-IR"):(d.error||"وضعیت Agent");
+  $("technical").textContent=(d.task_id?"Task: "+d.task_id+" · ":"")+(d.mode?"Mode: "+d.mode+" · ":"")+(d.error?"خطا: "+d.error:"وضعیت از Agent خوانده شد.");
  }catch(e){$("current").textContent="وضعیت Agent فعلاً منتشر نشده است";$("agentBadge").textContent="در انتظار بروزرسانی";$("agentBadge").className="status warn";$("currentNote").textContent=e.message}
 }
 async function refresh(){await Promise.all([wallet(),scanStats(),submissions(),runs()])}
