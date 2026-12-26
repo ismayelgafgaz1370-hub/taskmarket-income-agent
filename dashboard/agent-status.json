@@ -4,7 +4,7 @@
   "title": "😂 Recreate Your Favorite Meme with Myceli",
   "reward_usd": 5,
   "phase": "working",
-  "current_action": "1800 128803 20.98 228",
+  "current_action": "sample >30 coords (y+400,x): [(533, 827), (533, 828), (534, 838), (535, 839), (535, 840), (535, 841), (535, 1081), (535, 1082), (535, 1083), (535, 1084)]",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x58493eed2040a50698a5f218e82d3df94dbaa1ff7934a94a5d7d50544e5bc545",
@@ -13,52 +13,52 @@
   "display_title": "😂 Recreate Your Favorite Meme with Myceli",
   "activity_log": [
     {
-      "time": "2026-12-26T21:40:29.778Z",
+      "time": "2026-12-26T21:40:35.966Z",
+      "message": "from PIL import Image"
+    },
+    {
+      "time": "2026-12-26T21:40:35.967Z",
+      "message": "import numpy as np"
+    },
+    {
+      "time": "2026-12-26T21:40:35.967Z",
+      "message": "a=np.array(Image.open('myceli_blinking_guy_captioned.png').convert('RGB')).astype(int)"
+    },
+    {
+      "time": "2026-12-26T21:40:35.967Z",
+      "message": "b=np.array(Image.open('myceli_blinking_guy_clean.png').convert('RGB')).astype(int)"
+    },
+    {
+      "time": "2026-12-26T21:40:35.967Z",
+      "message": "d=np.abs(a-b).max(axis=2)"
+    },
+    {
+      "time": "2026-12-26T21:40:35.967Z",
+      "message": "mid=d[400:1600]"
+    },
+    {
+      "time": "2026-12-26T21:40:35.967Z",
+      "message": "print('mid >10:', (mid>10).sum(), '>30:', (mid>30).sum())"
+    },
+    {
+      "time": "2026-12-26T21:40:35.968Z",
+      "message": "ys,xs=np.where(mid>30)"
+    },
+    {
+      "time": "2026-12-26T21:40:35.968Z",
+      "message": "print('sample >30 coords (y+400,x):', list(zip((ys[:10]+400).tolist(), xs[:10].tolist())))"
+    },
+    {
+      "time": "2026-12-26T21:40:35.968Z",
       "message": "PY"
     },
     {
-      "time": "2026-12-26T21:40:29.779Z",
-      "message": "max diff 228 mean 6.9617455"
+      "time": "2026-12-26T21:40:35.968Z",
+      "message": "mid >10: 2041 >30: 306"
     },
     {
-      "time": "2026-12-26T21:40:29.779Z",
-      "message": "0 31 0.0 1"
-    },
-    {
-      "time": "2026-12-26T21:40:29.779Z",
-      "message": "200 234278 33.9 228"
-    },
-    {
-      "time": "2026-12-26T21:40:29.779Z",
-      "message": "400 57405 0.15 72"
-    },
-    {
-      "time": "2026-12-26T21:40:29.779Z",
-      "message": "600 131015 0.36 66"
-    },
-    {
-      "time": "2026-12-26T21:40:29.780Z",
-      "message": "800 137341 0.4 83"
-    },
-    {
-      "time": "2026-12-26T21:40:29.780Z",
-      "message": "1000 122759 0.33 53"
-    },
-    {
-      "time": "2026-12-26T21:40:29.780Z",
-      "message": "1200 28927 0.09 53"
-    },
-    {
-      "time": "2026-12-26T21:40:29.780Z",
-      "message": "1400 0 0.0 0"
-    },
-    {
-      "time": "2026-12-26T21:40:29.780Z",
-      "message": "1600 72424 13.4 227"
-    },
-    {
-      "time": "2026-12-26T21:40:29.781Z",
-      "message": "1800 128803 20.98 228"
+      "time": "2026-12-26T21:40:35.968Z",
+      "message": "sample >30 coords (y+400,x): [(533, 827), (533, 828), (534, 838), (535, 839), (535, 840), (535, 841), (535, 1081), (535, 1082), (535, 1083), (535, 1084)]"
     }
   ],
   "pending_tasks": [
@@ -72,5 +72,5 @@
   ],
   "pending_count": 1,
   "failed_bounties": [],
-  "updatedAt": "2026-12-26T21:40:29.781Z"
+  "updatedAt": "2026-12-26T21:40:35.968Z"
 }
