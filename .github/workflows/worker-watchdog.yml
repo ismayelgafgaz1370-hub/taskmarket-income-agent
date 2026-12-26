@@ -1,0 +1,21 @@
+name: Maymani 2 - Worker Watchdog
+
+on:
+  workflow_run:
+    workflows: ["Maymani 2 - Continuous Worker"]
+    types: [completed]
+
+permissions:
+  actions: write
+  contents: read
+
+jobs:
+  restart:
+    if: ${{ github.event.workflow_run.conclusion != 'success' }}
+    runs-on: ubuntu-latest
+    steps:
+      - name: Restart worker from latest main
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh workflow run worker.yml --repo "$GITHUB_REPOSITORY" --ref main
