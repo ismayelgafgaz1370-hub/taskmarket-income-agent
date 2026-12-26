@@ -1,17 +1,14 @@
 name: Build Maymani 2 APK
 
 on:
-  workflow_dispatch:
   push:
     paths:
-      - "app/**"
-      - "build.gradle"
-      - "settings.gradle"
-      - "gradle.properties"
-      - ".github/workflows/build-apk.yml"
+      - 'android/**'
+      - '.github/workflows/build-apk.yml'
+  workflow_dispatch:
 
 permissions:
-  contents: read
+  contents: write
 
 jobs:
   build:
@@ -23,18 +20,25 @@ jobs:
         uses: actions/setup-java@v4
         with:
           distribution: temurin
-          java-version: "17"
+          java-version: '17'
       - name: Set up Android SDK
         uses: android-actions/setup-android@v3
       - name: Install Android SDK
         run: yes | sdkmanager "platforms;android-35" "build-tools;35.0.0"
       - name: Set up Gradle
         uses: gradle/actions/setup-gradle@v4
-      - name: Build APK
-        run: gradle --no-daemon :app:assembleRelease
-      - name: Upload APK
-        uses: actions/upload-artifact@v4
         with:
-          name: maymani-2-apk
-          path: app/build/outputs/apk/release/app-release.apk
-          if-no-files-found: error
+          gradle-version: '8.7'
+      - name: Build release APK
+        working-directory: android
+        run: gradle --no-daemon assembleRelease
+      - name: Publish APK to Pages
+        run: |
+          cp android/app/build/outputs/apk/release/app-release.apk dashboard/maymani2.apk
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add dashboard/maymani2.apk
+          git diff --cached --quiet || git commit -m "build: publish Maymani 2 APK"
+          git push origin HEAD:main
+      - name: Verify APK
+        run: test -s dashboard/maymani2.apk
