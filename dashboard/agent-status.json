@@ -14,38 +14,6 @@
   "activity_log": [
     {
       "time": "2026-12-26T15:33:15.342Z",
-      "message": "------------------------------------------------------------"
-    },
-    {
-      "time": "2026-12-26T15:33:15.342Z",
-      "message": "Gradle 9.9.4"
-    },
-    {
-      "time": "2026-12-26T15:33:15.342Z",
-      "message": "------------------------------------------------------------"
-    },
-    {
-      "time": "2026-12-26T15:33:15.342Z",
-      "message": "Build time:    2026-12-10 13:31:58 UTC"
-    },
-    {
-      "time": "2026-12-26T15:33:15.342Z",
-      "message": "Revision:      2ba2e7612d71111c28a471d1c68e0a7bf8605a7c"
-    },
-    {
-      "time": "2026-12-26T15:33:15.342Z",
-      "message": "Kotlin:        2.4.21"
-    },
-    {
-      "time": "2026-12-26T15:33:15.342Z",
-      "message": "Groovy:        4.0.33"
-    },
-    {
-      "time": "2026-12-26T15:33:15.342Z",
-      "message": "Ant:           Apache Ant(TM) version 1.10.17 compiled on April 6 2026"
-    },
-    {
-      "time": "2026-12-26T15:33:15.342Z",
       "message": "Launcher JVM:  25.0.5.1 (Eclipse Adoptium 25.0.5.1+2-LTS)"
     },
     {
@@ -59,6 +27,38 @@
     {
       "time": "2026-12-26T15:33:15.343Z",
       "message": "🧪 ساخت راه‌حل تمام شد؛ آماده بررسی خروجی و ارسال."
+    },
+    {
+      "time": "2026-12-26T15:33:17.761Z",
+      "message": "> build · big-pickle"
+    },
+    {
+      "time": "2026-12-26T15:33:18.967Z",
+      "message": "! permission requested: external_directory (/tmp/*); auto-rejecting"
+    },
+    {
+      "time": "2026-12-26T15:33:18.989Z",
+      "message": "✗ cd /tmp && wget -q --show-progress -O /tmp/godot.zip \"https://github.com/godotengine/godot/releases/download/4.3-stable/Godot_v4.3-stable_linux.x86_64.zip\" 2>&1 | tail -5 failed"
+    },
+    {
+      "time": "2026-12-26T15:33:18.990Z",
+      "message": "Error: The user rejected permission to use this specific tool call."
+    },
+    {
+      "time": "2026-12-26T15:33:19.479Z",
+      "message": "$ which xvfb-run Xvfb ffmpeg import 2>&1 | tail -10"
+    },
+    {
+      "time": "2026-12-26T15:33:19.480Z",
+      "message": "/usr/bin/xvfb-run"
+    },
+    {
+      "time": "2026-12-26T15:33:19.480Z",
+      "message": "/usr/bin/Xvfb"
+    },
+    {
+      "time": "2026-12-26T15:33:19.586Z",
+      "message": "🧪 ساخت راه‌حل تمام شد؛ آماده بررسی خروجی و ارسال."
     }
   ],
   "pending_tasks": [
@@ -71,5 +71,5 @@
     }
   ],
   "pending_count": 1,
-  "updatedAt": "2026-12-26T15:33:15.343Z"
+  "updatedAt": "2026-12-26T15:33:19.586Z"
 }
