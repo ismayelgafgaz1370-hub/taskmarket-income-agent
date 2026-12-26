@@ -4,7 +4,7 @@
   "title": "🎄 A Myceli Christmas",
   "reward_usd": 5,
   "phase": "working",
-  "current_action": "[a description of the character] -> a description of the character",
+  "current_action": "Tgdanta/SmolVLM2-500M-Video-Instruct",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0xb785a628fdcd534ffe5221f89a41c4a5df45480f367e97b0f2b558f32e785a8f",
@@ -13,52 +13,52 @@
   "display_title": "🎄 A Myceli Christmas",
   "activity_log": [
     {
-      "time": "2026-12-26T18:15:15.921Z",
-      "message": "=== refs/Myceli in a Chestnut Winter Coat.png"
+      "time": "2026-12-26T18:15:19.595Z",
+      "message": "D-Robotics/SmolVLM2-500M-Video-Instruct-GGUF-BPU"
     },
     {
-      "time": "2026-12-26T18:15:15.924Z",
-      "message": "[a drawing of] -> a drawing of a dragon sitting on a rock in front of a lake"
+      "time": "2026-12-26T18:15:19.596Z",
+      "message": "D-Robotics/SmolVLM2-256M-Video-Instruct-GGUF-BPU"
     },
     {
-      "time": "2026-12-26T18:15:15.924Z",
-      "message": "[a description of the character] -> a description of the character in the legend of zealod"
+      "time": "2026-12-26T18:15:19.596Z",
+      "message": "gingdi/SmolVLM2-500M-Video-Instruct"
     },
     {
-      "time": "2026-12-26T18:15:15.925Z",
-      "message": "=== refs/myceli_hodl.png"
+      "time": "2026-12-26T18:15:19.597Z",
+      "message": "Pinatpong/SmolVLM-Instruct"
     },
     {
-      "time": "2026-12-26T18:15:15.925Z",
-      "message": "[a drawing of] -> a drawing of a hedge holding a crystal"
+      "time": "2026-12-26T18:15:19.597Z",
+      "message": "Patricijia/smolvlm-gif-descriptor"
     },
     {
-      "time": "2026-12-26T18:15:15.926Z",
-      "message": "[a description of the character] -> a description of the character"
+      "time": "2026-12-26T18:15:19.598Z",
+      "message": "Patricijia/smolvlm-tgif-gif-descriptor"
     },
     {
-      "time": "2026-12-26T18:15:15.926Z",
-      "message": "=== refs/berlin_market.jpg"
+      "time": "2026-12-26T18:15:19.598Z",
+      "message": "tomasaddsa/SmolVLM-256M-Instruct"
     },
     {
-      "time": "2026-12-26T18:15:15.927Z",
-      "message": "[a drawing of] -> a drawing of a christmas scene"
+      "time": "2026-12-26T18:15:19.599Z",
+      "message": "Ares-Realm-Studios/SmolVLM2-500M-Video-Instruct"
     },
     {
-      "time": "2026-12-26T18:15:15.927Z",
-      "message": "[a description of the character] -> a description of the character of the christmas season"
+      "time": "2026-12-26T18:15:19.600Z",
+      "message": "arrow-hf/SmolVLM2-500M-Video-Instruct"
     },
     {
-      "time": "2026-12-26T18:15:15.928Z",
-      "message": "=== refs/Cute Myceli by Fuji at Sunset.png"
+      "time": "2026-12-26T18:15:19.600Z",
+      "message": "nttruong1007/qb-smolvlm"
     },
     {
-      "time": "2026-12-26T18:15:15.928Z",
-      "message": "[a drawing of] -> a drawing of a girl sitting on a rock"
+      "time": "2026-12-26T18:15:19.601Z",
+      "message": "nttruong1007/qb-smolvlm500"
     },
     {
-      "time": "2026-12-26T18:15:15.929Z",
-      "message": "[a description of the character] -> a description of the character"
+      "time": "2026-12-26T18:15:19.601Z",
+      "message": "Tgdanta/SmolVLM2-500M-Video-Instruct"
     }
   ],
   "pending_tasks": [
@@ -72,5 +72,5 @@
   ],
   "pending_count": 1,
   "failed_bounties": [],
-  "updatedAt": "2026-12-26T18:15:15.929Z"
+  "updatedAt": "2026-12-26T18:15:19.601Z"
 }
