@@ -158,7 +158,7 @@ async function runs(){
  try{
   const r=await fetch(selectedUrl+"?t="+Date.now(),{cache:"no-store"});if(!r.ok)throw Error("وضعیت Agent هنوز منتشر نشده است");
   const d=await r.json();$("actions").href="https://github.com/"+CFG.repo+"/actions";
-  const stage=String(d.stage||"").toLowerCase(), title=d.bounty_title||d.bounty_slug||d.task_title||"هیچ تسکی در حال کار نیست";$("currentBounty").textContent=title;
+  const stage=String(d.stage||"").toLowerCase(); const rawTitle=d.bounty_title||d.bounty_slug||d.task_title||""; const title=rawTitle.split("\n")[0].trim()||"هیچ تسکی در حال کار نیست"; $("currentBounty").textContent=title;
   const map={scanning:1,selected:2,claiming:2,building:2,build:2,qa:3,testing:3,submitting:4,submitted:5,waiting:5,monitoring:5,completed:5,failed:2,execution_error:2,no_eligible_bounty:1},active=map[stage]||0;
   for(let i=1;i<=5;i++){const e=$("stage"+i);const done=active?i<active:false;e.textContent=done?"✅":"⬜";e.className=done?"ok":"warn";}
   if(active){$("stage"+active).textContent=stage==="completed"?"✅":"🔵";$("stage"+active).className=stage==="completed"?"ok":"run";}
