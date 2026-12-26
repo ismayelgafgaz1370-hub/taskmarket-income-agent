@@ -1,0 +1,85 @@
+name: Maymani 2 - Withdraw
+
+on:
+  workflow_dispatch:
+    inputs:
+      action:
+        description: "withdraw or set_address"
+        required: true
+        type: choice
+        options:
+          - withdraw
+          - set_address
+      amount:
+        description: "Amount of USDC to withdraw (for withdraw)"
+        required: false
+        type: string
+      destination:
+        description: "Your Ethereum/Base address (for set_address)"
+        required: false
+        type: string
+
+permissions:
+  contents: read
+
+concurrency:
+  group: maymani2-withdraw
+  cancel-in-progress: false
+
+jobs:
+  withdraw:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      TASKMARKET_NETWORK: ${{ vars.TASKMARKET_NETWORK || 'base' }}
+      TASKMARKET_KEYSTORE_B64: ${{ secrets.TASKMARKET_KEYSTORE_B64 }}
+    steps:
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Install Taskmarket CLI
+        run: npm install -g @lucid-agents/taskmarket@latest --no-audit --no-fund
+
+      - name: Prepare existing wallet
+        run: |
+          set -e
+          if [ -z "$TASKMARKET_KEYSTORE_B64" ]; then
+            echo "TASKMARKET_KEYSTORE_B64 is not configured."
+            exit 1
+          fi
+          mkdir -p "$HOME/.taskmarket"
+          printf "%s" "$TASKMARKET_KEYSTORE_B64" | base64 --decode > "$HOME/.taskmarket/keystore.json"
+          chmod 600 "$HOME/.taskmarket/keystore.json"
+          unset TASKMARKET_KEYSTORE_B64
+          taskmarket --network "$TASKMARKET_NETWORK" whoami
+
+      - name: Set withdrawal address
+        if: inputs.action == 'set_address'
+        env:
+          DESTINATION: ${{ inputs.destination }}
+        run: |
+          set -e
+          if [ -z "$DESTINATION" ]; then
+            echo "destination is required."
+            exit 1
+          fi
+          taskmarket --network "$TASKMARKET_NETWORK" wallet set-withdrawal-address "$DESTINATION"
+          echo "Withdrawal address registered on $TASKMARKET_NETWORK."
+
+      - name: Withdraw
+        if: inputs.action == 'withdraw'
+        env:
+          AMOUNT: ${{ inputs.amount }}
+        run: |
+          set -e
+          if [ -z "$AMOUNT" ]; then
+            echo "amount is required."
+            exit 1
+          fi
+          taskmarket --network "$TASKMARKET_NETWORK" withdraw "$AMOUNT"
+
+      - name: Show withdrawal address
+        if: always()
+        run: taskmarket --network "$TASKMARKET_NETWORK" wallet get-withdrawal-address || true
