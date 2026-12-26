@@ -1,0 +1,59 @@
+name: Maymani 2 - OpenCode
+
+on:
+  workflow_dispatch:
+    inputs:
+      task:
+        description: "Task/instruction for the OpenCode coding agent"
+        required: true
+        type: string
+      model:
+        description: "OpenCode model"
+        required: false
+        default: "opencode/big-pickle"
+        type: string
+
+permissions:
+  contents: write
+
+concurrency:
+  group: maymani2-opencode
+  cancel-in-progress: true
+
+jobs:
+  opencode:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Install OpenCode
+        run: npm install -g opencode-ai --no-audit --no-fund
+
+      - name: Run OpenCode
+        env:
+          OPENCODE_TASK: ${{ inputs.task }}
+          OPENCODE_MODEL: ${{ inputs.model }}
+          OPENCODE_NONINTERACTIVE: "1"
+          CI: "1"
+        run: npm run opencode
+
+      - name: Commit OpenCode changes
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then
+            echo "OpenCode made no repository changes."
+            exit 0
+          fi
+          git commit -m "agent: OpenCode solution"
+          git push origin HEAD:main
