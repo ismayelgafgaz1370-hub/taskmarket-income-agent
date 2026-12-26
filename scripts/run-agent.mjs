@@ -57,19 +57,59 @@ function executeTask(state,statePath){
     "Never include secrets in any artifact."
   ].join("\n");
 
-  const r=spawnSync("opencode",["run","--model","opencode/big-pickle",prompt],{cwd:work,env:{...process.env,CI:"1",OPENCODE_NONINTERACTIVE:"1"},stdio:"inherit",timeout:0});
+  const accepted=task.acceptedArtifacts??task.deliverable?.acceptedArtifacts??task.deliverable?.accepted_artifacts??[];
+  const acceptedKinds=Array.isArray(accepted)?accepted:[];
+  const requiredKinds=acceptedKinds.filter(a=>a.required).map(a=>a.kind);
+  const fileOptions=acceptedKinds.filter(a=>a.kind==="file").flatMap(a=>Array.isArray(a.types)?a.types:[]);
+  const linkOptions=acceptedKinds.filter(a=>a.kind==="web_link");
+  const fileTypeText=fileOptions.length?fileOptions.join(", "):"any accepted file type";
+  const requiredText=requiredKinds.length?requiredKinds.join(", "):"none";
+  const linkText=linkOptions.length?JSON.stringify(linkOptions):"none";
+  const promptWithContract=prompt+
+    "\n\nIMPORTANT SUBMISSION CONTRACT (must be obeyed):"+
+    "\nAccepted artifact kinds: "+JSON.stringify(acceptedKinds)+
+    "\nRequired kinds: "+requiredText+
+    "\nAccepted file types: "+fileTypeText+
+    "\nAccepted web links: "+linkText+
+    "\nDo NOT create only submission.zip. Create the exact final artifact files required by this contract, especially a machine-readable JSON deliverable when JSON is accepted."+
+    "\nIf a GitHub web_link is required, ensure the final source/deliverable is also represented in the repository workspace and record the repository URL in result.md."+
+    "\nFor this task, create a concise final JSON artifact (for example submission.json) containing the actual railway design/solution data, score calculation, and reproducibility instructions when JSON is accepted."+
+    "\nIf an image artifact is accepted and useful, create a real PNG/JPEG visualization of the railway design too.";
+  const r=spawnSync("opencode",["run","--model","opencode/big-pickle",promptWithContract],{cwd:work,env:{...process.env,CI:"1",OPENCODE_NONINTERACTIVE:"1"},stdio:"inherit",timeout:0});
   if(r.error) throw r.error;
   if(r.status!==0) throw new Error("OpenCode failed with status "+r.status);
 
   if(!existsSync(resolve(work,"result.md"))) throw new Error("No result.md was produced.");
-  if(!existsSync(resolve(work,"submission.zip"))) throw new Error("No submission.zip was produced for this file-based task.");
   stage("qa","راه‌حل ساخته شد؛ در حال کنترل کیفیت");
   const result=readFileSync(resolve(work,"result.md"),"utf8");
   if(result.trim().length<20) throw new Error("result.md is empty or too short");
   if(/BEGIN (RSA|OPENSSH|PRIVATE KEY)|0x[a-fA-F0-9]{64}/.test(result)) throw new Error("Possible secret material in result.md");
 
+  const files=[];
+  const jsonPath=resolve(work,"submission.json");
+  const imageCandidates=["submission.png","railway.png","solution.png","submission.jpg","railway.jpg","solution.jpg"];
+  if(existsSync(jsonPath)) files.push(jsonPath);
+  for(const name of imageCandidates) if(existsSync(resolve(work,name))) files.push(resolve(work,name));
+
+  // If the task explicitly accepts JSON, require a JSON artifact rather than
+  // blindly uploading a ZIP that the task may reject.
+  if(fileOptions.includes("json") && !files.some(p=>p.endsWith(".json"))) {
+    throw new Error("Accepted artifact contract requires a JSON file, but no JSON deliverable was produced.");
+  }
+  if(fileOptions.includes("image") && requiredKinds.includes("file") && !files.some(p=>/\\.(png|jpe?g|webp)$/i.test(p))) {
+    // JSON may also satisfy a file:any-type contract; only fail when the
+    // contract explicitly limits files to image and no image exists.
+    if(!fileOptions.includes("json")) throw new Error("Task requires an image artifact, but no image deliverable was produced.");
+  }
+  if(requiredKinds.includes("file") && files.length===0) throw new Error("Task requires a file artifact, but no accepted file was produced.");
+
   stage("submitting","کنترل کیفیت موفق؛ در حال ارسال");
-  const submitted=cli(network,["task","submit",state.task_id,"--file",resolve(work,"submission.zip")]);
+  const submitArgs=["task","submit",state.task_id];
+  for(const p of files) submitArgs.push("--file",p);
+  const githubRepo=process.env.GITHUB_REPOSITORY;
+  if(linkOptions.length && githubRepo) submitArgs.push("--link","https://github.com/"+githubRepo);
+  if(linkOptions.length && !githubRepo) throw new Error("Task requires a web_link artifact but GITHUB_REPOSITORY is unavailable.");
+  const submitted=cli(network,submitArgs);
 
 
   save(statePath,{...state,status:"submitted",stage:"submitted_waiting_review",submission:submitted.data??submitted,submittedAt:new Date().toISOString()});
