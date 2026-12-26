@@ -155,12 +155,15 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add dashboard/*.json
-          if git diff --cached --quiet; then exit 0; fi
-          git commit -m "chore: update multi-network Taskmarket dashboard"
+          # Dashboard JSON is generated state. Preserve it, then rebuild the commit
+          # directly on the latest remote main so concurrent scheduled runs cannot
+          # leave us with a stale/rebase/conflicting local history.
+          mkdir -p "$RUNNER_TEMP/dashboard-state"
+          cp -a dashboard/*.json "$RUNNER_TEMP/dashboard-state/" 2>/dev/null || true
           git fetch origin main
-          git reset --soft origin/main
-          git reset -- dashboard/*.json 2>/dev/null || true
+          git reset --hard origin/main
+          mkdir -p dashboard
+          cp -a "$RUNNER_TEMP/dashboard-state/." dashboard/ 2>/dev/null || true
           git add dashboard/*.json
           if git diff --cached --quiet; then exit 0; fi
           git commit -m "chore: update multi-network Taskmarket dashboard"
