@@ -1,0 +1,61 @@
+name: Maymani 2 - Continuous Worker
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "*/5 * * * *"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: maymani2-worker
+  cancel-in-progress: false
+
+jobs:
+  worker:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    env:
+      TASKMARKET_NETWORK: ${{ vars.TASKMARKET_NETWORK || 'base' }}
+      TASKMARKET_IMPORT_KEY: ${{ secrets.TASKMARKET_IMPORT_KEY }}
+      OPENCODE_MODEL: ${{ vars.OPENCODE_MODEL || 'opencode/big-pickle' }}
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Install Taskmarket CLI and OpenCode
+        run: |
+          npm install -g @lucid-agents/taskmarket@latest opencode-ai --no-audit --no-fund
+
+      - name: Prepare wallet
+        run: |
+          if [ -z "$TASKMARKET_IMPORT_KEY" ]; then
+            echo "TASKMARKET_IMPORT_KEY is not configured."
+            exit 1
+          fi
+          taskmarket --network "$TASKMARKET_NETWORK" wallet import
+          unset TASKMARKET_IMPORT_KEY
+          taskmarket --network "$TASKMARKET_NETWORK" whoami
+
+      - name: Run Maymani 2 worker
+        run: node scripts/maymani2-worker.mjs
+
+      - name: Save worker state
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if [ -f /tmp/maymani2-work/state.json ]; then
+            cp /tmp/maymani2-work/state.json dashboard/agent-status.json
+          fi
+          git add dashboard/agent-status.json
+          git diff --cached --quiet || git commit -m "agent: update Maymani 2 worker state"
+          git push origin HEAD:main || true
