@@ -4,7 +4,7 @@
   "title": "Audit a Base mainnet contract or token using Tereno MCP Free Daily Check or work.discovery (0 USDC required).",
   "reward_usd": 0.05,
   "phase": "working",
-  "current_action": "- Converted amounts to plain numbers (50.000,- -> 50000; 50000 kept; Rp 75.000 -> 75000).",
+  "current_action": "\"from\": \"0x7c34e9e21ee28a49ff0b84b61774119e6633359f\",",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0xf9be53c3df993909911340e8e3c6706ff40a9ac26acbfffa463ad285208a0045",
@@ -13,52 +13,52 @@
   "display_title": "Audit a Base mainnet contract or token using Tereno MCP Free Daily Check or work.discovery (0 USDC required).",
   "activity_log": [
     {
-      "time": "2026-12-27T01:22:38.907Z",
-      "message": "\"amount_token\": str(amount // (10**18)),"
+      "time": "2026-12-27T01:22:45.946Z",
+      "message": "\"nonce_at_window_end\": 0,"
     },
     {
-      "time": "2026-12-27T01:22:38.907Z",
-      "message": "\"log_index\": int(log[\"logIndex\"], 16),"
+      "time": "2026-12-27T01:22:45.947Z",
+      "message": "\"balance_wei_at_window_end\": 500000000000000,"
     },
     {
-      "time": "2026-12-27T01:22:38.907Z",
-      "message": "\"logs_in_receipt\": len(receipt[\"logs\"]),"
+      "time": "2026-12-27T01:22:45.947Z",
+      "message": "\"nonce_at_head\": 0,"
     },
     {
-      "time": "2026-12-27T01:22:38.996Z",
-      "message": "$ sed -n '1,120p' submission.txt"
+      "time": "2026-12-27T01:22:45.947Z",
+      "message": "\"balance_wei_at_head\": 500000000000000,"
     },
     {
-      "time": "2026-12-27T01:22:38.996Z",
-      "message": "Clean table (date,name,amount):"
+      "time": "2026-12-27T01:22:45.947Z",
+      "message": "\"code_at_head\": \"0x\","
     },
     {
-      "time": "2026-12-27T01:22:38.996Z",
-      "message": "12 Mar,Siti Rahma,50000"
+      "time": "2026-12-27T01:22:45.947Z",
+      "message": "\"first_active_block\": 126835408,"
     },
     {
-      "time": "2026-12-27T01:22:38.996Z",
-      "message": "13 Mar,Budi,75000"
+      "time": "2026-12-27T01:22:45.947Z",
+      "message": "\"first_active_block_hash\": \"0x597a2e652179653f79cc885ae25c949e3c3b2974807d5c0d985c5721b897a940\","
     },
     {
-      "time": "2026-12-27T01:22:38.997Z",
-      "message": "Change list:"
+      "time": "2026-12-27T01:22:45.947Z",
+      "message": "\"first_active_block_cot\": \"2026-10-10 08:25:31\","
     },
     {
-      "time": "2026-12-27T01:22:38.997Z",
-      "message": "- Standardized date format to \"DD Mon\" (Mar 12 -> 12 Mar; 12 Mar kept; Mar 13 -> 13 Mar)."
+      "time": "2026-12-27T01:22:45.947Z",
+      "message": "\"first_active_block_txs\": ["
     },
     {
-      "time": "2026-12-27T01:22:38.997Z",
-      "message": "- Normalized names to title case (SITI RAHMA/siti rahma -> Siti Rahma; BUDI -> Budi)."
+      "time": "2026-12-27T01:22:45.947Z",
+      "message": "{"
     },
     {
-      "time": "2026-12-27T01:22:38.997Z",
-      "message": "- Merged duplicate Siti Rahma rows (\"Mar 12; SITI RAHMA; 50.000,-\" and \"12 Mar; siti rahma; 50000\") into one row; both source rows noted, no rows silently deleted."
+      "time": "2026-12-27T01:22:45.948Z",
+      "message": "\"tx_hash\": \"0xa3d7042983f4f2352b9b8f324414688db10887e2b2b2a125deca9a8bec6624e7\","
     },
     {
-      "time": "2026-12-27T01:22:38.997Z",
-      "message": "- Converted amounts to plain numbers (50.000,- -> 50000; 50000 kept; Rp 75.000 -> 75000)."
+      "time": "2026-12-27T01:22:45.948Z",
+      "message": "\"from\": \"0x7c34e9e21ee28a49ff0b84b61774119e6633359f\","
     }
   ],
   "pending_tasks": [
@@ -83,5 +83,5 @@
     "0x6406f2d10390a3a4124b0a508f95d036489addd677daad811e79a55995a8204c",
     "0x53387d022355435769fa273e57be63fb17307d01dfedd53f7e9f345039993ea7"
   ],
-  "updatedAt": "2026-12-27T01:22:38.997Z"
+  "updatedAt": "2026-12-27T01:22:45.948Z"
 }
