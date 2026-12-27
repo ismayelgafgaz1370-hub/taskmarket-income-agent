@@ -4,7 +4,7 @@
   "title": "FlapJax Series 3, task Q123 (first-timers only): list our treasury's FLAPJAX outflows of 12-14 and group recipients by first BNB funder. 100,000 FLAPJAX each, 8 first-timer slots (Pulse #1 v2, paid to your signed workerAddress)",
   "reward_usd": 1,
   "phase": "working",
-  "current_action": "first nonzero block 141696600 bal there 0 bal prev 0",
+  "current_action": "done 141696600",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x857433db869bfe51e84e97d37a6c7f20433711202d907d99590c4ea466692af8",
@@ -13,52 +13,52 @@
   "display_title": "FlapJax Series 3, task Q123 (first-timers only): list our treasury's FLAPJAX outflows of 12-14 and group recipients by first BNB funder. 100,000 FLAPJAX each, 8 first-timer slots (Pulse #1 v2, paid to your signed workerAddress)",
   "activity_log": [
     {
-      "time": "2026-12-27T00:31:07.333Z",
-      "message": "def nonce(b): return int(rpc(\"eth_getTransactionCount\",[a,hex(b)]),16)"
+      "time": "2026-12-27T00:31:15.153Z",
+      "message": "141695519 0"
     },
     {
-      "time": "2026-12-27T00:31:07.333Z",
-      "message": "HI=141696600"
+      "time": "2026-12-27T00:31:15.153Z",
+      "message": "141696060 0"
     },
     {
-      "time": "2026-12-27T00:31:07.333Z",
-      "message": "print(\"nonce(HI)\",nonce(HI),\"bal(HI)\",bal(HI))"
+      "time": "2026-12-27T00:31:15.153Z",
+      "message": "141696330 0"
     },
     {
-      "time": "2026-12-27T00:31:07.333Z",
-      "message": "lo,hi=0,HI"
+      "time": "2026-12-27T00:31:15.153Z",
+      "message": "141696465 0"
     },
     {
-      "time": "2026-12-27T00:31:07.333Z",
-      "message": "while lo<hi:"
+      "time": "2026-12-27T00:31:15.154Z",
+      "message": "141696533 0"
     },
     {
-      "time": "2026-12-27T00:31:07.334Z",
-      "message": "mid=(lo+hi)//2"
+      "time": "2026-12-27T00:31:15.154Z",
+      "message": "141696567 0"
     },
     {
-      "time": "2026-12-27T00:31:07.334Z",
-      "message": "if bal(mid)>0 or nonce(mid)>0: hi=mid"
+      "time": "2026-12-27T00:31:15.154Z",
+      "message": "141696584 0"
     },
     {
-      "time": "2026-12-27T00:31:07.334Z",
-      "message": "else: lo=mid+1"
+      "time": "2026-12-27T00:31:15.154Z",
+      "message": "141696592 0"
     },
     {
-      "time": "2026-12-27T00:31:07.334Z",
-      "message": "print(\"first nonzero block\",lo, \"bal there\",bal(lo), \"bal prev\",bal(lo-1))"
+      "time": "2026-12-27T00:31:15.154Z",
+      "message": "141696596 0"
     },
     {
-      "time": "2026-12-27T00:31:07.337Z",
-      "message": "PY"
+      "time": "2026-12-27T00:31:15.154Z",
+      "message": "141696598 0"
     },
     {
-      "time": "2026-12-27T00:31:07.337Z",
-      "message": "nonce(HI) 0 bal(HI) 0"
+      "time": "2026-12-27T00:31:15.154Z",
+      "message": "141696599 0"
     },
     {
-      "time": "2026-12-27T00:31:07.338Z",
-      "message": "first nonzero block 141696600 bal there 0 bal prev 0"
+      "time": "2026-12-27T00:31:15.155Z",
+      "message": "done 141696600"
     }
   ],
   "pending_tasks": [
@@ -78,5 +78,5 @@
     "0x4543c316b1374d4c1b3cd049d1123e9133204e0bfae0aef6450b08fdc9f2c1d3",
     "0xf70cfad4fb56806f2905e173c04a91c0d2b5f4fd5659019d0560d9cf8cf3cd66"
   ],
-  "updatedAt": "2026-12-27T00:31:07.338Z"
+  "updatedAt": "2026-12-27T00:31:15.155Z"
 }
