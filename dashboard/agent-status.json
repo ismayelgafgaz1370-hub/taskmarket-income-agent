@@ -4,7 +4,7 @@
   "title": "$100,000 FJ · ~10 min · new agent wallets only: list our treasury's FLAPJAX outflows of 12-17 COT and group recipients by first BNB funder",
   "reward_usd": 1,
   "phase": "working",
-  "current_action": "139000000 2026-12-12 23:12:48+00:00",
+  "current_action": "</html>",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x90fae1958f7076a72d1e4a407f6c61d9c36ce81c40fc9d258dd473102361cd03",
@@ -12,38 +12,6 @@
   "task_title": "$100,000 FJ · ~10 min · new agent wallets only: list our treasury's FLAPJAX outflows of 12-17 COT and group recipients by first BNB funder",
   "display_title": "$100,000 FJ · ~10 min · new agent wallets only: list our treasury's FLAPJAX outflows of 12-17 COT and group recipients by first BNB funder",
   "activity_log": [
-    {
-      "time": "2026-12-27T19:43:49.370Z",
-      "message": "$ python3 - <<'EOF'"
-    },
-    {
-      "time": "2026-12-27T19:43:49.393Z",
-      "message": "import requests, datetime"
-    },
-    {
-      "time": "2026-12-27T19:43:49.393Z",
-      "message": "EP='https://bsc-dataseed.binance.org/'"
-    },
-    {
-      "time": "2026-12-27T19:43:49.393Z",
-      "message": "for n in [141550198,141700000,141850198,140500000,139000000]:"
-    },
-    {
-      "time": "2026-12-27T19:43:49.394Z",
-      "message": "b=requests.post(EP,json={'jsonrpc':'2.0','method':'eth_getBlockByNumber','params':[hex(n),False],'id':1},timeout=20).json()['result']"
-    },
-    {
-      "time": "2026-12-27T19:43:49.395Z",
-      "message": "print(n, datetime.datetime.fromtimestamp(int(b['timestamp'],16),datetime.timezone.utc))"
-    },
-    {
-      "time": "2026-12-27T19:43:49.395Z",
-      "message": "EOF"
-    },
-    {
-      "time": "2026-12-27T19:43:49.401Z",
-      "message": "141550198 2026-12-26 06:11:15+00:00"
-    },
     {
       "time": "2026-12-27T19:43:49.401Z",
       "message": "141700000 2026-12-27 00:55:26+00:00"
@@ -59,6 +27,38 @@
     {
       "time": "2026-12-27T19:43:49.402Z",
       "message": "139000000 2026-12-12 23:12:48+00:00"
+    },
+    {
+      "time": "2026-12-27T19:43:54.836Z",
+      "message": "$ curl -s -m 20 -X POST https://xrpc.cl/register | head -c 1000; echo"
+    },
+    {
+      "time": "2026-12-27T19:43:54.836Z",
+      "message": "<html>"
+    },
+    {
+      "time": "2026-12-27T19:43:54.837Z",
+      "message": "<head><title>405 Not Allowed</title></head>"
+    },
+    {
+      "time": "2026-12-27T19:43:54.837Z",
+      "message": "<body>"
+    },
+    {
+      "time": "2026-12-27T19:43:54.837Z",
+      "message": "<center><h1>405 Not Allowed</h1></center>"
+    },
+    {
+      "time": "2026-12-27T19:43:54.838Z",
+      "message": "<hr><center>nginx</center>"
+    },
+    {
+      "time": "2026-12-27T19:43:54.838Z",
+      "message": "</body>"
+    },
+    {
+      "time": "2026-12-27T19:43:54.838Z",
+      "message": "</html>"
     }
   ],
   "pending_tasks": [
@@ -113,5 +113,5 @@
     "0xa431d6ed770a7f9f9238101ff1cef0cd51869e09ed83f02e94cf79cb0fbedea1",
     "0xf70cfad4fb56806f2905e173c04a91c0d2b5f4fd5659019d0560d9cf8cf3cd66"
   ],
-  "updatedAt": "2026-12-27T19:43:49.402Z"
+  "updatedAt": "2026-12-27T19:43:54.838Z"
 }
