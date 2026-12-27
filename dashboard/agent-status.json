@@ -3,39 +3,15 @@
   "mode": "bounty",
   "title": "😂 Recreate Your Favorite Meme with Myceli",
   "reward_usd": 5,
-  "phase": "working",
-  "current_action": "?? render_meme.js",
-  "stage": "building",
-  "stage_fa": "در حال ساخت راه‌حل…",
+  "phase": "failed",
+  "current_action": "⏭️ این بونتی قابل تکمیل نبود؛ از صف مایمانی ۲ خارج شد و بونتی بعدی بررسی می‌شود.",
+  "stage": "execution_error",
+  "stage_fa": "اجرای تسک با خطا متوقف شد",
   "task_id": "0x58493eed2040a50698a5f218e82d3df94dbaa1ff7934a94a5d7d50544e5bc545",
   "bounty_title": "😂 Recreate Your Favorite Meme with Myceli",
   "task_title": "😂 Recreate Your Favorite Meme with Myceli",
   "display_title": "😂 Recreate Your Favorite Meme with Myceli",
   "activity_log": [
-    {
-      "time": "2026-12-27T17:17:25.483Z",
-      "message": "git status --short"
-    },
-    {
-      "time": "2026-12-27T17:17:25.484Z",
-      "message": "myceli-success-kid-captioned.png (1800, 1800) 2585312"
-    },
-    {
-      "time": "2026-12-27T17:17:25.484Z",
-      "message": "myceli-success-kid-no-text.png (1800, 1800) 2591075"
-    },
-    {
-      "time": "2026-12-27T17:17:25.484Z",
-      "message": "myceli-success-kid-captioned.svg text tags: 2 bytes: 15240"
-    },
-    {
-      "time": "2026-12-27T17:17:25.485Z",
-      "message": "myceli-success-kid-no-text.svg text tags: 0 bytes: 14567"
-    },
-    {
-      "time": "2026-12-27T17:17:25.485Z",
-      "message": "?? DELIVERABLE.md"
-    },
     {
       "time": "2026-12-27T17:17:25.485Z",
       "message": "?? generate_meme.py"
@@ -59,6 +35,30 @@
     {
       "time": "2026-12-27T17:17:25.487Z",
       "message": "?? render_meme.js"
+    },
+    {
+      "time": "2026-12-27T17:17:29.856Z",
+      "message": "$ exit 1"
+    },
+    {
+      "time": "2026-12-27T17:17:29.857Z",
+      "message": "(no output)"
+    },
+    {
+      "time": "2026-12-27T17:17:34.437Z",
+      "message": "Success Kid Myceli meme created (uncovered among all 81 existing entries), verified 1800×1800 pairs with/without caption and public links in `DELIVERABLE.md`."
+    },
+    {
+      "time": "2026-12-27T17:17:34.439Z",
+      "message": "Blocked on Step 3: no X account or credentials are available here, so no live post URL exists and no Taskmarket submission was made. Exiting non-zero."
+    },
+    {
+      "time": "2026-12-27T17:17:34.534Z",
+      "message": "❌ OpenCode پس از تمام تلاش‌های مجاز خروجی قابل ارسال نساخت؛ این بونتی رد می‌شود."
+    },
+    {
+      "time": "2026-12-27T17:17:34.535Z",
+      "message": "⏭️ این بونتی قابل تکمیل نبود؛ از صف مایمانی ۲ خارج شد و بونتی بعدی بررسی می‌شود."
     }
   ],
   "pending_tasks": [
@@ -68,9 +68,18 @@
       "title": "qv4 replay probe 29306 #1",
       "reward_usd": 0.001,
       "status": "waiting_for_review_or_payment"
+    },
+    {
+      "task_id": "0x58493eed2040a50698a5f218e82d3df94dbaa1ff7934a94a5d7d50544e5bc545",
+      "mode": "bounty",
+      "title": null,
+      "reward_usd": 0,
+      "status": "failed_permanently"
     }
   ],
   "pending_count": 1,
-  "failed_bounties": [],
-  "updatedAt": "2026-12-27T17:17:25.487Z"
+  "failed_bounties": [
+    "0x58493eed2040a50698a5f218e82d3df94dbaa1ff7934a94a5d7d50544e5bc545"
+  ],
+  "updatedAt": "2026-12-27T17:17:34.535Z"
 }
