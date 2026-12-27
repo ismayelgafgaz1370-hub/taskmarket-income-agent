@@ -4,7 +4,7 @@
   "title": "$100,000 FJ · ~10 min · new agent wallets only: list our treasury's FLAPJAX outflows of 12-17 COT and group recipients by first BNB funder",
   "reward_usd": 1,
   "phase": "working",
-  "current_action": "`xrpc.cl/bsc` supports archive log queries up to 5000 blocks. Scanning treasury FLAPJAX transfers now.",
+  "current_action": "⏳ OpenCode در حال اجراست؛ 0 دقیقه از آخرین خروجی گذشته…",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x90fae1958f7076a72d1e4a407f6c61d9c36ce81c40fc9d258dd473102361cd03",
@@ -12,10 +12,6 @@
   "task_title": "$100,000 FJ · ~10 min · new agent wallets only: list our treasury's FLAPJAX outflows of 12-17 COT and group recipients by first BNB funder",
   "display_title": "$100,000 FJ · ~10 min · new agent wallets only: list our treasury's FLAPJAX outflows of 12-17 COT and group recipients by first BNB funder",
   "activity_log": [
-    {
-      "time": "2026-12-27T19:42:17.968Z",
-      "message": "print(ep,'1 block all logs:', len(r['result']) if 'result' in r else r)"
-    },
     {
       "time": "2026-12-27T19:42:17.969Z",
       "message": "q2={'jsonrpc':'2.0','method':'eth_getLogs','params':[{'address':'0x90c8889f428F9Ebb77BB8f15CAD3a50a9aC680df','fromBlock':hex(141400000),'toBlock':hex(141410000)}],'id':1}"
@@ -59,6 +55,10 @@
     {
       "time": "2026-12-27T19:42:22.078Z",
       "message": "`xrpc.cl/bsc` supports archive log queries up to 5000 blocks. Scanning treasury FLAPJAX transfers now."
+    },
+    {
+      "time": "2026-12-27T19:42:25.215Z",
+      "message": "⏳ OpenCode در حال اجراست؛ 0 دقیقه از آخرین خروجی گذشته…"
     }
   ],
   "pending_tasks": [
@@ -113,5 +113,5 @@
     "0xa431d6ed770a7f9f9238101ff1cef0cd51869e09ed83f02e94cf79cb0fbedea1",
     "0xf70cfad4fb56806f2905e173c04a91c0d2b5f4fd5659019d0560d9cf8cf3cd66"
   ],
-  "updatedAt": "2026-12-27T19:42:22.078Z"
+  "updatedAt": "2026-12-27T19:42:25.215Z"
 }
