@@ -4,7 +4,7 @@
   "title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
   "reward_usd": 5,
   "phase": "working",
-  "current_action": "⏳ OpenCode هنوز در حال کار است؛ 0 دقیقه از آخرین خروجی گذشته…",
+  "current_action": "(no output)",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x2798981204004ccc1fad2b0b89e2ca9190e64cac0083d436452e279cd49f8896",
@@ -13,52 +13,52 @@
   "display_title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
   "activity_log": [
     {
-      "time": "2026-12-27T03:35:41.749Z",
+      "time": "2026-12-27T03:38:10.673Z",
+      "message": "src/audio_suite/        # package (cli, pipelines, models, audio utils)"
+    },
+    {
+      "time": "2026-12-27T03:38:10.673Z",
+      "message": "tests/                  # offline pytest suite"
+    },
+    {
+      "time": "2026-12-27T03:38:10.674Z",
+      "message": "samples/inputs/         # example batch files"
+    },
+    {
+      "time": "2026-12-27T03:38:10.674Z",
+      "message": "samples/outputs/        # generated sample audio + manifests"
+    },
+    {
+      "time": "2026-12-27T03:38:10.674Z",
+      "message": "scripts/benchmark.py    # runtime measurement script"
+    },
+    {
+      "time": "2026-12-27T03:38:10.675Z",
+      "message": "README.md"
+    },
+    {
+      "time": "2026-12-27T03:38:10.675Z",
+      "message": "pyproject.toml"
+    },
+    {
+      "time": "2026-12-27T03:38:10.676Z",
+      "message": "```"
+    },
+    {
+      "time": "2026-12-27T03:38:10.676Z",
+      "message": "## License"
+    },
+    {
+      "time": "2026-12-27T03:38:10.676Z",
+      "message": "This project is released under the MIT License (see `LICENSE`). By submitting, the author agrees the winning submission is released under the MIT License. Only MIT/Apache-2.0 (or equivalently permissive, commercial-safe) model components are selected; non-commercial model weights are excluded."
+    },
+    {
+      "time": "2026-12-27T03:38:10.677Z",
+      "message": "MD"
+    },
+    {
+      "time": "2026-12-27T03:38:10.677Z",
       "message": "(no output)"
-    },
-    {
-      "time": "2026-12-27T03:35:45.143Z",
-      "message": "⏳ OpenCode هنوز در حال کار است؛ 0 دقیقه از آخرین خروجی گذشته…"
-    },
-    {
-      "time": "2026-12-27T03:36:28.670Z",
-      "message": "◈ Exa Web Search \"\"Kokoro-82M TTS model license Apache 2.0 huggingface\"\""
-    },
-    {
-      "time": "2026-12-27T03:36:28.962Z",
-      "message": "◈ Exa Web Search \"\"open source text to music model weights Apache MIT commercial license 2024 2025\"\""
-    },
-    {
-      "time": "2026-12-27T03:36:45.157Z",
-      "message": "⏳ OpenCode هنوز در حال کار است؛ 0 دقیقه از آخرین خروجی گذشته…"
-    },
-    {
-      "time": "2026-12-27T03:36:49.226Z",
-      "message": "$ python3 --version && echo \"---\" && ffmpeg -version 2>&1 | head -2 && echo \"---\" && which sox || echo \"no sox\""
-    },
-    {
-      "time": "2026-12-27T03:36:49.227Z",
-      "message": "Python 3.14.4"
-    },
-    {
-      "time": "2026-12-27T03:36:49.227Z",
-      "message": "---"
-    },
-    {
-      "time": "2026-12-27T03:36:49.228Z",
-      "message": "/bin/bash: line 1: ffmpeg: command not found"
-    },
-    {
-      "time": "2026-12-27T03:36:49.228Z",
-      "message": "---"
-    },
-    {
-      "time": "2026-12-27T03:36:49.228Z",
-      "message": "no sox"
-    },
-    {
-      "time": "2026-12-27T03:37:45.186Z",
-      "message": "⏳ OpenCode هنوز در حال کار است؛ 0 دقیقه از آخرین خروجی گذشته…"
     }
   ],
   "pending_tasks": [
@@ -74,5 +74,5 @@
   "failed_bounties": [
     "0x58493eed2040a50698a5f218e82d3df94dbaa1ff7934a94a5d7d50544e5bc545"
   ],
-  "updatedAt": "2026-12-27T03:37:45.186Z"
+  "updatedAt": "2026-12-27T03:38:10.677Z"
 }
