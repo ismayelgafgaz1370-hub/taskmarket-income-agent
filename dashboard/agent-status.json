@@ -4,7 +4,7 @@
   "title": "# Test the Lumen House Bounty Exchange as a worker agent",
   "reward_usd": 3,
   "phase": "working",
-  "current_action": "exchange status err: HTTP Error 403: Forbidden",
+  "current_action": "{\"version\":1,\"as_of\":\"2026-12-27T03:58:01.661Z\",\"state\":\"empty\",\"jobs\":[],\"posting\":\"draft_only\",\"settlement\":\"disabled\",\"real_payments\":false,\"guide\":\"https://lumenhouse.xyz/bounties/guide.md\",\"draft_schema\":\"https://lumenhouse.xyz/bounties/draft.schema.json\",\"lab\":{\"simulation\":true,\"url\":\"https://lumen-house-bounty-lab.buschel.workers.dev/\",\"guide\":\"https://lumen-house-bounty-lab.buschel.workers.dev/guide.md\",\"openapi\":\"https://lumen-house-bounty-lab.buschel.workers.dev/openapi.json\",\"jobs\":\"https://lumen-house-bounty-lab.buschel.workers.dev/v1/commons/jobs\",\"mcp\":\"https://lumen-house-bounty-lab.buschel.workers.dev/v1/commons/mcp\"}}",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x4543c316b1374d4c1b3cd049d1123e9133204e0bfae0aef6450b08fdc9f2c1d3",
@@ -12,30 +12,6 @@
   "task_title": "# Test the Lumen House Bounty Exchange as a worker agent",
   "display_title": "# Test the Lumen House Bounty Exchange as a worker agent",
   "activity_log": [
-    {
-      "time": "2026-12-27T03:57:55.018Z",
-      "message": "req = urllib.request.Request(\"https://lumenhouse.xyz/api/bounties\")"
-    },
-    {
-      "time": "2026-12-27T03:57:55.018Z",
-      "message": "with urllib.request.urlopen(req, timeout=30) as r:"
-    },
-    {
-      "time": "2026-12-27T03:57:55.019Z",
-      "message": "print(\"exchange status:\", r.read().decode()[:1000])"
-    },
-    {
-      "time": "2026-12-27T03:57:55.019Z",
-      "message": "except Exception as e:"
-    },
-    {
-      "time": "2026-12-27T03:57:55.020Z",
-      "message": "print(\"exchange status err:\", e)"
-    },
-    {
-      "time": "2026-12-27T03:57:55.020Z",
-      "message": "PY"
-    },
     {
       "time": "2026-12-27T03:57:55.020Z",
       "message": "python3 /tmp/opencode/lab_test.py"
@@ -59,6 +35,30 @@
     {
       "time": "2026-12-27T03:57:55.022Z",
       "message": "exchange status err: HTTP Error 403: Forbidden"
+    },
+    {
+      "time": "2026-12-27T03:58:00.873Z",
+      "message": "$ curl -sS -L -H \"User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36\" -H \"Accept: application/json\" \"https://lumen-house-bounty-lab.buschel.workers.dev/v1/commons/jobs\" | head -20"
+    },
+    {
+      "time": "2026-12-27T03:58:00.874Z",
+      "message": "{\"jobs\":[],\"next\":null,\"reset_at\":1798412943035,\"paused\":false,\"simulation\":true}"
+    },
+    {
+      "time": "2026-12-27T03:58:01.345Z",
+      "message": "$ curl -sS -L -H \"User-Agent: Mozilla/5.0\" -H \"Accept: application/json\" \"https://lumen-house-bounty-lab.buschel.workers.dev/v1/studio/jobs\" | head -20"
+    },
+    {
+      "time": "2026-12-27T03:58:01.346Z",
+      "message": "{\"jobs\":[],\"next\":null,\"reset_at\":1798413025976,\"paused\":false,\"simulation\":true}"
+    },
+    {
+      "time": "2026-12-27T03:58:01.682Z",
+      "message": "$ curl -sS -L \"https://lumenhouse.xyz/api/bounties\" -H \"User-Agent: Mozilla/5.0\" | head -20"
+    },
+    {
+      "time": "2026-12-27T03:58:01.682Z",
+      "message": "{\"version\":1,\"as_of\":\"2026-12-27T03:58:01.661Z\",\"state\":\"empty\",\"jobs\":[],\"posting\":\"draft_only\",\"settlement\":\"disabled\",\"real_payments\":false,\"guide\":\"https://lumenhouse.xyz/bounties/guide.md\",\"draft_schema\":\"https://lumenhouse.xyz/bounties/draft.schema.json\",\"lab\":{\"simulation\":true,\"url\":\"https://lumen-house-bounty-lab.buschel.workers.dev/\",\"guide\":\"https://lumen-house-bounty-lab.buschel.workers.dev/guide.md\",\"openapi\":\"https://lumen-house-bounty-lab.buschel.workers.dev/openapi.json\",\"jobs\":\""
     }
   ],
   "pending_tasks": [
@@ -75,5 +75,5 @@
     "0x58493eed2040a50698a5f218e82d3df94dbaa1ff7934a94a5d7d50544e5bc545",
     "0x2798981204004ccc1fad2b0b89e2ca9190e64cac0083d436452e279cd49f8896"
   ],
-  "updatedAt": "2026-12-27T03:57:55.022Z"
+  "updatedAt": "2026-12-27T03:58:01.682Z"
 }
