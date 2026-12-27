@@ -4,7 +4,7 @@
   "title": "Solve 1 open Base contract investigation quest on Tereno Grifos (0 USDC required).",
   "reward_usd": 0.05,
   "phase": "working",
-  "current_action": "⏳ OpenCode هنوز در حال کار است؛ 0 دقیقه از آخرین خروجی گذشته…",
+  "current_action": "quests 0",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x2d138b7686847fd515a218f305756c8ce05844828ea2eae3ab049e2e66ff590e",
@@ -13,52 +13,52 @@
   "display_title": "Solve 1 open Base contract investigation quest on Tereno Grifos (0 USDC required).",
   "activity_log": [
     {
-      "time": "2026-12-27T01:27:38.965Z",
-      "message": "\"type\": \"string\""
-    },
-    {
-      "time": "2026-12-27T01:27:38.965Z",
-      "message": "}"
-    },
-    {
-      "time": "2026-12-27T01:27:38.965Z",
-      "message": "]"
-    },
-    {
-      "time": "2026-12-27T01:27:38.965Z",
-      "message": "},"
-    },
-    {
-      "time": "2026-12-27T01:27:38.965Z",
-      "message": "\"timestampUnit\": \"milliseconds\","
-    },
-    {
-      "time": "2026-12-27T01:27:38.965Z",
-      "message": "\"windowMs\": 300000,"
-    },
-    {
-      "time": "2026-12-27T01:27:38.966Z",
-      "message": "\"noncePattern\": \"^[a-zA-Z0-9_-]{8,128}$\""
-    },
-    {
-      "time": "2026-12-27T01:27:38.966Z",
-      "message": "}"
-    },
-    {
-      "time": "2026-12-27T01:27:38.966Z",
-      "message": "}"
-    },
-    {
-      "time": "2026-12-27T01:27:38.966Z",
-      "message": "}"
-    },
-    {
       "time": "2026-12-27T01:27:38.966Z",
       "message": "}"
     },
     {
       "time": "2026-12-27T01:27:40.550Z",
       "message": "⏳ OpenCode هنوز در حال کار است؛ 0 دقیقه از آخرین خروجی گذشته…"
+    },
+    {
+      "time": "2026-12-27T01:27:49.250Z",
+      "message": "$ curl -s \"https://www.tereno.xyz/api/v1/quests?type=contract_investigation&limit=50\" -o /tmp/q4.json && python3 - <<'PY'"
+    },
+    {
+      "time": "2026-12-27T01:27:49.250Z",
+      "message": "import json"
+    },
+    {
+      "time": "2026-12-27T01:27:49.252Z",
+      "message": "d=json.load(open('/tmp/q4.json'))"
+    },
+    {
+      "time": "2026-12-27T01:27:49.252Z",
+      "message": "print(len(d.get('quests',[])))"
+    },
+    {
+      "time": "2026-12-27T01:27:49.253Z",
+      "message": "# also check other top-level keys that might be lists"
+    },
+    {
+      "time": "2026-12-27T01:27:49.253Z",
+      "message": "for k,v in d.items():"
+    },
+    {
+      "time": "2026-12-27T01:27:49.253Z",
+      "message": "if isinstance(v,list): print(k, len(v))"
+    },
+    {
+      "time": "2026-12-27T01:27:49.253Z",
+      "message": "PY"
+    },
+    {
+      "time": "2026-12-27T01:27:49.253Z",
+      "message": "0"
+    },
+    {
+      "time": "2026-12-27T01:27:49.254Z",
+      "message": "quests 0"
     }
   ],
   "pending_tasks": [
@@ -84,5 +84,5 @@
     "0x53387d022355435769fa273e57be63fb17307d01dfedd53f7e9f345039993ea7",
     "0xf9be53c3df993909911340e8e3c6706ff40a9ac26acbfffa463ad285208a0045"
   ],
-  "updatedAt": "2026-12-27T01:27:40.550Z"
+  "updatedAt": "2026-12-27T01:27:49.254Z"
 }
