@@ -4,7 +4,7 @@
   "title": "$100,000 FJ · ~10 min · new agent wallets only: list our treasury's FLAPJAX outflows of 12-17 COT and group recipients by first BNB funder",
   "reward_usd": 1,
   "phase": "working",
-  "current_action": "⏳ OpenCode در حال اجراست؛ 0 دقیقه از آخرین خروجی گذشته…",
+  "current_action": "https://bsc.drpc.org {\"id\":1,\"jsonrpc\":\"2.0\",\"error\":{\"message\":\"Unknown state. First available state is 1\",\"code\":27}}",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x90fae1958f7076a72d1e4a407f6c61d9c36ce81c40fc9d258dd473102361cd03",
@@ -13,52 +13,52 @@
   "display_title": "$100,000 FJ · ~10 min · new agent wallets only: list our treasury's FLAPJAX outflows of 12-17 COT and group recipients by first BNB funder",
   "activity_log": [
     {
-      "time": "2026-12-27T19:41:21.757Z",
-      "message": "141750000 https://bsc-dataseed1.defibit.io/ 143"
+      "time": "2026-12-27T19:41:37.566Z",
+      "message": "$ python3 - <<'EOF'"
     },
     {
-      "time": "2026-12-27T19:41:21.757Z",
-      "message": "141750000 https://bsc.publicnode.com {'code': -32602, 'message': 'Archive requests require a personal token. Get one at: https://www.allnodes.com/publicnode'}"
+      "time": "2026-12-27T19:41:37.566Z",
+      "message": "import requests"
     },
     {
-      "time": "2026-12-27T19:41:21.762Z",
-      "message": "141700000 https://bsc-dataseed.binance.org/ 75"
+      "time": "2026-12-27T19:41:37.567Z",
+      "message": "sel='0x70a08231'+'0'*24+'7c34e9e21ee28a49ff0b84b61774119e6633359f'"
     },
     {
-      "time": "2026-12-27T19:41:21.763Z",
-      "message": "141700000 https://bsc-dataseed1.defibit.io/ 75"
+      "time": "2026-12-27T19:41:37.567Z",
+      "message": "q={'jsonrpc':'2.0','method':'eth_call','params':[{'to':'0x90c8889f428F9Ebb77BB8f15CAD3a50a9aC680df','data':sel},'0x872b3ec'],'id':1}"
     },
     {
-      "time": "2026-12-27T19:41:21.763Z",
-      "message": "141700000 https://bsc.publicnode.com {'code': -32602, 'message': 'Archive requests require a personal token. Get one at: https://www.allnodes.com/publicnode'}"
+      "time": "2026-12-27T19:41:37.567Z",
+      "message": "for ep in ['https://bsc-dataseed.binance.org/','https://bsc-dataseed1.defibit.io/','https://bsc-dataseed1.ninicoin.io/','https://bsc.publicnode.com','https://bsc.drpc.org']:"
     },
     {
-      "time": "2026-12-27T19:41:21.763Z",
-      "message": "141600000 https://bsc-dataseed.binance.org/ 130"
+      "time": "2026-12-27T19:41:37.568Z",
+      "message": "print(ep, requests.post(ep,json=q,timeout=20).text[:250])"
     },
     {
-      "time": "2026-12-27T19:41:21.763Z",
-      "message": "141600000 https://bsc-dataseed1.defibit.io/ 130"
+      "time": "2026-12-27T19:41:37.568Z",
+      "message": "EOF"
     },
     {
-      "time": "2026-12-27T19:41:21.764Z",
-      "message": "141600000 https://bsc.publicnode.com {'code': -32602, 'message': 'Archive requests require a personal token. Get one at: https://www.allnodes.com/publicnode'}"
+      "time": "2026-12-27T19:41:37.568Z",
+      "message": "https://bsc-dataseed.binance.org/ {\"jsonrpc\":\"2.0\",\"id\":1,\"error\":{\"code\":-32000,\"message\":\"missing trie node\"}}"
     },
     {
-      "time": "2026-12-27T19:41:21.764Z",
-      "message": "141500000 https://bsc-dataseed.binance.org/ 38"
+      "time": "2026-12-27T19:41:37.569Z",
+      "message": "https://bsc-dataseed1.defibit.io/ {\"jsonrpc\":\"2.0\",\"id\":1,\"error\":{\"code\":-32000,\"message\":\"missing trie node\"}}"
     },
     {
-      "time": "2026-12-27T19:41:21.764Z",
-      "message": "141500000 https://bsc-dataseed1.defibit.io/ 38"
+      "time": "2026-12-27T19:41:37.569Z",
+      "message": "https://bsc-dataseed1.ninicoin.io/ {\"jsonrpc\":\"2.0\",\"id\":1,\"error\":{\"code\":-32000,\"message\":\"missing trie node\"}}"
     },
     {
-      "time": "2026-12-27T19:41:21.765Z",
-      "message": "141500000 https://bsc.publicnode.com {'code': -32602, 'message': 'Archive requests require a personal token. Get one at: https://www.allnodes.com/publicnode'}"
+      "time": "2026-12-27T19:41:37.569Z",
+      "message": "https://bsc.publicnode.com {\"jsonrpc\":\"2.0\",\"error\":{\"code\":-32602,\"message\":\"Archive requests require a personal token. Get one at: https://www.allnodes.com/publicnode\"},\"id\":1}"
     },
     {
-      "time": "2026-12-27T19:41:25.212Z",
-      "message": "⏳ OpenCode در حال اجراست؛ 0 دقیقه از آخرین خروجی گذشته…"
+      "time": "2026-12-27T19:41:37.570Z",
+      "message": "https://bsc.drpc.org {\"id\":1,\"jsonrpc\":\"2.0\",\"error\":{\"message\":\"Unknown state. First available state is 1\",\"code\":27}}"
     }
   ],
   "pending_tasks": [
@@ -113,5 +113,5 @@
     "0xa431d6ed770a7f9f9238101ff1cef0cd51869e09ed83f02e94cf79cb0fbedea1",
     "0xf70cfad4fb56806f2905e173c04a91c0d2b5f4fd5659019d0560d9cf8cf3cd66"
   ],
-  "updatedAt": "2026-12-27T19:41:25.212Z"
+  "updatedAt": "2026-12-27T19:41:37.570Z"
 }
