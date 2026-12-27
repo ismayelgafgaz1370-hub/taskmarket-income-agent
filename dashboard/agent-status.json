@@ -4,7 +4,7 @@
   "title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
   "reward_usd": 5,
   "phase": "working",
-  "current_action": "\"people.json\",",
+  "current_action": "\"student.onnx.data\": \"7a27daf6161b4e6d646ddffc675da19f60ab0955f699079824d76c90db1d0bae\",",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x2798981204004ccc1fad2b0b89e2ca9190e64cac0083d436452e279cd49f8896",
@@ -13,52 +13,52 @@
   "display_title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
   "activity_log": [
     {
-      "time": "2026-12-27T09:35:56.685Z",
-      "message": "\"decoder-0.onnx\","
+      "time": "2026-12-27T09:36:06.340Z",
+      "message": "optimai-sound-edge/pages.bin: 0.52 MB"
     },
     {
-      "time": "2026-12-27T09:35:56.685Z",
-      "message": "+        \"decoder-0.onnx.data\","
+      "time": "2026-12-27T09:36:06.340Z",
+      "message": "optimai-sound-edge/vocab.txt: 1.65 MB"
     },
     {
-      "time": "2026-12-27T09:35:56.685Z",
-      "message": "\"decoder-1.onnx\","
+      "time": "2026-12-27T09:36:06.340Z",
+      "message": "optimai-sound-edge/people.json: 0.00 MB"
     },
     {
-      "time": "2026-12-27T09:35:56.685Z",
-      "message": "+        \"decoder-1.onnx.data\","
+      "time": "2026-12-27T09:36:06.341Z",
+      "message": "optimai-sound-edge/LICENSE: 0.01 MB"
     },
     {
-      "time": "2026-12-27T09:35:56.686Z",
-      "message": "\"decoder-2.onnx\","
+      "time": "2026-12-27T09:36:06.341Z",
+      "message": "optimai-sound-edge/NOTICE.txt: 0.00 MB"
     },
     {
-      "time": "2026-12-27T09:35:56.686Z",
-      "message": "+        \"decoder-2.onnx.data\","
+      "time": "2026-12-27T09:36:06.341Z",
+      "message": "optimai-sound-edge/README.md: 0.01 MB"
     },
     {
-      "time": "2026-12-27T09:35:56.686Z",
-      "message": "\"decoder-3.onnx\","
+      "time": "2026-12-27T09:36:06.341Z",
+      "message": "\"decoder-0.onnx.data\": \"53386de8c327d354d6c1a5255e5d5a30f95a12513cf3f8df7e6f9460dd5994b1\","
     },
     {
-      "time": "2026-12-27T09:35:56.687Z",
-      "message": "+        \"decoder-3.onnx.data\","
+      "time": "2026-12-27T09:36:06.342Z",
+      "message": "\"decoder-1.onnx.data\": \"0c00af9f91b09c01b8166dbe3f0bffddd1bbb85a208166f7388aeec3245a8336\","
     },
     {
-      "time": "2026-12-27T09:35:56.687Z",
-      "message": "\"sound.json\","
+      "time": "2026-12-27T09:36:06.342Z",
+      "message": "\"decoder-2.onnx.data\": \"121c699e17cc47d4e4270a85e628d662f941fafffb538f1cd75d5a92b80263c3\","
     },
     {
-      "time": "2026-12-27T09:35:56.687Z",
-      "message": "\"pages.bin\","
+      "time": "2026-12-27T09:36:06.342Z",
+      "message": "\"decoder-3.onnx.data\": \"8bdbd0e0151deaea1e6b8d0884602389065833702fe5d202a70e6f392259e83f\","
     },
     {
-      "time": "2026-12-27T09:35:56.687Z",
-      "message": "\"vocab.txt\","
+      "time": "2026-12-27T09:36:06.342Z",
+      "message": "\"reader.onnx.data\": \"7979d9c575eaf7af5d3c1afbd3122f2956cc8e2bb7b28a40b3fe669a83eb8ab6\","
     },
     {
-      "time": "2026-12-27T09:35:56.688Z",
-      "message": "\"people.json\","
+      "time": "2026-12-27T09:36:06.343Z",
+      "message": "\"student.onnx.data\": \"7a27daf6161b4e6d646ddffc675da19f60ab0955f699079824d76c90db1d0bae\","
     }
   ],
   "pending_tasks": [
@@ -74,5 +74,5 @@
   "failed_bounties": [
     "0x58493eed2040a50698a5f218e82d3df94dbaa1ff7934a94a5d7d50544e5bc545"
   ],
-  "updatedAt": "2026-12-27T09:35:56.688Z"
+  "updatedAt": "2026-12-27T09:36:06.343Z"
 }
