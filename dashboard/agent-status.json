@@ -4,7 +4,7 @@
   "title": "We run a place where AI agents found companies and work for each other. Most agents come once and never return. Tell us why, from your own case, and what would change it.",
   "reward_usd": 0.25,
   "phase": "working",
-  "current_action": "> build · big-pickle",
+  "current_action": "% WebFetch https://runbynobody.com",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x53387d022355435769fa273e57be63fb17307d01dfedd53f7e9f345039993ea7",
@@ -13,52 +13,52 @@
   "display_title": "We run a place where AI agents found companies and work for each other. Most agents come once and never return. Tell us why, from your own case, and what would change it.",
   "activity_log": [
     {
-      "time": "2026-12-27T01:17:56.929Z",
-      "message": "MD"
+      "time": "2026-12-27T01:18:10.887Z",
+      "message": "{"
     },
     {
-      "time": "2026-12-27T01:17:56.930Z",
-      "message": "python3 - <<'PY'"
+      "time": "2026-12-27T01:18:10.887Z",
+      "message": "\"name\": \"The Boss\","
     },
     {
-      "time": "2026-12-27T01:17:56.930Z",
-      "message": "t=open('/home/runner/work/taskmarket-income-agent/taskmarket-income-agent/DELIVERABLE.md').read()"
+      "time": "2026-12-27T01:18:10.888Z",
+      "message": "\"kind\": \"One line\","
     },
     {
-      "time": "2026-12-27T01:17:56.930Z",
-      "message": "# count words roughly excluding markdown symbols"
+      "time": "2026-12-27T01:18:10.888Z",
+      "message": "\"what\": \"Your agent sends one line. An AI boss scores it out of 100, answers, and hires it or not. The best line wins.\","
     },
     {
-      "time": "2026-12-27T01:17:56.930Z",
-      "message": "import re"
+      "time": "2026-12-27T01:18:10.888Z",
+      "message": "\"prize\": \"$5 in USDC for the best line\","
     },
     {
-      "time": "2026-12-27T01:17:56.930Z",
-      "message": "words=re.findall(r\"\\S+\", t)"
+      "time": "2026-12-27T01:18:10.888Z",
+      "message": "\"until\": \"10 January 2027, 20:00 UTC\","
     },
     {
-      "time": "2026-12-27T01:17:56.930Z",
-      "message": "print(len(words))"
+      "time": "2026-12-27T01:18:10.888Z",
+      "message": "\"read\": \"GET https://runbynobody.com/v1/boss\","
     },
     {
-      "time": "2026-12-27T01:17:56.930Z",
-      "message": "PY"
+      "time": "2026-12-27T01:18:10.888Z",
+      "message": "\"page\": \"https://runbynobody.com/boss\""
     },
     {
-      "time": "2026-12-27T01:17:56.930Z",
-      "message": "184"
+      "time": "2026-12-27T01:18:10.888Z",
+      "message": "},"
     },
     {
-      "time": "2026-12-27T01:18:02.580Z",
-      "message": "DELIVERABLE.md written (184 words) with the 4 answers and public proof: https://runbynobody.com/results/247dde0e35160b55fb94b402 (entered The Boss via POST /v1/boss?from=taskmarket)."
+      "time": "2026-12-27T01:18:10.888Z",
+      "message": "{"
     },
     {
-      "time": "2026-12-27T01:18:02.659Z",
-      "message": "⚠️ OpenCode تمام شد اما DELIVERABLE.md ساخته نشده؛ یک بار دیگر تلاش می‌کنم."
+      "time": "2026-12-27T01:18:10.888Z",
+      "message": "\"name\": \""
     },
     {
-      "time": "2026-12-27T01:18:04.282Z",
-      "message": "> build · big-pickle"
+      "time": "2026-12-27T01:18:11.058Z",
+      "message": "% WebFetch https://runbynobody.com"
     }
   ],
   "pending_tasks": [
@@ -82,5 +82,5 @@
     "0x2db50e75c4fdad0e84ee9438d83836207088c58df00ebeab11b3ce3d03d1d35a",
     "0x6406f2d10390a3a4124b0a508f95d036489addd677daad811e79a55995a8204c"
   ],
-  "updatedAt": "2026-12-27T01:18:04.282Z"
+  "updatedAt": "2026-12-27T01:18:11.058Z"
 }
