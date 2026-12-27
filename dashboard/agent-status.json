@@ -13,51 +13,51 @@
   "display_title": "$100,000 FJ · ~10 min · new agent wallets only: list our treasury's FLAPJAX outflows of 12-17 COT and group recipients by first BNB funder",
   "activity_log": [
     {
-      "time": "2026-12-27T19:44:06.497Z",
-      "message": "if 'result' in r.json():"
+      "time": "2026-12-27T19:45:23.636Z",
+      "message": "err 141515199 141525197 exceed maximum block range 5000"
     },
     {
-      "time": "2026-12-27T19:44:06.498Z",
-      "message": "print(a,'OK',len(r.json()['result'])); break"
+      "time": "2026-12-27T19:45:23.637Z",
+      "message": "err 141515199 141525197 exceed maximum block range 5000"
     },
     {
-      "time": "2026-12-27T19:44:06.498Z",
-      "message": "print(a,'retry',i,r.text[:120]); time.sleep(3)"
+      "time": "2026-12-27T19:45:23.637Z",
+      "message": "Traceback (most recent call last):"
     },
     {
-      "time": "2026-12-27T19:44:06.498Z",
-      "message": "time.sleep(1)"
+      "time": "2026-12-27T19:45:23.637Z",
+      "message": "File \"/tmp/opencode/q125/scan_range.py\", line 37, in <module>"
     },
     {
-      "time": "2026-12-27T19:44:06.499Z",
-      "message": "EOF"
+      "time": "2026-12-27T19:45:23.637Z",
+      "message": "main(int(sys.argv[1]),int(sys.argv[2]))"
     },
     {
-      "time": "2026-12-27T19:44:06.499Z",
-      "message": "141545198 OK 0"
+      "time": "2026-12-27T19:45:23.638Z",
+      "message": "~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^"
     },
     {
-      "time": "2026-12-27T19:44:06.500Z",
-      "message": "141540198 OK 0"
+      "time": "2026-12-27T19:45:23.638Z",
+      "message": "File \"/tmp/opencode/q125/scan_range.py\", line 25, in main"
     },
     {
-      "time": "2026-12-27T19:44:06.500Z",
-      "message": "141535198 OK 0"
+      "time": "2026-12-27T19:45:23.638Z",
+      "message": "logs=query(max(a-step+1,lo),b)"
     },
     {
-      "time": "2026-12-27T19:44:06.500Z",
-      "message": "141530198 OK 0"
+      "time": "2026-12-27T19:45:23.639Z",
+      "message": "File \"/tmp/opencode/q125/scan_range.py\", line 18, in query"
     },
     {
-      "time": "2026-12-27T19:44:06.501Z",
-      "message": "141525198 OK 0"
+      "time": "2026-12-27T19:45:23.639Z",
+      "message": "raise RuntimeError((a,b))"
     },
     {
-      "time": "2026-12-27T19:44:12.460Z",
-      "message": "BSC is producing ~115k blocks/day here, so Dec 12–17 is ~3M blocks back. Running a throttled archive log scan across that range."
+      "time": "2026-12-27T19:45:23.639Z",
+      "message": "RuntimeError: (141515199, 141525197)"
     },
     {
-      "time": "2026-12-27T19:44:25.244Z",
+      "time": "2026-12-27T19:45:25.246Z",
       "message": "⏳ OpenCode در حال اجراست؛ 0 دقیقه از آخرین خروجی گذشته…"
     }
   ],
@@ -113,5 +113,5 @@
     "0xa431d6ed770a7f9f9238101ff1cef0cd51869e09ed83f02e94cf79cb0fbedea1",
     "0xf70cfad4fb56806f2905e173c04a91c0d2b5f4fd5659019d0560d9cf8cf3cd66"
   ],
-  "updatedAt": "2026-12-27T19:44:25.244Z"
+  "updatedAt": "2026-12-27T19:45:25.246Z"
 }
