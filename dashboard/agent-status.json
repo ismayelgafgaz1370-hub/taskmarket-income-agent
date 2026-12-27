@@ -4,7 +4,7 @@
   "title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
   "reward_usd": 5,
   "phase": "working",
-  "current_action": "⏳ OpenCode هنوز در حال کار است؛ 0 دقیقه از آخرین خروجی گذشته…",
+  "current_action": "ok",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x2798981204004ccc1fad2b0b89e2ca9190e64cac0083d436452e279cd49f8896",
@@ -13,52 +13,52 @@
   "display_title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
   "activity_log": [
     {
-      "time": "2026-12-27T03:49:36.888Z",
-      "message": "peak=np.max(np.abs(normed2))"
+      "time": "2026-12-27T03:49:55.067Z",
+      "message": "after = cand_after"
     },
     {
-      "time": "2026-12-27T03:49:36.888Z",
-      "message": "if peak>0.999: normed2 = normed2/peak*0.999"
+      "time": "2026-12-27T03:49:55.067Z",
+      "message": "if abs(after - target_lufs) <= 0.5:"
     },
     {
-      "time": "2026-12-27T03:49:36.889Z",
-      "message": "print('after clamp', meter.integrated_loudness(normed2.astype(np.float64)))"
+      "time": "2026-12-27T03:49:55.068Z",
+      "message": "break"
     },
     {
-      "time": "2026-12-27T03:49:36.889Z",
+      "time": "2026-12-27T03:49:55.068Z",
+      "message": "else:"
+    },
+    {
+      "time": "2026-12-27T03:49:55.069Z",
+      "message": "break"
+    },
+    {
+      "time": "2026-12-27T03:49:55.069Z",
+      "message": "return normalized.astype(np.float32), before, after'''"
+    },
+    {
+      "time": "2026-12-27T03:49:55.069Z",
+      "message": "if old not in text:"
+    },
+    {
+      "time": "2026-12-27T03:49:55.070Z",
+      "message": "print('NOT FOUND'); raise SystemExit(1)"
+    },
+    {
+      "time": "2026-12-27T03:49:55.070Z",
+      "message": "open(path,'w').write(text.replace(old,new))"
+    },
+    {
+      "time": "2026-12-27T03:49:55.070Z",
+      "message": "print('ok')"
+    },
+    {
+      "time": "2026-12-27T03:49:55.071Z",
       "message": "PY"
     },
     {
-      "time": "2026-12-27T03:49:36.890Z",
-      "message": "2>&1 | tail -20"
-    },
-    {
-      "time": "2026-12-27T03:49:36.890Z",
-      "message": "/home/runner/.local/lib/python3.14/site-packages/pyloudnorm/normalize.py:62: UserWarning: Possible clipped samples in output."
-    },
-    {
-      "time": "2026-12-27T03:49:36.891Z",
-      "message": "warnings.warn(\"Possible clipped samples in output.\")"
-    },
-    {
-      "time": "2026-12-27T03:49:36.891Z",
-      "message": "before -23.77120192146565"
-    },
-    {
-      "time": "2026-12-27T03:49:36.891Z",
-      "message": "after pyloudnorm direct -14.000000000000007"
-    },
-    {
-      "time": "2026-12-27T03:49:36.892Z",
-      "message": "peak 1.0780232637440215"
-    },
-    {
-      "time": "2026-12-27T03:49:36.892Z",
-      "message": "after clamp -14.661252896031703"
-    },
-    {
-      "time": "2026-12-27T03:49:45.274Z",
-      "message": "⏳ OpenCode هنوز در حال کار است؛ 0 دقیقه از آخرین خروجی گذشته…"
+      "time": "2026-12-27T03:49:55.071Z",
+      "message": "ok"
     }
   ],
   "pending_tasks": [
@@ -74,5 +74,5 @@
   "failed_bounties": [
     "0x58493eed2040a50698a5f218e82d3df94dbaa1ff7934a94a5d7d50544e5bc545"
   ],
-  "updatedAt": "2026-12-27T03:49:45.274Z"
+  "updatedAt": "2026-12-27T03:49:55.071Z"
 }
