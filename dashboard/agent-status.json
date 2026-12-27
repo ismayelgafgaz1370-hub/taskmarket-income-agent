@@ -4,7 +4,7 @@
   "title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
   "reward_usd": 5,
   "phase": "working",
-  "current_action": "Tests caught a few real issues (numpy scalar types, silent-audio guard, missing source in manifest). Fixing now.",
+  "current_action": "Continue if you have next steps, or stop and ask for clarification if you are unsure how to proceed.",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x2798981204004ccc1fad2b0b89e2ca9190e64cac0083d436452e279cd49f8896",
@@ -13,52 +13,52 @@
   "display_title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
   "activity_log": [
     {
-      "time": "2026-12-27T09:46:16.884Z",
-      "message": "+++ /home/runner/work/taskmarket-income-agent/taskmarket-income-agent/audio-suite/local_audio_suite/audio.py"
+      "time": "2026-12-27T09:47:04.518Z",
+      "message": "- `audio-suite/local_audio_suite/batch.py`: JSON/CSV batch parsing and validation."
     },
     {
-      "time": "2026-12-27T09:46:16.884Z",
-      "message": "@@ -24,10 +24,10 @@"
+      "time": "2026-12-27T09:47:04.518Z",
+      "message": "- `audio-suite/local_audio_suite/music_model.py`, `audio-suite/weights/music_weights.json`: MIT procedural loop composer and weights."
     },
     {
-      "time": "2026-12-27T09:46:16.884Z",
-      "message": "true_peak_dbfs: float"
+      "time": "2026-12-27T09:47:04.518Z",
+      "message": "- `audio-suite/local_audio_suite/adapters/optimai.py`: official Apache-2.0 OptimAI ONNX adapters."
     },
     {
-      "time": "2026-12-27T09:46:16.884Z",
-      "message": "def as_manifest(self, prefix: str) -> dict[str, float]:"
+      "time": "2026-12-27T09:47:04.518Z",
+      "message": "- `audio-suite/local_audio_suite/pipelines/__init__.py`, `audio-suite/local_audio_suite/pipelines/mock.py`: pipeline dispatch and offline mocks."
     },
     {
-      "time": "2026-12-27T09:46:16.884Z",
-      "message": "return {"
+      "time": "2026-12-27T09:47:04.519Z",
+      "message": "- `audio-suite/local_audio_suite/runner.py`, `audio-suite/local_audio_suite/cli.py`, `audio-suite/local_audio_suite/__main__.py`: CLI, manifest generation, hardware info."
     },
     {
-      "time": "2026-12-27T09:46:16.885Z",
-      "message": "-            f\"{prefix}_lufs\": round(self.integrated_lufs, 2),"
+      "time": "2026-12-27T09:47:04.519Z",
+      "message": "- `audio-suite/scripts/fetch_models.py`: opt-in SHA-256-verified Apache-2.0 weight downloader."
     },
     {
-      "time": "2026-12-27T09:46:16.885Z",
-      "message": "-            f\"{prefix}_true_peak_dbfs\": round(self.true_peak_dbfs, 2),"
+      "time": "2026-12-27T09:47:04.519Z",
+      "message": "- `audio-suite/samples/input/offline_mock.json`, `audio-suite/samples/input/demo.json`, `audio-suite/samples/input/demo.csv`: sample input batches."
     },
     {
-      "time": "2026-12-27T09:46:16.886Z",
-      "message": "+            f\"{prefix}_lufs\": float(round(self.integrated_lufs, 2)),"
+      "time": "2026-12-27T09:47:04.519Z",
+      "message": "- `audio-suite/samples/output/`: generated sample WAV/MP3 outputs plus `manifest.json`."
     },
     {
-      "time": "2026-12-27T09:46:16.886Z",
-      "message": "+            f\"{prefix}_true_peak_dbfs\": float(round(self.true_peak_dbfs, 2)),"
+      "time": "2026-12-27T09:47:04.520Z",
+      "message": "- `audio-suite/samples/hardware.json`: measured hardware record."
     },
     {
-      "time": "2026-12-27T09:46:16.886Z",
-      "message": "}"
+      "time": "2026-12-27T09:47:04.520Z",
+      "message": "- `audio-suite/.cache/models/optimai-voice-edge/`, `audio-suite/.cache/models/optimai-sound-edge/`: downloaded Apache-2.0 ONNX weights and license notices; exclude from submission zip."
     },
     {
-      "time": "2026-12-27T09:46:16.886Z",
-      "message": "def read_wav(path: Path) -> tuple[np.ndarray, int]:"
+      "time": "2026-12-27T09:47:04.520Z",
+      "message": "- `DELIVERABLE.md`: currently unrelated Myceli Meme Bounty content; must be replaced."
     },
     {
-      "time": "2026-12-27T09:46:17.083Z",
-      "message": "Tests caught a few real issues (numpy scalar types, silent-audio guard, missing source in manifest). Fixing now."
+      "time": "2026-12-27T09:47:04.565Z",
+      "message": "Continue if you have next steps, or stop and ask for clarification if you are unsure how to proceed."
     }
   ],
   "pending_tasks": [
@@ -74,5 +74,5 @@
   "failed_bounties": [
     "0x58493eed2040a50698a5f218e82d3df94dbaa1ff7934a94a5d7d50544e5bc545"
   ],
-  "updatedAt": "2026-12-27T09:46:17.083Z"
+  "updatedAt": "2026-12-27T09:47:04.565Z"
 }
