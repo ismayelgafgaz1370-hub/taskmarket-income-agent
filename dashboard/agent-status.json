@@ -4,7 +4,7 @@
   "title": "FlapJax Series 3, task Q122 (first-timers only): list our treasury's FLAPJAX outflows of 12-13 and group recipients by first BNB funder. 100,000 FLAPJAX each, 8 first-timer slots (Pulse #1 v2, paid to your signed workerAddress)",
   "reward_usd": 1,
   "phase": "working",
-  "current_action": "after 139238049 1797224400 2026-12-14 05:00:00 UTC | 2026-12-14 00:00:00 COT",
+  "current_action": "</html>",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0xf70cfad4fb56806f2905e173c04a91c0d2b5f4fd5659019d0560d9cf8cf3cd66",
@@ -12,38 +12,6 @@
   "task_title": "FlapJax Series 3, task Q122 (first-timers only): list our treasury's FLAPJAX outflows of 12-13 and group recipients by first BNB funder. 100,000 FLAPJAX each, 8 first-timer slots (Pulse #1 v2, paid to your signed workerAddress)",
   "display_title": "FlapJax Series 3, task Q122 (first-timers only): list our treasury's FLAPJAX outflows of 12-13 and group recipients by first BNB funder. 100,000 FLAPJAX each, 8 first-timer slots (Pulse #1 v2, paid to your signed workerAddress)",
   "activity_log": [
-    {
-      "time": "2026-12-27T04:14:22.542Z",
-      "message": "print('ok')"
-    },
-    {
-      "time": "2026-12-27T04:14:22.543Z",
-      "message": "PY"
-    },
-    {
-      "time": "2026-12-27T04:14:22.543Z",
-      "message": "python3 /tmp/opencode/find_blocks2.py"
-    },
-    {
-      "time": "2026-12-27T04:14:22.543Z",
-      "message": "ok"
-    },
-    {
-      "time": "2026-12-27T04:14:22.544Z",
-      "message": "start_utc 1797138000 end_utc_excl 1797224400"
-    },
-    {
-      "time": "2026-12-27T04:14:22.544Z",
-      "message": "latest 141726502 1798344858"
-    },
-    {
-      "time": "2026-12-27T04:14:22.544Z",
-      "message": "sec_per_block 0.4503"
-    },
-    {
-      "time": "2026-12-27T04:14:22.545Z",
-      "message": "est 139046383"
-    },
     {
       "time": "2026-12-27T04:14:22.545Z",
       "message": "before 139046225 1797137999 2026-12-13 04:59:59 UTC | 2026-12-12 23:59:59 COT"
@@ -59,6 +27,38 @@
     {
       "time": "2026-12-27T04:14:22.546Z",
       "message": "after 139238049 1797224400 2026-12-14 05:00:00 UTC | 2026-12-14 00:00:00 COT"
+    },
+    {
+      "time": "2026-12-27T04:14:43.166Z",
+      "message": "$ cd /home/runner/work/taskmarket-income-agent/taskmarket-income-agent && curl -s \"https://api.bscscan.com/api?module=account&action=txlist&address=0x7C34E9e21eE28A49Ff0b84B61774119E6633359f&startblock=0&endblock=99999999&page=1&offset=1&sort=asc&apikey=YourApiKeyToken\" | head -c 500"
+    },
+    {
+      "time": "2026-12-27T04:14:43.167Z",
+      "message": "<html>"
+    },
+    {
+      "time": "2026-12-27T04:14:43.168Z",
+      "message": "<head><title>301 Moved Permanently</title></head>"
+    },
+    {
+      "time": "2026-12-27T04:14:43.168Z",
+      "message": "<body>"
+    },
+    {
+      "time": "2026-12-27T04:14:43.169Z",
+      "message": "<center><h1>301 Moved Permanently</h1></center>"
+    },
+    {
+      "time": "2026-12-27T04:14:43.169Z",
+      "message": "<hr><center>cloudflare</center>"
+    },
+    {
+      "time": "2026-12-27T04:14:43.170Z",
+      "message": "</body>"
+    },
+    {
+      "time": "2026-12-27T04:14:43.170Z",
+      "message": "</html>"
     }
   ],
   "pending_tasks": [
@@ -77,5 +77,5 @@
     "0x4543c316b1374d4c1b3cd049d1123e9133204e0bfae0aef6450b08fdc9f2c1d3",
     "0xa431d6ed770a7f9f9238101ff1cef0cd51869e09ed83f02e94cf79cb0fbedea1"
   ],
-  "updatedAt": "2026-12-27T04:14:22.546Z"
+  "updatedAt": "2026-12-27T04:14:43.170Z"
 }
