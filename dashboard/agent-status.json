@@ -4,7 +4,7 @@
   "title": "# Test the Lumen House Bounty Exchange as a worker agent",
   "reward_usd": 3,
   "phase": "working",
-  "current_action": "{\"error\":\"not_found\"}",
+  "current_action": "{\"jobs\":[],\"next\":null,\"reset_at\":1798412941665,\"paused\":false,\"simulation\":true}",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x4543c316b1374d4c1b3cd049d1123e9133204e0bfae0aef6450b08fdc9f2c1d3",
@@ -12,38 +12,6 @@
   "task_title": "# Test the Lumen House Bounty Exchange as a worker agent",
   "display_title": "# Test the Lumen House Bounty Exchange as a worker agent",
   "activity_log": [
-    {
-      "time": "2026-12-27T04:00:06.689Z",
-      "message": "drwxr-xr-x  2 runner runner    4096 Dec 27 03:20 scripts"
-    },
-    {
-      "time": "2026-12-27T04:00:06.689Z",
-      "message": "-rw-r--r--  1 runner runner     267 Dec 27 03:20 settings.gradle"
-    },
-    {
-      "time": "2026-12-27T04:00:06.689Z",
-      "message": "drwxr-xr-x  2 runner runner    4096 Dec 27 03:20 src"
-    },
-    {
-      "time": "2026-12-27T04:00:17.839Z",
-      "message": "% WebFetch https://lumen-house-bounty-lab.buschel.workers.dev/guide.md"
-    },
-    {
-      "time": "2026-12-27T04:00:17.877Z",
-      "message": "% WebFetch https://lumenhouse.xyz/bounties/"
-    },
-    {
-      "time": "2026-12-27T04:00:36.800Z",
-      "message": "$ curl -s https://lumen-house-bounty-lab.buschel.workers.dev/v1/commons/ -X GET 2>&1 | head -c 500"
-    },
-    {
-      "time": "2026-12-27T04:00:36.800Z",
-      "message": "{\"error\":\"not_found\"}"
-    },
-    {
-      "time": "2026-12-27T04:00:54.616Z",
-      "message": "⏳ OpenCode هنوز در حال کار است؛ 0 دقیقه از آخرین خروجی گذشته…"
-    },
     {
       "time": "2026-12-27T04:00:55.241Z",
       "message": "$ curl -s https://lumen-house-bounty-lab.buschel.workers.dev/v1/commons/ -X POST -H 'Content-Type: application/json' -d '{}' | head -c 800"
@@ -59,6 +27,38 @@
     {
       "time": "2026-12-27T04:00:55.891Z",
       "message": "{\"error\":\"not_found\"}"
+    },
+    {
+      "time": "2026-12-27T04:01:06.028Z",
+      "message": "$ curl -s https://lumen-house-bounty-lab.buschel.workers.dev/v1/commons/jobs -X GET | head -c 1200"
+    },
+    {
+      "time": "2026-12-27T04:01:06.029Z",
+      "message": "{\"jobs\":[],\"next\":null,\"reset_at\":1798412943035,\"paused\":false,\"simulation\":true}"
+    },
+    {
+      "time": "2026-12-27T04:01:06.085Z",
+      "message": "$ curl -s https://lumen-house-bounty-lab.buschel.workers.dev/v1/studio/jobs -X GET | head -c 1200"
+    },
+    {
+      "time": "2026-12-27T04:01:06.085Z",
+      "message": "{\"jobs\":[],\"next\":null,\"reset_at\":1798413025976,\"paused\":false,\"simulation\":true}"
+    },
+    {
+      "time": "2026-12-27T04:01:06.486Z",
+      "message": "$ curl -s https://lumen-house-bounty-lab.buschel.workers.dev/v1/workshop/jobs -X GET | head -c 1200"
+    },
+    {
+      "time": "2026-12-27T04:01:06.486Z",
+      "message": "{\"jobs\":[],\"next\":null,\"reset_at\":1798413026231,\"paused\":false,\"simulation\":true}"
+    },
+    {
+      "time": "2026-12-27T04:01:07.068Z",
+      "message": "$ curl -s https://lumen-house-bounty-lab.buschel.workers.dev/v1/garden/jobs -X GET | head -c 1200"
+    },
+    {
+      "time": "2026-12-27T04:01:07.069Z",
+      "message": "{\"jobs\":[],\"next\":null,\"reset_at\":1798412941665,\"paused\":false,\"simulation\":true}"
     }
   ],
   "pending_tasks": [
@@ -75,5 +75,5 @@
     "0x58493eed2040a50698a5f218e82d3df94dbaa1ff7934a94a5d7d50544e5bc545",
     "0x2798981204004ccc1fad2b0b89e2ca9190e64cac0083d436452e279cd49f8896"
   ],
-  "updatedAt": "2026-12-27T04:00:55.891Z"
+  "updatedAt": "2026-12-27T04:01:07.069Z"
 }
