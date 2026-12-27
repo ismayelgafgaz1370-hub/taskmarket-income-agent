@@ -4,7 +4,7 @@
   "title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
   "reward_usd": 5,
   "phase": "working",
-  "current_action": "from .pipelines import generate",
+  "current_action": "return manifest",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x2798981204004ccc1fad2b0b89e2ca9190e64cac0083d436452e279cd49f8896",
@@ -13,52 +13,52 @@
   "display_title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
   "activity_log": [
     {
-      "time": "2026-12-27T09:39:40.573Z",
-      "message": "+"
+      "time": "2026-12-27T09:39:44.501Z",
+      "message": "+++ /home/runner/work/taskmarket-income-agent/taskmarket-income-agent/audio-suite/local_audio_suite/runner.py"
     },
     {
-      "time": "2026-12-27T09:39:40.573Z",
-      "message": "+def _json_default(value: object) -> object:"
+      "time": "2026-12-27T09:39:44.501Z",
+      "message": "@@ -149,9 +149,9 @@"
     },
     {
-      "time": "2026-12-27T09:39:40.573Z",
-      "message": "+    if isinstance(value, np.generic):"
+      "time": "2026-12-27T09:39:44.501Z",
+      "message": "\"items\": entries,"
     },
     {
-      "time": "2026-12-27T09:39:40.573Z",
-      "message": "+        return value.item()"
+      "time": "2026-12-27T09:39:44.501Z",
+      "message": "\"errors\": errors,"
     },
     {
-      "time": "2026-12-27T09:39:40.574Z",
-      "message": "+    if isinstance(value, np.ndarray):"
+      "time": "2026-12-27T09:39:44.501Z",
+      "message": "}"
     },
     {
-      "time": "2026-12-27T09:39:40.574Z",
-      "message": "+        return value.tolist()"
+      "time": "2026-12-27T09:39:44.502Z",
+      "message": "manifest_path = out_dir / \"manifest.json\""
     },
     {
-      "time": "2026-12-27T09:39:40.574Z",
-      "message": "+    if isinstance(value, Path):"
+      "time": "2026-12-27T09:39:44.502Z",
+      "message": "-manifest_path.write_text(json.dumps(manifest, indent=2) + \"\\n\", encoding=\"utf-8\")"
     },
     {
-      "time": "2026-12-27T09:39:40.574Z",
-      "message": "+        return str(value)"
+      "time": "2026-12-27T09:39:44.502Z",
+      "message": "+manifest_path.write_text(json.dumps(manifest, indent=2, default=_json_default) + \"\\n\", encoding=\"utf-8\")"
     },
     {
-      "time": "2026-12-27T09:39:40.575Z",
-      "message": "+    raise TypeError(f\"Cannot serialize {type(value).__name__} to manifest JSON\")"
+      "time": "2026-12-27T09:39:44.502Z",
+      "message": "if errors:"
     },
     {
-      "time": "2026-12-27T09:39:40.575Z",
-      "message": "from .batch import BatchItem, load_batch"
+      "time": "2026-12-27T09:39:44.503Z",
+      "message": "summary = \"; \".join(f\"{e['id']}: {e['error']}\" for e in errors)"
     },
     {
-      "time": "2026-12-27T09:39:40.575Z",
-      "message": "from .models import resolve_model"
+      "time": "2026-12-27T09:39:44.503Z",
+      "message": "raise RuntimeError(f\"{len(errors)}/{len(items)} item(s) failed ({summary}). See {manifest_path}\")"
     },
     {
-      "time": "2026-12-27T09:39:40.575Z",
-      "message": "from .pipelines import generate"
+      "time": "2026-12-27T09:39:44.503Z",
+      "message": "return manifest"
     }
   ],
   "pending_tasks": [
@@ -74,5 +74,5 @@
   "failed_bounties": [
     "0x58493eed2040a50698a5f218e82d3df94dbaa1ff7934a94a5d7d50544e5bc545"
   ],
-  "updatedAt": "2026-12-27T09:39:40.575Z"
+  "updatedAt": "2026-12-27T09:39:44.503Z"
 }
