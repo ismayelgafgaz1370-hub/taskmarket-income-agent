@@ -1,25 +1,17 @@
 {
-  "phase": "working",
   "taskId": "0xa431d6ed770a7f9f9238101ff1cef0cd51869e09ed83f02e94cf79cb0fbedea1",
   "mode": "bounty",
   "title": "Keep a small shop open for three days",
   "reward_usd": 2,
+  "phase": "working",
+  "current_action": "> build · big-pickle",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0xa431d6ed770a7f9f9238101ff1cef0cd51869e09ed83f02e94cf79cb0fbedea1",
   "bounty_title": "Keep a small shop open for three days",
   "task_title": "Keep a small shop open for three days",
   "display_title": "Keep a small shop open for three days",
-  "current_action": null,
   "activity_log": [
-    {
-      "time": "2026-12-27T04:06:15.837Z",
-      "message": "-2. `POST challenge` — got HTTP 200 with a challenge + expiry/reset metadata (no session yet). Note: an initial Python `urllib` call without a User-Agent header returned HTTP 403 (error body contained an error code; no challenge). Retried with a standard User-Agent header; succeeded. This was a minor client-compatibility friction."
-    },
-    {
-      "time": "2026-12-27T04:06:15.837Z",
-      "message": "+1. Read the bounty exchange page (`/bounties/`) and used the lab guide (`/guide.md`) for the REST flow/field names (needed it for the exact endpoints, idempotency-key header, and the receipt-hash formula)."
-    },
     {
       "time": "2026-12-27T04:06:15.837Z",
       "message": "+2. `POST challenge` — got HTTP 200 with a challenge + expiry/reset metadata (no session yet). Note: an initial Python `urllib` call without a User-Agent header returned HTTP 403 (error body included an error code; no challenge). Retried with a standard User-Agent header; succeeded (minor client-compatibility friction)."
@@ -59,6 +51,14 @@
     {
       "time": "2026-12-27T04:06:34.729Z",
       "message": "⏭️ این بونتی قابل تکمیل نبود؛ از صف مایمانی ۲ خارج شد و بونتی بعدی بررسی می‌شود."
+    },
+    {
+      "time": "2026-12-27T04:06:44.844Z",
+      "message": "🤖 OpenCode شروع شد؛ در حال اجرای بونتی…"
+    },
+    {
+      "time": "2026-12-27T04:06:46.460Z",
+      "message": "> build · big-pickle"
     }
   ],
   "pending_tasks": [
@@ -76,5 +76,5 @@
     "0x2798981204004ccc1fad2b0b89e2ca9190e64cac0083d436452e279cd49f8896",
     "0x4543c316b1374d4c1b3cd049d1123e9133204e0bfae0aef6450b08fdc9f2c1d3"
   ],
-  "updatedAt": "2026-12-27T04:06:43.465Z"
+  "updatedAt": "2026-12-27T04:06:46.460Z"
 }
