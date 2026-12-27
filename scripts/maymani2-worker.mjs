@@ -9,7 +9,9 @@ const MIN_BOUNTY = "0.01";
 const MODEL = process.env.OPENCODE_MODEL || "opencode/big-pickle";
 // Match the backup runner: no separate OpenCode wall-clock or silence cutoff.
 // The GitHub Actions job provides the single 60-minute execution ceiling.
-const CLI_TIMEOUT_MS = 15 * 60 * 1000;
+const CLI_TIMEOUT_MS = Number(process.env.TASKMARKET_CLI_TIMEOUT_MS || 90_000);
+const OPENCODE_TIMEOUT_MS = Number(process.env.OPENCODE_TIMEOUT_MS || 8 * 60 * 1000);
+const OPENCODE_MAX_ATTEMPTS = Math.max(1, Math.min(3, Number(process.env.OPENCODE_MAX_ATTEMPTS || 2)));
 const BLOCKED_BOUNTY_TITLE = "Build a Mobile Open-World Game Prototype (GTA-Style, Original City)";
 const WORK_ROOT = join(tmpdir(), "maymani2-work");
 const STATE_FILE = join(WORK_ROOT, "state.json");
@@ -35,7 +37,10 @@ function loadFailedBounties() {
   try {
     const raw = JSON.parse(readFileSync(DASHBOARD_STATE_FILE, "utf8"));
     const ids = Array.isArray(raw?.failed_bounties) ? raw.failed_bounties : [];
-    return ids.filter(Boolean).map(String).slice(-MAX_FAILED_BOUNTIES);
+    const carried = Array.isArray(raw?.pending_tasks)
+      ? raw.pending_tasks.filter(x => x?.status === "failed_permanently").map(x => x.task_id)
+      : [];
+    return [...new Set([...ids, ...carried].filter(Boolean).map(String))].slice(-MAX_FAILED_BOUNTIES);
   } catch {
     return [];
   }
@@ -48,13 +53,19 @@ function persistFailedBounty(taskId) {
 }
 
 function pendingSnapshot() {
-  return [...pendingRef.entries()].map(([taskId, item]) => ({
+  const waiting = [...pendingRef.entries()].map(([taskId, item]) => ({
     task_id: taskId,
     mode: item.mode,
     title: item.title,
     reward_usd: item.reward_usd,
     status: "waiting_for_review_or_payment"
   }));
+  // The workflow preserves pending_tasks when it initializes a new run.
+  // Carry failed IDs there as well so they survive a worker restart without workflow edits.
+  const failed = [...failedBounties].map(task_id => ({
+    task_id, mode: "bounty", title: null, reward_usd: 0, status: "failed_permanently"
+  }));
+  return [...waiting, ...failed];
 }
 
 function loadPending() {
@@ -69,7 +80,7 @@ function loadPending() {
           .map(x => ({ task_id:x.task_id, mode:x.mode || "bounty", title:x.title || x.name || null, reward_usd:Number(x.reward_usd || 0) })) : [];
       } catch {}
     }
-    return new Map(items.filter(x => x?.task_id).map(x => [
+    return new Map(items.filter(x => x?.task_id && x.status !== "failed_permanently").map(x => [
       x.task_id,
       { mode: x.mode || "bounty", title: x.title || null, reward_usd: Number(x.reward_usd || 0) }
     ]));
@@ -85,15 +96,32 @@ function taskTitle(task) {
 }
 
 function cli(args) {
-  const out = execFileSync("taskmarket", ["--network", NETWORK, ...args], {
-    encoding: "utf8",
-    env: process.env,
-    maxBuffer: 20 * 1024 * 1024,
-    timeout: CLI_TIMEOUT_MS,
-    killSignal: "SIGTERM"
-  });
-  const line = out.trim().split("\n").filter(Boolean).at(-1) || "{}";
-  return JSON.parse(line);
+  let out = "";
+  for (let attempt = 0; attempt < 3; attempt++) {
+    try {
+      out = execFileSync("taskmarket", ["--network", NETWORK, ...args], {
+        encoding: "utf8", env: process.env, maxBuffer: 20 * 1024 * 1024,
+        timeout: CLI_TIMEOUT_MS, killSignal: "SIGTERM"
+      });
+      break;
+    } catch (error) {
+      const detail = [error?.stdout, error?.stderr, error?.message].filter(Boolean).join("\\n");
+      const rateLimited = /(?:\\b429\\b|TOO_MANY_REQUESTS|rate.?limit)/i.test(detail);
+      if (!rateLimited || attempt === 2) throw error;
+      const waitMs = [15_000, 45_000][attempt];
+      reportActivity(`⏳ سرویس Taskmarket محدودیت درخواست داده؛ ${Math.round(waitMs / 1000)} ثانیه صبر می‌کنم و دوباره امتحان می‌کنم…`);
+      Atomics.wait(new Int32Array(new SharedArrayBuffer(4)), 0, 0, waitMs);
+    }
+  }
+  const line = String(out).trim().split("\\n").filter(Boolean).at(-1) || "{}";
+  const parsed = JSON.parse(line);
+  if (parsed?.ok === false) {
+    const message = parsed.error || "Taskmarket command failed";
+    const error = new Error(message);
+    error.payload = parsed;
+    throw error;
+  }
+  return parsed;
 }
 
 function reportActivity(message, extra = {}) {
@@ -139,20 +167,29 @@ function sleep(ms) {
 }
 
 function taskReward(task) {
-  const raw = task.rewardFormatted ?? task.rewardUsdc ?? task.reward;
-  if (typeof raw === "string" && raw.includes(".")) {
-    const n = Number(raw);
+  if (task?.rewardFormatted != null) {
+    const match = String(task.rewardFormatted).replace(/,/g, "").match(/-?\\d+(?:\\.\\d+)?/);
+    const n = match ? Number(match[0]) : NaN;
     return Number.isFinite(n) ? n : 0;
   }
+  if (task?.rewardUsdc != null) {
+    const n = Number(task.rewardUsdc);
+    return Number.isFinite(n) ? n / 1e6 : 0;
+  }
+  const raw = task?.reward;
   const n = Number(raw);
-  return Number.isFinite(n) ? n / 1e6 : 0;
+  if (!Number.isFinite(n)) return 0;
+  return typeof raw === "string" && raw.includes(".") ? n : n / 1e6;
 }
 
 function listTasks(mode, minReward) {
   const args = ["task", "list", "--status", "open", "--mode", mode, "--limit", "50", "--sort", "reward_desc"];
   if (minReward) args.push("--reward-min", minReward);
   const r = cli(args);
-  return r?.data?.tasks || r?.data || [];
+  const tasks = r?.data?.tasks ?? r?.data;
+  if (Array.isArray(tasks)) return tasks;
+  if (tasks && Array.isArray(tasks.items)) return tasks.items;
+  throw new Error(`Unexpected Taskmarket task-list response for mode ${mode}`);
 }
 
 function getTask(id) {
@@ -266,14 +303,27 @@ Rules:
     const child = spawn("opencode", ["run", "--model", MODEL, brief], {
       cwd: workDir,
       stdio: ["ignore", "pipe", "pipe"],
+      detached: process.platform !== "win32",
       env: { ...process.env, CI: "1", OPENCODE_NONINTERACTIVE: "1" }
     });
     let buffer = "";
     let output = "";
+    let settled = false;
+    let timedOut = false;
+    let killTimer = null;
+    const finish = result => {
+      if (settled) return;
+      settled = true;
+      clearTimeout(timeoutTimer);
+      clearInterval(heartbeatTimer);
+      if (killTimer) clearTimeout(killTimer);
+      resolve(result);
+    };
     let lastProgressAt = Date.now();
     const onData = chunk => {
-      buffer += String(chunk);
-      output += String(chunk);
+      const value = String(chunk);
+      buffer += value;
+      if (output.length < 2_000_000) output += value.slice(0, 2_000_000 - output.length);
       const lines = buffer.split(/\r?\n/);
       buffer = lines.pop() || "";
       for (const line of lines) {
@@ -288,20 +338,32 @@ Rules:
     child.stderr.on("data", onData);
     const heartbeatTimer = setInterval(() => {
       const silentFor = Date.now() - lastProgressAt;
-      reportActivity(`⏳ OpenCode هنوز در حال اجراست؛ ${Math.floor(silentFor / 60000)} دقیقه از آخرین خروجی گذشته…`, { taskId: task.id, mode: task.mode, title: taskTitle(task), reward_usd: taskReward(task) });
+      reportActivity(`⏳ OpenCode در حال اجراست؛ ${Math.floor(silentFor / 60000)} دقیقه از آخرین خروجی گذشته…`, { taskId: task.id, mode: task.mode, title: taskTitle(task), reward_usd: taskReward(task) });
     }, 60000);
+    const timeoutTimer = setTimeout(() => {
+      timedOut = true;
+      reportActivity(`⏱️ مهلت ${Math.round(OPENCODE_TIMEOUT_MS / 60000)} دقیقه‌ای OpenCode تمام شد؛ این اجرا متوقف و تلاش بعدی بررسی می‌شود.`, { taskId: task.id, mode: task.mode, title: taskTitle(task), reward_usd: taskReward(task), phase: "failed" });
+      try {
+        if (child.pid && process.platform !== "win32") process.kill(-child.pid, "SIGTERM");
+        else child.kill("SIGTERM");
+      } catch {}
+      killTimer = setTimeout(() => {
+        try {
+          if (child.pid && process.platform !== "win32") process.kill(-child.pid, "SIGKILL");
+          else child.kill("SIGKILL");
+        } catch {}
+      }, 8000);
+    }, OPENCODE_TIMEOUT_MS);
     child.on("close", (status, signal) => {
-      clearInterval(heartbeatTimer);
       if (buffer.trim()) onData(buffer + "\n");
-      resolve({ status, signal, output });
+      finish({ status: timedOut ? -2 : status, signal, output, timedOut });
     });
     child.on("error", error => {
-      clearInterval(heartbeatTimer);
       reportActivity("❌ اجرای OpenCode شکست خورد: " + (error.message || error), { taskId: task.id, mode: task.mode, title: taskTitle(task), reward_usd: taskReward(task), phase: "failed" });
-      resolve({ status: -1, signal: null });
+      finish({ status: -1, signal: null, output, error: error.message });
     });
   });
-  const installMissingPythonModule = (output) => {
+  const installMissingPythonModule = output => {
     const matches = [...String(output || "").matchAll(/ModuleNotFoundError:\\s*No module named ['"]([^'"]+)['"]/g)];
     const modules = [...new Set(matches.map(m => m[1].split(".")[0]).filter(Boolean))];
     if (!modules.length) return false;
@@ -310,7 +372,8 @@ Rules:
       reportActivity("🛠️ کتابخانه Python «" + packageName + "» پیدا نشد؛ نصب خودکار و ادامه کار…", { taskId: task.id, mode: task.mode, title: taskTitle(task), reward_usd: taskReward(task) });
       try {
         execFileSync("python3", ["-m", "pip", "install", "--user", "--quiet", packageName], {
-          cwd: workDir, env: process.env, stdio: "pipe", maxBuffer: 4 * 1024 * 1024
+          cwd: workDir, env: process.env, stdio: "pipe", maxBuffer: 4 * 1024 * 1024,
+          timeout: 120_000, killSignal: "SIGTERM"
         });
         reportActivity("✅ کتابخانه «" + packageName + "» نصب شد؛ اجرای بونتی دوباره شروع می‌شود.", { taskId: task.id, mode: task.mode, title: taskTitle(task), reward_usd: taskReward(task) });
       } catch (e) {
@@ -321,34 +384,24 @@ Rules:
     return true;
   };
 
-  let r = await runOnce();
-  let retry = 0;
-  while (r.status !== 0 && retry < 2) {
-    if (installMissingPythonModule(r.output)) {
-      retry++;
-      r = await runOnce();
+  for (let attempt = 1; attempt <= OPENCODE_MAX_ATTEMPTS; attempt++) {
+    const result = await runOnce();
+    if (result.status === 0 && existsSync(join(workDir, "DELIVERABLE.md"))) {
+      reportActivity("🧪 ساخت راه‌حل تمام شد؛ آماده بررسی خروجی و ارسال.", { taskId: task.id, mode: task.mode, title: taskTitle(task), reward_usd: taskReward(task), phase: "working" });
+      return true;
+    }
+    if (attempt < OPENCODE_MAX_ATTEMPTS) {
+      if (installMissingPythonModule(result.output)) {
+        reportActivity("🔁 وابستگی نصب شد؛ تلاش بعدی شروع می‌شود.", { taskId: task.id, mode: task.mode, title: taskTitle(task), reward_usd: taskReward(task) });
+      } else {
+        const reason = result.timedOut ? "پایان مهلت اجرا" : result.status === 0 ? "ساخته‌نشدن DELIVERABLE.md" : "خطای اجرای OpenCode";
+        reportActivity(`🔁 ${reason}؛ تلاش ${attempt + 1} از ${OPENCODE_MAX_ATTEMPTS} شروع می‌شود.`, { taskId: task.id, mode: task.mode, title: taskTitle(task), reward_usd: taskReward(task) });
+      }
       continue;
     }
-    // A transient OpenCode failure must not immediately abandon a valuable bounty.
-    // Retry once even when the failure is not a missing Python module.
-    if (retry === 0) {
-      retry++;
-      reportActivity("🔁 OpenCode با خطای موقت متوقف شد؛ یک بار دیگر از ابتدا ادامه می‌دهم…", { taskId: task.id, mode: task.mode, title: taskTitle(task), reward_usd: taskReward(task) });
-      r = await runOnce();
-      continue;
-    }
-    break;
   }
-
-  const hasDeliverable = existsSync(join(workDir, "DELIVERABLE.md"));
-  const ok = r.status === 0 && hasDeliverable;
-  if (r.status === 0 && !hasDeliverable) {
-    reportActivity("⚠️ OpenCode تمام شد اما DELIVERABLE.md ساخته نشده؛ یک بار دیگر تلاش می‌کنم.", { taskId: task.id, mode: task.mode, title: taskTitle(task), reward_usd: taskReward(task) });
-    r = await runOnce();
-  }
-  const finalOk = r.status === 0 && existsSync(join(workDir, "DELIVERABLE.md"));
-  reportActivity(finalOk ? "🧪 ساخت راه‌حل تمام شد؛ آماده بررسی خروجی و ارسال." : "❌ OpenCode با خطا/خروجی ناقص متوقف شد؛ ارسال انجام نمی‌شود.", { taskId: task.id, mode: task.mode, title: taskTitle(task), reward_usd: taskReward(task), phase: finalOk ? "working" : "failed" });
-  return finalOk;
+  reportActivity("❌ OpenCode پس از تمام تلاش‌های مجاز خروجی قابل ارسال نساخت؛ این بونتی رد می‌شود.", { taskId: task.id, mode: task.mode, title: taskTitle(task), reward_usd: taskReward(task), phase: "failed" });
+  return false;
 }
 
 function makeJsonManifest(workDir, task) {
@@ -548,7 +601,7 @@ async function workBounty(task, pending) {
 }
 
 async function main() {
-  console.log(`مایمانی ۲ worker started: network=${NETWORK}, interval=5s, bountyMin=${MIN_BOUNTY}`);
+  console.log(`مایمانی ۲ worker started: network=${NETWORK}, scanInterval=5m, opencodeTimeout=${OPENCODE_TIMEOUT_MS}ms, bountyMin=${MIN_BOUNTY}`);
   const pending = loadPending();
   pendingRef = pending;
   for (const id of loadFailedBounties()) failedBounties.add(id);
