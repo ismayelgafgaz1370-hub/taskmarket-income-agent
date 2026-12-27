@@ -13,51 +13,51 @@
   "display_title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
   "activity_log": [
     {
-      "time": "2026-12-27T03:42:03.374Z",
-      "message": "t = np.arange(sr * 3) / sr"
+      "time": "2026-12-27T03:42:08.586Z",
+      "message": "p = tmp_path / \"b.json\""
     },
     {
-      "time": "2026-12-27T03:42:03.375Z",
-      "message": "audio = 0.001 * np.sin(2 * np.pi * 220 * t).astype(np.float32)"
+      "time": "2026-12-27T03:42:08.587Z",
+      "message": "p.write_text(json.dumps([{\"id\": \"x\", \"text\": \"\"}]), encoding=\"utf-8\")"
     },
     {
-      "time": "2026-12-27T03:42:03.375Z",
-      "message": "_, _, after = normalize_lufs(audio, sr, target_lufs=-16.0)"
+      "time": "2026-12-27T03:42:08.587Z",
+      "message": "with pytest.raises(ValueError, match=\"missing required non-empty 'text'\"):"
     },
     {
-      "time": "2026-12-27T03:42:03.375Z",
-      "message": "assert abs(after - (-16.0)) < 1.5"
+      "time": "2026-12-27T03:42:08.587Z",
+      "message": "run_tts_batch(p, tmp_path / \"out\", model_name=\"mock-tts\")"
     },
     {
-      "time": "2026-12-27T03:42:03.376Z",
-      "message": "def test_normalize_silence_does_not_explode():"
+      "time": "2026-12-27T03:42:08.588Z",
+      "message": "def test_negative_duration_raises(tmp_path: Path):"
     },
     {
-      "time": "2026-12-27T03:42:03.376Z",
-      "message": "sr = 44100"
+      "time": "2026-12-27T03:42:08.588Z",
+      "message": "p = tmp_path / \"b.json\""
     },
     {
-      "time": "2026-12-27T03:42:03.377Z",
-      "message": "audio = np.zeros(sr * 2, dtype=np.float32)"
+      "time": "2026-12-27T03:42:08.588Z",
+      "message": "p.write_text(json.dumps([{\"id\": \"x\", \"prompt\": \"boom\", \"duration_s\": -1}]), encoding=\"utf-8\")"
     },
     {
-      "time": "2026-12-27T03:42:03.377Z",
-      "message": "normed, before, after = normalize_lufs(audio, sr, target_lufs=-14.0)"
+      "time": "2026-12-27T03:42:08.589Z",
+      "message": "from audio_suite.pipeline import run_sfx_batch"
     },
     {
-      "time": "2026-12-27T03:42:03.378Z",
-      "message": "assert np.max(np.abs(normed)) < 1e-6"
+      "time": "2026-12-27T03:42:08.589Z",
+      "message": "with pytest.raises(ValueError, match=\"non-positive duration_s\"):"
     },
     {
-      "time": "2026-12-27T03:42:03.378Z",
-      "message": "assert before < -60"
+      "time": "2026-12-27T03:42:08.589Z",
+      "message": "run_sfx_batch(p, tmp_path / \"out\", model_name=\"mock-sfx\")"
     },
     {
-      "time": "2026-12-27T03:42:03.378Z",
+      "time": "2026-12-27T03:42:08.590Z",
       "message": "PY"
     },
     {
-      "time": "2026-12-27T03:42:03.379Z",
+      "time": "2026-12-27T03:42:08.590Z",
       "message": "(no output)"
     }
   ],
@@ -74,5 +74,5 @@
   "failed_bounties": [
     "0x58493eed2040a50698a5f218e82d3df94dbaa1ff7934a94a5d7d50544e5bc545"
   ],
-  "updatedAt": "2026-12-27T03:42:03.379Z"
+  "updatedAt": "2026-12-27T03:42:08.590Z"
 }
