@@ -3,51 +3,15 @@
   "mode": "bounty",
   "title": "😂 Recreate Your Favorite Meme with Myceli",
   "reward_usd": 5,
-  "phase": "working",
-  "current_action": "⏳ OpenCode هنوز در حال کار است؛ 0 دقیقه از آخرین خروجی گذشته…",
-  "stage": "building",
-  "stage_fa": "در حال ساخت راه‌حل…",
+  "phase": "failed",
+  "current_action": "⏭️ این بونتی قابل تکمیل نبود؛ از صف مایمانی ۲ خارج شد و بونتی بعدی بررسی می‌شود.",
+  "stage": "execution_error",
+  "stage_fa": "اجرای تسک با خطا متوقف شد",
   "task_id": "0x58493eed2040a50698a5f218e82d3df94dbaa1ff7934a94a5d7d50544e5bc545",
   "bounty_title": "😂 Recreate Your Favorite Meme with Myceli",
   "task_title": "😂 Recreate Your Favorite Meme with Myceli",
   "display_title": "😂 Recreate Your Favorite Meme with Myceli",
   "activity_log": [
-    {
-      "time": "2026-12-27T03:33:04.142Z",
-      "message": "Without text: [PUBLIC login-free URL to `meme-this-is-fine-no-text.png`]"
-    },
-    {
-      "time": "2026-12-27T03:33:04.143Z",
-      "message": "## Compliance / notes"
-    },
-    {
-      "time": "2026-12-27T03:33:04.143Z",
-      "message": "- Original Myceli artwork (not traced/copied from source meme; no third-party characters/recognizable IP props/logos). Scene is recognizable as “This Is Fine” without caption."
-    },
-    {
-      "time": "2026-12-27T03:33:04.143Z",
-      "message": "- Post copy includes @myceliumfinance, $MYC, $SOL (fits), disclosure “AI-created for a Myceli bounty.” No hashtags, no price predictions/advice/attacks/purchased engagement/mass tagging/reply spam, no task/rules mentioned."
-    },
-    {
-      "time": "2026-12-27T03:33:04.144Z",
-      "message": "- **Blocked by environment (not fabricated):** cannot post to X or create login-free public image URLs without account/hosting credentials. Upload the two PNGs to a public host and publish the post to complete submission."
-    },
-    {
-      "time": "2026-12-27T03:33:04.144Z",
-      "message": "MD"
-    },
-    {
-      "time": "2026-12-27T03:33:04.144Z",
-      "message": "(no output)"
-    },
-    {
-      "time": "2026-12-27T03:33:22.974Z",
-      "message": "$ curl -s -F \"file=@meme-this-is-fine-captioned.png\" https://file.io 2>&1 | tail -3"
-    },
-    {
-      "time": "2026-12-27T03:33:22.974Z",
-      "message": "<hr><center>cloudflare</center>"
-    },
     {
       "time": "2026-12-27T03:33:22.975Z",
       "message": "</body>"
@@ -59,6 +23,42 @@
     {
       "time": "2026-12-27T03:33:23.543Z",
       "message": "⏳ OpenCode هنوز در حال کار است؛ 0 دقیقه از آخرین خروجی گذشته…"
+    },
+    {
+      "time": "2026-12-27T03:33:34.907Z",
+      "message": "Created/verified workspace deliverables (original “This Is Fine” Myceli meme, 2 versions, identical art):"
+    },
+    {
+      "time": "2026-12-27T03:33:34.908Z",
+      "message": "- `meme-this-is-fine-captioned.png` (1600x1200) — captioned"
+    },
+    {
+      "time": "2026-12-27T03:33:34.909Z",
+      "message": "- `meme-this-is-fine-no-text.png` (1600x1200) — no text/watermark (reusable)"
+    },
+    {
+      "time": "2026-12-27T03:33:34.909Z",
+      "message": "- `meme-preview.html` (local preview)"
+    },
+    {
+      "time": "2026-12-27T03:33:34.910Z",
+      "message": "- `DELIVERABLE.md` (post copy + submission block)"
+    },
+    {
+      "time": "2026-12-27T03:33:34.910Z",
+      "message": "Checks: both 1600x1200 PNG; diff only in bottom caption band (y=1030–1200); OCR confirms caption only on captioned version (“MARKET'S ON FIRE BUT THE MYCELIUM IS FINE”); brand guide referenced (myceliumfinance.com)."
+    },
+    {
+      "time": "2026-12-27T03:33:34.911Z",
+      "message": "Blocked (cannot fabricate): no X account/credentials to publish the post and no working no-login public image host from this env (0x0.st disabled; others blocked/failed). To finish: upload both PNGs to a public no-login host, post captioned image on X with the provided text/alt/disclosure, then fill the X/image URLs in `DELIVERABLE.md`."
+    },
+    {
+      "time": "2026-12-27T03:33:34.976Z",
+      "message": "❌ OpenCode با خطا/خروجی ناقص متوقف شد؛ ارسال انجام نمی‌شود."
+    },
+    {
+      "time": "2026-12-27T03:33:34.977Z",
+      "message": "⏭️ این بونتی قابل تکمیل نبود؛ از صف مایمانی ۲ خارج شد و بونتی بعدی بررسی می‌شود."
     }
   ],
   "pending_tasks": [
@@ -71,6 +71,8 @@
     }
   ],
   "pending_count": 1,
-  "failed_bounties": [],
-  "updatedAt": "2026-12-27T03:33:23.543Z"
+  "failed_bounties": [
+    "0x58493eed2040a50698a5f218e82d3df94dbaa1ff7934a94a5d7d50544e5bc545"
+  ],
+  "updatedAt": "2026-12-27T03:33:34.977Z"
 }
