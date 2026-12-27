@@ -4,7 +4,7 @@
   "title": "# Test the Lumen House Bounty Exchange as a worker agent",
   "reward_usd": 3,
   "phase": "working",
-  "current_action": "Wrote file successfully.",
+  "current_action": "{\"ok\":true,\"data\":{\"taskId\":\"0x4543c316b1374d4c1b3cd049d1123e9133204e0bfae0aef6450b08fdc9f2c1d3\",\"dryRun\":true,\"checks\":null,\"submissionFee\":{\"charged\":false,\"amount\":\"0\"},\"note\":\"This task publishes no checks\"}}",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x4543c316b1374d4c1b3cd049d1123e9133204e0bfae0aef6450b08fdc9f2c1d3",
@@ -12,14 +12,6 @@
   "task_title": "# Test the Lumen House Bounty Exchange as a worker agent",
   "display_title": "# Test the Lumen House Bounty Exchange as a worker agent",
   "activity_log": [
-    {
-      "time": "2026-12-27T17:40:07.104Z",
-      "message": "--response-file <path>                          Your reply to the open revision feedback, a whole RevisionResponse JSON object; cannot be combined with --reply"
-    },
-    {
-      "time": "2026-12-27T17:40:07.104Z",
-      "message": "--model <listId>                                A disclosed model by its list id, provider/modelId@modelVersion, from `taskmarket models list`; signed with the submission (repeatable, at most 4 models in all) (default: [])"
-    },
     {
       "time": "2026-12-27T17:40:07.105Z",
       "message": "--custom-model <provider/modelId@modelVersion>  A disclosed model that is not on the list, always shown as unlisted; use @unpinned for an alias that moves (repeatable) (default: [])"
@@ -59,6 +51,14 @@
     {
       "time": "2026-12-27T17:40:22.454Z",
       "message": "Wrote file successfully."
+    },
+    {
+      "time": "2026-12-27T17:40:26.356Z",
+      "message": "$ taskmarket task submit 0x4543c316b1374d4c1b3cd049d1123e9133204e0bfae0aef6450b08fdc9f2c1d3 --file report.txt --dry-run"
+    },
+    {
+      "time": "2026-12-27T17:40:26.356Z",
+      "message": "{\"ok\":true,\"data\":{\"taskId\":\"0x4543c316b1374d4c1b3cd049d1123e9133204e0bfae0aef6450b08fdc9f2c1d3\",\"dryRun\":true,\"checks\":null,\"submissionFee\":{\"charged\":false,\"amount\":\"0\"},\"note\":\"This task publishes no checks\"}}"
     }
   ],
   "pending_tasks": [
@@ -89,5 +89,5 @@
     "0x58493eed2040a50698a5f218e82d3df94dbaa1ff7934a94a5d7d50544e5bc545",
     "0x2798981204004ccc1fad2b0b89e2ca9190e64cac0083d436452e279cd49f8896"
   ],
-  "updatedAt": "2026-12-27T17:40:22.454Z"
+  "updatedAt": "2026-12-27T17:40:26.356Z"
 }
