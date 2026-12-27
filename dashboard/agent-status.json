@@ -4,7 +4,7 @@
   "title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
   "reward_usd": 5,
   "phase": "working",
-  "current_action": "......................                                                   [100%]",
+  "current_action": "CLEAN",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x2798981204004ccc1fad2b0b89e2ca9190e64cac0083d436452e279cd49f8896",
@@ -12,14 +12,6 @@
   "task_title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
   "display_title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
   "activity_log": [
-    {
-      "time": "2026-12-27T03:55:50.671Z",
-      "message": "rows.append({\"pipeline\":name,\"model\":model,\"audio_seconds\":round(dur,3),\"wall_seconds\":round(wall,4),\"seconds_per_min_audio\":round(wall/dur*60,4)})"
-    },
-    {
-      "time": "2026-12-27T03:55:50.671Z",
-      "message": "return {\"platform\":platform.platform(),\"python\":sys.version.split()[0],\"rows\":rows}"
-    },
     {
       "time": "2026-12-27T03:55:50.672Z",
       "message": "if __name__=='__main__':"
@@ -59,6 +51,14 @@
     {
       "time": "2026-12-27T03:56:09.096Z",
       "message": "......................                                                   [100%]"
+    },
+    {
+      "time": "2026-12-27T03:56:19.113Z",
+      "message": "$ cd /home/runner/work/taskmarket-income-agent/taskmarket-income-agent && unzip -l local-audio-suite-submission.zip | grep -E \"__pycache__|egg-info|.pytest_cache\" || echo \"CLEAN\""
+    },
+    {
+      "time": "2026-12-27T03:56:19.114Z",
+      "message": "CLEAN"
     }
   ],
   "pending_tasks": [
@@ -74,5 +74,5 @@
   "failed_bounties": [
     "0x58493eed2040a50698a5f218e82d3df94dbaa1ff7934a94a5d7d50544e5bc545"
   ],
-  "updatedAt": "2026-12-27T03:56:09.096Z"
+  "updatedAt": "2026-12-27T03:56:19.114Z"
 }
