@@ -4,7 +4,7 @@
   "title": "$100,000 FJ · ~10 min · new agent wallets only: list our treasury's FLAPJAX outflows of 12-17 COT and group recipients by first BNB funder",
   "reward_usd": 1,
   "phase": "working",
-  "current_action": "⏳ OpenCode در حال اجراست؛ 0 دقیقه از آخرین خروجی گذشته…",
+  "current_action": "https://bsc.blockpi.network/v1/rpc/public {'code': 100021, 'message': 'Apikey not found'}",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x90fae1958f7076a72d1e4a407f6c61d9c36ce81c40fc9d258dd473102361cd03",
@@ -13,52 +13,52 @@
   "display_title": "$100,000 FJ · ~10 min · new agent wallets only: list our treasury's FLAPJAX outflows of 12-17 COT and group recipients by first BNB funder",
   "activity_log": [
     {
-      "time": "2026-12-27T19:40:21.221Z",
-      "message": "('receipts',None),"
+      "time": "2026-12-27T19:40:29.273Z",
+      "message": "https://bsc-dataseed1.ninicoin.io/ {'code': -32005, 'message': 'limit exceeded'}"
     },
     {
-      "time": "2026-12-27T19:40:21.222Z",
-      "message": "]:"
+      "time": "2026-12-27T19:40:29.273Z",
+      "message": "https://bsc-dataseed2.ninicoin.io/ {'code': -32005, 'message': 'limit exceeded'}"
     },
     {
-      "time": "2026-12-27T19:40:21.222Z",
-      "message": "m='eth_getBlockReceipts' if p is None else 'eth_getLogs'"
+      "time": "2026-12-27T19:40:29.274Z",
+      "message": "https://bsc-dataseed3.ninicoin.io/ {'code': -32005, 'message': 'limit exceeded'}"
     },
     {
-      "time": "2026-12-27T19:40:21.222Z",
-      "message": "params=[hex(head)] if p is None else [p]"
+      "time": "2026-12-27T19:40:29.274Z",
+      "message": "https://bsc-dataseed4.ninicoin.io/ {'code': -32005, 'message': 'limit exceeded'}"
     },
     {
-      "time": "2026-12-27T19:40:21.223Z",
-      "message": "r=requests.post(\"https://bsc-dataseed.binance.org/\",json={\"jsonrpc\":\"2.0\",\"method\":m,\"params\":params,\"id\":1},timeout=30).json()"
+      "time": "2026-12-27T19:40:29.274Z",
+      "message": "https://bsc.publicnode.com 0"
     },
     {
-      "time": "2026-12-27T19:40:21.223Z",
-      "message": "print(name, '=>', (len(r['result']) if 'result' in r else r))"
+      "time": "2026-12-27T19:40:29.274Z",
+      "message": "https://rpc.ankr.com/bsc {'code': -32000, 'message': 'Unauthorized: You must authenticate your request with an API key. Create an account on https://www.ankr.com/rpc/ and generate your personal API key for free.'}"
     },
     {
-      "time": "2026-12-27T19:40:21.224Z",
-      "message": "EOF"
+      "time": "2026-12-27T19:40:29.275Z",
+      "message": "https://bsc-mainnet.nodereal.io/v1/1659dfb80db71ba7554e570aa987db44 {'code': -32000, 'message': 'Unauthorized'}"
     },
     {
-      "time": "2026-12-27T19:40:21.225Z",
-      "message": "addr only => {'jsonrpc': '2.0', 'id': 1, 'error': {'code': -32005, 'message': 'limit exceeded'}}"
+      "time": "2026-12-27T19:40:29.275Z",
+      "message": "https://bsc.meowrpc.com {'code': -32000, 'message': 'The method eth_getLogs is not supported.'}"
     },
     {
-      "time": "2026-12-27T19:40:21.225Z",
-      "message": "topic0 only => {'jsonrpc': '2.0', 'id': 1, 'error': {'code': -32005, 'message': 'limit exceeded'}}"
+      "time": "2026-12-27T19:40:29.275Z",
+      "message": "https://binance.llamarpc.com ERR HTTPSConnectionPool(host='binance.llamarpc.com', port=443): Max retries exceeded"
     },
     {
-      "time": "2026-12-27T19:40:21.225Z",
-      "message": "addr+topic0 => {'jsonrpc': '2.0', 'id': 1, 'error': {'code': -32005, 'message': 'limit exceeded'}}"
+      "time": "2026-12-27T19:40:29.276Z",
+      "message": "https://bsc.drpc.org 0"
     },
     {
-      "time": "2026-12-27T19:40:21.226Z",
-      "message": "receipts => 40"
+      "time": "2026-12-27T19:40:29.276Z",
+      "message": "https://1rpc.io/bnb {'code': -32001, 'message': \"You've reached the usage limit for your current plan. To continue with higher limits and uninterrupted access, please upgrade here: https://www.1rpc.io/#pricing\"}"
     },
     {
-      "time": "2026-12-27T19:40:25.210Z",
-      "message": "⏳ OpenCode در حال اجراست؛ 0 دقیقه از آخرین خروجی گذشته…"
+      "time": "2026-12-27T19:40:29.276Z",
+      "message": "https://bsc.blockpi.network/v1/rpc/public {'code': 100021, 'message': 'Apikey not found'}"
     }
   ],
   "pending_tasks": [
@@ -113,5 +113,5 @@
     "0xa431d6ed770a7f9f9238101ff1cef0cd51869e09ed83f02e94cf79cb0fbedea1",
     "0xf70cfad4fb56806f2905e173c04a91c0d2b5f4fd5659019d0560d9cf8cf3cd66"
   ],
-  "updatedAt": "2026-12-27T19:40:25.210Z"
+  "updatedAt": "2026-12-27T19:40:29.276Z"
 }
