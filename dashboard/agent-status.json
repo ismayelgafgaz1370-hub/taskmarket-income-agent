@@ -4,7 +4,7 @@
   "title": "FlapJax Series 3, task Q123 (first-timers only): list our treasury's FLAPJAX outflows of 12-14 and group recipients by first BNB funder. 100,000 FLAPJAX each, 8 first-timer slots (Pulse #1 v2, paid to your signed workerAddress)",
   "reward_usd": 1,
   "phase": "working",
-  "current_action": "139429809 1797310800 2026-12-15 05:00:00+00:00 COT 2026-12-15 00:00:00+00:00",
+  "current_action": "NameError: name 'URLs' is not defined. Did you mean: 'URLS'?",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x857433db869bfe51e84e97d37a6c7f20433711202d907d99590c4ea466692af8",
@@ -13,52 +13,52 @@
   "display_title": "FlapJax Series 3, task Q123 (first-timers only): list our treasury's FLAPJAX outflows of 12-14 and group recipients by first BNB funder. 100,000 FLAPJAX each, 8 first-timer slots (Pulse #1 v2, paid to your signed workerAddress)",
   "activity_log": [
     {
-      "time": "2026-12-27T00:26:44.114Z",
-      "message": "def ts(b): return int(rpc(\"eth_getBlockByNumber\",[hex(b),False])['timestamp'],16)"
+      "time": "2026-12-27T00:26:52.821Z",
+      "message": "TOKEN=\"0x90c8889f428F9Ebb77BB8f15CAD3a50a9aC680df\""
     },
     {
-      "time": "2026-12-27T00:26:44.115Z",
-      "message": "target=int(datetime.datetime(2026,12,15,5,0,0,tzinfo=datetime.timezone.utc).timestamp())"
+      "time": "2026-12-27T00:26:52.821Z",
+      "message": "TREAS=\"0x7C34E9e21eE28A49Ff0b84B61774119E6633359f\""
     },
     {
-      "time": "2026-12-27T00:26:44.115Z",
-      "message": "lo,hi=139238049,141486137"
+      "time": "2026-12-27T00:26:52.821Z",
+      "message": "data=json.dumps({\"jsonrpc\":\"2.0\",\"method\":\"eth_call\",\"params\":[{\"to\":TOKEN,\"data\":\"0x70a08231\"+\"0\"*24+TREAS[2:].lower()},hex(139238048)],\"id\":1}).encode()"
     },
     {
-      "time": "2026-12-27T00:26:44.115Z",
-      "message": "while lo<hi:"
+      "time": "2026-12-27T00:26:52.821Z",
+      "message": "for u in URLs:"
     },
     {
-      "time": "2026-12-27T00:26:44.115Z",
-      "message": "mid=(lo+hi)//2"
+      "time": "2026-12-27T00:26:52.821Z",
+      "message": "try:"
     },
     {
-      "time": "2026-12-27T00:26:44.115Z",
-      "message": "if ts(mid)<target: lo=mid+1"
+      "time": "2026-12-27T00:26:52.821Z",
+      "message": "r=json.loads(urllib.request.urlopen(urllib.request.Request(u,data=data,headers={\"Content-Type\":\"application/json\",\"User-Agent\":\"Mozilla/5.0\"}),timeout=8).read())"
     },
     {
-      "time": "2026-12-27T00:26:44.115Z",
-      "message": "else: hi=mid"
+      "time": "2026-12-27T00:26:52.822Z",
+      "message": "print(u, r.get('result') or r.get('error'))"
     },
     {
-      "time": "2026-12-27T00:26:44.116Z",
-      "message": "for b in [lo-1,lo]:"
+      "time": "2026-12-27T00:26:52.822Z",
+      "message": "except Exception as e: print(u,\"ERR\",str(e)[:80])"
     },
     {
-      "time": "2026-12-27T00:26:44.116Z",
-      "message": "print(b, ts(b), datetime.datetime.fromtimestamp(ts(b),datetime.timezone.utc), \"COT\", datetime.datetime.fromtimestamp(ts(b)-5*3600,datetime.timezone.utc))"
-    },
-    {
-      "time": "2026-12-27T00:26:44.116Z",
+      "time": "2026-12-27T00:26:52.822Z",
       "message": "PY"
     },
     {
-      "time": "2026-12-27T00:26:44.116Z",
-      "message": "139429808 1797310799 2026-12-15 04:59:59+00:00 COT 2026-12-14 23:59:59+00:00"
+      "time": "2026-12-27T00:26:52.822Z",
+      "message": "Traceback (most recent call last):"
     },
     {
-      "time": "2026-12-27T00:26:44.116Z",
-      "message": "139429809 1797310800 2026-12-15 05:00:00+00:00 COT 2026-12-15 00:00:00+00:00"
+      "time": "2026-12-27T00:26:52.822Z",
+      "message": "File \"<stdin>\", line 23, in <module>"
+    },
+    {
+      "time": "2026-12-27T00:26:52.822Z",
+      "message": "NameError: name 'URLs' is not defined. Did you mean: 'URLS'?"
     }
   ],
   "pending_tasks": [
@@ -78,5 +78,5 @@
     "0x4543c316b1374d4c1b3cd049d1123e9133204e0bfae0aef6450b08fdc9f2c1d3",
     "0xf70cfad4fb56806f2905e173c04a91c0d2b5f4fd5659019d0560d9cf8cf3cd66"
   ],
-  "updatedAt": "2026-12-27T00:26:44.116Z"
+  "updatedAt": "2026-12-27T00:26:52.822Z"
 }
