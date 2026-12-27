@@ -105,15 +105,15 @@ function cli(args) {
       });
       break;
     } catch (error) {
-      const detail = [error?.stdout, error?.stderr, error?.message].filter(Boolean).join("\\n");
-      const rateLimited = /(?:\\b429\\b|TOO_MANY_REQUESTS|rate.?limit)/i.test(detail);
+      const detail = [error?.stdout, error?.stderr, error?.message].filter(Boolean).join("\n");
+      const rateLimited = /(?:\b429\b|TOO_MANY_REQUESTS|rate.?limit)/i.test(detail);
       if (!rateLimited || attempt === 2) throw error;
       const waitMs = [15_000, 45_000][attempt];
       reportActivity(`⏳ سرویس Taskmarket محدودیت درخواست داده؛ ${Math.round(waitMs / 1000)} ثانیه صبر می‌کنم و دوباره امتحان می‌کنم…`);
       Atomics.wait(new Int32Array(new SharedArrayBuffer(4)), 0, 0, waitMs);
     }
   }
-  const line = String(out).trim().split("\\n").filter(Boolean).at(-1) || "{}";
+  const line = String(out).trim().split("\n").filter(Boolean).at(-1) || "{}";
   const parsed = JSON.parse(line);
   if (parsed?.ok === false) {
     const message = parsed.error || "Taskmarket command failed";
@@ -168,7 +168,7 @@ function sleep(ms) {
 
 function taskReward(task) {
   if (task?.rewardFormatted != null) {
-    const match = String(task.rewardFormatted).replace(/,/g, "").match(/-?\\d+(?:\\.\\d+)?/);
+    const match = String(task.rewardFormatted).replace(/,/g, "").match(/-?\d+(?:\\.\d+)?/);
     const n = match ? Number(match[0]) : NaN;
     return Number.isFinite(n) ? n : 0;
   }
@@ -364,7 +364,7 @@ Rules:
     });
   });
   const installMissingPythonModule = output => {
-    const matches = [...String(output || "").matchAll(/ModuleNotFoundError:\\s*No module named ['"]([^'"]+)['"]/g)];
+    const matches = [...String(output || "").matchAll(/ModuleNotFoundError:\s*No module named ['"]([^'"]+)['"]/g)];
     const modules = [...new Set(matches.map(m => m[1].split(".")[0]).filter(Boolean))];
     if (!modules.length) return false;
     for (const module of modules.slice(0, 3)) {
