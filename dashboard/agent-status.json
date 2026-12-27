@@ -4,7 +4,7 @@
   "title": "FlapJax Series 3, task Q123 (first-timers only): list our treasury's FLAPJAX outflows of 12-14 and group recipients by first BNB funder. 100,000 FLAPJAX each, 8 first-timer slots (Pulse #1 v2, paid to your signed workerAddress)",
   "reward_usd": 1,
   "phase": "working",
-  "current_action": "./audit_page.md",
+  "current_action": "`python3 q123_audit.py` (included alongside this page) queries only public BSC RPC endpoints `https://bsc-dataseed.binance.org/` and `https://bsc-mainnet.public.blastapi.io`, performs the boundary searches, nonce and balance reconciliations, receipt decoding and funder searches, and emits `audit_data.json` which matches every figure above. All tx hashes, block hashes and addresses are directly re-checkable on BscScan or any public BSC node.",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x857433db869bfe51e84e97d37a6c7f20433711202d907d99590c4ea466692af8",
@@ -13,52 +13,52 @@
   "display_title": "FlapJax Series 3, task Q123 (first-timers only): list our treasury's FLAPJAX outflows of 12-14 and group recipients by first BNB funder. 100,000 FLAPJAX each, 8 first-timer slots (Pulse #1 v2, paid to your signed workerAddress)",
   "activity_log": [
     {
-      "time": "2026-12-27T00:46:48.136Z",
-      "message": "-rw-r--r--  1 runner runner    1371 Dec 26 21:40 render.cjs"
+      "time": "2026-12-27T00:46:51.792Z",
+      "message": "|---|---|---|---|---|"
     },
     {
-      "time": "2026-12-27T00:46:48.137Z",
-      "message": "-rw-r--r--  1 runner runner   25692 Dec 27 00:45 render_audit.py"
+      "time": "2026-12-27T00:46:51.792Z",
+      "message": "|T (treasury-linked)|treasury `0x7C34E9e21eE28A49Ff0b84B61774119E6633359f`|`0xa3d7042983f4f2352b9b8f324414688db10887e2b2b2a125deca9a8bec6624e7` (block 126835408)|`0xfb200657f7266157a45dfcc6c09690726daa24e6` (25,000 FLAPJAX)|same operator as the treasury under the shared-first-BNB-funder sybil filter|"
     },
     {
-      "time": "2026-12-27T00:46:48.137Z",
-      "message": "drwxr-xr-x  2 runner runner    4096 Dec 26 21:29 scripts"
+      "time": "2026-12-27T00:46:51.792Z",
+      "message": "|U (no funder)|none on chain|n/a (nonce 0, 0 BNB)|`0xe8797a6bb4693674d78e933e85cb159a0219d03b` (300,000 FLAPJAX)|standalone operator, no funder link derivable|"
     },
     {
-      "time": "2026-12-27T00:46:48.137Z",
-      "message": "-rw-r--r--  1 runner runner     267 Dec 26 21:29 settings.gradle"
+      "time": "2026-12-27T00:46:51.793Z",
+      "message": "**Grouping result:** the two recipients do not share a first funder with each other. One recipient shares its first funder with the **treasury** itself, so it must be grouped with the treasury and cannot be counted as an independent paid operator. The funder groups imply **2 distinct operators** for the 2 recipients (treasury-operator + unfunded wallet), i.e. at most **1 independent third-party operator** is proven by the funder graph."
     },
     {
-      "time": "2026-12-27T00:46:48.137Z",
-      "message": "drwxr-xr-x  2 runner runner    4096 Dec 26 21:29 src"
+      "time": "2026-12-27T00:46:51.793Z",
+      "message": "## Transfers that cannot be explained as independent third-party payees"
     },
     {
-      "time": "2026-12-27T00:46:48.138Z",
-      "message": "-rw-r--r--  1 runner runner    1963 Dec 27 00:46 submission.txt"
+      "time": "2026-12-27T00:46:51.793Z",
+      "message": "1. `0x0434268e7cf3a1201c4b888af25ef0c2b2cae7780e34834365774ad8630294b7` (block 139269336, 25,000 FLAPJAX to `0xfb200657f7266157a45dfcc6c09690726daa24e6`): its first BNB came from the treasury itself in `0xa3d7042983f4f2352b9b8f324414688db10887e2b2b2a125deca9a8bec6624e7`. Under the task's sybil filter this recipient is the same operator as the treasury, not a separate operator."
     },
     {
-      "time": "2026-12-27T00:46:48.138Z",
-      "message": "$ find . -maxdepth 3 -type f -name '*.md' | head -20"
+      "time": "2026-12-27T00:46:51.793Z",
+      "message": "2. `0x58ed52abb69f89ca08fbed8e6f8e13a1629fd736930ef6c96c5d81b9c0bb5432` (block 139398712, 300,000 FLAPJAX to `0xe8797a6bb4693674d78e933e85cb159a0219d03b`): no wallet has ever sent this recipient BNB (nonce 0, balance 0 at window end and at audit head 141698519). There is no first-funder tx to link or explain it; it can only be counted as its own group on the absence of evidence."
     },
     {
-      "time": "2026-12-27T00:46:48.138Z",
-      "message": "./README.md"
+      "time": "2026-12-27T00:46:51.793Z",
+      "message": "## Uncovered receipt checked in full"
     },
     {
-      "time": "2026-12-27T00:46:48.138Z",
-      "message": "./DELIVERABLE.md"
+      "time": "2026-12-27T00:46:51.793Z",
+      "message": "uncovered_tx=0x0434268e7cf3a1201c4b888af25ef0c2b2cae7780e34834365774ad8630294b7"
     },
     {
-      "time": "2026-12-27T00:46:48.138Z",
-      "message": "./audio_suite/README.md"
+      "time": "2026-12-27T00:46:51.794Z",
+      "message": "Transfer #1: `0x0434268e7cf3a1201c4b888af25ef0c2b2cae7780e34834365774ad8630294b7`, block `139269336` (`0xde0e706935d0a0510c70421809381f59125ca23a6adbdcb799ecd9d57d4ca980`), tx index `77`, `2026-12-14 03:54:45 COT` / `2026-12-14T08:54:45Z`, treasury nonce `1361`, to `0xfb200657f7266157a45dfcc6c09690726daa24e6`, `25000000000000000000000` wei = **25,000 FLAPJAX**. Receipt status `0x1`, gasUsed `36608`, 1 log (log index `260`) from the FLAPJAX token: topic1 = padded treasury, topic2 = padded recipie"
     },
     {
-      "time": "2026-12-27T00:46:48.139Z",
-      "message": "./audio_suite/.pytest_cache/README.md"
+      "time": "2026-12-27T00:46:51.794Z",
+      "message": "## Reproduction"
     },
     {
-      "time": "2026-12-27T00:46:48.139Z",
-      "message": "./audit_page.md"
+      "time": "2026-12-27T00:46:51.794Z",
+      "message": "`python3 q123_audit.py` (included alongside this page) queries only public BSC RPC endpoints `https://bsc-dataseed.binance.org/` and `https://bsc-mainnet.public.blastapi.io`, performs the boundary searches, nonce and balance reconciliations, receipt decoding and funder searches, and emits `audit_data.json` which matches every figure above. All tx hashes, block hashes and addresses are directly re-checkable on BscScan or any public BSC node."
     }
   ],
   "pending_tasks": [
@@ -78,5 +78,5 @@
     "0x4543c316b1374d4c1b3cd049d1123e9133204e0bfae0aef6450b08fdc9f2c1d3",
     "0xf70cfad4fb56806f2905e173c04a91c0d2b5f4fd5659019d0560d9cf8cf3cd66"
   ],
-  "updatedAt": "2026-12-27T00:46:48.139Z"
+  "updatedAt": "2026-12-27T00:46:51.794Z"
 }
