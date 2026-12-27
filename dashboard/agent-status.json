@@ -4,7 +4,7 @@
   "title": "FlapJax Series 3, task Q124 (first-timers only): list our treasury's FLAPJAX outflows of 12-16 and group recipients by first BNB funder. 100,000 FLAPJAX each, 8 first-timer slots (Pulse #1 v2, paid to your signed workerAddress)",
   "reward_usd": 1,
   "phase": "working",
-  "current_action": "\"amount_wei\": 20000000000000000000000,",
+  "current_action": "143:uncovered_tx=0x199cc13df047d16017d8250094ef24c48b7c505870b27383e11d207cb5ec9def",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x2db50e75c4fdad0e84ee9438d83836207088c58df00ebeab11b3ce3d03d1d35a",
@@ -13,52 +13,52 @@
   "display_title": "FlapJax Series 3, task Q124 (first-timers only): list our treasury's FLAPJAX outflows of 12-16 and group recipients by first BNB funder. 100,000 FLAPJAX each, 8 first-timer slots (Pulse #1 v2, paid to your signed workerAddress)",
   "activity_log": [
     {
-      "time": "2026-12-27T01:10:53.397Z",
-      "message": "\"tx_index\": 88,"
+      "time": "2026-12-27T01:11:07.202Z",
+      "message": "|block after day|139813490|`0x7f93cbc3e7c59bdd2e4d866ddd7e28d9cdc8c0f9ff79effa152c1934c25688ea`|2026-12-17T05:00:00Z|2026-12-17 00:00:00||"
     },
     {
-      "time": "2026-12-27T01:10:53.397Z",
-      "message": "\"timestamp\": 1797404494,"
+      "time": "2026-12-27T01:11:07.203Z",
+      "message": "The block before the day (`139621597`) is stamped `2026-12-15 23:59:59 COT` and the block after the day (`139813490`) is stamped `2026-12-17 00:00:00 COT`, so the window is closed on both sides."
     },
     {
-      "time": "2026-12-27T01:10:53.397Z",
-      "message": "\"utc\": \"2026-12-16T07:01:34Z\","
+      "time": "2026-12-27T01:11:07.203Z",
+      "message": "## Completeness and reconciliation (chain only, no API keys)"
     },
     {
-      "time": "2026-12-27T01:10:53.397Z",
-      "message": "\"cot\": \"2026-12-16 02:01:34\","
+      "time": "2026-12-27T01:11:07.203Z",
+      "message": "- Treasury `0x7C34E9e21eE28A49Ff0b84B61774119E6633359f` and recipients are EOAs (`eth_getCode` = `0x` at audit head 141701044); FLAPJAX is the BEP-20 contract `0x90c8889f428F9Ebb77BB8f15CAD3a50a9aC680df` (18 decimals)."
     },
     {
-      "time": "2026-12-27T01:10:53.397Z",
-      "message": "\"from\": \"0x7c34e9e21ee28a49ff0b84b61774119e6633359f\","
+      "time": "2026-12-27T01:11:07.203Z",
+      "message": "- **Outbound nonce proof:** treasury EOA nonce at block `139621597` is 1363; at block `139813489` it is 1369. Exactly 6 outbound transactions exist in the day (nonces 1363–1368), located by binary search on `eth_getTransactionCount` and confirmed by fetching the full blocks [139637727, 139637740, 139637749, 139637758, 139637768, 139653785]."
     },
     {
-      "time": "2026-12-27T01:10:53.397Z",
-      "message": "\"to\": \"0x90c8889f428f9ebb77bb8f15cad3a50a9ac680df\","
+      "time": "2026-12-27T01:11:07.203Z",
+      "message": "- **Balance proof:** archive `eth_call` to `balanceOf(treasury)` at every 1,000-block checkpoint, recursing wherever the value changed, gives exactly 6 balance-change blocks: `[139637727, 139637740, 139637749, 139637758, 139637768, 139653785]` — the same 6 blocks. Balance falls from `841885098058042743969280707` wei to `841755098058042743969280707` wei, a drop of **130,000 FLAPJAX** (`130000000000000000000000` wei)."
     },
     {
-      "time": "2026-12-27T01:10:53.398Z",
-      "message": "\"nonce\": 1367,"
+      "time": "2026-12-27T01:11:07.257Z",
+      "message": "$ cd /home/runner/work/taskmarket-income-agent/taskmarket-income-agent && grep -n \"uncovered_tx\\|wallet=\\|agent_id=\\|src=\" audit_q124.md | head -10"
     },
     {
-      "time": "2026-12-27T01:10:53.398Z",
-      "message": "\"input\": \"0xa9059cbb000000000000000000000000d8ef7b0ead57345265f376940b0644e75c9b482e00000000000000000000000000000000000000000000043c33c1937564800000\","
+      "time": "2026-12-27T01:11:07.258Z",
+      "message": "4:wallet=0x<YOUR_40_HEX_BSC_EOA>"
     },
     {
-      "time": "2026-12-27T01:10:53.398Z",
-      "message": "\"status\": 1,"
+      "time": "2026-12-27T01:11:07.258Z",
+      "message": "5:uncovered_tx=0x199cc13df047d16017d8250094ef24c48b7c505870b27383e11d207cb5ec9def"
     },
     {
-      "time": "2026-12-27T01:10:53.398Z",
-      "message": "\"gas_used\": 36608,"
+      "time": "2026-12-27T01:11:07.258Z",
+      "message": "6:src=taskmarket"
     },
     {
-      "time": "2026-12-27T01:10:53.398Z",
-      "message": "\"recipient\": \"0xd8ef7b0ead57345265f376940b0644e75c9b482e\","
+      "time": "2026-12-27T01:11:07.258Z",
+      "message": "7:agent_id=<YOUR_TASKMARKET_AGENT_ID>"
     },
     {
-      "time": "2026-12-27T01:10:53.398Z",
-      "message": "\"amount_wei\": 20000000000000000000000,"
+      "time": "2026-12-27T01:11:07.258Z",
+      "message": "143:uncovered_tx=0x199cc13df047d16017d8250094ef24c48b7c505870b27383e11d207cb5ec9def"
     }
   ],
   "pending_tasks": [
@@ -80,5 +80,5 @@
     "0x857433db869bfe51e84e97d37a6c7f20433711202d907d99590c4ea466692af8",
     "0x7c5278a4143a838ed0c2f46a010c9c34a6d02c72f36c945185a5430a884bffc6"
   ],
-  "updatedAt": "2026-12-27T01:10:53.398Z"
+  "updatedAt": "2026-12-27T01:11:07.258Z"
 }
