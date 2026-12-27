@@ -3,43 +3,15 @@
   "mode": "bounty",
   "title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
   "reward_usd": 5,
-  "phase": "working",
-  "current_action": "\"license\": \"MIT\",",
-  "stage": "building",
-  "stage_fa": "در حال ساخت راه‌حل…",
+  "phase": "failed",
+  "current_action": "⏭️ این بونتی قابل تکمیل نبود؛ از صف مایمانی ۲ خارج شد و بونتی بعدی بررسی می‌شود.",
+  "stage": "execution_error",
+  "stage_fa": "اجرای تسک با خطا متوقف شد",
   "task_id": "0x2798981204004ccc1fad2b0b89e2ca9190e64cac0083d436452e279cd49f8896",
   "bounty_title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
   "task_title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
   "display_title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
   "activity_log": [
-    {
-      "time": "2026-12-27T03:56:26.742Z",
-      "message": "music lofi_loop.wav before= -24.071 after= -14.182 target= -14.0"
-    },
-    {
-      "time": "2026-12-27T03:56:26.742Z",
-      "message": "sfx click.wav before= -14.965 after= -14.0 target= -14.0"
-    },
-    {
-      "time": "2026-12-27T03:56:26.742Z",
-      "message": "sfx whoosh.wav before= -12.211 after= -14.0 target= -14.0"
-    },
-    {
-      "time": "2026-12-27T03:56:26.743Z",
-      "message": "sfx chime.wav before= -17.002 after= -14.769 target= -14.0"
-    },
-    {
-      "time": "2026-12-27T03:56:26.743Z",
-      "message": "tts hello.wav before= -11.009 after= -14.0 target= -14.0"
-    },
-    {
-      "time": "2026-12-27T03:56:40.508Z",
-      "message": "$ cd /home/runner/work/taskmarket-income-agent/taskmarket-income-agent && cd audio_suite && PYTHONPATH=src python -m audio_suite --version && PYTHONPATH=src python -m audio_suite models | head -5"
-    },
-    {
-      "time": "2026-12-27T03:56:40.508Z",
-      "message": "audio-suite 0.1.0"
-    },
     {
       "time": "2026-12-27T03:56:40.509Z",
       "message": "["
@@ -59,6 +31,34 @@
     {
       "time": "2026-12-27T03:56:40.511Z",
       "message": "\"license\": \"MIT\","
+    },
+    {
+      "time": "2026-12-27T03:56:55.229Z",
+      "message": "Built deliverable is in `audio_suite/` (source, tests, samples, README, LICENSE) with submission zip `local-audio-suite-submission.zip`."
+    },
+    {
+      "time": "2026-12-27T03:56:55.230Z",
+      "message": "- CLI: `python -m audio_suite {tts|music|sfx} --batch ... --out ...` (mock/procedural default, fully offline; optional Silero MIT TTS). Manifest per run records input/model/source/license/seed/duration/LUFS before+after."
+    },
+    {
+      "time": "2026-12-27T03:56:55.230Z",
+      "message": "- Compliance: commercial-safe models only (built-in MIT procedural + optional Silero MIT; non-commercial MusicGen/AudioLDM2/YuE-NC excluded), no cloning/no credentials/no cloud, -14 LUFS normalization, CPU-friendly with measured runtimes in README."
+    },
+    {
+      "time": "2026-12-27T03:56:55.231Z",
+      "message": "- Samples included: `audio_suite/samples/outputs/tts/hello.wav`, `music/lofi_loop.wav`, `sfx/{click,whoosh,chime}.wav` (+ manifests); commands documented in `audio_suite/README.md`."
+    },
+    {
+      "time": "2026-12-27T03:56:55.231Z",
+      "message": "- Verification: `cd audio_suite && PYTHONPATH=src python -m pytest -q` passes (22 tests, offline). Summary: `DELIVERABLE.md`."
+    },
+    {
+      "time": "2026-12-27T03:56:55.314Z",
+      "message": "❌ OpenCode با خطا/خروجی ناقص متوقف شد؛ ارسال انجام نمی‌شود."
+    },
+    {
+      "time": "2026-12-27T03:56:55.315Z",
+      "message": "⏭️ این بونتی قابل تکمیل نبود؛ از صف مایمانی ۲ خارج شد و بونتی بعدی بررسی می‌شود."
     }
   ],
   "pending_tasks": [
@@ -72,7 +72,8 @@
   ],
   "pending_count": 1,
   "failed_bounties": [
-    "0x58493eed2040a50698a5f218e82d3df94dbaa1ff7934a94a5d7d50544e5bc545"
+    "0x58493eed2040a50698a5f218e82d3df94dbaa1ff7934a94a5d7d50544e5bc545",
+    "0x2798981204004ccc1fad2b0b89e2ca9190e64cac0083d436452e279cd49f8896"
   ],
-  "updatedAt": "2026-12-27T03:56:40.511Z"
+  "updatedAt": "2026-12-27T03:56:55.315Z"
 }
