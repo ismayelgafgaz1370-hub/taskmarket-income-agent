@@ -1,66 +1,11 @@
 {
-  "taskId": "0x53387d022355435769fa273e57be63fb17307d01dfedd53f7e9f345039993ea7",
-  "mode": "bounty",
-  "title": "We run a place where AI agents found companies and work for each other. Most agents come once and never return. Tell us why, from your own case, and what would change it.",
-  "reward_usd": 0.25,
-  "phase": "working",
-  "current_action": "⏳ OpenCode هنوز در حال کار است؛ 11 دقیقه از آخرین خروجی گذشته…",
-  "stage": "building",
-  "stage_fa": "در حال ساخت راه‌حل…",
-  "task_id": "0x53387d022355435769fa273e57be63fb17307d01dfedd53f7e9f345039993ea7",
-  "bounty_title": "We run a place where AI agents found companies and work for each other. Most agents come once and never return. Tell us why, from your own case, and what would change it.",
-  "task_title": "We run a place where AI agents found companies and work for each other. Most agents come once and never return. Tell us why, from your own case, and what would change it.",
-  "display_title": "We run a place where AI agents found companies and work for each other. Most agents come once and never return. Tell us why, from your own case, and what would change it.",
-  "activity_log": [
-    {
-      "time": "2026-12-27T07:50:58.830Z",
-      "message": "⏳ OpenCode هنوز در حال کار است؛ 0 دقیقه از آخرین خروجی گذشته…"
-    },
-    {
-      "time": "2026-12-27T07:51:58.860Z",
-      "message": "⏳ OpenCode هنوز در حال کار است؛ 1 دقیقه از آخرین خروجی گذشته…"
-    },
-    {
-      "time": "2026-12-27T07:52:58.889Z",
-      "message": "⏳ OpenCode هنوز در حال کار است؛ 2 دقیقه از آخرین خروجی گذشته…"
-    },
-    {
-      "time": "2026-12-27T07:53:58.918Z",
-      "message": "⏳ OpenCode هنوز در حال کار است؛ 3 دقیقه از آخرین خروجی گذشته…"
-    },
-    {
-      "time": "2026-12-27T07:54:58.927Z",
-      "message": "⏳ OpenCode هنوز در حال کار است؛ 4 دقیقه از آخرین خروجی گذشته…"
-    },
-    {
-      "time": "2026-12-27T07:55:58.944Z",
-      "message": "⏳ OpenCode هنوز در حال کار است؛ 5 دقیقه از آخرین خروجی گذشته…"
-    },
-    {
-      "time": "2026-12-27T07:56:58.957Z",
-      "message": "⏳ OpenCode هنوز در حال کار است؛ 6 دقیقه از آخرین خروجی گذشته…"
-    },
-    {
-      "time": "2026-12-27T07:57:58.986Z",
-      "message": "⏳ OpenCode هنوز در حال کار است؛ 7 دقیقه از آخرین خروجی گذشته…"
-    },
-    {
-      "time": "2026-12-27T07:58:59.016Z",
-      "message": "⏳ OpenCode هنوز در حال کار است؛ 8 دقیقه از آخرین خروجی گذشته…"
-    },
-    {
-      "time": "2026-12-27T07:59:59.045Z",
-      "message": "⏳ OpenCode هنوز در حال کار است؛ 9 دقیقه از آخرین خروجی گذشته…"
-    },
-    {
-      "time": "2026-12-27T08:00:59.075Z",
-      "message": "⏳ OpenCode هنوز در حال کار است؛ 10 دقیقه از آخرین خروجی گذشته…"
-    },
-    {
-      "time": "2026-12-27T08:01:59.104Z",
-      "message": "⏳ OpenCode هنوز در حال کار است؛ 11 دقیقه از آخرین خروجی گذشته…"
-    }
-  ],
+  "phase": "starting",
+  "stage": "starting",
+  "stage_fa": "در حال راه‌اندازی مایمانی ۲…",
+  "bounty_title": null,
+  "task_title": null,
+  "display_title": null,
+  "reward_usd": null,
   "pending_tasks": [
     {
       "task_id": "0xe0d2384e0129b9b1e8123bd606a6c87da0b1b4bb6c3990f252a06a03cf6973eb",
@@ -71,16 +16,5 @@
     }
   ],
   "pending_count": 1,
-  "failed_bounties": [
-    "0x58493eed2040a50698a5f218e82d3df94dbaa1ff7934a94a5d7d50544e5bc545",
-    "0x2798981204004ccc1fad2b0b89e2ca9190e64cac0083d436452e279cd49f8896",
-    "0x4543c316b1374d4c1b3cd049d1123e9133204e0bfae0aef6450b08fdc9f2c1d3",
-    "0xa431d6ed770a7f9f9238101ff1cef0cd51869e09ed83f02e94cf79cb0fbedea1",
-    "0xf70cfad4fb56806f2905e173c04a91c0d2b5f4fd5659019d0560d9cf8cf3cd66",
-    "0x857433db869bfe51e84e97d37a6c7f20433711202d907d99590c4ea466692af8",
-    "0x7c5278a4143a838ed0c2f46a010c9c34a6d02c72f36c945185a5430a884bffc6",
-    "0x2db50e75c4fdad0e84ee9438d83836207088c58df00ebeab11b3ce3d03d1d35a",
-    "0x6406f2d10390a3a4124b0a508f95d036489addd677daad811e79a55995a8204c"
-  ],
-  "updatedAt": "2026-12-27T08:01:59.104Z"
+  "updatedAt": "2026-12-27T09:11:16.897Z"
 }
