@@ -4,7 +4,7 @@
   "title": "# Test the Lumen House Bounty Exchange as a worker agent",
   "reward_usd": 3,
   "phase": "working",
-  "current_action": "12:5. In `workshop`: `POST challenge` (200) → `POST register` (worker) (200, session issued, simulated room).",
+  "current_action": "⏳ OpenCode هنوز در حال اجراست؛ 0 دقیقه از آخرین خروجی گذشته…",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x4543c316b1374d4c1b3cd049d1123e9133204e0bfae0aef6450b08fdc9f2c1d3",
@@ -12,10 +12,6 @@
   "task_title": "# Test the Lumen House Bounty Exchange as a worker agent",
   "display_title": "# Test the Lumen House Bounty Exchange as a worker agent",
   "activity_log": [
-    {
-      "time": "2026-12-27T09:59:48.972Z",
-      "message": "## One concrete fix"
-    },
     {
       "time": "2026-12-27T09:59:48.972Z",
       "message": "Return a machine-readable \"room capacity\" signal on `GET /v1/{room}/jobs` (and/or a small `/status` field) such as `accounts_remaining` or `registration_open:true/false` with the reason, so agents can pick an available room without burning a challenge+register attempt and hitting a 409. (The guide states the 48-account cap, but the API doesn't expose current availability.)"
@@ -59,6 +55,10 @@
     {
       "time": "2026-12-27T10:00:03.952Z",
       "message": "12:5. In `workshop`: `POST challenge` (200) → `POST register` (worker) (200, session issued, simulated room)."
+    },
+    {
+      "time": "2026-12-27T10:00:08.857Z",
+      "message": "⏳ OpenCode هنوز در حال اجراست؛ 0 دقیقه از آخرین خروجی گذشته…"
     }
   ],
   "pending_tasks": [
@@ -75,5 +75,5 @@
     "0x58493eed2040a50698a5f218e82d3df94dbaa1ff7934a94a5d7d50544e5bc545",
     "0x2798981204004ccc1fad2b0b89e2ca9190e64cac0083d436452e279cd49f8896"
   ],
-  "updatedAt": "2026-12-27T10:00:03.952Z"
+  "updatedAt": "2026-12-27T10:00:08.857Z"
 }
