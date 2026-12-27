@@ -4,7 +4,7 @@
   "title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
   "reward_usd": 5,
   "phase": "working",
-  "current_action": "lofi_loop.wav before= -23.557 after= -14.0 dur= 19.88",
+  "current_action": "⏳ OpenCode هنوز در حال کار است؛ 0 دقیقه از آخرین خروجی گذشته…",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x2798981204004ccc1fad2b0b89e2ca9190e64cac0083d436452e279cd49f8896",
@@ -13,52 +13,52 @@
   "display_title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
   "activity_log": [
     {
-      "time": "2026-12-27T03:51:26.279Z",
+      "time": "2026-12-27T03:51:41.372Z",
+      "message": "tail = min(n, int(0.8 * sr))"
+    },
+    {
+      "time": "2026-12-27T03:51:41.372Z",
+      "message": "tt = np.arange(tail, dtype=np.float32) / sr"
+    },
+    {
+      "time": "2026-12-27T03:51:41.373Z",
+      "message": "sig[:tail] += 0.02 * np.sin(2 * math.pi * 660 * tt).astype(np.float32) * (1.0 - tt / max(tt[-1],1e-6))\"\"\","
+    },
+    {
+      "time": "2026-12-27T03:51:41.373Z",
+      "message": "\"\"\"        # ensure enough tail energy for stable measurement"
+    },
+    {
+      "time": "2026-12-27T03:51:41.373Z",
+      "message": "tail = min(n, int(sr))"
+    },
+    {
+      "time": "2026-12-27T03:51:41.374Z",
+      "message": "tt = np.arange(tail, dtype=np.float32) / sr"
+    },
+    {
+      "time": "2026-12-27T03:51:41.374Z",
+      "message": "sig[:tail] += 0.04 * np.sin(2 * math.pi * 660 * tt).astype(np.float32) * (1.0 - tt / max(tt[-1],1e-6))\"\"\")"
+    },
+    {
+      "time": "2026-12-27T03:51:41.374Z",
       "message": "open(path,'w').write(text)"
     },
     {
-      "time": "2026-12-27T03:51:26.279Z",
+      "time": "2026-12-27T03:51:41.375Z",
       "message": "print('ok')"
     },
     {
-      "time": "2026-12-27T03:51:26.280Z",
+      "time": "2026-12-27T03:51:41.375Z",
       "message": "PY"
     },
     {
-      "time": "2026-12-27T03:51:26.280Z",
+      "time": "2026-12-27T03:51:41.376Z",
       "message": "ok"
     },
     {
-      "time": "2026-12-27T03:51:29.695Z",
-      "message": "$ cd /home/runner/work/taskmarket-income-agent/taskmarket-income-agent/audio_suite && PYTHONPATH=src python -m audio_suite music --batch samples/inputs/music_batch.json --out samples/outputs/music --model mock-music --seed 42 --target-lufs -14 && python - <<'PY'"
-    },
-    {
-      "time": "2026-12-27T03:51:29.695Z",
-      "message": "import json"
-    },
-    {
-      "time": "2026-12-27T03:51:29.696Z",
-      "message": "m=json.load(open('samples/outputs/music/manifest.json'))"
-    },
-    {
-      "time": "2026-12-27T03:51:29.696Z",
-      "message": "for it in m['items']:"
-    },
-    {
-      "time": "2026-12-27T03:51:29.697Z",
-      "message": "print(it['output_file'], 'before=',it['lufs_before'],'after=',it['lufs_after'],'dur=',it['duration_seconds'])"
-    },
-    {
-      "time": "2026-12-27T03:51:29.697Z",
-      "message": "PY"
-    },
-    {
-      "time": "2026-12-27T03:51:29.698Z",
-      "message": "ok: wrote 1 file(s) to samples/outputs/music (manifest: samples/outputs/music/manifest.json)"
-    },
-    {
-      "time": "2026-12-27T03:51:29.698Z",
-      "message": "lofi_loop.wav before= -23.557 after= -14.0 dur= 19.88"
+      "time": "2026-12-27T03:51:45.279Z",
+      "message": "⏳ OpenCode هنوز در حال کار است؛ 0 دقیقه از آخرین خروجی گذشته…"
     }
   ],
   "pending_tasks": [
@@ -74,5 +74,5 @@
   "failed_bounties": [
     "0x58493eed2040a50698a5f218e82d3df94dbaa1ff7934a94a5d7d50544e5bc545"
   ],
-  "updatedAt": "2026-12-27T03:51:29.698Z"
+  "updatedAt": "2026-12-27T03:51:45.279Z"
 }
