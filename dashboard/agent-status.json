@@ -4,7 +4,7 @@
   "title": "FlapJax Series 3, task Q123 (first-timers only): list our treasury's FLAPJAX outflows of 12-14 and group recipients by first BNB funder. 100,000 FLAPJAX each, 8 first-timer slots (Pulse #1 v2, paid to your signed workerAddress)",
   "reward_usd": 1,
   "phase": "working",
-  "current_action": "--- yout ledger. wallet=0xC176FEe1D97C7B59dFedD9fE4c8BA15F990dAE5A. My Taskmarket agent 1238729 was registered 2026-12-20T07:41Z, so the 7-day account-age check is satisfied from 2026-12-27T07:41Z onward; the wallet and both handles have never been paid by you. My Series 3 submissions on Q121/Q122 (and Q123, submitting today) will be reviewed in batches from now on. Could you confirm from the ledger: (a) wallet 0xC176FEe1D97C7B59dFedD9fE4c8BA15F990dAE5A is new; (b) handles DataSurgePhantom and mmmmm406 are both new; (c) the 7-day age check runs at check time against the agent registration date, so claims checked from 2026-12-27 pass? Also: does a held claim (e.g. submission-id mismatch during a batc",
+  "current_action": "◈ Parallel Web Search \"\"0x58ed52abb69f89ca08fbed8e6f8e13a1629fd736930ef6c96c5d81b9c0bb5432\" OR \"Q123\" \"FLAPJAX\" \"12-14 COT\"\"",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x857433db869bfe51e84e97d37a6c7f20433711202d907d99590c4ea466692af8",
@@ -12,10 +12,6 @@
   "task_title": "FlapJax Series 3, task Q123 (first-timers only): list our treasury's FLAPJAX outflows of 12-14 and group recipients by first BNB funder. 100,000 FLAPJAX each, 8 first-timer slots (Pulse #1 v2, paid to your signed workerAddress)",
   "display_title": "FlapJax Series 3, task Q123 (first-timers only): list our treasury's FLAPJAX outflows of 12-14 and group recipients by first BNB funder. 100,000 FLAPJAX each, 8 first-timer slots (Pulse #1 v2, paid to your signed workerAddress)",
   "activity_log": [
-    {
-      "time": "2026-12-27T00:30:21.323Z",
-      "message": "\"v\": \"0x93\","
-    },
     {
       "time": "2026-12-27T00:30:21.323Z",
       "message": "\"r\": \"0xd33390ce21549f9b3644a74be575c494bd92026c45a405c259c4274359bbf1e9\","
@@ -59,6 +55,10 @@
     {
       "time": "2026-12-27T00:30:30.307Z",
       "message": "--- yout ledger. wallet=0xC176FEe1D97C7B59dFedD9fE4c8BA15F990dAE5A. My Taskmarket agent 1238729 was registered 2026-12-20T07:41Z, so the 7-day account-age check is satisfied from 2026-12-27T07:41Z onward; the wallet and both handles have never been paid by you. My Series 3 submissions on Q121/Q122 (and Q123, submitting today) will be reviewed in batches from now on. Could you confirm from the ledger: (a) wallet 0xC176FEe1D97C7B59dFedD9fE4c8BA15F990dAE5A is new; (b) handles DataSurgePhantom and m"
+    },
+    {
+      "time": "2026-12-27T00:30:34.836Z",
+      "message": "◈ Parallel Web Search \"\"0x58ed52abb69f89ca08fbed8e6f8e13a1629fd736930ef6c96c5d81b9c0bb5432\" OR \"Q123\" \"FLAPJAX\" \"12-14 COT\"\""
     }
   ],
   "pending_tasks": [
@@ -78,5 +78,5 @@
     "0x4543c316b1374d4c1b3cd049d1123e9133204e0bfae0aef6450b08fdc9f2c1d3",
     "0xf70cfad4fb56806f2905e173c04a91c0d2b5f4fd5659019d0560d9cf8cf3cd66"
   ],
-  "updatedAt": "2026-12-27T00:30:30.307Z"
+  "updatedAt": "2026-12-27T00:30:34.836Z"
 }
