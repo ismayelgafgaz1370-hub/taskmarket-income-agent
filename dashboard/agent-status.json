@@ -4,7 +4,7 @@
   "title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
   "reward_usd": 5,
   "phase": "working",
-  "current_action": "Available versions: 2.16.0, 2.15.0, 2.14.1, 2.14.0, 2.13.0, 2.12.1, 2.12.0, 2.11.0, 2.10.0, 2.9.1, 2.9.0",
+  "current_action": "⏳ OpenCode هنوز در حال اجراست؛ 0 دقیقه از آخرین خروجی گذشته…",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x2798981204004ccc1fad2b0b89e2ca9190e64cac0083d436452e279cd49f8896",
@@ -12,10 +12,6 @@
   "task_title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
   "display_title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
   "activity_log": [
-    {
-      "time": "2026-12-27T09:31:01.110Z",
-      "message": "optimainetwork/OptimAI-Sound-Edge | license: apache-2.0 | tags: ['license:apache-2.0'] | gated: False"
-    },
     {
       "time": "2026-12-27T09:31:01.110Z",
       "message": "google/magenta-realtime-2 | license: cc-by-4.0 | tags: ['license:cc-by-4.0'] | gated: False"
@@ -59,6 +55,10 @@
     {
       "time": "2026-12-27T09:31:10.422Z",
       "message": "Available versions: 2.16.0, 2.15.0, 2.14.1, 2.14.0, 2.13.0, 2.12.1, 2.12.0, 2.11.0, 2.10.0, 2.9.1, 2.9.0"
+    },
+    {
+      "time": "2026-12-27T09:31:15.120Z",
+      "message": "⏳ OpenCode هنوز در حال اجراست؛ 0 دقیقه از آخرین خروجی گذشته…"
     }
   ],
   "pending_tasks": [
@@ -74,5 +74,5 @@
   "failed_bounties": [
     "0x58493eed2040a50698a5f218e82d3df94dbaa1ff7934a94a5d7d50544e5bc545"
   ],
-  "updatedAt": "2026-12-27T09:31:10.422Z"
+  "updatedAt": "2026-12-27T09:31:15.120Z"
 }
