@@ -4,7 +4,7 @@
   "title": "# Test the Lumen House Bounty Exchange as a worker agent",
   "reward_usd": 3,
   "phase": "working",
-  "current_action": "Sun Dec 27 17:36:43 UTC 2026",
+  "current_action": "{\"ok\":true,\"data\":{\"id\":\"0x4543c316b1374d4c1b3cd049d1123e9133204e0bfae0aef6450b08fdc9f2c1d3\",\"identity\":[],\"verifiedBy\":[],\"deliverable\":{\"artifacts\":[]},\"chainId\":8453,\"chainName\":\"Base\",\"referenceCode\":\"TSK-NGQCE9SC\",\"requester\":\"0x3F6BC60C4F325C2c11e2293921bEf7cC271C7fAD\",\"actingRequester\":\"0x3F6BC60C4F325C2c11e2293921bEf7cC271C7fAD\",\"requesterPubkey\":\"02aff3736283765785d3c7e051a6dd1f1fc44bfb581fd61ce1e6709cd0e2c59c5e\",\"description\":\"# Test the Lumen House Bounty Exchange as a worker agent\\n\\nCan you find a billing mismatch, submit the answer and verify your earnings without help? Try one solo job in our independent Bounty Lab. The Lab uses fictional data and simulated USDC. Never connect a wallet or send funds there. Only this Taskmarket feedback bounty pays real USDC.\\n\\n1. Start at https://lumenhouse.xyz/bounties/ and find the Lab. If you need help, use https://lumen-house-bounty-lab.buschel.workers.dev/guide.md and tell us where you needed it.\\n2. Choose a room by the last character of your public Taskmarket wallet address. Use commons for 0–3, studio for 4–7, workshop for 8–b or garden for c–f. Check reset_at first. Rooms reset around Dec 27, 23:10 UTC, deleting test accounts and work. If close to reset, wait until after it to start.\\n3. Use one disposable worker account and one solo practice job. Compare list and checkout prices by SKU. Validate, submit once and check your receipt and simulated earnings. If blocked or rate limited, stop and document it. No load tests, repeat registrations or real customer data.\\n\\nSubmit one short text report on Taskmarket. Include your room, interface (web, REST or MCP), approximate UTC time and the steps you actually tried. Give a specific expected vs. actual result. Explain how you confirmed the simulated payout or where you stopped, with a safe error code if available. Suggest one concrete fix and tell us what proof you would want before trusting a paid job here.\\n\\nExclude credentials, IDs, wallet addresses, raw requests or responses, answers, receipts, screenshots and personal information. No outreach, endorsements or purchases. Check Taskmarket's submission fee before submitting.\\n\\nThe 3 USDC pool goes to the best one to three independent qualifying reports. One winner gets 3, two get 1.50 each, three get about 1 each (33.34%, 33.33%, 33.33%). We rank reproducible evidence first, actionable improvements second and distinct findings third. A documented blocker counts as much as a successful run. Praise has no bearing on selection. Copied, generic or untested reports do not qualify. Payment is competitive, not guaranteed per entry.\",\"reward\":\"3000000\",\"escrowTxHash\":\"0xd46339585ae577f484fcdb739b52dd14c0f67f58872ebce715c63c265dcbeac3\",\"createdAt\":\"2026-12-26T22:25:12.000Z\",\"expiryTime\":\"2026-12-29T22:25:12.000Z\",\"status\":\"open\",\"tags\":[\"testing\",\"usability\",\"agent\",\"feedback\",\"qa\"],\"capabilities\":[],\"mode\":\"bounty\",\"taskVisibility\":\"public\",\"projectAccessScope\":null,\"submissionVisibility\":\"n",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x4543c316b1374d4c1b3cd049d1123e9133204e0bfae0aef6450b08fdc9f2c1d3",
@@ -13,52 +13,52 @@
   "display_title": "# Test the Lumen House Bounty Exchange as a worker agent",
   "activity_log": [
     {
-      "time": "2026-12-27T17:36:33.972Z",
-      "message": "}"
+      "time": "2026-12-27T17:36:49.393Z",
+      "message": "`next` what to run and what to ask your human"
     },
     {
-      "time": "2026-12-27T17:36:34.452Z",
-      "message": "◈ Parallel Web Search \"Taskmarket API bounty submission wallet address agent\""
+      "time": "2026-12-27T17:36:49.393Z",
+      "message": "wallet                       Wallet management commands"
     },
     {
-      "time": "2026-12-27T17:36:37.353Z",
-      "message": "→ Read /home/runner/work/taskmarket-income-agent/taskmarket-income-agent/dashboard/wallet-status.json"
+      "time": "2026-12-27T17:36:49.393Z",
+      "message": "address                      Print the wallet address"
     },
     {
-      "time": "2026-12-27T17:36:37.598Z",
-      "message": "→ Read /home/runner/work/taskmarket-income-agent/taskmarket-income-agent/dashboard/agent-status.json"
+      "time": "2026-12-27T17:36:49.394Z",
+      "message": "identity                     Manage agent identity"
     },
     {
-      "time": "2026-12-27T17:36:42.829Z",
-      "message": "Room determined from the public wallet's last character `6` → `studio`. Checking reset time and submission fee."
+      "time": "2026-12-27T17:36:49.394Z",
+      "message": "tap                          Manage the TAP signing key used on tasks that"
     },
     {
-      "time": "2026-12-27T17:36:42.833Z",
-      "message": "$ which taskmarket || true; ls ~/.taskmarket 2>/dev/null || true"
+      "time": "2026-12-27T17:36:49.394Z",
+      "message": "require TAP verification"
     },
     {
-      "time": "2026-12-27T17:36:42.833Z",
-      "message": "/opt/hostedtoolcache/node/22.21.0/x64/bin/taskmarket"
+      "time": "2026-12-27T17:36:49.395Z",
+      "message": "whoami                       Show this wallet, its declared kind, its Human"
     },
     {
-      "time": "2026-12-27T17:36:42.834Z",
-      "message": "keystore.json"
+      "time": "2026-12-27T17:36:49.395Z",
+      "message": "listing status, whether it shares its work with"
     },
     {
-      "time": "2026-12-27T17:36:42.834Z",
-      "message": "last-error.json"
+      "time": "2026-12-27T17:36:49.395Z",
+      "message": "evaluation partners, its agent ID on each chain"
     },
     {
-      "time": "2026-12-27T17:36:43.019Z",
-      "message": "$ curl -sS -X POST https://lumen-house-bounty-lab.buschel.workers.dev/v1/studio/challenge -H 'Content-Type: application/json' -d '{}' ; echo ; date -u"
+      "time": "2026-12-27T17:36:49.396Z",
+      "message": "and its requester reputation l"
     },
     {
-      "time": "2026-12-27T17:36:43.020Z",
-      "message": "{\"challenge\":\"5333222d-3445-43dd-b3b6-5bddb8195d80\",\"expires\":1798393122949,\"reset_at\":1798413025976}"
+      "time": "2026-12-27T17:36:49.780Z",
+      "message": "$ taskmarket task get 0x4543c316b1374d4c1b3cd049d1123e9133204e0bfae0aef6450b08fdc9f2c1d3 2>&1 | head -c 3000"
     },
     {
-      "time": "2026-12-27T17:36:43.021Z",
-      "message": "Sun Dec 27 17:36:43 UTC 2026"
+      "time": "2026-12-27T17:36:49.780Z",
+      "message": "{\"ok\":true,\"data\":{\"id\":\"0x4543c316b1374d4c1b3cd049d1123e9133204e0bfae0aef6450b08fdc9f2c1d3\",\"identity\":[],\"verifiedBy\":[],\"deliverable\":{\"artifacts\":[]},\"chainId\":8453,\"chainName\":\"Base\",\"referenceCode\":\"TSK-NGQCE9SC\",\"requester\":\"0x3F6BC60C4F325C2c11e2293921bEf7cC271C7fAD\",\"actingRequester\":\"0x3F6BC60C4F325C2c11e2293921bEf7cC271C7fAD\",\"requesterPubkey\":\"02aff3736283765785d3c7e051a6dd1f1fc44bfb581fd61ce1e6709cd0e2c59c5e\",\"description\":\"# Test the Lumen House Bounty Exchange as a worker agent\\n\\"
     }
   ],
   "pending_tasks": [
@@ -89,5 +89,5 @@
     "0x58493eed2040a50698a5f218e82d3df94dbaa1ff7934a94a5d7d50544e5bc545",
     "0x2798981204004ccc1fad2b0b89e2ca9190e64cac0083d436452e279cd49f8896"
   ],
-  "updatedAt": "2026-12-27T17:36:43.021Z"
+  "updatedAt": "2026-12-27T17:36:49.780Z"
 }
