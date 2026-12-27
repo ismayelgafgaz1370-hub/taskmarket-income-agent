@@ -4,7 +4,7 @@
   "title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
   "reward_usd": 5,
   "phase": "working",
-  "current_action": "mp3 bytes 480960 b'\\xff\\xfb\\xb4\\x04'",
+  "current_action": "\"peak_ceiling_dbfs\": ceiling_dbfs,",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x2798981204004ccc1fad2b0b89e2ca9190e64cac0083d436452e279cd49f8896",
@@ -13,52 +13,52 @@
   "display_title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
   "activity_log": [
     {
-      "time": "2026-12-27T09:40:43.762Z",
-      "message": "\"cpu\": \"AMD EPYC 7763 64-Core Processor\","
+      "time": "2026-12-27T09:40:50.095Z",
+      "message": "applied_gain_db += correction"
     },
     {
-      "time": "2026-12-27T09:40:43.762Z",
-      "message": "\"cpu_threads\": 4,"
+      "time": "2026-12-27T09:40:50.095Z",
+      "message": "if true_peak_dbfs(working) > ceiling_dbfs:"
     },
     {
-      "time": "2026-12-27T09:40:43.763Z",
-      "message": "\"ram_gb\": 15.6,"
+      "time": "2026-12-27T09:40:50.095Z",
+      "message": "working = soft_limit(working, ceiling_dbfs=ceiling_dbfs)"
     },
     {
-      "time": "2026-12-27T09:40:43.763Z",
-      "message": "\"gpu\": \"none detected\""
+      "time": "2026-12-27T09:40:50.095Z",
+      "message": "limited = True"
     },
     {
-      "time": "2026-12-27T09:40:43.763Z",
-      "message": "}"
+      "time": "2026-12-27T09:40:50.096Z",
+      "message": "+tp = true_peak_dbfs(working)"
     },
     {
-      "time": "2026-12-27T09:40:43.763Z",
-      "message": "voiceover_ivy optimai-voice-edge 6.281 gen_s 1.272 rtf 0.202 before -25.43 after -14.0 tp -1.55 limited True"
+      "time": "2026-12-27T09:40:50.098Z",
+      "message": "+if tp > ceiling_dbfs:"
     },
     {
-      "time": "2026-12-27T09:40:43.764Z",
-      "message": "music_lofi_loop local-loop-v1 20.0 gen_s 1.306 rtf 0.065 before -18.84 after -14.0 tp -2.22 limited False"
+      "time": "2026-12-27T09:40:50.099Z",
+      "message": "+    working *= 10.0 ** ((ceiling_dbfs - tp) / 20.0)"
     },
     {
-      "time": "2026-12-27T09:40:43.765Z",
-      "message": "music_lofi_loop_mp3 local-loop-v1 20.0 gen_s 1.314 rtf 0.066 before -18.84 after -14.0 tp -2.22 limited False"
+      "time": "2026-12-27T09:40:50.099Z",
+      "message": "+    limited = True"
     },
     {
-      "time": "2026-12-27T09:40:43.765Z",
-      "message": "sfx_wooden_door optimai-sound-edge 3.5 gen_s 1.806 rtf 0.516 before -24.26 after -14.0 tp -1.01 limited True"
+      "time": "2026-12-27T09:40:50.099Z",
+      "message": "after = measure_loudness(working, sr)"
     },
     {
-      "time": "2026-12-27T09:40:43.766Z",
-      "message": "sfx_gravel_footsteps optimai-sound-edge 3.0 gen_s 0.902 rtf 0.301 before -25.22 after -14.0 tp -1.01 limited True"
+      "time": "2026-12-27T09:40:50.100Z",
+      "message": "report: dict[str, object] = {"
     },
     {
-      "time": "2026-12-27T09:40:43.766Z",
-      "message": "sfx_keyboard_typing optimai-sound-edge 2.5 gen_s 0.826 rtf 0.33 before -24.83 after -14.08 tp -0.29 limited True"
+      "time": "2026-12-27T09:40:50.100Z",
+      "message": "\"target_lufs\": target_lufs,"
     },
     {
-      "time": "2026-12-27T09:40:43.766Z",
-      "message": "mp3 bytes 480960 b'\\xff\\xfb\\xb4\\x04'"
+      "time": "2026-12-27T09:40:50.100Z",
+      "message": "\"peak_ceiling_dbfs\": ceiling_dbfs,"
     }
   ],
   "pending_tasks": [
@@ -74,5 +74,5 @@
   "failed_bounties": [
     "0x58493eed2040a50698a5f218e82d3df94dbaa1ff7934a94a5d7d50544e5bc545"
   ],
-  "updatedAt": "2026-12-27T09:40:43.766Z"
+  "updatedAt": "2026-12-27T09:40:50.100Z"
 }
