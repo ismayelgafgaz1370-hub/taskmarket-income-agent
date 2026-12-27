@@ -4,7 +4,7 @@
   "title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
   "reward_usd": 5,
   "phase": "working",
-  "current_action": "⏳ OpenCode هنوز در حال کار است؛ 0 دقیقه از آخرین خروجی گذشته…",
+  "current_action": "(no output)",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x2798981204004ccc1fad2b0b89e2ca9190e64cac0083d436452e279cd49f8896",
@@ -13,52 +13,52 @@
   "display_title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
   "activity_log": [
     {
-      "time": "2026-12-27T03:39:25.413Z",
-      "message": "def _resample(audio: np.ndarray, orig_sr: int, target_sr: int) -> np.ndarray:"
+      "time": "2026-12-27T03:39:52.107Z",
+      "message": "audio += 0.005 * rng.normal(0, 1, n).astype(np.float32)"
     },
     {
-      "time": "2026-12-27T03:39:25.413Z",
-      "message": "if orig_sr == target_sr:"
+      "time": "2026-12-27T03:39:52.108Z",
+      "message": "# fade edges then make loopable"
     },
     {
-      "time": "2026-12-27T03:39:25.413Z",
-      "message": "return audio"
+      "time": "2026-12-27T03:39:52.108Z",
+      "message": "fade = min(int(0.05 * sample_rate), n // 10)"
     },
     {
-      "time": "2026-12-27T03:39:25.414Z",
-      "message": "# simple linear resample to avoid extra deps"
+      "time": "2026-12-27T03:39:52.109Z",
+      "message": "env = np.ones(n, dtype=np.float32)"
     },
     {
-      "time": "2026-12-27T03:39:25.414Z",
-      "message": "duration = len(audio) / orig_sr"
+      "time": "2026-12-27T03:39:52.109Z",
+      "message": "env[:fade] = np.linspace(0, 1, fade)"
     },
     {
-      "time": "2026-12-27T03:39:25.415Z",
-      "message": "n = int(duration * target_sr)"
+      "time": "2026-12-27T03:39:52.109Z",
+      "message": "env[-fade:] = np.linspace(1, 0, fade)"
     },
     {
-      "time": "2026-12-27T03:39:25.415Z",
-      "message": "x_old = np.linspace(0, duration, len(audio), endpoint=False)"
+      "time": "2026-12-27T03:39:52.110Z",
+      "message": "audio = audio * env"
     },
     {
-      "time": "2026-12-27T03:39:25.415Z",
-      "message": "x_new = np.linspace(0, duration, n, endpoint=False)"
+      "time": "2026-12-27T03:39:52.110Z",
+      "message": "audio = make_loopable(audio, sample_rate, crossfade_ms=60)"
     },
     {
-      "time": "2026-12-27T03:39:25.416Z",
-      "message": "return np.interp(x_new, x_old, audio).astype(np.float32)"
+      "time": "2026-12-27T03:39:52.111Z",
+      "message": "m = np.max(np.abs(audio)) or 1.0"
     },
     {
-      "time": "2026-12-27T03:39:25.416Z",
+      "time": "2026-12-27T03:39:52.111Z",
+      "message": "return (audio / m * 0.85).astype(np.float32)"
+    },
+    {
+      "time": "2026-12-27T03:39:52.112Z",
       "message": "PY"
     },
     {
-      "time": "2026-12-27T03:39:25.417Z",
+      "time": "2026-12-27T03:39:52.112Z",
       "message": "(no output)"
-    },
-    {
-      "time": "2026-12-27T03:39:45.206Z",
-      "message": "⏳ OpenCode هنوز در حال کار است؛ 0 دقیقه از آخرین خروجی گذشته…"
     }
   ],
   "pending_tasks": [
@@ -74,5 +74,5 @@
   "failed_bounties": [
     "0x58493eed2040a50698a5f218e82d3df94dbaa1ff7934a94a5d7d50544e5bc545"
   ],
-  "updatedAt": "2026-12-27T03:39:45.206Z"
+  "updatedAt": "2026-12-27T03:39:52.112Z"
 }
