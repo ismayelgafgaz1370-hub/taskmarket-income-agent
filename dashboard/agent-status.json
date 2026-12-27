@@ -4,7 +4,7 @@
   "title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
   "reward_usd": 5,
   "phase": "working",
-  "current_action": "-23.003901642959395 -13.99999999999832",
+  "current_action": "⏳ OpenCode هنوز در حال کار است؛ 0 دقیقه از آخرین خروجی گذشته…",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x2798981204004ccc1fad2b0b89e2ca9190e64cac0083d436452e279cd49f8896",
@@ -12,18 +12,6 @@
   "task_title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
   "display_title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
   "activity_log": [
-    {
-      "time": "2026-12-27T03:50:24.588Z",
-      "message": "ok"
-    },
-    {
-      "time": "2026-12-27T03:50:29.190Z",
-      "message": "$ cd /home/runner/work/taskmarket-income-agent/taskmarket-income-agent && PYTHONPATH=audio_suite/src python - <<'PY'"
-    },
-    {
-      "time": "2026-12-27T03:50:29.191Z",
-      "message": "from audio_suite.models.mock_music import MockMusic"
-    },
     {
       "time": "2026-12-27T03:50:29.191Z",
       "message": "from audio_suite.audio_utils import normalize_lufs, ensure_mono, make_loopable"
@@ -59,6 +47,18 @@
     {
       "time": "2026-12-27T03:50:29.196Z",
       "message": "-23.003901642959395 -13.99999999999832"
+    },
+    {
+      "time": "2026-12-27T03:50:42.108Z",
+      "message": "$ cd /home/runner/work/taskmarket-income-agent/taskmarket-income-agent && PYTHONPATH=audio_suite/src python -m pytest audio_suite/tests -q 2>&1 | tail -10"
+    },
+    {
+      "time": "2026-12-27T03:50:42.109Z",
+      "message": "......................                                                   [100%]"
+    },
+    {
+      "time": "2026-12-27T03:50:45.278Z",
+      "message": "⏳ OpenCode هنوز در حال کار است؛ 0 دقیقه از آخرین خروجی گذشته…"
     }
   ],
   "pending_tasks": [
@@ -74,5 +74,5 @@
   "failed_bounties": [
     "0x58493eed2040a50698a5f218e82d3df94dbaa1ff7934a94a5d7d50544e5bc545"
   ],
-  "updatedAt": "2026-12-27T03:50:29.196Z"
+  "updatedAt": "2026-12-27T03:50:45.278Z"
 }
