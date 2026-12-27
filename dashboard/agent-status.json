@@ -4,7 +4,7 @@
   "title": "FlapJax Series 3, task Q122 (first-timers only): list our treasury's FLAPJAX outflows of 12-13 and group recipients by first BNB funder. 100,000 FLAPJAX each, 8 first-timer slots (Pulse #1 v2, paid to your signed workerAddress)",
   "reward_usd": 1,
   "phase": "working",
-  "current_action": "print(\"sec_per_block\", sec_per_block)",
+  "current_action": "after 139238049 1797224400 2026-12-14 05:00:00 UTC | 2026-12-14 00:00:00 COT",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0xf70cfad4fb56806f2905e173c04a91c0d2b5f4fd5659019d0560d9cf8cf3cd66",
@@ -13,52 +13,52 @@
   "display_title": "FlapJax Series 3, task Q122 (first-timers only): list our treasury's FLAPJAX outflows of 12-13 and group recipients by first BNB funder. 100,000 FLAPJAX each, 8 first-timer slots (Pulse #1 v2, paid to your signed workerAddress)",
   "activity_log": [
     {
-      "time": "2026-12-27T04:14:14.869Z",
-      "message": "end_utc_excl = calendar.timegm((2026,12,14,5,0,0,0,0,0)) # 2026-12-14 00:00:00 COT"
+      "time": "2026-12-27T04:14:22.542Z",
+      "message": "print('ok')"
     },
     {
-      "time": "2026-12-27T04:14:14.869Z",
-      "message": "print(\"start_utc\", start_utc, \"end_utc_excl\", end_utc)"
+      "time": "2026-12-27T04:14:22.543Z",
+      "message": "PY"
     },
     {
-      "time": "2026-12-27T04:14:14.869Z",
-      "message": "rpc_url = RPCS[0]"
+      "time": "2026-12-27T04:14:22.543Z",
+      "message": "python3 /tmp/opencode/find_blocks2.py"
     },
     {
-      "time": "2026-12-27T04:14:14.870Z",
-      "message": "latest = get_block(\"latest\", rpc_url)"
+      "time": "2026-12-27T04:14:22.543Z",
+      "message": "ok"
     },
     {
-      "time": "2026-12-27T04:14:14.870Z",
-      "message": "latest_n = int(latest[\"number\"],16)"
+      "time": "2026-12-27T04:14:22.544Z",
+      "message": "start_utc 1797138000 end_utc_excl 1797224400"
     },
     {
-      "time": "2026-12-27T04:14:14.871Z",
-      "message": "latest_ts = block_ts(latest)"
+      "time": "2026-12-27T04:14:22.544Z",
+      "message": "latest 141726502 1798344858"
     },
     {
-      "time": "2026-12-27T04:14:14.871Z",
-      "message": "print(\"latest\", latest_n, latest_ts)"
+      "time": "2026-12-27T04:14:22.544Z",
+      "message": "sec_per_block 0.4503"
     },
     {
-      "time": "2026-12-27T04:14:14.871Z",
-      "message": "# BSC block time ~0.75s recently? compute from sample"
+      "time": "2026-12-27T04:14:22.545Z",
+      "message": "est 139046383"
     },
     {
-      "time": "2026-12-27T04:14:14.871Z",
-      "message": "b1 = get_block(latest_n - 10000, rpc_url)"
+      "time": "2026-12-27T04:14:22.545Z",
+      "message": "before 139046225 1797137999 2026-12-13 04:59:59 UTC | 2026-12-12 23:59:59 COT"
     },
     {
-      "time": "2026-12-27T04:14:14.872Z",
-      "message": "ts1 = block_ts(b1)"
+      "time": "2026-12-27T04:14:22.546Z",
+      "message": "first 139046226 1797138000 2026-12-13 05:00:00 UTC | 2026-12-13 00:00:00 COT"
     },
     {
-      "time": "2026-12-27T04:14:14.872Z",
-      "message": "sec_per_block = (latest_ts - ts1) / 10000"
+      "time": "2026-12-27T04:14:22.546Z",
+      "message": "last 139238048 1797224399 2026-12-14 04:59:59 UTC | 2026-12-13 23:59:59 COT"
     },
     {
-      "time": "2026-12-27T04:14:14.873Z",
-      "message": "print(\"sec_per_block\", sec_per_block)"
+      "time": "2026-12-27T04:14:22.546Z",
+      "message": "after 139238049 1797224400 2026-12-14 05:00:00 UTC | 2026-12-14 00:00:00 COT"
     }
   ],
   "pending_tasks": [
@@ -77,5 +77,5 @@
     "0x4543c316b1374d4c1b3cd049d1123e9133204e0bfae0aef6450b08fdc9f2c1d3",
     "0xa431d6ed770a7f9f9238101ff1cef0cd51869e09ed83f02e94cf79cb0fbedea1"
   ],
-  "updatedAt": "2026-12-27T04:14:14.873Z"
+  "updatedAt": "2026-12-27T04:14:22.546Z"
 }
