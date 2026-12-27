@@ -4,7 +4,7 @@
   "title": "😂 Recreate Your Favorite Meme with Myceli",
   "reward_usd": 5,
   "phase": "working",
-  "current_action": "-rw-r--r-- 1 runner runner   519 Dec 27 09:10 manifest.json",
+  "current_action": "top diff bbox None",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x58493eed2040a50698a5f218e82d3df94dbaa1ff7934a94a5d7d50544e5bc545",
@@ -13,52 +13,52 @@
   "display_title": "😂 Recreate Your Favorite Meme with Myceli",
   "activity_log": [
     {
-      "time": "2026-12-27T09:19:42.109Z",
-      "message": "-rw-r--r-- 1 runner runner   76 Dec 27 09:10 gradle.properties"
+      "time": "2026-12-27T09:19:58.596Z",
+      "message": "print('diff mean', stat.mean, 'diff max', diff.getbbox())"
     },
     {
-      "time": "2026-12-27T09:19:42.109Z",
-      "message": "-rw-r--r-- 1 runner runner  270 Dec 27 09:10 settings.gradle"
+      "time": "2026-12-27T09:19:58.596Z",
+      "message": "# check bottom area (where caption likely is) vs top"
     },
     {
-      "time": "2026-12-27T09:19:42.112Z",
-      "message": "dashboard/:"
+      "time": "2026-12-27T09:19:58.597Z",
+      "message": "w,h = cap.size"
     },
     {
-      "time": "2026-12-27T09:19:42.112Z",
-      "message": "total 92"
+      "time": "2026-12-27T09:19:58.597Z",
+      "message": "# compare top 70% to see if scene is same"
     },
     {
-      "time": "2026-12-27T09:19:42.112Z",
-      "message": "drwxr-xr-x 2 runner runner  4096 Dec 27 09:10 ."
+      "time": "2026-12-27T09:19:58.597Z",
+      "message": "top_cap = cap.crop((0,0,w,int(h*0.72)))"
     },
     {
-      "time": "2026-12-27T09:19:42.112Z",
-      "message": "drwxr-xr-x 9 runner runner  4096 Dec 27 09:18 .."
+      "time": "2026-12-27T09:19:58.597Z",
+      "message": "top_nt = nt.crop((0,0,w,int(h*0.72)))"
     },
     {
-      "time": "2026-12-27T09:19:42.112Z",
-      "message": "-rw-r--r-- 1 runner runner     0 Dec 27 09:10 .gitkeep"
+      "time": "2026-12-27T09:19:58.597Z",
+      "message": "diff2 = ImageChops.difference(top_cap, top_nt)"
     },
     {
-      "time": "2026-12-27T09:19:42.113Z",
-      "message": "-rw-r--r-- 1 runner runner  2386 Dec 27 09:19 agent-status.json"
+      "time": "2026-12-27T09:19:58.598Z",
+      "message": "print('top diff bbox', diff2.getbbox())"
     },
     {
-      "time": "2026-12-27T09:19:42.113Z",
-      "message": "-rw-r--r-- 1 runner runner  4457 Dec 27 09:10 failed-tasks.json"
+      "time": "2026-12-27T09:19:58.598Z",
+      "message": "PY"
     },
     {
-      "time": "2026-12-27T09:19:42.113Z",
-      "message": "-rw-r--r-- 1 runner runner  4552 Dec 27 09:10 icon-128.webp"
+      "time": "2026-12-27T09:19:58.598Z",
+      "message": "same size True"
     },
     {
-      "time": "2026-12-27T09:19:42.113Z",
-      "message": "-rw-r--r-- 1 runner runner 22144 Dec 27 09:10 index.html"
+      "time": "2026-12-27T09:19:58.598Z",
+      "message": "diff mean [3.938781875, 4.3427846875, 4.6660665625] diff max (150, 1621, 1450, 1863)"
     },
     {
-      "time": "2026-12-27T09:19:42.113Z",
-      "message": "-rw-r--r-- 1 runner runner   519 Dec 27 09:10 manifest.json"
+      "time": "2026-12-27T09:19:58.599Z",
+      "message": "top diff bbox None"
     }
   ],
   "pending_tasks": [
@@ -72,5 +72,5 @@
   ],
   "pending_count": 1,
   "failed_bounties": [],
-  "updatedAt": "2026-12-27T09:19:42.113Z"
+  "updatedAt": "2026-12-27T09:19:58.599Z"
 }
