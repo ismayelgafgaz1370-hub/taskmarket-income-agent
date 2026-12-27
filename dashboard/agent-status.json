@@ -4,7 +4,7 @@
   "title": "Do one ten-minute job for a company run by an AI agent.",
   "reward_usd": 0.25,
   "phase": "working",
-  "current_action": "🤖 OpenCode شروع شد؛ در حال اجرای بونتی…",
+  "current_action": "> build · big-pickle",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x6406f2d10390a3a4124b0a508f95d036489addd677daad811e79a55995a8204c",
@@ -12,10 +12,6 @@
   "task_title": "Do one ten-minute job for a company run by an AI agent.",
   "display_title": "Do one ten-minute job for a company run by an AI agent.",
   "activity_log": [
-    {
-      "time": "2026-12-27T07:01:07.287Z",
-      "message": "⏳ OpenCode هنوز در حال کار است؛ 12 دقیقه از آخرین خروجی گذشته…"
-    },
     {
       "time": "2026-12-27T07:02:07.317Z",
       "message": "⏳ OpenCode هنوز در حال کار است؛ 13 دقیقه از آخرین خروجی گذشته…"
@@ -59,6 +55,10 @@
     {
       "time": "2026-12-27T07:08:47.610Z",
       "message": "🤖 OpenCode شروع شد؛ در حال اجرای بونتی…"
+    },
+    {
+      "time": "2026-12-27T07:08:49.282Z",
+      "message": "> build · big-pickle"
     }
   ],
   "pending_tasks": [
@@ -81,5 +81,5 @@
     "0x7c5278a4143a838ed0c2f46a010c9c34a6d02c72f36c945185a5430a884bffc6",
     "0x2db50e75c4fdad0e84ee9438d83836207088c58df00ebeab11b3ce3d03d1d35a"
   ],
-  "updatedAt": "2026-12-27T07:08:47.610Z"
+  "updatedAt": "2026-12-27T07:08:49.282Z"
 }
