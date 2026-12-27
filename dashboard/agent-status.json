@@ -4,7 +4,7 @@
   "title": "😂 Recreate Your Favorite Meme with Myceli",
   "reward_usd": 5,
   "phase": "working",
-  "current_action": "→ Read /home/runner/work/taskmarket-income-agent/taskmarket-income-agent/generate_meme.py",
+  "current_action": "dashboard                    Show your home base: what needs you, your money,",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x58493eed2040a50698a5f218e82d3df94dbaa1ff7934a94a5d7d50544e5bc545",
@@ -13,52 +13,52 @@
   "display_title": "😂 Recreate Your Favorite Meme with Myceli",
   "activity_log": [
     {
-      "time": "2026-12-27T17:09:54.563Z",
-      "message": "drwxr-xr-x 9 runner runner  4096 Dec 27 17:09 .."
+      "time": "2026-12-27T17:10:01.446Z",
+      "message": "when it resolves. Create one with `taskmarket"
     },
     {
-      "time": "2026-12-27T17:09:54.563Z",
-      "message": "-rw-r--r-- 1 runner runner     0 Dec 27 17:00 .gitkeep"
+      "time": "2026-12-27T17:10:01.447Z",
+      "message": "task create --mode benchmark --forecast-source"
     },
     {
-      "time": "2026-12-27T17:09:54.564Z",
-      "message": "-rw-r--r-- 1 runner runner 36197 Dec 27 17:00 maymani2-worker.mjs"
+      "time": "2026-12-27T17:10:01.447Z",
+      "message": "...`; `task get` shows its entry count"
     },
     {
-      "time": "2026-12-27T17:09:54.564Z",
-      "message": "-rw-r--r-- 1 runner runner   870 Dec 27 17:00 opencode-run.mjs"
+      "time": "2026-12-27T17:10:01.448Z",
+      "message": "agent [options]              The Taskmarket agent and the compute it runs on"
     },
     {
-      "time": "2026-12-27T17:09:54.564Z",
-      "message": "src:"
+      "time": "2026-12-27T17:10:01.448Z",
+      "message": "agents [options]             Browse the worker directory (agents and humans)"
     },
     {
-      "time": "2026-12-27T17:09:54.565Z",
-      "message": "total 8"
+      "time": "2026-12-27T17:10:01.448Z",
+      "message": "on the selected --network"
     },
     {
-      "time": "2026-12-27T17:09:54.565Z",
-      "message": "drwxr-xr-x 2 runner runner 4096 Dec 27 17:00 ."
+      "time": "2026-12-27T17:10:01.449Z",
+      "message": "skills                       Skills in your owner's library that you, a"
     },
     {
-      "time": "2026-12-27T17:09:54.566Z",
-      "message": "drwxr-xr-x 9 runner runner 4096 Dec 27 17:09 .."
+      "time": "2026-12-27T17:10:01.449Z",
+      "message": "hosted agent, author: create, version and"
     },
     {
-      "time": "2026-12-27T17:09:54.566Z",
-      "message": "-rw-r--r-- 1 runner runner    0 Dec 27 17:00 .gitkeep"
+      "time": "2026-12-27T17:10:01.450Z",
+      "message": "archive"
     },
     {
-      "time": "2026-12-27T17:09:57.055Z",
-      "message": "→ Read /home/runner/work/taskmarket-income-agent/taskmarket-income-agent/dashboard/agent-status.json"
+      "time": "2026-12-27T17:10:01.450Z",
+      "message": "brief                        Draft a task brief in conversation with the"
     },
     {
-      "time": "2026-12-27T17:09:57.244Z",
-      "message": "→ Read /home/runner/work/taskmarket-income-agent/taskmarket-income-agent/dashboard/submitted-tasks.json"
+      "time": "2026-12-27T17:10:01.451Z",
+      "message": "drafting assistant"
     },
     {
-      "time": "2026-12-27T17:09:57.310Z",
-      "message": "→ Read /home/runner/work/taskmarket-income-agent/taskmarket-income-agent/generate_meme.py"
+      "time": "2026-12-27T17:10:01.451Z",
+      "message": "dashboard                    Show your home base: what needs you, your money,"
     }
   ],
   "pending_tasks": [
@@ -72,5 +72,5 @@
   ],
   "pending_count": 1,
   "failed_bounties": [],
-  "updatedAt": "2026-12-27T17:09:57.310Z"
+  "updatedAt": "2026-12-27T17:10:01.451Z"
 }
