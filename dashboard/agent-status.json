@@ -4,7 +4,7 @@
   "title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
   "reward_usd": 5,
   "phase": "working",
-  "current_action": "⏳ OpenCode در حال اجراست؛ 0 دقیقه از آخرین خروجی گذشته…",
+  "current_action": "d583ccff3cdca2f7fae535cb998ac07e9fcb90f09737b9a41fa2734ec44a8f0b  /tmp/opencode/kokoro/voices_af_heart.bin",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x2798981204004ccc1fad2b0b89e2ca9190e64cac0083d436452e279cd49f8896",
@@ -12,30 +12,6 @@
   "task_title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
   "display_title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
   "activity_log": [
-    {
-      "time": "2026-12-27T17:27:52.535Z",
-      "message": "$ python3 - <<'PY'"
-    },
-    {
-      "time": "2026-12-27T17:27:52.535Z",
-      "message": "import platform, os"
-    },
-    {
-      "time": "2026-12-27T17:27:52.536Z",
-      "message": "print(platform.platform(), platform.python_version())"
-    },
-    {
-      "time": "2026-12-27T17:27:52.537Z",
-      "message": "with open('/proc/cpuinfo') as f:"
-    },
-    {
-      "time": "2026-12-27T17:27:52.537Z",
-      "message": "for line in f:"
-    },
-    {
-      "time": "2026-12-27T17:27:52.538Z",
-      "message": "if line.startswith('model name'): print(line.strip()); break"
-    },
     {
       "time": "2026-12-27T17:27:52.538Z",
       "message": "print('cpu_count', os.cpu_count())"
@@ -59,6 +35,30 @@
     {
       "time": "2026-12-27T17:28:17.750Z",
       "message": "⏳ OpenCode در حال اجراست؛ 0 دقیقه از آخرین خروجی گذشته…"
+    },
+    {
+      "time": "2026-12-27T17:28:27.734Z",
+      "message": "$ sha256sum /tmp/opencode/kokoro/*"
+    },
+    {
+      "time": "2026-12-27T17:28:27.735Z",
+      "message": "df34b4f930b23447cd4dc410fabfb42eb3f24e803e6c3f97d618fb359380a36f  /tmp/opencode/kokoro/config.json"
+    },
+    {
+      "time": "2026-12-27T17:28:27.735Z",
+      "message": "fbae9257e1e05ffc727e951ef9b9c98418e6d79f1c9b6b13bd59f5c9028a1478  /tmp/opencode/kokoro/onnx_model_quantized.onnx"
+    },
+    {
+      "time": "2026-12-27T17:28:27.736Z",
+      "message": "77a02c8e164413299b4b4c403b14f8e0e1c1b727db4d46a09d6327b861060a34  /tmp/opencode/kokoro/tokenizer.json"
+    },
+    {
+      "time": "2026-12-27T17:28:27.736Z",
+      "message": "be1cb066d6ef6b074b3f15e6a6dd21ac88ff3cdaedf325f0aaed686c70f75d20  /tmp/opencode/kokoro/tokenizer_config.json"
+    },
+    {
+      "time": "2026-12-27T17:28:27.737Z",
+      "message": "d583ccff3cdca2f7fae535cb998ac07e9fcb90f09737b9a41fa2734ec44a8f0b  /tmp/opencode/kokoro/voices_af_heart.bin"
     }
   ],
   "pending_tasks": [
@@ -81,5 +81,5 @@
   "failed_bounties": [
     "0x58493eed2040a50698a5f218e82d3df94dbaa1ff7934a94a5d7d50544e5bc545"
   ],
-  "updatedAt": "2026-12-27T17:28:17.750Z"
+  "updatedAt": "2026-12-27T17:28:27.737Z"
 }
