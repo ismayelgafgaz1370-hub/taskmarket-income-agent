@@ -4,7 +4,7 @@
   "title": "Audit a Base mainnet contract or token using Tereno MCP Free Daily Check or work.discovery (0 USDC required).",
   "reward_usd": 0.05,
   "phase": "working",
-  "current_action": "895:                \"name\": \"entity_evidence\",",
+  "current_action": "{",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0xf9be53c3df993909911340e8e3c6706ff40a9ac26acbfffa463ad285208a0045",
@@ -13,52 +13,52 @@
   "display_title": "Audit a Base mainnet contract or token using Tereno MCP Free Daily Check or work.discovery (0 USDC required).",
   "activity_log": [
     {
-      "time": "2026-12-27T01:19:53.852Z",
-      "message": "287:                \"name\": \"tereno_swap_submit\","
+      "time": "2026-12-27T01:20:01.188Z",
+      "message": "\"nonce\""
     },
     {
-      "time": "2026-12-27T01:19:53.852Z",
-      "message": "329:                \"name\": \"tereno_execution_status\","
+      "time": "2026-12-27T01:20:01.188Z",
+      "message": "],"
     },
     {
-      "time": "2026-12-27T01:19:53.852Z",
-      "message": "358:                \"name\": \"tereno_pax_markets_search\","
+      "time": "2026-12-27T01:20:01.189Z",
+      "message": "\"additionalProperties\": false"
     },
     {
-      "time": "2026-12-27T01:19:53.853Z",
-      "message": "398:                \"name\": \"tereno_pax_market_snapshot\","
+      "time": "2026-12-27T01:20:01.189Z",
+      "message": "}"
     },
     {
-      "time": "2026-12-27T01:19:53.853Z",
-      "message": "432:                \"name\": \"tereno_pax_order_quote\","
+      "time": "2026-12-27T01:20:01.189Z",
+      "message": "},"
     },
     {
-      "time": "2026-12-27T01:19:53.853Z",
-      "message": "496:                \"name\": \"token_metadata\","
+      "time": "2026-12-27T01:20:01.189Z",
+      "message": "\"required\": ["
     },
     {
-      "time": "2026-12-27T01:19:53.854Z",
-      "message": "565:                \"name\": \"chain_snapshot\","
+      "time": "2026-12-27T01:20:01.189Z",
+      "message": "\"address\""
     },
     {
-      "time": "2026-12-27T01:19:53.854Z",
-      "message": "626:                \"name\": \"contract_guard\","
+      "time": "2026-12-27T01:20:01.189Z",
+      "message": "],"
     },
     {
-      "time": "2026-12-27T01:19:53.854Z",
-      "message": "695:                \"name\": \"token_launch_guard\","
+      "time": "2026-12-27T01:20:01.190Z",
+      "message": "\"additionalProperties\": false"
     },
     {
-      "time": "2026-12-27T01:19:53.854Z",
-      "message": "754:                \"name\": \"token_holders_guard\","
+      "time": "2026-12-27T01:20:01.190Z",
+      "message": "}"
     },
     {
-      "time": "2026-12-27T01:19:53.854Z",
-      "message": "823:                \"name\": \"prediction_evidence\","
+      "time": "2026-12-27T01:20:01.190Z",
+      "message": "=== token_launch_guard"
     },
     {
-      "time": "2026-12-27T01:19:53.855Z",
-      "message": "895:                \"name\": \"entity_evidence\","
+      "time": "2026-12-27T01:20:01.190Z",
+      "message": "{"
     }
   ],
   "pending_tasks": [
@@ -83,5 +83,5 @@
     "0x6406f2d10390a3a4124b0a508f95d036489addd677daad811e79a55995a8204c",
     "0x53387d022355435769fa273e57be63fb17307d01dfedd53f7e9f345039993ea7"
   ],
-  "updatedAt": "2026-12-27T01:19:53.855Z"
+  "updatedAt": "2026-12-27T01:20:01.190Z"
 }
