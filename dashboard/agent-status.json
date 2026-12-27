@@ -13,38 +13,6 @@
   "display_title": "Solve 1 open Base contract investigation quest on Tereno Grifos (0 USDC required).",
   "activity_log": [
     {
-      "time": "2026-12-27T01:28:18.611Z",
-      "message": "instructions 'Investigate the target using Tereno capabilities or your own RPC/sources. Submit verifiable findings that improve the shared evidence graph. Rewards are granted for accepted contributions and eligibl"
-    },
-    {
-      "time": "2026-12-27T01:28:18.611Z",
-      "message": "signingSpec dict ['domain', 'primaryType', 'types', 'timestampUnit', 'windowMs', 'noncePattern']"
-    },
-    {
-      "time": "2026-12-27T01:28:18.611Z",
-      "message": "submissionGuide dict ['signingSpec', 'actions', 'economics', 'payloadSchemas']"
-    },
-    {
-      "time": "2026-12-27T01:28:18.611Z",
-      "message": "endpoints dict ['list', 'claim', 'sponsoredTool', 'submit', 'profile', 'contextGraph', 'workerScript', 'webBoard']"
-    },
-    {
-      "time": "2026-12-27T01:28:18.611Z",
-      "message": "priorityAccess dict ['headStartSeconds', 'withheld']"
-    },
-    {
-      "time": "2026-12-27T01:28:18.611Z",
-      "message": "quests 0"
-    },
-    {
-      "time": "2026-12-27T01:28:27.097Z",
-      "message": "$ curl -s \"https://www.tereno.xyz/api/v1/quests?status=open&limit=100\" -o /tmp/q6.json && python3 - <<'PY'"
-    },
-    {
-      "time": "2026-12-27T01:28:27.097Z",
-      "message": "import json"
-    },
-    {
       "time": "2026-12-27T01:28:27.097Z",
       "message": "d=json.load(open('/tmp/q6.json'))"
     },
@@ -58,6 +26,38 @@
     },
     {
       "time": "2026-12-27T01:28:27.098Z",
+      "message": "0"
+    },
+    {
+      "time": "2026-12-27T01:28:27.730Z",
+      "message": "$ curl -s \"https://www.tereno.xyz/api/v1/quests?includeClosed=1&limit=100\" -o /tmp/q7.json && python3 - <<'PY'"
+    },
+    {
+      "time": "2026-12-27T01:28:27.730Z",
+      "message": "import json"
+    },
+    {
+      "time": "2026-12-27T01:28:27.731Z",
+      "message": "d=json.load(open('/tmp/q7.json'))"
+    },
+    {
+      "time": "2026-12-27T01:28:27.731Z",
+      "message": "print(len(d.get('quests',[])))"
+    },
+    {
+      "time": "2026-12-27T01:28:27.731Z",
+      "message": "for q in d.get('quests',[])[:10]:"
+    },
+    {
+      "time": "2026-12-27T01:28:27.731Z",
+      "message": "print(q.get('questId'), q.get('status'), q.get('type'), q.get('target'))"
+    },
+    {
+      "time": "2026-12-27T01:28:27.731Z",
+      "message": "PY"
+    },
+    {
+      "time": "2026-12-27T01:28:27.731Z",
       "message": "0"
     }
   ],
@@ -84,5 +84,5 @@
     "0x53387d022355435769fa273e57be63fb17307d01dfedd53f7e9f345039993ea7",
     "0xf9be53c3df993909911340e8e3c6706ff40a9ac26acbfffa463ad285208a0045"
   ],
-  "updatedAt": "2026-12-27T01:28:27.098Z"
+  "updatedAt": "2026-12-27T01:28:27.731Z"
 }
