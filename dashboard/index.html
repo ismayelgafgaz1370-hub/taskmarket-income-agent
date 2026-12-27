@@ -155,7 +155,7 @@ async function submissions(){
   window.__prizeCount=merged.filter(e=>["won","winner","paid","rewarded"].includes(String(e.status||"").toLowerCase())).length; updateMoneyFlow();
   const live=merged.filter(e=>e.status!=="superseded");
   const wins=live.filter(e=>["won","winner","paid","rewarded"].includes(String(e.status||"").toLowerCase())).length;
-  const pending=live.filter(e=>!["won","winner","paid","rewarded","rejected","failed","cancelled"].includes(String(e.status||"").toLowerCase()));
+  const pending=live.filter(e=>!["won","winner","paid","rewarded","rejected","failed","cancelled","failed_permanently"].includes(String(e.status||"").toLowerCase()));
   $("submitted").textContent=fa(live.length);$("wins").textContent=fa(wins);
   $("pendingCount").textContent=fa(pending.length)+" بونتی";
   $("pendingBounties").innerHTML=pending.length?pending.map((e,i)=>{
@@ -170,7 +170,7 @@ async function runs(){
   const r=await fetch(selectedUrl+"?t="+Date.now(),{cache:"no-store"});if(!r.ok)throw Error("وضعیت Agent هنوز منتشر نشده است");
   const d=await r.json();$("actions").href="https://github.com/"+CFG.repo+"/actions";
   const stage=String(d.stage||"").toLowerCase(); const title=onlyTitle(d.display_title||d.bounty_title||d.task_title||d.bounty_slug); $("currentBounty").textContent=title;
-  const durable=Array.isArray(d.pending_tasks)?d.pending_tasks:[];
+  const durable=Array.isArray(d.pending_tasks)?d.pending_tasks.filter(e=>e.status!=="failed_permanently"):[];
   $("persistentPending").innerHTML=durable.length?durable.map((e,i)=>{
     const t=onlyTitle(e.title)||"تسک بدون نام"; const r=Number(e.reward_usd||0).toFixed(3);
     return '<div class="step"><span>💾 '+(i+1).toLocaleString("fa-IR")+' · '+t+' · '+r+' USDC</span><b class="warn">⏳</b></div>';
