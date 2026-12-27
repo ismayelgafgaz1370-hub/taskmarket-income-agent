@@ -4,7 +4,7 @@
   "title": "Audit a Base mainnet contract or token using Tereno MCP Free Daily Check or work.discovery (0 USDC required).",
   "reward_usd": 0.05,
   "phase": "working",
-  "current_action": "./.git/hooks/push-to-checkout.sample",
+  "current_action": "- Converted amounts to plain numbers (50.000,- -> 50000; 50000 kept; Rp 75.000 -> 75000).",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0xf9be53c3df993909911340e8e3c6706ff40a9ac26acbfffa463ad285208a0045",
@@ -13,52 +13,52 @@
   "display_title": "Audit a Base mainnet contract or token using Tereno MCP Free Daily Check or work.discovery (0 USDC required).",
   "activity_log": [
     {
-      "time": "2026-12-27T01:22:34.151Z",
-      "message": "./.github/workflows/.gitkeep"
+      "time": "2026-12-27T01:22:38.907Z",
+      "message": "\"amount_token\": str(amount // (10**18)),"
     },
     {
-      "time": "2026-12-27T01:22:34.151Z",
-      "message": "./.github/workflows/withdraw.yml"
+      "time": "2026-12-27T01:22:38.907Z",
+      "message": "\"log_index\": int(log[\"logIndex\"], 16),"
     },
     {
-      "time": "2026-12-27T01:22:34.151Z",
-      "message": "./.git/shallow"
+      "time": "2026-12-27T01:22:38.907Z",
+      "message": "\"logs_in_receipt\": len(receipt[\"logs\"]),"
     },
     {
-      "time": "2026-12-27T01:22:34.151Z",
-      "message": "./.git/FETCH_HEAD"
+      "time": "2026-12-27T01:22:38.996Z",
+      "message": "$ sed -n '1,120p' submission.txt"
     },
     {
-      "time": "2026-12-27T01:22:34.151Z",
-      "message": "./.git/index"
+      "time": "2026-12-27T01:22:38.996Z",
+      "message": "Clean table (date,name,amount):"
     },
     {
-      "time": "2026-12-27T01:22:34.151Z",
-      "message": "./.git/HEAD"
+      "time": "2026-12-27T01:22:38.996Z",
+      "message": "12 Mar,Siti Rahma,50000"
     },
     {
-      "time": "2026-12-27T01:22:34.151Z",
-      "message": "./.git/hooks/post-update.sample"
+      "time": "2026-12-27T01:22:38.996Z",
+      "message": "13 Mar,Budi,75000"
     },
     {
-      "time": "2026-12-27T01:22:34.151Z",
-      "message": "./.git/hooks/sendemail-validate.sample"
+      "time": "2026-12-27T01:22:38.997Z",
+      "message": "Change list:"
     },
     {
-      "time": "2026-12-27T01:22:34.152Z",
-      "message": "./.git/hooks/prepare-commit-msg.sample"
+      "time": "2026-12-27T01:22:38.997Z",
+      "message": "- Standardized date format to \"DD Mon\" (Mar 12 -> 12 Mar; 12 Mar kept; Mar 13 -> 13 Mar)."
     },
     {
-      "time": "2026-12-27T01:22:34.152Z",
-      "message": "./.git/hooks/fsmonitor-watchman.sample"
+      "time": "2026-12-27T01:22:38.997Z",
+      "message": "- Normalized names to title case (SITI RAHMA/siti rahma -> Siti Rahma; BUDI -> Budi)."
     },
     {
-      "time": "2026-12-27T01:22:34.152Z",
-      "message": "./.git/hooks/commit-msg.sample"
+      "time": "2026-12-27T01:22:38.997Z",
+      "message": "- Merged duplicate Siti Rahma rows (\"Mar 12; SITI RAHMA; 50.000,-\" and \"12 Mar; siti rahma; 50000\") into one row; both source rows noted, no rows silently deleted."
     },
     {
-      "time": "2026-12-27T01:22:34.152Z",
-      "message": "./.git/hooks/push-to-checkout.sample"
+      "time": "2026-12-27T01:22:38.997Z",
+      "message": "- Converted amounts to plain numbers (50.000,- -> 50000; 50000 kept; Rp 75.000 -> 75000)."
     }
   ],
   "pending_tasks": [
@@ -83,5 +83,5 @@
     "0x6406f2d10390a3a4124b0a508f95d036489addd677daad811e79a55995a8204c",
     "0x53387d022355435769fa273e57be63fb17307d01dfedd53f7e9f345039993ea7"
   ],
-  "updatedAt": "2026-12-27T01:22:34.152Z"
+  "updatedAt": "2026-12-27T01:22:38.997Z"
 }
