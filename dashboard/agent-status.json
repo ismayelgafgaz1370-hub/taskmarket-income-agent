@@ -4,7 +4,7 @@
   "title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
   "reward_usd": 5,
   "phase": "working",
-  "current_action": "sfx_keyboard_typing      sfx   optimai-sound-edge   dur=2.500s gen=0.864s rtf=0.346 sec_per_min=20.7",
+  "current_action": "['ava', 'leo', 'nora', 'max', 'ivy']",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x2798981204004ccc1fad2b0b89e2ca9190e64cac0083d436452e279cd49f8896",
@@ -12,14 +12,6 @@
   "task_title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
   "display_title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
   "activity_log": [
-    {
-      "time": "2026-12-27T09:48:39.615Z",
-      "message": "$ python3 - <<'PY'"
-    },
-    {
-      "time": "2026-12-27T09:48:39.615Z",
-      "message": "import json"
-    },
     {
       "time": "2026-12-27T09:48:39.615Z",
       "message": "m=json.load(open(\"samples/output/manifest.json\"))"
@@ -59,6 +51,14 @@
     {
       "time": "2026-12-27T09:48:39.617Z",
       "message": "sfx_keyboard_typing      sfx   optimai-sound-edge   dur=2.500s gen=0.864s rtf=0.346 sec_per_min=20.7"
+    },
+    {
+      "time": "2026-12-27T09:48:45.359Z",
+      "message": "$ python3 -c \"import json;print(json.load(open('audio-suite/.cache/models/optimai-voice-edge/voice.json'))['voices'])\""
+    },
+    {
+      "time": "2026-12-27T09:48:45.359Z",
+      "message": "['ava', 'leo', 'nora', 'max', 'ivy']"
     }
   ],
   "pending_tasks": [
@@ -74,5 +74,5 @@
   "failed_bounties": [
     "0x58493eed2040a50698a5f218e82d3df94dbaa1ff7934a94a5d7d50544e5bc545"
   ],
-  "updatedAt": "2026-12-27T09:48:39.617Z"
+  "updatedAt": "2026-12-27T09:48:45.359Z"
 }
