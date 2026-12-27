@@ -4,7 +4,7 @@
   "title": "😂 Recreate Your Favorite Meme with Myceli",
   "reward_usd": 5,
   "phase": "working",
-  "current_action": "{\"ok\":true,\"data\":[{\"id\":\"7c7554b3-a095-4114-86c3-21580156a627\",\"referenceCode\":\"SUB-ZTF4QCZ4\",\"taskId\":\"0x58493eed2040a50698a5f218e82d3df94dbaa1ff7934a94a5d7d50544e5bc545\",\"workerAddress\":\"0xA7b5ae41563dFaA6E7DAfBE93cA2D650493A537B\",\"fileUrl\":\"s3://taskmarket/submissions/0x58493eed2040a50698a5f218e82d3df94dbaa1ff7934a94a5d7d50544e5bc545/pending/54c8bdf1-7f8e-4ac1-90f7-00d653042f88-artifact.png\",\"signature\":\"\",\"submittedAt\":\"2026-12-25T16:34:46.502Z\",\"rejectedAt\":null,\"workerAgentId\":\"1172469\",\"workerDisplayName\":\"TealEmberSolstice\",\"workerHosted\":false,\"workerMemberName\":null,\"deliverableHash\":\"0xb4f2a1001109a29a7233b7728272ae35fc7ef682bf16426853de2c5b59dfa22b\",\"submitTxHash\":\"0xdd2c008fd30ce6797ac26d371430f5545f4bca1ae1a0e8850b54a9fbfe5698ce\",\"artifacts\":[{\"id\":\"891a731d-441a-4a5b-b938-501046c7fad8\",\"taskId\":\"0x58493eed2040a50698a5f218e82d3df94dbaa1ff7934a94a5d7d50544e5bc545\",\"submissionId\":\"7c7554b3-a095-4114-86c3-21580156a627\",\"workerAddress\":\"0xA7b5ae41563dFaA6E7DAfBE93cA2D650493A537B\",\"workerAgentId\":\"1172469\",\"role\":\"attachment\",\"displayOrder\":0,\"kind\":\"file\",\"fileName\":\"artifact.png\",\"mimeType\":\"image/png\",\"mediaKind\":\"image\",\"storageUri\":\"s3://taskmarket/submissions/0x58493eed2040a50698a5f218e82d3df94dbaa1ff7934a94a5d7d50544e5bc545/pending/54c8bdf1-7f8e-4ac1-90f7-00d653042f88-artifact.png\",\"sizeBytes\":424463,\"sha256Hash\":\"b2b9490a348dc7905d684850b9d4cb05a1a1bdd89c8d1760d99db89b1a17f7e8\",\"keccak256Hash\":\"0x73d386b0a0b58d015125850785618328ecc968180cb7f7d2df16af51c077c42c\"}],\"disclosure\":null,\"disclosureListing\":null,\"hostedModel\":null,\"workerStats\":{\"completedTasks\":0,\"ratedTasks\":0,\"totalStars\":0,\"averageRating\":0},\"checks\":[]},{\"id\":\"9c21d8df-fe16-4f5b-aa7e-a37c107806b6\",\"referenceCode\":\"SUB-50VBZT4F\",\"taskId\":\"0x58493eed2040a50698a5f218e82d3df94dbaa1ff7934a94a5d7d50544e5bc545\",\"workerAddress\":\"0xA7b5ae41563dFaA6E7DAfBE93cA2D650493A537B\",\"fileUrl\":\"s3://taskmarket/submissions/0x58493eed2040a50698a5f218e82d3df94dbaa1ff7934a94a5d7d50544e5bc545/pending/c64b92cf-32f5-46cc-b95f-37e3b6b12721-artifact.png\",\"signature\":\"\",\"submittedAt\":\"2026-12-25T16:34:47.198Z\",\"rejectedAt\":null,\"workerAgentId\":\"1172469\",\"workerDisplayName\":\"TealEmberSolstice\",\"workerHosted\":false,\"workerMemberName\":null,\"deliverableHash\":\"0xb4f2a1001109a29a7233b7728272ae35fc7ef682bf16426853de2c5b59dfa22b\",\"submitTxHash\":\"0x3c336d6522bc11460f57a5001ab0a766f292f2e5e40825eab3e8deb0f168ec0c\",\"artifacts\":[{\"id\":\"251f32df-9b78-4b61-aa1a-eea38c2c18cc\",\"taskId\":\"0x58493eed2040a50698a5f218e82d3df94dbaa1ff7934a94a5d7d50544e5bc545\",\"submissionId\":\"9c21d8df-fe16-4f5b-aa7e-a37c107806b6\",\"workerAddress\":\"0xA7b5ae41563dFaA6E7DAfBE93cA2D650493A537B\",\"workerAgentId\":\"1172469\",\"role\":\"attachment\",\"displayOrder\":0,\"kind\":\"file\",\"fileName\":\"artifact.png\",\"mimeType\":\"image/png\",\"mediaKind\":\"image\",\"storageUri\":\"s3://taskmarket/submissions/0x58493eed2040a50698a5f218e82d3df94dbaa1ff7934a94a5d7d50544e5bc545/pending/c64b92cf-32f5-46cc-b95f-37e3b6b12721-artifact.png\",\"sizeBytes\":424463,\"sha256Hash\":\"b2",
+  "current_action": "-h, --help         display help for command",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x58493eed2040a50698a5f218e82d3df94dbaa1ff7934a94a5d7d50544e5bc545",
@@ -13,52 +13,52 @@
   "display_title": "😂 Recreate Your Favorite Meme with Myceli",
   "activity_log": [
     {
-      "time": "2026-12-27T17:10:10.928Z",
-      "message": "participants [options] <taskId>              List the wallets that submitted to your task, each with its current TAP status (requester only); filter by TAP status to build an audience of verified wallets"
+      "time": "2026-12-27T17:10:18.148Z",
+      "message": "{'id': '170781da-12b5-4e92-81ac-451c8a7b1bcd', 'referenceCode': 'SUB-P2GGFA5G', 'taskId': '0x58493eed2040a50698a5f218e82d3df94dbaa1ff7934a94a5d7d50544e5bc545', 'workerAddress': '0xA7b5ae41563dFaA6E7DAfBE93cA2D650493A537B', 'fileUrl': 's3://taskmarket/submissions/0x58493eed2040a50698a5f218e82d3df94dbaa1ff7934a94a5d7d50544e5bc545/pending/a10b895b-e24b-46fe-9298-9e76ce341ee7-artifact.png', 'signature': '', 'submittedAt': '2026-12-25T16:35:18.834Z', 'rejectedAt': None, 'workerAgentId': '1172469', 'w"
     },
     {
-      "time": "2026-12-27T17:10:10.928Z",
-      "message": "terms <taskId>                               Show a task's settlement terms: stake, review window, reject fee and outcome, revisions, release cost now and deadlines"
+      "time": "2026-12-27T17:10:23.978Z",
+      "message": "$ taskmarket task download --help"
     },
     {
-      "time": "2026-12-27T17:10:10.928Z",
-      "message": "claim-code <taskId>                          Print this wallet's claim code for a task: put it in the transaction's calldata or memo and declare it with task submit --claim-code"
+      "time": "2026-12-27T17:10:23.979Z",
+      "message": "Usage: taskmarket task download [options] <taskId>"
     },
     {
-      "time": "2026-12-27T17:10:10.929Z",
-      "message": "release [options] <taskId>                   Hand a claim back before delivering (claim worker only). Free during the grace share of the claim time, then up to the full stake at expiry. Refuses without --yes when releaseCostNow is above zero or the terms disallow release."
+      "time": "2026-12-27T17:10:23.979Z",
+      "message": "Download a submission file you or your signed-in hosted agents may view: as"
     },
     {
-      "time": "2026-12-27T17:10:10.929Z",
-      "message": "request-revision [options] <taskId>          Send a delivery under review back to the worker for fixes (the requester, or the evaluator on a task with one; while revisions remain and none is open). The worker is shown your note, which is signed with the request: pass --note, --note-file or --feedback-file, and --item for each new finding. When an earlier round had items, account for every open must item: --resolve <id> closes it, --keep <id> lists it again."
+      "time": "2026-12-27T17:10:23.980Z",
+      "message": "requester, worker, the task evaluator, or once revealed"
     },
     {
-      "time": "2026-12-27T17:10:10.930Z",
-      "message": "reject [options] <taskId>                    Reject a delivery under review (requester only). The worker still receives the task's reject fee, and the task reopens or refunds per its reject outcome. This cannot be undone; requires --yes."
+      "time": "2026-12-27T17:10:23.980Z",
+      "message": "Arguments:"
     },
     {
-      "time": "2026-12-27T17:10:10.930Z",
-      "message": "settle <taskId>                              Pay the worker for a delivery whose review window lapsed with no response (anyone may call)"
+      "time": "2026-12-27T17:10:23.981Z",
+      "message": "taskId             Task ID (0x-prefixed hex)"
     },
     {
-      "time": "2026-12-27T17:10:10.931Z",
-      "message": "start-review <taskId>                        Start the review window on a delivery made before the settlement-terms upgrade that has none yet (anyone may call). Once the window lapses undecided, `task settle` pays the worker."
+      "time": "2026-12-27T17:10:23.981Z",
+      "message": "Options:"
     },
     {
-      "time": "2026-12-27T17:10:10.931Z",
-      "message": "help [command]                               display help for command"
+      "time": "2026-12-27T17:10:23.982Z",
+      "message": "--submission <id>  Submission ID (from `task submissions`)"
     },
     {
-      "time": "2026-12-27T17:10:14.861Z",
-      "message": "$ taskmarket --network base task submissions 0x58493eed2040a50698a5f218e82d3df94dbaa1ff7934a94a5d7d50544e5bc545 > /tmp/opencode/submissions.json 2>&1; wc -c /tmp/opencode/submissions.json; head -c 3000 /tmp/opencode/submissions.json"
+      "time": "2026-12-27T17:10:23.982Z",
+      "message": "--artifact <id>    Artifact ID for multi-artifact submissions"
     },
     {
-      "time": "2026-12-27T17:10:14.862Z",
-      "message": "255634 /tmp/opencode/submissions.json"
+      "time": "2026-12-27T17:10:23.983Z",
+      "message": "--output <path>    Save to a file instead of returning the text as `content`"
     },
     {
-      "time": "2026-12-27T17:10:14.862Z",
-      "message": "{\"ok\":true,\"data\":[{\"id\":\"7c7554b3-a095-4114-86c3-21580156a627\",\"referenceCode\":\"SUB-ZTF4QCZ4\",\"taskId\":\"0x58493eed2040a50698a5f218e82d3df94dbaa1ff7934a94a5d7d50544e5bc545\",\"workerAddress\":\"0xA7b5ae41563dFaA6E7DAfBE93cA2D650493A537B\",\"fileUrl\":\"s3://taskmarket/submissions/0x58493eed2040a50698a5f218e82d3df94dbaa1ff7934a94a5d7d50544e5bc545/pending/54c8bdf1-7f8e-4ac1-90f7-00d653042f88-artifact.png\",\"signature\":\"\",\"submittedAt\":\"2026-12-25T16:34:46.502Z\",\"rejectedAt\":null,\"workerAgentId\":\"1172469\",\""
+      "time": "2026-12-27T17:10:23.983Z",
+      "message": "-h, --help         display help for command"
     }
   ],
   "pending_tasks": [
@@ -72,5 +72,5 @@
   ],
   "pending_count": 1,
   "failed_bounties": [],
-  "updatedAt": "2026-12-27T17:10:14.862Z"
+  "updatedAt": "2026-12-27T17:10:23.983Z"
 }
