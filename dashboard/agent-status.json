@@ -4,7 +4,7 @@
   "title": "FlapJax Series 3, task Q122 (first-timers only): list our treasury's FLAPJAX outflows of 12-13 and group recipients by first BNB funder. 100,000 FLAPJAX each, 8 first-timer slots (Pulse #1 v2, paid to your signed workerAddress)",
   "reward_usd": 1,
   "phase": "working",
-  "current_action": "⏳ OpenCode هنوز در حال کار است؛ 0 دقیقه از آخرین خروجی گذشته…",
+  "current_action": "ok",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0xf70cfad4fb56806f2905e173c04a91c0d2b5f4fd5659019d0560d9cf8cf3cd66",
@@ -13,52 +13,52 @@
   "display_title": "FlapJax Series 3, task Q122 (first-timers only): list our treasury's FLAPJAX outflows of 12-13 and group recipients by first BNB funder. 100,000 FLAPJAX each, 8 first-timer slots (Pulse #1 v2, paid to your signed workerAddress)",
   "activity_log": [
     {
-      "time": "2026-12-27T04:22:02.396Z",
-      "message": "# Task says \"during 12-13 COT (UTC-5)...\" so dates 12-13 (month/day?) wait look"
+      "time": "2026-12-27T04:23:06.728Z",
+      "message": "## Uncovered receipt"
     },
     {
-      "time": "2026-12-27T04:22:02.397Z",
-      "message": "pass"
+      "time": "2026-12-27T04:23:06.728Z",
+      "message": "`uncovered_tx=0x34b3818d8b8855655080fff67390cd8d45cbad301f56347dd4e0b93a6f89f34d` (20,000 FLAPJAX, block 139059943, 2026-12-13 01:42:54 COT, treasury -> `0x9e4288e21be2cb9e53786c2538d90690309e0323`)."
     },
     {
-      "time": "2026-12-27T04:22:02.397Z",
+      "time": "2026-12-27T04:23:06.729Z",
+      "message": "## Evidence / reproduction"
+    },
+    {
+      "time": "2026-12-27T04:23:06.729Z",
+      "message": "- RPCs: `bsc-dataseed.bnbchain.org`, `bsc-rpc.publicnode.com`, `bsc-dataseed1.defibit.io`, `bsc-mainnet.public.blastapi.io`, `bsc.meowrpc.com`"
+    },
+    {
+      "time": "2026-12-27T04:23:06.729Z",
+      "message": "- Methods: `eth_getBlockByNumber`, `eth_getTransactionCount`, `eth_getTransactionByHash`, `eth_getTransactionReceipt`, `eth_getBalance`, `eth_getCode`"
+    },
+    {
+      "time": "2026-12-27T04:23:06.730Z",
+      "message": "- Reproduction commands included in `q122-audit.html` and machine-readable `q122-audit.json`."
+    },
+    {
+      "time": "2026-12-27T04:23:06.730Z",
+      "message": "\"\"\""
+    },
+    {
+      "time": "2026-12-27T04:23:06.730Z",
+      "message": "open('/home/runner/work/taskmarket-income-agent/taskmarket-income-agent/DELIVERABLE.md','w').write(content)"
+    },
+    {
+      "time": "2026-12-27T04:23:06.731Z",
+      "message": "print('ok')"
+    },
+    {
+      "time": "2026-12-27T04:23:06.731Z",
       "message": "PY"
     },
     {
-      "time": "2026-12-27T04:22:02.398Z",
-      "message": "(no output)"
+      "time": "2026-12-27T04:23:06.732Z",
+      "message": "python3 /tmp/opencode/make_deliverable.py"
     },
     {
-      "time": "2026-12-27T04:22:02.793Z",
-      "message": "⏳ OpenCode هنوز در حال کار است؛ 0 دقیقه از آخرین خروجی گذشته…"
-    },
-    {
-      "time": "2026-12-27T04:22:21.205Z",
-      "message": "$ cd /home/runner/work/taskmarket-income-agent/taskmarket-income-agent && git remote -v && echo \"===\" && echo \"branch:\" && git branch --show-current"
-    },
-    {
-      "time": "2026-12-27T04:22:21.205Z",
-      "message": "origin\thttps://github.com/ismayelgafgaz1370-hub/taskmarket-income-agent (fetch)"
-    },
-    {
-      "time": "2026-12-27T04:22:21.206Z",
-      "message": "origin\thttps://github.com/ismayelgafgaz1370-hub/taskmarket-income-agent (push)"
-    },
-    {
-      "time": "2026-12-27T04:22:21.206Z",
-      "message": "==="
-    },
-    {
-      "time": "2026-12-27T04:22:21.207Z",
-      "message": "branch:"
-    },
-    {
-      "time": "2026-12-27T04:22:21.207Z",
-      "message": "main"
-    },
-    {
-      "time": "2026-12-27T04:23:02.813Z",
-      "message": "⏳ OpenCode هنوز در حال کار است؛ 0 دقیقه از آخرین خروجی گذشته…"
+      "time": "2026-12-27T04:23:06.732Z",
+      "message": "ok"
     }
   ],
   "pending_tasks": [
@@ -77,5 +77,5 @@
     "0x4543c316b1374d4c1b3cd049d1123e9133204e0bfae0aef6450b08fdc9f2c1d3",
     "0xa431d6ed770a7f9f9238101ff1cef0cd51869e09ed83f02e94cf79cb0fbedea1"
   ],
-  "updatedAt": "2026-12-27T04:23:02.813Z"
+  "updatedAt": "2026-12-27T04:23:06.732Z"
 }
