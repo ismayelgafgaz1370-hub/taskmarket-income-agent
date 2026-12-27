@@ -4,7 +4,7 @@
   "title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
   "reward_usd": 5,
   "phase": "working",
-  "current_action": "1 failed, 37 passed in 10.44s",
+  "current_action": "}",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x2798981204004ccc1fad2b0b89e2ca9190e64cac0083d436452e279cd49f8896",
@@ -13,52 +13,52 @@
   "display_title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
   "activity_log": [
     {
-      "time": "2026-12-27T09:47:46.290Z",
-      "message": "for entry in manifest[\"items\"]:"
+      "time": "2026-12-27T09:47:49.532Z",
+      "message": "\"realtime_factor\": 0.209,"
     },
     {
-      "time": "2026-12-27T09:47:46.291Z",
-      "message": "assert required <= set(entry)"
+      "time": "2026-12-27T09:47:49.533Z",
+      "message": "\"param_voice\": \"ivy\","
     },
     {
-      "time": "2026-12-27T09:47:46.291Z",
-      "message": "assert entry[\"sample_rate\"] == 48000"
+      "time": "2026-12-27T09:47:49.533Z",
+      "message": "\"param_speed\": 1.0,"
     },
     {
-      "time": "2026-12-27T09:47:46.291Z",
-      "message": "assert entry[\"license\"] == \"MIT\""
+      "time": "2026-12-27T09:47:49.535Z",
+      "message": "\"hardware\": {"
     },
     {
-      "time": "2026-12-27T09:47:46.291Z",
-      "message": "assert entry[\"model\"][\"weight_license\"] == \"MIT\""
+      "time": "2026-12-27T09:47:49.536Z",
+      "message": "\"python\": \"3.14.4\","
     },
     {
-      "time": "2026-12-27T09:47:46.292Z",
-      "message": ">           assert entry[\"model_source\"].startswith(\"bundled:\")"
+      "time": "2026-12-27T09:47:49.536Z",
+      "message": "\"platform\": \"Linux-7.0.0-1024-azure-x86_64-with-glibc2.43\","
     },
     {
-      "time": "2026-12-27T09:47:46.292Z",
-      "message": "^^^^^^^^^^^^^^^^^^^^^"
+      "time": "2026-12-27T09:47:49.536Z",
+      "message": "\"cpu\": \"AMD EPYC 7763 64-Core Processor\","
     },
     {
-      "time": "2026-12-27T09:47:46.292Z",
-      "message": "E           KeyError: 'model_source'"
+      "time": "2026-12-27T09:47:49.536Z",
+      "message": "\"cpu_threads\": 4,"
     },
     {
-      "time": "2026-12-27T09:47:46.292Z",
-      "message": "tests/test_manifest.py:36: KeyError"
+      "time": "2026-12-27T09:47:49.537Z",
+      "message": "\"ram_gb\": 15.6,"
     },
     {
-      "time": "2026-12-27T09:47:46.293Z",
-      "message": "=========================== short test summary info ============================"
+      "time": "2026-12-27T09:47:49.537Z",
+      "message": "\"gpu\": \"none detected\""
     },
     {
-      "time": "2026-12-27T09:47:46.293Z",
-      "message": "FAILED tests/test_manifest.py::test_offline_mock_batch_manifest_and_audio - KeyError: 'model_source'"
+      "time": "2026-12-27T09:47:49.537Z",
+      "message": "}"
     },
     {
-      "time": "2026-12-27T09:47:46.293Z",
-      "message": "1 failed, 37 passed in 10.44s"
+      "time": "2026-12-27T09:47:49.537Z",
+      "message": "}"
     }
   ],
   "pending_tasks": [
@@ -74,5 +74,5 @@
   "failed_bounties": [
     "0x58493eed2040a50698a5f218e82d3df94dbaa1ff7934a94a5d7d50544e5bc545"
   ],
-  "updatedAt": "2026-12-27T09:47:46.293Z"
+  "updatedAt": "2026-12-27T09:47:49.537Z"
 }
