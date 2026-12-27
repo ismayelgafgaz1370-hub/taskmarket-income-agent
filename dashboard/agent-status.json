@@ -4,7 +4,7 @@
   "title": "FlapJax Series 3, task Q122 (first-timers only): list our treasury's FLAPJAX outflows of 12-13 and group recipients by first BNB funder. 100,000 FLAPJAX each, 8 first-timer slots (Pulse #1 v2, paid to your signed workerAddress)",
   "reward_usd": 1,
   "phase": "working",
-  "current_action": "https://bsc.drpc.org (138854476, 138854477) {'message': 'Unknown state. First available state is 1', 'code': 27} 0",
+  "current_action": "https://bsc.drpc.org 141847152 2026-12-27 19:19:29+00:00 old: {'message': 'You reached Public endpoint rate limit, please upgrade to paid plan', 'code': 15}",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0xf70cfad4fb56806f2905e173c04a91c0d2b5f4fd5659019d0560d9cf8cf3cd66",
@@ -13,52 +13,52 @@
   "display_title": "FlapJax Series 3, task Q122 (first-timers only): list our treasury's FLAPJAX outflows of 12-13 and group recipients by first BNB funder. 100,000 FLAPJAX each, 8 first-timer slots (Pulse #1 v2, paid to your signed workerAddress)",
   "activity_log": [
     {
-      "time": "2026-12-27T19:19:25.024Z",
-      "message": "r=requests.post(u,json={\"jsonrpc\":\"2.0\",\"method\":\"eth_getLogs\",\"params\":[q],\"id\":1},timeout=15).json()"
+      "time": "2026-12-27T19:19:30.140Z",
+      "message": "r=requests.post(u,json={\"jsonrpc\":\"2.0\",\"method\":\"eth_blockNumber\",\"params\":[],\"id\":1},timeout=15).json()"
     },
     {
-      "time": "2026-12-27T19:19:25.025Z",
-      "message": "print(u,rng, \"OK\" if \"result\" in r else r.get(\"error\"), len(r.get(\"result\",[])))"
+      "time": "2026-12-27T19:19:30.140Z",
+      "message": "b=int(r[\"result\"],16)"
     },
     {
-      "time": "2026-12-27T19:19:25.025Z",
-      "message": "except Exception as e: print(u,rng,\"ERR\",str(e)[:80])"
+      "time": "2026-12-27T19:19:30.140Z",
+      "message": "rb=requests.post(u,json={\"jsonrpc\":\"2.0\",\"method\":\"eth_getBlockByNumber\",\"params\":[hex(b),False],\"id\":1},timeout=15).json()"
     },
     {
-      "time": "2026-12-27T19:19:25.025Z",
+      "time": "2026-12-27T19:19:30.140Z",
+      "message": "rb2=requests.post(u,json={\"jsonrpc\":\"2.0\",\"method\":\"eth_getBlockByNumber\",\"params\":[hex(138854476),False],\"id\":1},timeout=15).json()"
+    },
+    {
+      "time": "2026-12-27T19:19:30.141Z",
+      "message": "ts=rb.get(\"result\",{}).get(\"timestamp\")"
+    },
+    {
+      "time": "2026-12-27T19:19:30.141Z",
+      "message": "print(u,b,datetime.datetime.fromtimestamp(int(ts,16),datetime.timezone.utc) if ts else rb, \"old:\", rb2.get(\"result\",{}).get(\"timestamp\") or rb2.get(\"error\"))"
+    },
+    {
+      "time": "2026-12-27T19:19:30.141Z",
+      "message": "except Exception as e: print(u,\"ERR\",str(e)[:100])"
+    },
+    {
+      "time": "2026-12-27T19:19:30.142Z",
       "message": "EOF"
     },
     {
-      "time": "2026-12-27T19:19:25.026Z",
-      "message": "https://bsc-dataseed.binance.org/ (141846000, 141846010) {'code': -32005, 'message': 'limit exceeded'} 0"
+      "time": "2026-12-27T19:19:30.142Z",
+      "message": "https://bsc-dataseed.binance.org/ 141847149 2026-12-27 19:19:28+00:00 old: 0x6b1cd4d0"
     },
     {
-      "time": "2026-12-27T19:19:25.026Z",
-      "message": "https://bsc-dataseed.binance.org/ (138854476, 138854477) {'code': -32005, 'message': 'limit exceeded'} 0"
+      "time": "2026-12-27T19:19:30.142Z",
+      "message": "https://1rpc.io/bnb ERR 'NoneType' object has no attribute 'get'"
     },
     {
-      "time": "2026-12-27T19:19:25.026Z",
-      "message": "https://1rpc.io/bnb (141846000, 141846010) OK 0"
+      "time": "2026-12-27T19:19:30.151Z",
+      "message": "https://bsc-rpc.publicnode.com 141847151 2026-12-27 19:19:29+00:00 old: 0x6b1cd4d0"
     },
     {
-      "time": "2026-12-27T19:19:25.026Z",
-      "message": "https://1rpc.io/bnb (138854476, 138854477) {'code': -32000, 'message': 'header not found'} 0"
-    },
-    {
-      "time": "2026-12-27T19:19:25.027Z",
-      "message": "https://bsc-rpc.publicnode.com (141846000, 141846010) OK 0"
-    },
-    {
-      "time": "2026-12-27T19:19:25.027Z",
-      "message": "https://bsc-rpc.publicnode.com (138854476, 138854477) {'code': -32602, 'message': 'Archive requests require a personal token. Get one at: https://www.allnodes.com/publicnode'} 0"
-    },
-    {
-      "time": "2026-12-27T19:19:25.027Z",
-      "message": "https://bsc.drpc.org (141846000, 141846010) OK 0"
-    },
-    {
-      "time": "2026-12-27T19:19:25.027Z",
-      "message": "https://bsc.drpc.org (138854476, 138854477) {'message': 'Unknown state. First available state is 1', 'code': 27} 0"
+      "time": "2026-12-27T19:19:30.152Z",
+      "message": "https://bsc.drpc.org 141847152 2026-12-27 19:19:29+00:00 old: {'message': 'You reached Public endpoint rate limit, please upgrade to paid plan', 'code': 15}"
     }
   ],
   "pending_tasks": [
@@ -105,5 +105,5 @@
     "0x4543c316b1374d4c1b3cd049d1123e9133204e0bfae0aef6450b08fdc9f2c1d3",
     "0xa431d6ed770a7f9f9238101ff1cef0cd51869e09ed83f02e94cf79cb0fbedea1"
   ],
-  "updatedAt": "2026-12-27T19:19:25.027Z"
+  "updatedAt": "2026-12-27T19:19:30.152Z"
 }
