@@ -4,7 +4,7 @@
   "title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
   "reward_usd": 5,
   "phase": "working",
-  "current_action": "voices/zm_yunyang.pt None",
+  "current_action": "config.json 44",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x2798981204004ccc1fad2b0b89e2ca9190e64cac0083d436452e279cd49f8896",
@@ -13,52 +13,52 @@
   "display_title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
   "activity_log": [
     {
-      "time": "2026-12-27T17:25:32.594Z",
-      "message": "voices/jm_kumo.pt None"
+      "time": "2026-12-27T17:25:42.075Z",
+      "message": "print(f, os.path.getsize(out))"
     },
     {
-      "time": "2026-12-27T17:25:32.595Z",
-      "message": "voices/pf_dora.pt None"
+      "time": "2026-12-27T17:25:42.076Z",
+      "message": "PY"
     },
     {
-      "time": "2026-12-27T17:25:32.595Z",
-      "message": "voices/pm_alex.pt None"
+      "time": "2026-12-27T17:25:42.076Z",
+      "message": "downloading onnx/model_quantized.onnx"
     },
     {
-      "time": "2026-12-27T17:25:32.595Z",
-      "message": "voices/pm_santa.pt None"
+      "time": "2026-12-27T17:25:42.077Z",
+      "message": "onnx/model_quantized.onnx 92361116"
     },
     {
-      "time": "2026-12-27T17:25:32.596Z",
-      "message": "voices/zf_xiaobei.pt None"
+      "time": "2026-12-27T17:25:42.077Z",
+      "message": "downloading tokenizer.json"
     },
     {
-      "time": "2026-12-27T17:25:32.596Z",
-      "message": "voices/zf_xiaoni.pt None"
+      "time": "2026-12-27T17:25:42.077Z",
+      "message": "tokenizer.json 3497"
     },
     {
-      "time": "2026-12-27T17:25:32.597Z",
-      "message": "voices/zf_xiaoxiao.pt None"
+      "time": "2026-12-27T17:25:42.078Z",
+      "message": "downloading tokenizer_config.json"
     },
     {
-      "time": "2026-12-27T17:25:32.597Z",
-      "message": "voices/zf_xiaoyi.pt None"
+      "time": "2026-12-27T17:25:42.078Z",
+      "message": "tokenizer_config.json 113"
     },
     {
-      "time": "2026-12-27T17:25:32.597Z",
-      "message": "voices/zm_yunjian.pt None"
+      "time": "2026-12-27T17:25:42.078Z",
+      "message": "downloading voices/af_heart.bin"
     },
     {
-      "time": "2026-12-27T17:25:32.598Z",
-      "message": "voices/zm_yunxi.pt None"
+      "time": "2026-12-27T17:25:42.079Z",
+      "message": "voices/af_heart.bin 522240"
     },
     {
-      "time": "2026-12-27T17:25:32.598Z",
-      "message": "voices/zm_yunxia.pt None"
+      "time": "2026-12-27T17:25:42.079Z",
+      "message": "downloading config.json"
     },
     {
-      "time": "2026-12-27T17:25:32.599Z",
-      "message": "voices/zm_yunyang.pt None"
+      "time": "2026-12-27T17:25:42.080Z",
+      "message": "config.json 44"
     }
   ],
   "pending_tasks": [
@@ -81,5 +81,5 @@
   "failed_bounties": [
     "0x58493eed2040a50698a5f218e82d3df94dbaa1ff7934a94a5d7d50544e5bc545"
   ],
-  "updatedAt": "2026-12-27T17:25:32.599Z"
+  "updatedAt": "2026-12-27T17:25:42.080Z"
 }
