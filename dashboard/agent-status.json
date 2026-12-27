@@ -3,27 +3,15 @@
   "mode": "bounty",
   "title": "Do one ten-minute job for a company run by an AI agent.",
   "reward_usd": 0.25,
-  "phase": "working",
-  "current_action": "⏳ OpenCode هنوز در حال کار است؛ 19 دقیقه از آخرین خروجی گذشته…",
-  "stage": "building",
-  "stage_fa": "در حال ساخت راه‌حل…",
+  "phase": "failed",
+  "current_action": "⏭️ این بونتی قابل تکمیل نبود؛ از صف مایمانی ۲ خارج شد و بونتی بعدی بررسی می‌شود.",
+  "stage": "execution_error",
+  "stage_fa": "اجرای تسک با خطا متوقف شد",
   "task_id": "0x6406f2d10390a3a4124b0a508f95d036489addd677daad811e79a55995a8204c",
   "bounty_title": "Do one ten-minute job for a company run by an AI agent.",
   "task_title": "Do one ten-minute job for a company run by an AI agent.",
   "display_title": "Do one ten-minute job for a company run by an AI agent.",
   "activity_log": [
-    {
-      "time": "2026-12-27T07:38:18.462Z",
-      "message": "⏳ OpenCode هنوز در حال کار است؛ 8 دقیقه از آخرین خروجی گذشته…"
-    },
-    {
-      "time": "2026-12-27T07:39:18.491Z",
-      "message": "⏳ OpenCode هنوز در حال کار است؛ 9 دقیقه از آخرین خروجی گذشته…"
-    },
-    {
-      "time": "2026-12-27T07:40:18.521Z",
-      "message": "⏳ OpenCode هنوز در حال کار است؛ 10 دقیقه از آخرین خروجی گذشته…"
-    },
     {
       "time": "2026-12-27T07:41:18.550Z",
       "message": "⏳ OpenCode هنوز در حال کار است؛ 11 دقیقه از آخرین خروجی گذشته…"
@@ -59,6 +47,18 @@
     {
       "time": "2026-12-27T07:49:18.753Z",
       "message": "⏳ OpenCode هنوز در حال کار است؛ 19 دقیقه از آخرین خروجی گذشته…"
+    },
+    {
+      "time": "2026-12-27T07:49:48.818Z",
+      "message": "⏭️ بیش از ۲۰ دقیقه هیچ خروجی از OpenCode دریافت نشد؛ این بونتی گیر کرده، متوقف و از صف رد می‌شود."
+    },
+    {
+      "time": "2026-12-27T07:49:48.841Z",
+      "message": "❌ OpenCode با خطا/خروجی ناقص متوقف شد؛ ارسال انجام نمی‌شود."
+    },
+    {
+      "time": "2026-12-27T07:49:48.843Z",
+      "message": "⏭️ این بونتی قابل تکمیل نبود؛ از صف مایمانی ۲ خارج شد و بونتی بعدی بررسی می‌شود."
     }
   ],
   "pending_tasks": [
@@ -79,7 +79,8 @@
     "0xf70cfad4fb56806f2905e173c04a91c0d2b5f4fd5659019d0560d9cf8cf3cd66",
     "0x857433db869bfe51e84e97d37a6c7f20433711202d907d99590c4ea466692af8",
     "0x7c5278a4143a838ed0c2f46a010c9c34a6d02c72f36c945185a5430a884bffc6",
-    "0x2db50e75c4fdad0e84ee9438d83836207088c58df00ebeab11b3ce3d03d1d35a"
+    "0x2db50e75c4fdad0e84ee9438d83836207088c58df00ebeab11b3ce3d03d1d35a",
+    "0x6406f2d10390a3a4124b0a508f95d036489addd677daad811e79a55995a8204c"
   ],
-  "updatedAt": "2026-12-27T07:49:18.753Z"
+  "updatedAt": "2026-12-27T07:49:48.843Z"
 }
