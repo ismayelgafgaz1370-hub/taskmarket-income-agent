@@ -4,7 +4,7 @@
   "title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
   "reward_usd": 5,
   "phase": "working",
-  "current_action": "Wrote file successfully.",
+  "current_action": "-rw-r--r--  1 runner runner  1848 Dec 27 09:48 OptimAI-Voice-NOTICE.txt",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x2798981204004ccc1fad2b0b89e2ca9190e64cac0083d436452e279cd49f8896",
@@ -12,42 +12,6 @@
   "task_title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
   "display_title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
   "activity_log": [
-    {
-      "time": "2026-12-27T09:48:12.862Z",
-      "message": "-rw-r--r-- 1 runner runner     4163 Dec 27 09:32 README.md"
-    },
-    {
-      "time": "2026-12-27T09:48:12.863Z",
-      "message": "drwxr-xr-x 2 runner runner     4096 Dec 27 09:36 __pycache__"
-    },
-    {
-      "time": "2026-12-27T09:48:12.863Z",
-      "message": "-rw-r--r-- 1 runner runner  3618488 Dec 27 09:32 cmudict.dict"
-    },
-    {
-      "time": "2026-12-27T09:48:12.863Z",
-      "message": "-rw-r--r-- 1 runner runner     4618 Dec 27 09:36 example.py"
-    },
-    {
-      "time": "2026-12-27T09:48:12.863Z",
-      "message": "-rw-r--r-- 1 runner runner 18261413 Dec 27 09:32 flow.onnx"
-    },
-    {
-      "time": "2026-12-27T09:48:12.864Z",
-      "message": "-rw-r--r-- 1 runner runner 17998580 Dec 27 09:32 sound.onnx"
-    },
-    {
-      "time": "2026-12-27T09:48:12.864Z",
-      "message": "-rw-r--r-- 1 runner runner  6831160 Dec 27 09:32 text.onnx"
-    },
-    {
-      "time": "2026-12-27T09:48:12.864Z",
-      "message": "-rw-r--r-- 1 runner runner      921 Dec 27 09:32 voice.json"
-    },
-    {
-      "time": "2026-12-27T09:48:15.223Z",
-      "message": "⏳ OpenCode هنوز در حال اجراست؛ 0 دقیقه از آخرین خروجی گذشته…"
-    },
     {
       "time": "2026-12-27T09:48:17.342Z",
       "message": "→ Read /home/runner/work/taskmarket-income-agent/taskmarket-income-agent/audio-suite/local_audio_suite/adapters/optimai.py"
@@ -59,6 +23,42 @@
     {
       "time": "2026-12-27T09:48:26.316Z",
       "message": "Wrote file successfully."
+    },
+    {
+      "time": "2026-12-27T09:48:30.413Z",
+      "message": "$ cp audio-suite/.cache/models/optimai-voice-edge/LICENSE audio-suite/LICENSES/OptimAI-APACHE-2.0.txt && cp audio-suite/.cache/models/optimai-voice-edge/NOTICE.txt audio-suite/LICENSES/OptimAI-Voice-NOTICE.txt && cp audio-suite/.cache/models/optimai-sound-edge/NOTICE.txt audio-suite/LICENSES/OptimAI-Sound-NOTICE.txt && cp audio-suite/.cache/models/optimai-voice-edge/LICENSE-cmudict.txt audio-suite/LICENSES/CMUdict-LICENSE.txt && ls -la audio-suite/LICENSES"
+    },
+    {
+      "time": "2026-12-27T09:48:30.414Z",
+      "message": "total 36"
+    },
+    {
+      "time": "2026-12-27T09:48:30.414Z",
+      "message": "drwxr-xr-x  2 runner runner  4096 Dec 27 09:48 ."
+    },
+    {
+      "time": "2026-12-27T09:48:30.414Z",
+      "message": "drwxr-xr-x 10 runner runner  4096 Dec 27 09:46 .."
+    },
+    {
+      "time": "2026-12-27T09:48:30.415Z",
+      "message": "-rw-r--r--  1 runner runner  1754 Dec 27 09:48 CMUdict-LICENSE.txt"
+    },
+    {
+      "time": "2026-12-27T09:48:30.415Z",
+      "message": "-rw-r--r--  1 runner runner  1424 Dec 27 09:48 MIT-LICENSE.txt"
+    },
+    {
+      "time": "2026-12-27T09:48:30.415Z",
+      "message": "-rw-r--r--  1 runner runner 11358 Dec 27 09:48 OptimAI-APACHE-2.0.txt"
+    },
+    {
+      "time": "2026-12-27T09:48:30.415Z",
+      "message": "-rw-r--r--  1 runner runner   829 Dec 27 09:48 OptimAI-Sound-NOTICE.txt"
+    },
+    {
+      "time": "2026-12-27T09:48:30.416Z",
+      "message": "-rw-r--r--  1 runner runner  1848 Dec 27 09:48 OptimAI-Voice-NOTICE.txt"
     }
   ],
   "pending_tasks": [
@@ -74,5 +74,5 @@
   "failed_bounties": [
     "0x58493eed2040a50698a5f218e82d3df94dbaa1ff7934a94a5d7d50544e5bc545"
   ],
-  "updatedAt": "2026-12-27T09:48:26.316Z"
+  "updatedAt": "2026-12-27T09:48:30.416Z"
 }
