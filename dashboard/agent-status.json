@@ -4,7 +4,7 @@
   "title": "😂 Recreate Your Favorite Meme with Myceli",
   "reward_usd": 5,
   "phase": "working",
-  "current_action": "[[[509.0, 965.0], [756.0, 965.0], [756.0, 981.0], [509.0, 981.0]], 'PROFILEICON EXAMPLES', '0.8526071934472947']",
+  "current_action": "⏳ OpenCode در حال اجراست؛ 0 دقیقه از آخرین خروجی گذشته…",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x58493eed2040a50698a5f218e82d3df94dbaa1ff7934a94a5d7d50544e5bc545",
@@ -12,10 +12,6 @@
   "task_title": "😂 Recreate Your Favorite Meme with Myceli",
   "display_title": "😂 Recreate Your Favorite Meme with Myceli",
   "activity_log": [
-    {
-      "time": "2026-12-27T17:11:36.756Z",
-      "message": "[[[796.0, 776.0], [864.0, 776.0], [864.0, 793.0], [796.0, 793.0]], 'BEARISH', '0.8571163639426231']"
-    },
     {
       "time": "2026-12-27T17:11:36.757Z",
       "message": "[[[1059.0, 776.0], [1123.0, 776.0], [1123.0, 793.0], [1059.0, 793.0]], 'SNEAKY', '0.7683512994221279']"
@@ -59,6 +55,10 @@
     {
       "time": "2026-12-27T17:11:36.761Z",
       "message": "[[[509.0, 965.0], [756.0, 965.0], [756.0, 981.0], [509.0, 981.0]], 'PROFILEICON EXAMPLES', '0.8526071934472947']"
+    },
+    {
+      "time": "2026-12-27T17:11:47.721Z",
+      "message": "⏳ OpenCode در حال اجراست؛ 0 دقیقه از آخرین خروجی گذشته…"
     }
   ],
   "pending_tasks": [
@@ -72,5 +72,5 @@
   ],
   "pending_count": 1,
   "failed_bounties": [],
-  "updatedAt": "2026-12-27T17:11:36.761Z"
+  "updatedAt": "2026-12-27T17:11:47.721Z"
 }
