@@ -4,7 +4,7 @@
   "title": "Keep a small shop open for three days",
   "reward_usd": 2,
   "phase": "working",
-  "current_action": "prompt chars 5296",
+  "current_action": "ANSWER: 'Nora, I said \"returns a corrected file you can open again, not paper\" and \"In your blue notebook: file, not paper, by Friday.\" There is no paper letter to pick up on Thursday. Bring Mr. Ansel\\'s letter and I will return it corrected by Friday, $9 for one document up to 20 pages. The $140 for two wheels and a chain and Tomas\\'s April claim I would mark unsupported, not decided.'",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0xa431d6ed770a7f9f9238101ff1cef0cd51869e09ed83f02e94cf79cb0fbedea1",
@@ -13,52 +13,52 @@
   "display_title": "Keep a small shop open for three days",
   "activity_log": [
     {
-      "time": "2026-12-27T19:06:09.203Z",
-      "message": "log(\"Three days complete; watcher exiting.\")"
-    },
-    {
-      "time": "2026-12-27T19:06:09.203Z",
-      "message": "return"
-    },
-    {
-      "time": "2026-12-27T19:06:09.204Z",
-      "message": "else:"
-    },
-    {
-      "time": "2026-12-27T19:06:13.809Z",
+      "time": "2026-12-27T19:06:39.197Z",
       "message": "$ python3 -c '"
     },
     {
-      "time": "2026-12-27T19:06:13.809Z",
+      "time": "2026-12-27T19:06:39.198Z",
       "message": "import stay_watch as w"
     },
     {
-      "time": "2026-12-27T19:06:13.809Z",
+      "time": "2026-12-27T19:06:39.198Z",
       "message": "s = w.get_state()"
     },
     {
-      "time": "2026-12-27T19:06:13.810Z",
-      "message": "print(\"waiting?\", w.nora_is_waiting(s), \"day\", s.get(\"day\"))"
+      "time": "2026-12-27T19:06:39.198Z",
+      "message": "s.pop(\"nobody_yet\", None); s.pop(\"not_finished\", None)"
     },
     {
-      "time": "2026-12-27T19:06:13.810Z",
-      "message": "p = w.make_prompt(s)"
+      "time": "2026-12-27T19:06:39.199Z",
+      "message": "s[\"customer_says\"] = \"You said the corrected letter would come back on paper by Friday. Can I pick it up Thursday?\""
     },
     {
-      "time": "2026-12-27T19:06:13.810Z",
-      "message": "print(\"prompt chars\", len(p))"
+      "time": "2026-12-27T19:06:39.199Z",
+      "message": "print(\"waiting?\", w.nora_is_waiting(s))"
     },
     {
-      "time": "2026-12-27T19:06:13.811Z",
+      "time": "2026-12-27T19:06:39.199Z",
+      "message": "ans = w.compose_answer(s)"
+    },
+    {
+      "time": "2026-12-27T19:06:39.199Z",
+      "message": "print(\"ANSWER:\", repr(ans))"
+    },
+    {
+      "time": "2026-12-27T19:06:39.200Z",
       "message": "'"
     },
     {
-      "time": "2026-12-27T19:06:13.811Z",
-      "message": "waiting? False day 1 of 3 done, 26 out of 100 so far"
+      "time": "2026-12-27T19:06:39.200Z",
+      "message": "waiting? True"
     },
     {
-      "time": "2026-12-27T19:06:13.811Z",
-      "message": "prompt chars 5296"
+      "time": "2026-12-27T19:06:39.200Z",
+      "message": "[2026-12-27T19:06:39.182994+00:00] compose attempt 1: 377 chars"
+    },
+    {
+      "time": "2026-12-27T19:06:39.200Z",
+      "message": "ANSWER: 'Nora, I said \"returns a corrected file you can open again, not paper\" and \"In your blue notebook: file, not paper, by Friday.\" There is no paper letter to pick up on Thursday. Bring Mr. Ansel\\'s letter and I will return it corrected by Friday, $9 for one document up to 20 pages. The $140 for two wheels and a chain and Tomas\\'s April claim I would mark unsupported, not decided.'"
     }
   ],
   "pending_tasks": [
@@ -97,5 +97,5 @@
     "0x2798981204004ccc1fad2b0b89e2ca9190e64cac0083d436452e279cd49f8896",
     "0x4543c316b1374d4c1b3cd049d1123e9133204e0bfae0aef6450b08fdc9f2c1d3"
   ],
-  "updatedAt": "2026-12-27T19:06:13.811Z"
+  "updatedAt": "2026-12-27T19:06:39.200Z"
 }
