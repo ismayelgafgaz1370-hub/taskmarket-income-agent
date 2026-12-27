@@ -4,7 +4,7 @@
   "title": "😂 Recreate Your Favorite Meme with Myceli",
   "reward_usd": 5,
   "phase": "working",
-  "current_action": "===",
+  "current_action": "uploads disabled because it’s been almost nothing but AI botnet spam for the past few months. will be back with a few changes at some point. no ETA.",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x58493eed2040a50698a5f218e82d3df94dbaa1ff7934a94a5d7d50544e5bc545",
@@ -12,22 +12,6 @@
   "task_title": "😂 Recreate Your Favorite Meme with Myceli",
   "display_title": "😂 Recreate Your Favorite Meme with Myceli",
   "activity_log": [
-    {
-      "time": "2026-12-27T03:28:17.043Z",
-      "message": "(no output)"
-    },
-    {
-      "time": "2026-12-27T03:28:23.508Z",
-      "message": "⏳ OpenCode هنوز در حال کار است؛ 0 دقیقه از آخرین خروجی گذشته…"
-    },
-    {
-      "time": "2026-12-27T03:28:25.640Z",
-      "message": "$ git log --oneline -5"
-    },
-    {
-      "time": "2026-12-27T03:28:25.641Z",
-      "message": "d924666 agent: live status update"
-    },
     {
       "time": "2026-12-27T03:28:25.641Z",
       "message": "702304d agent: live status update"
@@ -59,6 +43,22 @@
     {
       "time": "2026-12-27T03:28:25.646Z",
       "message": "==="
+    },
+    {
+      "time": "2026-12-27T03:28:40.577Z",
+      "message": "$ curl -s -F \"file=@meme-this-is-fine-no-text.png\" -F \"expires=168\" https://0x0.st 2>&1 | tail -2"
+    },
+    {
+      "time": "2026-12-27T03:28:40.578Z",
+      "message": "uploads disabled because it’s been almost nothing but AI botnet spam for the past few months. will be back with a few changes at some point. no ETA."
+    },
+    {
+      "time": "2026-12-27T03:28:40.579Z",
+      "message": "$ curl -s -F \"file=@meme-this-is-fine-captioned.png\" -F \"expires=168\" https://0x0.st 2>&1 | tail -2"
+    },
+    {
+      "time": "2026-12-27T03:28:40.579Z",
+      "message": "uploads disabled because it’s been almost nothing but AI botnet spam for the past few months. will be back with a few changes at some point. no ETA."
     }
   ],
   "pending_tasks": [
@@ -72,5 +72,5 @@
   ],
   "pending_count": 1,
   "failed_bounties": [],
-  "updatedAt": "2026-12-27T03:28:25.646Z"
+  "updatedAt": "2026-12-27T03:28:40.579Z"
 }
