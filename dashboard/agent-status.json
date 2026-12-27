@@ -4,7 +4,7 @@
   "title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
   "reward_usd": 5,
   "phase": "working",
-  "current_action": "⏳ OpenCode در حال اجراست؛ 0 دقیقه از آخرین خروجی گذشته…",
+  "current_action": "models/gansynth/all_instruments.zip 182534204",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x2798981204004ccc1fad2b0b89e2ca9190e64cac0083d436452e279cd49f8896",
@@ -13,52 +13,52 @@
   "display_title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
   "activity_log": [
     {
-      "time": "2026-12-27T17:27:15.362Z",
-      "message": "ids=np.array([[v[c] for c in p if c in v]],dtype=np.int64)"
+      "time": "2026-12-27T17:27:27.657Z",
+      "message": "d=json.load(urllib.request.urlopen(url,timeout=15))"
     },
     {
-      "time": "2026-12-27T17:27:15.362Z",
-      "message": "style=np.fromfile('/tmp/opencode/kokoro/voices_af_heart.bin',dtype=np.float32).reshape(-1,256).mean(axis=0).astype(np.float32)[None,:]"
+      "time": "2026-12-27T17:27:27.657Z",
+      "message": "print('===',p,'prefixes',d.get('prefixes'))"
     },
     {
-      "time": "2026-12-27T17:27:15.362Z",
-      "message": "s=ort.InferenceSession('/tmp/opencode/kokoro/onnx_model_quantized.onnx',providers=['CPUExecutionProvider'])"
+      "time": "2026-12-27T17:27:27.658Z",
+      "message": "for it in d.get('items',[])[:20]: print(' ',it['name'],it.get('size'))"
     },
     {
-      "time": "2026-12-27T17:27:15.363Z",
-      "message": "t0=time.perf_counter()"
-    },
-    {
-      "time": "2026-12-27T17:27:15.363Z",
-      "message": "w=s.run(None,{'input_ids':ids,'style':style,'speed':np.array([1.0],dtype=np.float32)})[0][0]"
-    },
-    {
-      "time": "2026-12-27T17:27:15.363Z",
-      "message": "dt=time.perf_counter()-t0"
-    },
-    {
-      "time": "2026-12-27T17:27:15.364Z",
-      "message": "print('waveform',w.shape,'duration',len(w)/24000,'rtf',dt/(len(w)/24000),'rms',np.sqrt(np.mean(w**2)),'peak',np.max(np.abs(w)))"
-    },
-    {
-      "time": "2026-12-27T17:27:15.364Z",
+      "time": "2026-12-27T17:27:27.659Z",
       "message": "PY"
     },
     {
-      "time": "2026-12-27T17:27:15.364Z",
-      "message": "2026-12-27 17:27:12.720200064 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at \"/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171\" because filename \"5620e0c7-8062-4dce-aeb7-520c7ef76171\" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+"
+      "time": "2026-12-27T17:27:27.660Z",
+      "message": "=== models/music_vae/ prefixes ['models/music_vae/checkpoints/', 'models/music_vae/groovae_colab/']"
     },
     {
-      "time": "2026-12-27T17:27:15.365Z",
-      "message": "phonemes: 'həlˈO wˈɛlkəm tu ðə lˈOkəl ˈɔdiO swˈit'"
+      "time": "2026-12-27T17:27:27.661Z",
+      "message": "models/music_vae/ 0"
     },
     {
-      "time": "2026-12-27T17:27:15.365Z",
-      "message": "waveform (76800,) duration 3.2 rtf 0.5716125193749377 rms 0.07275542 peak 0.5362938"
+      "time": "2026-12-27T17:27:27.661Z",
+      "message": "=== models/music_transformer/ prefixes ['models/music_transformer/checkpoints/', 'models/music_transformer/primers/']"
     },
     {
-      "time": "2026-12-27T17:27:17.727Z",
-      "message": "⏳ OpenCode در حال اجراست؛ 0 دقیقه از آخرین خروجی گذشته…"
+      "time": "2026-12-27T17:27:27.662Z",
+      "message": "models/music_transformer/ 11"
+    },
+    {
+      "time": "2026-12-27T17:27:27.662Z",
+      "message": "=== models/gansynth/ prefixes ['models/gansynth/acoustic_only/']"
+    },
+    {
+      "time": "2026-12-27T17:27:27.663Z",
+      "message": "models/gansynth/ 11"
+    },
+    {
+      "time": "2026-12-27T17:27:27.664Z",
+      "message": "models/gansynth/acoustic_only.zip 182303666"
+    },
+    {
+      "time": "2026-12-27T17:27:27.664Z",
+      "message": "models/gansynth/all_instruments.zip 182534204"
     }
   ],
   "pending_tasks": [
@@ -81,5 +81,5 @@
   "failed_bounties": [
     "0x58493eed2040a50698a5f218e82d3df94dbaa1ff7934a94a5d7d50544e5bc545"
   ],
-  "updatedAt": "2026-12-27T17:27:17.727Z"
+  "updatedAt": "2026-12-27T17:27:27.664Z"
 }
