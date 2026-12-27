@@ -18,6 +18,19 @@ const BLOCKED_BOUNTY_TITLE = "Build a Mobile Open-World Game Prototype (GTA-Styl
 const WORK_ROOT = join(tmpdir(), "maymani2-work");
 const STATE_FILE = join(WORK_ROOT, "state.json");
 const DASHBOARD_STATE_FILE = join(process.cwd(), "dashboard", "agent-status.json");
+// The wallet key is already written to the protected keystore file by the setup step.
+// Never pass its base64 secret (or other credentials) to untrusted task-generated code.
+delete process.env.TASKMARKET_KEYSTORE_B64;
+
+function safeAgentEnv() {
+  const env = {};
+  const secretName = /(?:TOKEN|SECRET|PASSWORD|PRIVATE_KEY|KEYSTORE|CREDENTIAL|API_KEY|AUTH)/i;
+  for (const [key, value] of Object.entries(process.env)) {
+    if (!secretName.test(key)) env[key] = value;
+  }
+  return env;
+}
+
 let pendingRef = new Map();
 let activityLog = [];
 // Bounties that failed after being selected are persisted in dashboard state so a
@@ -312,7 +325,7 @@ Rules:
       cwd: workDir,
       stdio: ["ignore", "pipe", "pipe"],
       detached: process.platform !== "win32",
-      env: { ...process.env, CI: "1", OPENCODE_NONINTERACTIVE: "1" }
+      env: { ...safeAgentEnv(), CI: "1", OPENCODE_NONINTERACTIVE: "1" }
     });
     let buffer = "";
     let output = "";
@@ -380,7 +393,7 @@ Rules:
       reportActivity("🛠️ کتابخانه Python «" + packageName + "» پیدا نشد؛ نصب خودکار و ادامه کار…", { taskId: task.id, mode: task.mode, title: taskTitle(task), reward_usd: taskReward(task) });
       try {
         execFileSync("python3", ["-m", "pip", "install", "--user", "--quiet", packageName], {
-          cwd: workDir, env: process.env, stdio: "pipe", maxBuffer: 4 * 1024 * 1024,
+          cwd: workDir, env: safeAgentEnv(), stdio: "pipe", maxBuffer: 4 * 1024 * 1024,
           timeout: 120_000, killSignal: "SIGTERM"
         });
         reportActivity("✅ کتابخانه «" + packageName + "» نصب شد؛ اجرای بونتی دوباره شروع می‌شود.", { taskId: task.id, mode: task.mode, title: taskTitle(task), reward_usd: taskReward(task) });
