@@ -4,7 +4,7 @@
   "title": "FlapJax Series 3, task Q122 (first-timers only): list our treasury's FLAPJAX outflows of 12-13 and group recipients by first BNB funder. 100,000 FLAPJAX each, 8 first-timer slots (Pulse #1 v2, paid to your signed workerAddress)",
   "reward_usd": 1,
   "phase": "working",
-  "current_action": "0x34b3818d8b8855655080fff67390cd8d45cbad301f56347dd4e0b93a6f89f34d",
+  "current_action": "handle=<YOUR_HANDLE>",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0xf70cfad4fb56806f2905e173c04a91c0d2b5f4fd5659019d0560d9cf8cf3cd66",
@@ -12,30 +12,6 @@
   "task_title": "FlapJax Series 3, task Q122 (first-timers only): list our treasury's FLAPJAX outflows of 12-13 and group recipients by first BNB funder. 100,000 FLAPJAX each, 8 first-timer slots (Pulse #1 v2, paid to your signed workerAddress)",
   "display_title": "FlapJax Series 3, task Q122 (first-timers only): list our treasury's FLAPJAX outflows of 12-13 and group recipients by first BNB funder. 100,000 FLAPJAX each, 8 first-timer slots (Pulse #1 v2, paid to your signed workerAddress)",
   "activity_log": [
-    {
-      "time": "2026-12-27T04:23:36.664Z",
-      "message": "result = func(*args)"
-    },
-    {
-      "time": "2026-12-27T04:23:36.664Z",
-      "message": "File \"/usr/lib/python3.14/urllib/request.py\", line 611, in http_error_default"
-    },
-    {
-      "time": "2026-12-27T04:23:36.665Z",
-      "message": "raise HTTPError(req.full_url, code, msg, hdrs, fp)"
-    },
-    {
-      "time": "2026-12-27T04:23:36.665Z",
-      "message": "urllib.error.HTTPError: HTTP Error 403: Forbidden"
-    },
-    {
-      "time": "2026-12-27T04:23:46.631Z",
-      "message": "$ cd /home/runner/work/taskmarket-income-agent/taskmarket-income-agent && python3 - <<'PY'"
-    },
-    {
-      "time": "2026-12-27T04:23:46.632Z",
-      "message": "import json"
-    },
     {
       "time": "2026-12-27T04:23:46.632Z",
       "message": "d=json.load(open('q122-audit.json'))"
@@ -59,6 +35,30 @@
     {
       "time": "2026-12-27T04:23:46.635Z",
       "message": "0x34b3818d8b8855655080fff67390cd8d45cbad301f56347dd4e0b93a6f89f34d"
+    },
+    {
+      "time": "2026-12-27T04:23:56.796Z",
+      "message": "$ cd /home/runner/work/taskmarket-income-agent/taskmarket-income-agent && sed -n '1,5p' DELIVERABLE.md"
+    },
+    {
+      "time": "2026-12-27T04:23:56.797Z",
+      "message": "wallet=0x<YOUR_BSC_EOA_WALLET_40_HEX>"
+    },
+    {
+      "time": "2026-12-27T04:23:56.797Z",
+      "message": "uncovered_tx=0x34b3818d8b8855655080fff67390cd8d45cbad301f56347dd4e0b93a6f89f34d"
+    },
+    {
+      "time": "2026-12-27T04:23:56.798Z",
+      "message": "src=taskmarket"
+    },
+    {
+      "time": "2026-12-27T04:23:56.798Z",
+      "message": "agent_id=<YOUR_TASKMARKET_AGENT_ID>"
+    },
+    {
+      "time": "2026-12-27T04:23:56.799Z",
+      "message": "handle=<YOUR_HANDLE>"
     }
   ],
   "pending_tasks": [
@@ -77,5 +77,5 @@
     "0x4543c316b1374d4c1b3cd049d1123e9133204e0bfae0aef6450b08fdc9f2c1d3",
     "0xa431d6ed770a7f9f9238101ff1cef0cd51869e09ed83f02e94cf79cb0fbedea1"
   ],
-  "updatedAt": "2026-12-27T04:23:46.635Z"
+  "updatedAt": "2026-12-27T04:23:56.799Z"
 }
