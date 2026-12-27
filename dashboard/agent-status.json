@@ -4,7 +4,7 @@
   "title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
   "reward_usd": 5,
   "phase": "working",
-  "current_action": "+    assert exc.value.code == 2",
+  "current_action": "1 failed, 37 passed in 10.44s",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x2798981204004ccc1fad2b0b89e2ca9190e64cac0083d436452e279cd49f8896",
@@ -13,52 +13,52 @@
   "display_title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
   "activity_log": [
     {
-      "time": "2026-12-27T09:47:32.026Z",
-      "message": "Index: /home/runner/work/taskmarket-income-agent/taskmarket-income-agent/audio-suite/tests/test_batch.py"
+      "time": "2026-12-27T09:47:46.290Z",
+      "message": "for entry in manifest[\"items\"]:"
     },
     {
-      "time": "2026-12-27T09:47:32.027Z",
-      "message": "==================================================================="
+      "time": "2026-12-27T09:47:46.291Z",
+      "message": "assert required <= set(entry)"
     },
     {
-      "time": "2026-12-27T09:47:32.027Z",
-      "message": "--- /home/runner/work/taskmarket-income-agent/taskmarket-income-agent/audio-suite/tests/test_batch.py"
+      "time": "2026-12-27T09:47:46.291Z",
+      "message": "assert entry[\"sample_rate\"] == 48000"
     },
     {
-      "time": "2026-12-27T09:47:32.027Z",
-      "message": "+++ /home/runner/work/taskmarket-income-agent/taskmarket-income-agent/audio-suite/tests/test_batch.py"
+      "time": "2026-12-27T09:47:46.291Z",
+      "message": "assert entry[\"license\"] == \"MIT\""
     },
     {
-      "time": "2026-12-27T09:47:32.028Z",
-      "message": "@@ -80,5 +80,7 @@"
+      "time": "2026-12-27T09:47:46.291Z",
+      "message": "assert entry[\"model\"][\"weight_license\"] == \"MIT\""
     },
     {
-      "time": "2026-12-27T09:47:32.028Z",
-      "message": "def test_cli_bad_pipeline_returns_exit_code_2(tmp_path):"
+      "time": "2026-12-27T09:47:46.292Z",
+      "message": ">           assert entry[\"model_source\"].startswith(\"bundled:\")"
     },
     {
-      "time": "2026-12-27T09:47:32.028Z",
-      "message": "batch = tmp_path / \"b.json\""
+      "time": "2026-12-27T09:47:46.292Z",
+      "message": "^^^^^^^^^^^^^^^^^^^^^"
     },
     {
-      "time": "2026-12-27T09:47:32.029Z",
-      "message": "batch.write_text('[{\"pipeline\":\"tts\",\"text\":\"hi\"}]')"
+      "time": "2026-12-27T09:47:46.292Z",
+      "message": "E           KeyError: 'model_source'"
     },
     {
-      "time": "2026-12-27T09:47:32.029Z",
-      "message": "-    assert main([\"run\", \"--batch\", str(batch), \"--out\", str(tmp_path / \"out\"), \"--pipeline\", \"video\"]) == 2"
+      "time": "2026-12-27T09:47:46.292Z",
+      "message": "tests/test_manifest.py:36: KeyError"
     },
     {
-      "time": "2026-12-27T09:47:32.029Z",
-      "message": "+    with pytest.raises(SystemExit) as exc:"
+      "time": "2026-12-27T09:47:46.293Z",
+      "message": "=========================== short test summary info ============================"
     },
     {
-      "time": "2026-12-27T09:47:32.029Z",
-      "message": "+        main([\"run\", \"--batch\", str(batch), \"--out\", str(tmp_path / \"out\"), \"--pipeline\", \"video\"])"
+      "time": "2026-12-27T09:47:46.293Z",
+      "message": "FAILED tests/test_manifest.py::test_offline_mock_batch_manifest_and_audio - KeyError: 'model_source'"
     },
     {
-      "time": "2026-12-27T09:47:32.030Z",
-      "message": "+    assert exc.value.code == 2"
+      "time": "2026-12-27T09:47:46.293Z",
+      "message": "1 failed, 37 passed in 10.44s"
     }
   ],
   "pending_tasks": [
@@ -74,5 +74,5 @@
   "failed_bounties": [
     "0x58493eed2040a50698a5f218e82d3df94dbaa1ff7934a94a5d7d50544e5bc545"
   ],
-  "updatedAt": "2026-12-27T09:47:32.030Z"
+  "updatedAt": "2026-12-27T09:47:46.293Z"
 }
