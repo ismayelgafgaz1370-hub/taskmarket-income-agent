@@ -4,7 +4,7 @@
   "title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
   "reward_usd": 5,
   "phase": "working",
-  "current_action": "waveform (76800,) duration 3.2 rtf 0.5716125193749377 rms 0.07275542 peak 0.5362938",
+  "current_action": "⏳ OpenCode در حال اجراست؛ 0 دقیقه از آخرین خروجی گذشته…",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x2798981204004ccc1fad2b0b89e2ca9190e64cac0083d436452e279cd49f8896",
@@ -12,10 +12,6 @@
   "task_title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
   "display_title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
   "activity_log": [
-    {
-      "time": "2026-12-27T17:27:15.361Z",
-      "message": "print('phonemes:',repr(p))"
-    },
     {
       "time": "2026-12-27T17:27:15.362Z",
       "message": "ids=np.array([[v[c] for c in p if c in v]],dtype=np.int64)"
@@ -59,6 +55,10 @@
     {
       "time": "2026-12-27T17:27:15.365Z",
       "message": "waveform (76800,) duration 3.2 rtf 0.5716125193749377 rms 0.07275542 peak 0.5362938"
+    },
+    {
+      "time": "2026-12-27T17:27:17.727Z",
+      "message": "⏳ OpenCode در حال اجراست؛ 0 دقیقه از آخرین خروجی گذشته…"
     }
   ],
   "pending_tasks": [
@@ -81,5 +81,5 @@
   "failed_bounties": [
     "0x58493eed2040a50698a5f218e82d3df94dbaa1ff7934a94a5d7d50544e5bc545"
   ],
-  "updatedAt": "2026-12-27T17:27:15.365Z"
+  "updatedAt": "2026-12-27T17:27:17.727Z"
 }
