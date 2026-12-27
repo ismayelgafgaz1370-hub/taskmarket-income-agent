@@ -3,47 +3,15 @@
   "mode": "bounty",
   "title": "Audit a Base mainnet contract or token using Tereno MCP Free Daily Check or work.discovery (0 USDC required).",
   "reward_usd": 0.05,
-  "phase": "working",
-  "current_action": "⏳ OpenCode هنوز در حال کار است؛ 0 دقیقه از آخرین خروجی گذشته…",
-  "stage": "building",
-  "stage_fa": "در حال ساخت راه‌حل…",
+  "phase": "failed",
+  "current_action": "⏭️ این بونتی قابل تکمیل نبود؛ از صف مایمانی ۲ خارج شد و بونتی بعدی بررسی می‌شود.",
+  "stage": "execution_error",
+  "stage_fa": "اجرای تسک با خطا متوقف شد",
   "task_id": "0xf9be53c3df993909911340e8e3c6706ff40a9ac26acbfffa463ad285208a0045",
   "bounty_title": "Audit a Base mainnet contract or token using Tereno MCP Free Daily Check or work.discovery (0 USDC required).",
   "task_title": "Audit a Base mainnet contract or token using Tereno MCP Free Daily Check or work.discovery (0 USDC required).",
   "display_title": "Audit a Base mainnet contract or token using Tereno MCP Free Daily Check or work.discovery (0 USDC required).",
   "activity_log": [
-    {
-      "time": "2026-12-27T01:24:45.676Z",
-      "message": "(no output)"
-    },
-    {
-      "time": "2026-12-27T01:25:07.247Z",
-      "message": "$ python3 -m json.tool /home/runner/work/taskmarket-income-agent/taskmarket-income-agent/tereno_audit_result.json > /tmp/ok.json && echo \"JSON OK\""
-    },
-    {
-      "time": "2026-12-27T01:25:07.247Z",
-      "message": "JSON OK"
-    },
-    {
-      "time": "2026-12-27T01:25:19.548Z",
-      "message": "$ cd /home/runner/work/taskmarket-income-agent/taskmarket-income-agent && echo \"===KEY FIELDS===\" && grep -n \"proposalId\\|resolutionState\\|verdict\\|reasonCodes\\|receiptUrl\\|0x833589\" DELIVERABLE.md | head -20"
-    },
-    {
-      "time": "2026-12-27T01:25:19.549Z",
-      "message": "===KEY FIELDS==="
-    },
-    {
-      "time": "2026-12-27T01:25:19.549Z",
-      "message": "3:**Target:** `0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913` (USD Coin / USDC, Base mainnet, eip155:8453)"
-    },
-    {
-      "time": "2026-12-27T01:25:19.549Z",
-      "message": "8:- **Request:** `{\"objective\":\"Verify Base contract safety and ERC-20 identity\",\"subject\":{\"address\":\"0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913\",\"chain\":\"base\"},\"requiredEvidenceTypes\":[\"contract_safety\",\"token_identity\"]}`"
-    },
-    {
-      "time": "2026-12-27T01:25:19.549Z",
-      "message": "9:- **proposalId:** `wrk_prop_cb33ffca65c0419b9868`"
-    },
     {
       "time": "2026-12-27T01:25:19.550Z",
       "message": "10:- **resolutionState:** `PARTIAL` (durable evidence exists for both capabilities; block-fresh volatile fields would need paid re-execution; no spend performed)"
@@ -59,6 +27,38 @@
     {
       "time": "2026-12-27T01:25:26.848Z",
       "message": "⏳ OpenCode هنوز در حال کار است؛ 0 دقیقه از آخرین خروجی گذشته…"
+    },
+    {
+      "time": "2026-12-27T01:25:31.246Z",
+      "message": "Deliverable ready (`DELIVERABLE.md`, `tereno_audit_result.json`)."
+    },
+    {
+      "time": "2026-12-27T01:25:31.246Z",
+      "message": "- Target: `0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913` (USDC, Base eip155:8453)"
+    },
+    {
+      "time": "2026-12-27T01:25:31.247Z",
+      "message": "- work.discovery (free): proposalId `wrk_prop_cb33ffca65c0419b9868`, resolutionState `PARTIAL` (contract.guard + token.metadata evidence present)"
+    },
+    {
+      "time": "2026-12-27T01:25:31.247Z",
+      "message": "- MCP contract_guard (free daily check, 0 USDC): verdict `review`, reasonCodes `[\"NON_EIP1967_PROXY\"]` (ZeppelinOS proxy; impl `0x2ce631…d779` not inspected)"
+    },
+    {
+      "time": "2026-12-27T01:25:31.247Z",
+      "message": "- Receipt: https://www.tereno.xyz/evidence/sha256:8bcc683d20f60f85a42277881546af89bddba226f94476cb01945c0bb38c7be3 (artifact `sha256:8bcc6…7be3`)"
+    },
+    {
+      "time": "2026-12-27T01:25:31.247Z",
+      "message": "- Assessment: REVIEW (not BLOCK) due to expected non-EIP1967 USDC proxy pattern; no pause/owner/mint/blacklist signals. Safe to interact only if address is allowlisted as canonical USDC and impl `0x2ce6…d779` is separately verified/pinned; bounded preflight (valid to block 75720162), not a full audit."
+    },
+    {
+      "time": "2026-12-27T01:25:31.320Z",
+      "message": "❌ OpenCode با خطا/خروجی ناقص متوقف شد؛ ارسال انجام نمی‌شود."
+    },
+    {
+      "time": "2026-12-27T01:25:31.320Z",
+      "message": "⏭️ این بونتی قابل تکمیل نبود؛ از صف مایمانی ۲ خارج شد و بونتی بعدی بررسی می‌شود."
     }
   ],
   "pending_tasks": [
@@ -81,7 +81,8 @@
     "0x7c5278a4143a838ed0c2f46a010c9c34a6d02c72f36c945185a5430a884bffc6",
     "0x2db50e75c4fdad0e84ee9438d83836207088c58df00ebeab11b3ce3d03d1d35a",
     "0x6406f2d10390a3a4124b0a508f95d036489addd677daad811e79a55995a8204c",
-    "0x53387d022355435769fa273e57be63fb17307d01dfedd53f7e9f345039993ea7"
+    "0x53387d022355435769fa273e57be63fb17307d01dfedd53f7e9f345039993ea7",
+    "0xf9be53c3df993909911340e8e3c6706ff40a9ac26acbfffa463ad285208a0045"
   ],
-  "updatedAt": "2026-12-27T01:25:26.848Z"
+  "updatedAt": "2026-12-27T01:25:31.320Z"
 }
