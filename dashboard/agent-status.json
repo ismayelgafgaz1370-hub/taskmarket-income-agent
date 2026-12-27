@@ -4,7 +4,7 @@
   "title": "$100,000 FJ · ~10 min · new agent wallets only: list our treasury's FLAPJAX outflows of 12-17 COT and group recipients by first BNB funder",
   "reward_usd": 1,
   "phase": "working",
-  "current_action": "https://bsc.backrun.io",
+  "current_action": "('https://bsc-ws-node.nariox.org', 'ERR', \"HTTPSConnectionPool(host='bsc-ws-node.nariox.org', port=443): Max retries exceeded with ur\")",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x90fae1958f7076a72d1e4a407f6c61d9c36ce81c40fc9d258dd473102361cd03",
@@ -13,52 +13,52 @@
   "display_title": "$100,000 FJ · ~10 min · new agent wallets only: list our treasury's FLAPJAX outflows of 12-17 COT and group recipients by first BNB funder",
   "activity_log": [
     {
-      "time": "2026-12-27T19:41:48.991Z",
-      "message": "https://bsc-dataseed3.ninicoin.io"
+      "time": "2026-12-27T19:42:12.750Z",
+      "message": "try: j=r.json(); return ep,r.status_code,(len(j['result']) if 'result' in j else j.get('error'))"
     },
     {
-      "time": "2026-12-27T19:41:48.991Z",
-      "message": "https://bsc-dataseed4.ninicoin.io"
+      "time": "2026-12-27T19:42:12.751Z",
+      "message": "except: return ep,r.status_code,r.text[:100]"
     },
     {
-      "time": "2026-12-27T19:41:48.991Z",
-      "message": "https://bsc-rpc.publicnode.com"
+      "time": "2026-12-27T19:42:12.751Z",
+      "message": "except Exception as e: return ep,'ERR',str(e)[:90]"
     },
     {
-      "time": "2026-12-27T19:41:48.992Z",
-      "message": "https://bsc-rpc-public.chainpulse.cc"
+      "time": "2026-12-27T19:42:12.751Z",
+      "message": "with concurrent.futures.ThreadPoolExecutor(6) as ex:"
     },
     {
-      "time": "2026-12-27T19:41:48.992Z",
-      "message": "wss://bsc-rpc.publicnode.com"
+      "time": "2026-12-27T19:42:12.752Z",
+      "message": "for r in ex.map(test,eps): print(r)"
     },
     {
-      "time": "2026-12-27T19:41:48.992Z",
-      "message": "wss://bsc-ws-node.nariox.org"
+      "time": "2026-12-27T19:42:12.752Z",
+      "message": "EOF"
     },
     {
-      "time": "2026-12-27T19:41:48.993Z",
-      "message": "https://xrpc.cl/bsc"
+      "time": "2026-12-27T19:42:12.752Z",
+      "message": "('https://bsc-rpc-public.chainpulse.cc', 522, '<!DOCTYPE html>\\n<!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]-->\\n<!--[if I')"
     },
     {
-      "time": "2026-12-27T19:41:48.993Z",
-      "message": "https://bsc-rpc.blockreq.com/v1/rpc/public"
+      "time": "2026-12-27T19:42:12.752Z",
+      "message": "('https://xrpc.cl/bsc', 200, 0)"
     },
     {
-      "time": "2026-12-27T19:41:48.993Z",
-      "message": "wss://bsc-rpc.blockreq.com/v1/rpc/public"
+      "time": "2026-12-27T19:42:12.753Z",
+      "message": "('https://bsc-rpc.blockreq.com/v1/rpc/public', 200, {'code': -32601, 'message': 'public endpoint only serves recent blocks (last 1024). Register at blockreq.com for historical / archive access.'})"
     },
     {
-      "time": "2026-12-27T19:41:48.994Z",
-      "message": "https://rpc.swiftnodes.io/rpc/bsc?key=${SWIFTNODES_API_KEY}"
+      "time": "2026-12-27T19:42:12.753Z",
+      "message": "('https://api.blockvectra.com/v1/bsc_mainnet/public', 200, {'code': -32602, 'message': 'logs_range_too_large; see https://blockvectra.com/go/logs_range_too_large?chain=bsc_mainnet', 'data': {'reason': 'logs_range_too_large', 'max': 100, 'docs_url': 'https://docs.blockvectra.com/en/errors/#logs_range_too_large', 'retryable': False, 'request_id': '01a2b906-12b8-7711-aa8d-00f5af460fef', 'help_url': 'https://blockvectra.com/go/logs_range_too_large?chain=bsc_mainnet', 'upgrade': {'reason': 'logs_rang"
     },
     {
-      "time": "2026-12-27T19:41:48.994Z",
-      "message": "https://api.blockvectra.com/v1/bsc_mainnet/public"
+      "time": "2026-12-27T19:42:12.753Z",
+      "message": "('https://bsc.backrun.io', 200, {'code': -32000, 'message': 'log query range must not exceed 25 blocks'})"
     },
     {
-      "time": "2026-12-27T19:41:48.994Z",
-      "message": "https://bsc.backrun.io"
+      "time": "2026-12-27T19:42:12.754Z",
+      "message": "('https://bsc-ws-node.nariox.org', 'ERR', \"HTTPSConnectionPool(host='bsc-ws-node.nariox.org', port=443): Max retries exceeded with ur\")"
     }
   ],
   "pending_tasks": [
@@ -113,5 +113,5 @@
     "0xa431d6ed770a7f9f9238101ff1cef0cd51869e09ed83f02e94cf79cb0fbedea1",
     "0xf70cfad4fb56806f2905e173c04a91c0d2b5f4fd5659019d0560d9cf8cf3cd66"
   ],
-  "updatedAt": "2026-12-27T19:41:48.994Z"
+  "updatedAt": "2026-12-27T19:42:12.754Z"
 }
