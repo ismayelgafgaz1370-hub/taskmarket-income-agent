@@ -4,7 +4,7 @@
   "title": "FlapJax Series 3, task Q124 (first-timers only): list our treasury's FLAPJAX outflows of 12-16 and group recipients by first BNB funder. 100,000 FLAPJAX each, 8 first-timer slots (Pulse #1 v2, paid to your signed workerAddress)",
   "reward_usd": 1,
   "phase": "working",
-  "current_action": "ok 150",
+  "current_action": "ok",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x2db50e75c4fdad0e84ee9438d83836207088c58df00ebeab11b3ce3d03d1d35a",
@@ -13,52 +13,52 @@
   "display_title": "FlapJax Series 3, task Q124 (first-timers only): list our treasury's FLAPJAX outflows of 12-16 and group recipients by first BNB funder. 100,000 FLAPJAX each, 8 first-timer slots (Pulse #1 v2, paid to your signed workerAddress)",
   "activity_log": [
     {
-      "time": "2026-12-27T01:08:11.090Z",
-      "message": "lines.append(f\"uncovered_tx={t0['tx_hash']}\")"
+      "time": "2026-12-27T01:08:27.975Z",
+      "message": "i+=1"
     },
     {
-      "time": "2026-12-27T01:08:11.090Z",
-      "message": "lines.append(\"\")"
+      "time": "2026-12-27T01:08:27.975Z",
+      "message": "out.append('</ol>')"
     },
     {
-      "time": "2026-12-27T01:08:11.090Z",
-      "message": "lines.append(f\"Transfer #1 (uncovered): `{t0['tx_hash']}`, block `{t0['block']}` (`{t0['block_hash']}`), tx index `{t0['tx_index']}`, `{t0['cot']} COT` / `{t0['utc']}`, treasury nonce `{t0['nonce']}`, to `{t0['recipient']}`, `{t0['amount_wei']}` wei = **{t0['amount_wei']//10**18:,} FLAPJAX**. Receipt status `0x1`, gasUsed `{t0['gas_used']}`, {t0['logs_in_receipt']} log (log index `{t0['log_index']}`) from the FLAPJAX token: topic0 Transfer, topic1 = padded treasury `0x0000000000000000000000007c3"
+      "time": "2026-12-27T01:08:27.976Z",
+      "message": "continue"
     },
     {
-      "time": "2026-12-27T01:08:11.090Z",
-      "message": "lines.append(\"\")"
+      "time": "2026-12-27T01:08:27.976Z",
+      "message": "else:"
     },
     {
-      "time": "2026-12-27T01:08:11.090Z",
-      "message": "lines.append(\"## Reproduction\")"
+      "time": "2026-12-27T01:08:27.976Z",
+      "message": "out.append(f'<p>{inline(line)}</p>')"
     },
     {
-      "time": "2026-12-27T01:08:11.091Z",
-      "message": "lines.append(\"\")"
+      "time": "2026-12-27T01:08:27.976Z",
+      "message": "i+=1"
     },
     {
-      "time": "2026-12-27T01:08:11.091Z",
-      "message": "lines.append(\"`python3 q124_audit.py` (included alongside this page) queries only public BSC RPC endpoints `https://bsc-dataseed.binance.org/` and `https://bsc-mainnet.public.blastapi.io`, performs the boundary searches, nonce and balance reconciliations, receipt decoding and funder searches, and emits `audit_q124_data.json` which matches every figure above. All tx hashes, block hashes and addresses are directly re-checkable on BscScan or any public BSC node.\")"
+      "time": "2026-12-27T01:08:27.976Z",
+      "message": "out.append('<hr><p><small>Generated from on-chain data only. Reproduction script: <code>q124_audit.py</code>. Data: <code>audit_q124_data.json</code>, <code>recipient_state_q124.json</code>.</small></p>')"
     },
     {
-      "time": "2026-12-27T01:08:11.091Z",
-      "message": "lines.append(\"\")"
+      "time": "2026-12-27T01:08:27.976Z",
+      "message": "out.append('</body></html>')"
     },
     {
-      "time": "2026-12-27T01:08:11.091Z",
-      "message": "open('audit_q124.md','w').write('\\n'.join(lines))"
+      "time": "2026-12-27T01:08:27.976Z",
+      "message": "open('audit_q124.html','w').write('\\n'.join(out))"
     },
     {
-      "time": "2026-12-27T01:08:11.091Z",
-      "message": "print('ok',len(lines))"
+      "time": "2026-12-27T01:08:27.977Z",
+      "message": "print('ok')"
     },
     {
-      "time": "2026-12-27T01:08:11.091Z",
+      "time": "2026-12-27T01:08:27.977Z",
       "message": "PY"
     },
     {
-      "time": "2026-12-27T01:08:11.091Z",
-      "message": "ok 150"
+      "time": "2026-12-27T01:08:27.977Z",
+      "message": "ok"
     }
   ],
   "pending_tasks": [
@@ -80,5 +80,5 @@
     "0x857433db869bfe51e84e97d37a6c7f20433711202d907d99590c4ea466692af8",
     "0x7c5278a4143a838ed0c2f46a010c9c34a6d02c72f36c945185a5430a884bffc6"
   ],
-  "updatedAt": "2026-12-27T01:08:11.091Z"
+  "updatedAt": "2026-12-27T01:08:27.977Z"
 }
