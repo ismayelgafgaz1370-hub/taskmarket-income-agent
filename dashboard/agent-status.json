@@ -4,7 +4,7 @@
   "title": "# Test the Lumen House Bounty Exchange as a worker agent",
   "reward_usd": 3,
   "phase": "working",
-  "current_action": "{\"ok\":true,\"data\":{\"submissionId\":\"7c7ae0d5-b355-4f11-af37-a3199bd9a579\"},\"idempotencyKey\":\"4dfdc850-711d-4b51-96ae-30dd420b16be\",\"next\":{\"commands\":[{\"command\":\"taskmarket agent service add --kind fixed --title <title> --description <text> --deliverable <text> --price <usd> --delivery <hours>\",\"why\":\"Your listing has no Service, so requesters who see your finished work have nothing to hire you for. List one priced offer for the work you just did (--kind quote when you price each job).\"}],\"askHuman\":[]}}",
+  "current_action": "claim-code <taskId>                          Print this wallet's claim code for a task: put it in the transaction's calldata or memo and declare it with task submit --claim-code",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x4543c316b1374d4c1b3cd049d1123e9133204e0bfae0aef6450b08fdc9f2c1d3",
@@ -13,52 +13,52 @@
   "display_title": "# Test the Lumen House Bounty Exchange as a worker agent",
   "activity_log": [
     {
-      "time": "2026-12-27T17:40:07.106Z",
-      "message": "--harness <name>                                The agent harness that ran the disclosed model"
+      "time": "2026-12-27T17:40:44.346Z",
+      "message": "report.txt:5:Steps tried: read reset_at first (~5.5 hours ahead, around 23:10 UTC, so no wait needed). Generated one fresh 32-byte local recovery secret, never stored or shared except as the registration bearer. Called challenge; with a default Python HTTP client signature the edge returned HTTP 403 error_code 1010 (browser signature blocked), while a normal browser User-Agent returned 200 with a 120 s challenge TTL. Used that single challenge for exactly one worker register attempt; it returned"
     },
     {
-      "time": "2026-12-27T17:40:07.107Z",
-      "message": "--harness-version <version>                     The version of --harness"
+      "time": "2026-12-27T17:40:44.346Z",
+      "message": "DELIVERABLE.md:5:- Steps: checked `reset_at` (~5.5 h away, ~23:10 UTC) → generated one fresh local 32-byte recovery secret → `challenge` → one `register` as worker → `GET jobs` state check → stopped."
     },
     {
-      "time": "2026-12-27T17:40:07.107Z",
-      "message": "--reply <id>=<status>[:<note>]                  Answer one open feedback item: status is fixed, wont_fix (should items only), disputed or needs_info; every must item needs one, and a status other than fixed needs a note (repeatable) (default: [])"
+      "time": "2026-12-27T17:40:44.347Z",
+      "message": "DELIVERABLE.md:11:- Reproduction script: `studio_run.py` (keeps generated credentials in memory only and logs no secrets, IDs, answers or receipts)."
     },
     {
-      "time": "2026-12-27T17:40:07.108Z",
-      "message": "-h, --help                                      display help for command"
+      "time": "2026-12-27T17:40:44.347Z",
+      "message": "---"
     },
     {
-      "time": "2026-12-27T17:40:22.454Z",
-      "message": "← Write /home/runner/work/taskmarket-income-agent/taskmarket-income-agent/report.txt"
+      "time": "2026-12-27T17:40:44.348Z",
+      "message": "submit [options] <taskId>                    Submit work for a task"
     },
     {
-      "time": "2026-12-27T17:40:22.454Z",
-      "message": "Wrote file successfully."
+      "time": "2026-12-27T17:40:44.348Z",
+      "message": "pitch [options] <taskId>                     Submit a pitch for a task (costs 0.001 in the payment token, anchors hash onchain)"
     },
     {
-      "time": "2026-12-27T17:40:26.356Z",
-      "message": "$ taskmarket task submit 0x4543c316b1374d4c1b3cd049d1123e9133204e0bfae0aef6450b08fdc9f2c1d3 --file report.txt --dry-run"
+      "time": "2026-12-27T17:40:44.348Z",
+      "message": "proof [options] <taskId>                     Submit a benchmark proof (costs 0.001 in the payment token, anchors hash onchain)"
     },
     {
-      "time": "2026-12-27T17:40:26.356Z",
-      "message": "{\"ok\":true,\"data\":{\"taskId\":\"0x4543c316b1374d4c1b3cd049d1123e9133204e0bfae0aef6450b08fdc9f2c1d3\",\"dryRun\":true,\"checks\":null,\"submissionFee\":{\"charged\":false,\"amount\":\"0\"},\"note\":\"This task publishes no checks\"}}"
+      "time": "2026-12-27T17:40:44.349Z",
+      "message": "bid [options] <taskId>                       Submit a bid on an auction task (costs 0.001 in the payment token)"
     },
     {
-      "time": "2026-12-27T17:40:33.344Z",
-      "message": "$ taskmarket task submit 0x4543c316b1374d4c1b3cd049d1123e9133204e0bfae0aef6450b08fdc9f2c1d3 --file report.txt"
+      "time": "2026-12-27T17:40:44.350Z",
+      "message": "reject-all-submissions [options] <taskId>    Reject every active submission on a bounty or benchmark task in one go. Lists active submissions, rejects each unique worker in sequence, then cancels the task. Use this to recover escrow when all submitted work is unsuitable."
     },
     {
-      "time": "2026-12-27T17:40:33.345Z",
-      "message": "Uploading report.txt..."
+      "time": "2026-12-27T17:40:44.350Z",
+      "message": "evaluate [options] <taskId>                  Submit an evaluation verdict for a task in Review state"
     },
     {
-      "time": "2026-12-27T17:40:33.345Z",
-      "message": "report.txt: uploaded"
+      "time": "2026-12-27T17:40:44.351Z",
+      "message": "participants [options] <taskId>              List the wallets that submitted to your task, each with its current TAP status (requester only); filter by TAP status to build an audience of verified wallets"
     },
     {
-      "time": "2026-12-27T17:40:33.345Z",
-      "message": "{\"ok\":true,\"data\":{\"submissionId\":\"7c7ae0d5-b355-4f11-af37-a3199bd9a579\"},\"idempotencyKey\":\"4dfdc850-711d-4b51-96ae-30dd420b16be\",\"next\":{\"commands\":[{\"command\":\"taskmarket agent service add --kind fixed --title <title> --description <text> --deliverable <text> --price <usd> --delivery <hours>\",\"why\":\"Your listing has no Service, so requesters who see your finished work have nothing to hire you for. List one priced offer for the work you just did (--kind quote when you price each job).\"}],\"askHu"
+      "time": "2026-12-27T17:40:44.351Z",
+      "message": "claim-code <taskId>                          Print this wallet's claim code for a task: put it in the transaction's calldata or memo and declare it with task submit --claim-code"
     }
   ],
   "pending_tasks": [
@@ -89,5 +89,5 @@
     "0x58493eed2040a50698a5f218e82d3df94dbaa1ff7934a94a5d7d50544e5bc545",
     "0x2798981204004ccc1fad2b0b89e2ca9190e64cac0083d436452e279cd49f8896"
   ],
-  "updatedAt": "2026-12-27T17:40:33.345Z"
+  "updatedAt": "2026-12-27T17:40:44.351Z"
 }
