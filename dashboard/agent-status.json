@@ -4,7 +4,7 @@
   "title": "$100,000 FJ · ~10 min · new agent wallets only: list our treasury's FLAPJAX outflows of 12-17 COT and group recipients by first BNB funder",
   "reward_usd": 1,
   "phase": "working",
-  "current_action": "⏳ OpenCode در حال اجراست؛ 0 دقیقه از آخرین خروجی گذشته…",
+  "current_action": "back 200000 ERR {'code': -32602, 'message': 'Archive requests require a personal token. Get one at: https://www.allnodes.com/publicnode'",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x90fae1958f7076a72d1e4a407f6c61d9c36ce81c40fc9d258dd473102361cd03",
@@ -13,52 +13,52 @@
   "display_title": "$100,000 FJ · ~10 min · new agent wallets only: list our treasury's FLAPJAX outflows of 12-17 COT and group recipients by first BNB funder",
   "activity_log": [
     {
-      "time": "2026-12-27T19:34:17.659Z",
-      "message": "print(u.split('/')[2],n,'logs',len(r))"
+      "time": "2026-12-27T19:34:53.200Z",
+      "message": "try:"
     },
     {
-      "time": "2026-12-27T19:34:17.660Z",
-      "message": "except Exception as e: print(u.split('/')[2],n,'ERR',str(e)[:120])"
+      "time": "2026-12-27T19:34:53.201Z",
+      "message": "r=rpc('eth_getLogs',[{'fromBlock':hex(head-back),'toBlock':hex(head-back+1000),'topics':[T0],'address':TOKEN}])"
     },
     {
-      "time": "2026-12-27T19:34:17.660Z",
+      "time": "2026-12-27T19:34:53.201Z",
+      "message": "print('back',back,'ok',len(r))"
+    },
+    {
+      "time": "2026-12-27T19:34:53.201Z",
+      "message": "except Exception as e: print('back',back,'ERR',str(e)[:120])"
+    },
+    {
+      "time": "2026-12-27T19:34:53.202Z",
       "message": "EOF"
     },
     {
-      "time": "2026-12-27T19:34:17.660Z",
-      "message": "bsc.publicnode.com 100 logs 0"
+      "time": "2026-12-27T19:34:53.202Z",
+      "message": "back 2000 ok 0"
     },
     {
-      "time": "2026-12-27T19:34:17.661Z",
-      "message": "bsc.publicnode.com 1000 logs 0"
+      "time": "2026-12-27T19:34:53.202Z",
+      "message": "back 5000 ok 0"
     },
     {
-      "time": "2026-12-27T19:34:17.661Z",
-      "message": "bsc-dataseed.binance.org 100 ERR {'code': -32005, 'message': 'limit exceeded'}"
+      "time": "2026-12-27T19:34:53.202Z",
+      "message": "back 10000 ok 0"
     },
     {
-      "time": "2026-12-27T19:34:17.661Z",
-      "message": "bsc-dataseed.binance.org 1000 ERR {'code': -32005, 'message': 'limit exceeded'}"
+      "time": "2026-12-27T19:34:53.203Z",
+      "message": "back 20000 ERR {'code': -32602, 'message': 'Archive requests require a personal token. Get one at: https://www.allnodes.com/publicnode'"
     },
     {
-      "time": "2026-12-27T19:34:17.661Z",
-      "message": "bsc-dataseed1.defibit.io 100 ERR {'code': -32005, 'message': 'limit exceeded'}"
+      "time": "2026-12-27T19:34:53.203Z",
+      "message": "back 50000 ERR {'code': -32602, 'message': 'Archive requests require a personal token. Get one at: https://www.allnodes.com/publicnode'"
     },
     {
-      "time": "2026-12-27T19:34:17.662Z",
-      "message": "bsc-dataseed1.defibit.io 1000 ERR {'code': -32005, 'message': 'limit exceeded'}"
+      "time": "2026-12-27T19:34:53.203Z",
+      "message": "back 100000 ERR {'code': -32602, 'message': 'Archive requests require a personal token. Get one at: https://www.allnodes.com/publicnode'"
     },
     {
-      "time": "2026-12-27T19:34:17.662Z",
-      "message": "bsc-dataseed1.ninicoin.io 100 ERR {'code': -32005, 'message': 'limit exceeded'}"
-    },
-    {
-      "time": "2026-12-27T19:34:17.663Z",
-      "message": "bsc-dataseed1.ninicoin.io 1000 ERR {'code': -32005, 'message': 'limit exceeded'}"
-    },
-    {
-      "time": "2026-12-27T19:34:25.134Z",
-      "message": "⏳ OpenCode در حال اجراست؛ 0 دقیقه از آخرین خروجی گذشته…"
+      "time": "2026-12-27T19:34:53.204Z",
+      "message": "back 200000 ERR {'code': -32602, 'message': 'Archive requests require a personal token. Get one at: https://www.allnodes.com/publicnode'"
     }
   ],
   "pending_tasks": [
@@ -113,5 +113,5 @@
     "0xa431d6ed770a7f9f9238101ff1cef0cd51869e09ed83f02e94cf79cb0fbedea1",
     "0xf70cfad4fb56806f2905e173c04a91c0d2b5f4fd5659019d0560d9cf8cf3cd66"
   ],
-  "updatedAt": "2026-12-27T19:34:25.134Z"
+  "updatedAt": "2026-12-27T19:34:53.204Z"
 }
