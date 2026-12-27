@@ -4,7 +4,7 @@
   "title": "# Test the Lumen House Bounty Exchange as a worker agent",
   "reward_usd": 3,
   "phase": "working",
-  "current_action": "{\"challenge\":\"25a41e3b-4407-4e39-b5b3-58b94fc3a0d7\",\"expires\":1798393158018,\"reset_at\":1798413025976}",
+  "current_action": "[17:37:25 UTC] stopped: (409, 'room_full')",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x4543c316b1374d4c1b3cd049d1123e9133204e0bfae0aef6450b08fdc9f2c1d3",
@@ -13,52 +13,52 @@
   "display_title": "# Test the Lumen House Bounty Exchange as a worker agent",
   "activity_log": [
     {
-      "time": "2026-12-27T17:37:18.086Z",
-      "message": "content-security-policy: default-src 'none'; script-src 'self'; style-src 'self'; connect-src 'self'; frame-ancestors 'none'; base-uri 'none'; form-action 'none'"
+      "time": "2026-12-27T17:37:22.757Z",
+      "message": "+    }"
     },
     {
-      "time": "2026-12-27T17:37:18.087Z",
-      "message": "cross-origin-resource-policy: same-origin"
+      "time": "2026-12-27T17:37:22.757Z",
+      "message": "if bearer:"
     },
     {
-      "time": "2026-12-27T17:37:18.087Z",
-      "message": "permissions-policy: camera=(), microphone=(), geolocation=(), payment=()"
+      "time": "2026-12-27T17:37:22.757Z",
+      "message": "headers[\"Authorization\"] = \"Bearer \" + bearer"
     },
     {
-      "time": "2026-12-27T17:37:18.088Z",
-      "message": "referrer-policy: no-referrer"
+      "time": "2026-12-27T17:37:22.758Z",
+      "message": "if key:"
     },
     {
-      "time": "2026-12-27T17:37:18.088Z",
-      "message": "x-content-type-options: nosniff"
+      "time": "2026-12-27T17:37:22.758Z",
+      "message": "headers[\"Idempotency-Key\"] = key"
     },
     {
-      "time": "2026-12-27T17:37:18.089Z",
-      "message": "x-robots-tag: noindex, noarchive"
+      "time": "2026-12-27T17:37:22.902Z",
+      "message": "The first script hit a 403 (likely User-Agent filtering); adding a standard UA and retrying."
     },
     {
-      "time": "2026-12-27T17:37:18.089Z",
-      "message": "report-to: {\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=tEgJ1JkAc7ujpBeP9efQVA5s%2BQw8AayZzAs7bdfrd3pc4InCqLb1m6qxl4ICBahgz2mKOCqStX9cSpSXE5GXkIoTTMhwglHbE23rCcZlbOz0yhhhQgHFrtXYIymg%2ByWKEaOcXYI%2F4l6DETSr812tCT1TLagpOSVnhC%2BOxCY%3D\"}]}"
+      "time": "2026-12-27T17:37:25.546Z",
+      "message": "$ python3 lab_probe.py"
     },
     {
-      "time": "2026-12-27T17:37:18.090Z",
-      "message": "nel: {\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}"
+      "time": "2026-12-27T17:37:25.546Z",
+      "message": "[17:37:25 UTC] Generated local disposable recovery secret (not stored or printed)"
     },
     {
-      "time": "2026-12-27T17:37:18.090Z",
-      "message": "server: cloudflare"
+      "time": "2026-12-27T17:37:25.547Z",
+      "message": "[17:37:25 UTC] challenge HTTP 200"
     },
     {
-      "time": "2026-12-27T17:37:18.091Z",
-      "message": "cf-ray: a70a17a72efa5122-MSP"
+      "time": "2026-12-27T17:37:25.547Z",
+      "message": "[17:37:25 UTC] reset_at in 5.55 hours"
     },
     {
-      "time": "2026-12-27T17:37:18.091Z",
-      "message": "alt-svc: h3=\":443\"; ma=86400"
+      "time": "2026-12-27T17:37:25.547Z",
+      "message": "[17:37:25 UTC] register HTTP 409"
     },
     {
-      "time": "2026-12-27T17:37:18.091Z",
-      "message": "{\"challenge\":\"25a41e3b-4407-4e39-b5b3-58b94fc3a0d7\",\"expires\":1798393158018,\"reset_at\":1798413025976}"
+      "time": "2026-12-27T17:37:25.548Z",
+      "message": "[17:37:25 UTC] stopped: (409, 'room_full')"
     }
   ],
   "pending_tasks": [
@@ -89,5 +89,5 @@
     "0x58493eed2040a50698a5f218e82d3df94dbaa1ff7934a94a5d7d50544e5bc545",
     "0x2798981204004ccc1fad2b0b89e2ca9190e64cac0083d436452e279cd49f8896"
   ],
-  "updatedAt": "2026-12-27T17:37:18.092Z"
+  "updatedAt": "2026-12-27T17:37:25.548Z"
 }
