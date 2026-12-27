@@ -4,7 +4,7 @@
   "title": "FlapJax Series 3, task Q122 (first-timers only): list our treasury's FLAPJAX outflows of 12-13 and group recipients by first BNB funder. 100,000 FLAPJAX each, 8 first-timer slots (Pulse #1 v2, paid to your signed workerAddress)",
   "reward_usd": 1,
   "phase": "working",
-  "current_action": "200 {\"jsonrpc\":\"2.0\",\"id\":1,\"result\":{\"hash\":\"0x1fc41f1e1770de2e88b9c8c2dc04bd7389d2ccf5d82ced4693be316b6bc9b4c4\",\"parentHash\":\"0x34dd4441b9e2562628d894bcf9bcd93a18c489a950a07970482a05aeba3858b8\",\"sha3Unc",
+  "current_action": "https://bsc.drpc.org 429 {\"id\":1,\"jsonrpc\":\"2.0\",\"error\":{\"message\":\"You reached Public endpoint rate limit, please upgrade to paid plan\",\"code\":15}}",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0xf70cfad4fb56806f2905e173c04a91c0d2b5f4fd5659019d0560d9cf8cf3cd66",
@@ -13,52 +13,52 @@
   "display_title": "FlapJax Series 3, task Q122 (first-timers only): list our treasury's FLAPJAX outflows of 12-13 and group recipients by first BNB funder. 100,000 FLAPJAX each, 8 first-timer slots (Pulse #1 v2, paid to your signed workerAddress)",
   "activity_log": [
     {
-      "time": "2026-12-27T19:23:00.863Z",
-      "message": "File \"<stdin>\", line 8, in h"
+      "time": "2026-12-27T19:23:15.554Z",
+      "message": "t1=\"0x0000000000000000000000007c34e9e21ee28a49ff0b84b61774119e6633359f\""
     },
     {
-      "time": "2026-12-27T19:23:00.863Z",
-      "message": "KeyError: 'result'"
+      "time": "2026-12-27T19:23:15.555Z",
+      "message": "q={\"address\":\"0x90c8889f428F9Ebb77BB8f15CAD3a50a9aC680df\",\"fromBlock\":hex(138854476),\"toBlock\":hex(138854500),\"topics\":[T0,t1]}"
     },
     {
-      "time": "2026-12-27T19:23:03.567Z",
-      "message": "$ python3 - <<'EOF'"
+      "time": "2026-12-27T19:23:15.555Z",
+      "message": "for u in urls:"
     },
     {
-      "time": "2026-12-27T19:23:03.567Z",
-      "message": "import requests"
+      "time": "2026-12-27T19:23:15.555Z",
+      "message": "try:"
     },
     {
-      "time": "2026-12-27T19:23:03.567Z",
-      "message": "u=\"https://bsc-rpc.publicnode.com\""
+      "time": "2026-12-27T19:23:15.555Z",
+      "message": "r=requests.post(u,json={\"jsonrpc\":\"2.0\",\"method\":\"eth_getLogs\",\"params\":[q],\"id\":1},timeout=20)"
     },
     {
-      "time": "2026-12-27T19:23:03.568Z",
-      "message": "for i in range(3):"
+      "time": "2026-12-27T19:23:15.556Z",
+      "message": "print(u,r.status_code,r.text[:200])"
     },
     {
-      "time": "2026-12-27T19:23:03.568Z",
-      "message": "r=requests.post(u,json={\"jsonrpc\":\"2.0\",\"method\":\"eth_getBlockByNumber\",\"params\":[hex(138854476+i),False],\"id\":1},timeout=20)"
+      "time": "2026-12-27T19:23:15.556Z",
+      "message": "except Exception as e: print(u,\"ERR\",type(e).__name__)"
     },
     {
-      "time": "2026-12-27T19:23:03.568Z",
-      "message": "print(r.status_code,r.text[:200])"
-    },
-    {
-      "time": "2026-12-27T19:23:03.568Z",
+      "time": "2026-12-27T19:23:15.556Z",
       "message": "EOF"
     },
     {
-      "time": "2026-12-27T19:23:03.569Z",
-      "message": "200 {\"jsonrpc\":\"2.0\",\"id\":1,\"result\":{\"hash\":\"0xf9836ece4116192190ad71d5f3562004ef9d4a43fd2380d76d2e8520bb7f8882\",\"parentHash\":\"0xa0a03a303331e18ee44f259b608256ddacbcde30b23271944b7b8562ce5736dc\",\"sha3Unc"
+      "time": "2026-12-27T19:23:15.556Z",
+      "message": "https://bsc-mainnet.public.blastapi.io 429 {\"jsonrpc\":\"2.0\",\"id\":1,\"error\":{\"code\":-32000,\"message\":\"Your request has been rate-limited due to unusually high traffic on the Alchemy public API. Consider creating a free Alchemy account or upgrad"
     },
     {
-      "time": "2026-12-27T19:23:03.569Z",
-      "message": "200 {\"jsonrpc\":\"2.0\",\"id\":1,\"result\":{\"hash\":\"0x34dd4441b9e2562628d894bcf9bcd93a18c489a950a07970482a05aeba3858b8\",\"parentHash\":\"0xf9836ece4116192190ad71d5f3562004ef9d4a43fd2380d76d2e8520bb7f8882\",\"sha3Unc"
+      "time": "2026-12-27T19:23:15.557Z",
+      "message": "https://bsc.meowrpc.com 200 {\"jsonrpc\":\"2.0\",\"id\":1,\"error\":{\"code\":-32000,\"message\":\"The method eth_getLogs is not supported.\"}}"
     },
     {
-      "time": "2026-12-27T19:23:03.569Z",
-      "message": "200 {\"jsonrpc\":\"2.0\",\"id\":1,\"result\":{\"hash\":\"0x1fc41f1e1770de2e88b9c8c2dc04bd7389d2ccf5d82ced4693be316b6bc9b4c4\",\"parentHash\":\"0x34dd4441b9e2562628d894bcf9bcd93a18c489a950a07970482a05aeba3858b8\",\"sha3Unc"
+      "time": "2026-12-27T19:23:15.557Z",
+      "message": "https://bsc-rpc.publicnode.com 403 {\"jsonrpc\":\"2.0\",\"error\":{\"code\":-32602,\"message\":\"Archive requests require a personal token. Get one at: https://www.allnodes.com/publicnode\"},\"id\":1}"
+    },
+    {
+      "time": "2026-12-27T19:23:15.557Z",
+      "message": "https://bsc.drpc.org 429 {\"id\":1,\"jsonrpc\":\"2.0\",\"error\":{\"message\":\"You reached Public endpoint rate limit, please upgrade to paid plan\",\"code\":15}}"
     }
   ],
   "pending_tasks": [
@@ -105,5 +105,5 @@
     "0x4543c316b1374d4c1b3cd049d1123e9133204e0bfae0aef6450b08fdc9f2c1d3",
     "0xa431d6ed770a7f9f9238101ff1cef0cd51869e09ed83f02e94cf79cb0fbedea1"
   ],
-  "updatedAt": "2026-12-27T19:23:03.569Z"
+  "updatedAt": "2026-12-27T19:23:15.557Z"
 }
