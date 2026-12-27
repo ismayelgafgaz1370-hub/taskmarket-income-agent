@@ -4,7 +4,7 @@
   "title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
   "reward_usd": 5,
   "phase": "working",
-  "current_action": "38 passed in 10.41s",
+  "current_action": "local_audio_suite/models.py:92:        commercial_ok=True,",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x2798981204004ccc1fad2b0b89e2ca9190e64cac0083d436452e279cd49f8896",
@@ -13,52 +13,52 @@
   "display_title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
   "activity_log": [
     {
-      "time": "2026-12-27T09:50:28.269Z",
-      "message": "options:"
+      "time": "2026-12-27T09:50:53.188Z",
+      "message": "README.md:115:| `stabilityai/stable-audio-open-1.0` | Stability AI Community License | Non-commercial above revenue threshold; attribution/reporting obligations |"
     },
     {
-      "time": "2026-12-27T09:50:28.269Z",
-      "message": "-h, --help         show this help message and exit"
+      "time": "2026-12-27T09:50:53.188Z",
+      "message": "README.md:118:Only MIT / Apache-2.0 weights are registered; `resolve_model()` raises `ModelError` for anything with `commercial_ok=False`."
     },
     {
-      "time": "2026-12-27T09:50:28.269Z",
-      "message": "$ cd audio-suite && python3 -m local_audio_suite models 2>&1 | tail -40"
+      "time": "2026-12-27T09:50:53.188Z",
+      "message": "README.md:122:**Voice cloning is not offered.** `optimai-voice-edge` exposes only five fixed, invented English voices (`ava`, `leo`, `nora`, `max`, `ivy`) selected by name; there is no reference-audio or speaker-embedding input. Do not use this suite to imitate a real person without their documented consent, and never clone a third party's voice. If own-voice cloning is ever added, it must be opt-in, require explicit confirmation that the speaker is the user or has documented consent, and displa"
     },
     {
-      "time": "2026-12-27T09:50:28.270Z",
-      "message": "tts   mock-tts               MIT         bundled  bundled:local_audio_suite (MIT, this repository)"
+      "time": "2026-12-27T09:50:53.188Z",
+      "message": "local_audio_suite/models.py:3:Only models whose weights are licensed for commercial use appear here. Code"
     },
     {
-      "time": "2026-12-27T09:50:28.270Z",
-      "message": "tts   optimai-voice-edge     Apache-2.0  download https://huggingface.co/optimainetwork/OptimAI-Voice-Edge"
+      "time": "2026-12-27T09:50:53.189Z",
+      "message": "local_audio_suite/models.py:5:license never makes non-commercial weights safe to use."
     },
     {
-      "time": "2026-12-27T09:50:28.270Z",
-      "message": "music mock-music             MIT         bundled  bundled:local_audio_suite (MIT, this repository)"
+      "time": "2026-12-27T09:50:53.189Z",
+      "message": "local_audio_suite/models.py:36:    commercial_ok: bool"
     },
     {
-      "time": "2026-12-27T09:50:28.270Z",
-      "message": "music local-loop-v1          MIT         bundled  bundled:weights/music_weights.json (MIT, this repository)"
+      "time": "2026-12-27T09:50:53.189Z",
+      "message": "local_audio_suite/models.py:42:    voice_cloning: bool = False"
     },
     {
-      "time": "2026-12-27T09:50:28.271Z",
-      "message": "sfx   mock-sfx               MIT         bundled  bundled:local_audio_suite (MIT, this repository)"
+      "time": "2026-12-27T09:50:53.189Z",
+      "message": "local_audio_suite/models.py:50:            \"commercial_use\": self.commercial_ok,"
     },
     {
-      "time": "2026-12-27T09:50:28.271Z",
-      "message": "sfx   optimai-sound-edge     Apache-2.0  download https://huggingface.co/optimainetwork/OptimAI-Sound-Edge"
+      "time": "2026-12-27T09:50:53.189Z",
+      "message": "local_audio_suite/models.py:51:            \"voice_cloning\": self.voice_cloning,"
     },
     {
-      "time": "2026-12-27T09:50:38.773Z",
-      "message": "$ cd audio-suite && python3 -m pytest -q 2>&1 | tail -20"
+      "time": "2026-12-27T09:50:53.190Z",
+      "message": "local_audio_suite/models.py:67:        commercial_ok=True,"
     },
     {
-      "time": "2026-12-27T09:50:38.773Z",
-      "message": "......................................                                   [100%]"
+      "time": "2026-12-27T09:50:53.190Z",
+      "message": "local_audio_suite/models.py:79:        commercial_ok=True,"
     },
     {
-      "time": "2026-12-27T09:50:38.773Z",
-      "message": "38 passed in 10.41s"
+      "time": "2026-12-27T09:50:53.190Z",
+      "message": "local_audio_suite/models.py:92:        commercial_ok=True,"
     }
   ],
   "pending_tasks": [
@@ -74,5 +74,5 @@
   "failed_bounties": [
     "0x58493eed2040a50698a5f218e82d3df94dbaa1ff7934a94a5d7d50544e5bc545"
   ],
-  "updatedAt": "2026-12-27T09:50:38.773Z"
+  "updatedAt": "2026-12-27T09:50:53.190Z"
 }
