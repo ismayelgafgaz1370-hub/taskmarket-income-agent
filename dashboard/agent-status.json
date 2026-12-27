@@ -4,7 +4,7 @@
   "title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
   "reward_usd": 5,
   "phase": "working",
-  "current_action": "⏳ OpenCode هنوز در حال اجراست؛ 0 دقیقه از آخرین خروجی گذشته…",
+  "current_action": "sounds it learned from. No part of that model is in these files, and no real recordings were used.",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x2798981204004ccc1fad2b0b89e2ca9190e64cac0083d436452e279cd49f8896",
@@ -13,52 +13,52 @@
   "display_title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
   "activity_log": [
     {
-      "time": "2026-12-27T09:31:01.110Z",
-      "message": "google/magenta-realtime-2 | license: cc-by-4.0 | tags: ['license:cc-by-4.0'] | gated: False"
+      "time": "2026-12-27T09:31:22.948Z",
+      "message": "OptimAI Sound Edge"
     },
     {
-      "time": "2026-12-27T09:31:01.111Z",
-      "message": "m-a-p/YuE-s2-1B-general | license: apache-2.0 | tags: ['license:apache-2.0'] | gated: False"
+      "time": "2026-12-27T09:31:22.948Z",
+      "message": "Copyright 2026 OptimAI"
     },
     {
-      "time": "2026-12-27T09:31:01.111Z",
-      "message": "ASLP-lab/DiffRhythm-1_2 | license: None | tags: [] | gated: False"
+      "time": "2026-12-27T09:31:22.948Z",
+      "message": "Licensed under the Apache License, Version 2.0 (see LICENSE)."
     },
     {
-      "time": "2026-12-27T09:31:01.111Z",
-      "message": "facebook/musicgen-small | license: cc-by-nc-4.0 | tags: ['license:cc-by-nc-4.0'] | gated: False"
+      "time": "2026-12-27T09:31:22.948Z",
+      "message": "These files include work by others, changed by us:"
     },
     {
-      "time": "2026-12-27T09:31:01.111Z",
-      "message": "cvssp/audioldm2 | license: cc-by-nc-sa-4.0 | tags: ['license:cc-by-nc-sa-4.0'] | gated: False"
+      "time": "2026-12-27T09:31:22.949Z",
+      "message": "decoder-0.onnx to decoder-3.onnx"
     },
     {
-      "time": "2026-12-27T09:31:10.421Z",
-      "message": "$ df -h /home/runner/work/taskmarket-income-agent /tmp && python3 -m pip index versions torch 2>&1 | head -5"
+      "time": "2026-12-27T09:31:22.949Z",
+      "message": "The decoder of OpenMOSS-Team/MOSS-Audio-Tokenizer-Nano, Apache License 2.0."
     },
     {
-      "time": "2026-12-27T09:31:10.421Z",
-      "message": "Filesystem      Size  Used Avail Use% Mounted on"
+      "time": "2026-12-27T09:31:22.949Z",
+      "message": "Changed: split in four, exported to ONNX, weights stored in 16 bits. pages.bin holds its code tables."
     },
     {
-      "time": "2026-12-27T09:31:10.422Z",
-      "message": "/dev/root       145G   62G   83G  43% /"
+      "time": "2026-12-27T09:31:22.949Z",
+      "message": "reader.onnx and vocab.txt"
     },
     {
-      "time": "2026-12-27T09:31:10.422Z",
-      "message": "/dev/root       145G   62G   83G  43% /"
+      "time": "2026-12-27T09:31:22.950Z",
+      "message": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2, Apache License 2.0."
     },
     {
-      "time": "2026-12-27T09:31:10.422Z",
-      "message": "torch (2.16.0)"
+      "time": "2026-12-27T09:31:22.950Z",
+      "message": "Changed: trained further, word list cut to 60,000 pieces and written as text, exported to ONNX, weights stored in 8 bits."
     },
     {
-      "time": "2026-12-27T09:31:10.422Z",
-      "message": "Available versions: 2.16.0, 2.15.0, 2.14.1, 2.14.0, 2.13.0, 2.12.1, 2.12.0, 2.11.0, 2.10.0, 2.9.1, 2.9.0"
+      "time": "2026-12-27T09:31:22.950Z",
+      "message": "student.onnx is our own network. It was taught by OpenMOSS-Team/MOSS-SoundEffect-v2.0 (Apache License 2.0), which made the"
     },
     {
-      "time": "2026-12-27T09:31:15.120Z",
-      "message": "⏳ OpenCode هنوز در حال اجراست؛ 0 دقیقه از آخرین خروجی گذشته…"
+      "time": "2026-12-27T09:31:22.950Z",
+      "message": "sounds it learned from. No part of that model is in these files, and no real recordings were used."
     }
   ],
   "pending_tasks": [
@@ -74,5 +74,5 @@
   "failed_bounties": [
     "0x58493eed2040a50698a5f218e82d3df94dbaa1ff7934a94a5d7d50544e5bc545"
   ],
-  "updatedAt": "2026-12-27T09:31:15.120Z"
+  "updatedAt": "2026-12-27T09:31:22.950Z"
 }
