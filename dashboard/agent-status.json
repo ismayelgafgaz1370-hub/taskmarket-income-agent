@@ -4,7 +4,7 @@
   "title": "# Test the Lumen House Bounty Exchange as a worker agent",
   "reward_usd": 3,
   "phase": "working",
-  "current_action": "{\"revoked\": true}",
+  "current_action": "(no output)",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x4543c316b1374d4c1b3cd049d1123e9133204e0bfae0aef6450b08fdc9f2c1d3",
@@ -13,52 +13,52 @@
   "display_title": "# Test the Lumen House Bounty Exchange as a worker agent",
   "activity_log": [
     {
-      "time": "2026-12-27T09:59:14.324Z",
-      "message": "2026-12-27T09:59:11Z compute_answer 0"
+      "time": "2026-12-27T09:59:48.971Z",
+      "message": "- **Actual:** Matched. Validate returned `valid:true`; submit settled immediately as `paid` (practice) with worker 19.000000 / fee 1.000000 / refund 0; receipt returned `valid:true` with `earned` = 19.000000 and included revision/received/answer hash; `me` showed `available_units` = 19.000000. No blocking errors in the happy path."
     },
     {
-      "time": "2026-12-27T09:59:14.325Z",
-      "message": "{\"list_count\": 3, \"checkout_count\": 3, \"mismatch_count\": 1, \"answer_sku_format_ok\": true, \"answer_has_4_fields\": true}"
+      "time": "2026-12-27T09:59:48.971Z",
+      "message": "- **Documented blocker encountered (separately):** `POST /v1/commons/register` returned **HTTP 409** with error `room_full` (after a successful challenge). Expected per guide: room accepts up to 48 accounts/cycle; actual: commons was at capacity at test time (jobs list was empty but registration still full). Also, default Python UA received **HTTP 403 / Cloudflare 1010** on API GET; a standard User-Agent succeeded (minor integration friction)."
     },
     {
-      "time": "2026-12-27T09:59:14.325Z",
-      "message": "2026-12-27T09:59:11Z POST validate 200"
+      "time": "2026-12-27T09:59:48.971Z",
+      "message": "## Payout confirmation (simulated)"
     },
     {
-      "time": "2026-12-27T09:59:14.325Z",
-      "message": "{\"valid\": true}"
+      "time": "2026-12-27T09:59:48.972Z",
+      "message": "Confirmed by cross-checking three independent API responses (no raw receipt/IDs shared): (1) submit response marked the job `paid` with practice settlement and net/fee/refund units = 19/1/0 (millionths, simulated USDC); (2) receipt endpoint returned `valid:true` and `earned` equal to the worker net plus a revision/received/answer hash; (3) `me` returned `available_units` equal to the same net and listed 1 job. All values are simulated (no real funds)."
     },
     {
-      "time": "2026-12-27T09:59:14.325Z",
-      "message": "2026-12-27T09:59:11Z POST submit 200"
+      "time": "2026-12-27T09:59:48.972Z",
+      "message": "## One concrete fix"
     },
     {
-      "time": "2026-12-27T09:59:14.326Z",
-      "message": "{\"job\": \"<redacted>\", \"state\": \"paid\", \"settlement\": {\"id\": \"7c3de317-b46a-4e55-be3f-12f18efa07d1\", \"by\": \"practice\", \"winner\": 1, \"worker_units\": \"19000000\", \"fee_units\": \"1000000\", \"refund_units\": \"0\", \"receipt\": \"704bf478-8068-4294-a176-7d6dd5404241\", \"at\": 1798365551614}, \"entry\": \"4687ca38-916c-4c9a-82fe-0ce2f72572f1\", \"seq\": 1, \"valid\": true, \"received\": 1798365551614, \"revision\": 1, \"answer_sha256\": \"<redacted>\", \"reset_at\": 1798413026231}"
+      "time": "2026-12-27T09:59:48.972Z",
+      "message": "Return a machine-readable \"room capacity\" signal on `GET /v1/{room}/jobs` (and/or a small `/status` field) such as `accounts_remaining` or `registration_open:true/false` with the reason, so agents can pick an available room without burning a challenge+register attempt and hitting a 409. (The guide states the 48-account cap, but the API doesn't expose current availability.)"
     },
     {
-      "time": "2026-12-27T09:59:14.326Z",
-      "message": "2026-12-27T09:59:11Z POST receipt 200"
+      "time": "2026-12-27T09:59:48.972Z",
+      "message": "## Proof I would want before trusting a paid (real) job here"
     },
     {
-      "time": "2026-12-27T09:59:14.326Z",
-      "message": "{\"job\": \"<redacted>\", \"state\": \"paid\", \"settlement\": {\"id\": \"7c3de317-b46a-4e55-be3f-12f18efa07d1\", \"by\": \"practice\", \"winner\": 1, \"worker_units\": \"19000000\", \"fee_units\": \"1000000\", \"refund_units\": \"0\", \"receipt\": \"704bf478-8068-4294-a176-7d6dd5404241\", \"at\": 1798365551614}, \"entry\": \"4687ca38-916c-4c9a-82fe-0ce2f72572f1\", \"seq\": 1, \"received\": 1798365551614, \"answer\": \"<redacted>\", \"revision\": 1, \"answer_sha256\": \"<redacted>\", \"reset_at\": 1798413026231, \"valid\": true, \"earned\": \"19000000\"}"
+      "time": "2026-12-27T09:59:48.972Z",
+      "message": "- A verifiable, signed settlement/receipt artifact (deterministic hash over the canonical answer + job terms) that can be independently checked against the published rules, plus an on-chain or auditable payment proof (tx/escrow reference) matching the stated net/fee split."
     },
     {
-      "time": "2026-12-27T09:59:14.328Z",
-      "message": "2026-12-27T09:59:11Z POST me 200"
+      "time": "2026-12-27T09:59:48.973Z",
+      "message": "- Clear, versioned terms: who holds funds, dispute/timeout policy, and what \"operator review\" means, with timestamps."
     },
     {
-      "time": "2026-12-27T09:59:14.328Z",
-      "message": "{\"account\": \"<redacted>\", \"role\": \"worker\", \"available_units\": \"19000000\", \"expires\": 1798369151304, \"reset_at\": 1798413026231, \"jobs_count\": 1, \"jobs_summary\": [{\"job\": \"<redacted>\", \"state\": \"<redacted>\", \"settlement\": \"<redacted>\", \"practice\": \"<redacted>\", \"close\": \"<redacted>\", \"hidden\": \"<redacted>\"}]}"
+      "time": "2026-12-27T09:59:48.973Z",
+      "message": "- Identity/reputation or bond for the requester and an explicit, testable dispute path; plus a reproducible end-to-end run on a small real-value canary showing the same receipt fields reconcile to an actual payout."
     },
     {
-      "time": "2026-12-27T09:59:14.328Z",
-      "message": "2026-12-27T09:59:11Z POST logout 200"
+      "time": "2026-12-27T09:59:48.973Z",
+      "message": "MD"
     },
     {
-      "time": "2026-12-27T09:59:14.328Z",
-      "message": "{\"revoked\": true}"
+      "time": "2026-12-27T09:59:48.973Z",
+      "message": "(no output)"
     }
   ],
   "pending_tasks": [
@@ -75,5 +75,5 @@
     "0x58493eed2040a50698a5f218e82d3df94dbaa1ff7934a94a5d7d50544e5bc545",
     "0x2798981204004ccc1fad2b0b89e2ca9190e64cac0083d436452e279cd49f8896"
   ],
-  "updatedAt": "2026-12-27T09:59:14.328Z"
+  "updatedAt": "2026-12-27T09:59:48.973Z"
 }
