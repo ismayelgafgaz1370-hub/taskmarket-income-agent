@@ -4,7 +4,7 @@
   "title": "FlapJax Series 3, task Q123 (first-timers only): list our treasury's FLAPJAX outflows of 12-14 and group recipients by first BNB funder. 100,000 FLAPJAX each, 8 first-timer slots (Pulse #1 v2, paid to your signed workerAddress)",
   "reward_usd": 1,
   "phase": "working",
-  "current_action": "139429809 1363",
+  "current_action": "139429808 bal 841885098.0580428",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x857433db869bfe51e84e97d37a6c7f20433711202d907d99590c4ea466692af8",
@@ -13,52 +13,52 @@
   "display_title": "FlapJax Series 3, task Q123 (first-timers only): list our treasury's FLAPJAX outflows of 12-14 and group recipients by first BNB funder. 100,000 FLAPJAX each, 8 first-timer slots (Pulse #1 v2, paid to your signed workerAddress)",
   "activity_log": [
     {
-      "time": "2026-12-27T00:27:29.013Z",
-      "message": "U=\"https://bsc-mainnet.public.blastapi.io\""
+      "time": "2026-12-27T00:27:36.342Z",
+      "message": "for b in [139238048,139429808]:"
     },
     {
-      "time": "2026-12-27T00:27:29.013Z",
-      "message": "TREAS=\"0x7C34E9e21eE28A49Ff0b84B61774119E6633359f\""
+      "time": "2026-12-27T00:27:36.342Z",
+      "message": "d=\"0x70a08231\"+\"0\"*24+TREAS[2:].lower()"
     },
     {
-      "time": "2026-12-27T00:27:29.013Z",
-      "message": "def rpc(m,p):"
+      "time": "2026-12-27T00:27:36.343Z",
+      "message": "print(b, \"bal\", int(rpc(\"eth_call\",[{\"to\":TOKEN,\"data\":d},hex(b)]),16)/1e18)"
     },
     {
-      "time": "2026-12-27T00:27:29.013Z",
-      "message": "d=json.dumps({\"jsonrpc\":\"2.0\",\"method\":m,\"params\":p,\"id\":1}).encode()"
+      "time": "2026-12-27T00:27:36.343Z",
+      "message": "for b in [139238049,139429808]:"
     },
     {
-      "time": "2026-12-27T00:27:29.014Z",
-      "message": "return json.loads(urllib.request.urlopen(urllib.request.Request(U,d,headers={\"Content-Type\":\"application/json\",\"User-Agent\":\"Mozilla/5.0\"}),timeout=30).read())['result']"
+      "time": "2026-12-27T00:27:36.344Z",
+      "message": "blk=rpc(\"eth_getBlockByNumber\",[hex(b),True])"
     },
     {
-      "time": "2026-12-27T00:27:29.014Z",
-      "message": "for b in [139238048,139238049,139429808,139429809]:"
+      "time": "2026-12-27T00:27:36.344Z",
+      "message": "for t in blk['transactions']:"
     },
     {
-      "time": "2026-12-27T00:27:29.014Z",
-      "message": "print(b, int(rpc(\"eth_getTransactionCount\",[TREAS,hex(b)]),16))"
+      "time": "2026-12-27T00:27:36.344Z",
+      "message": "if t['from'].lower()==TREAS.lower() or t['to'] and t['to'].lower()==TREAS.lower():"
     },
     {
-      "time": "2026-12-27T00:27:29.014Z",
+      "time": "2026-12-27T00:27:36.346Z",
+      "message": "print(b, t['hash'], t['from'], t['to'], int(t['value'],16), t['nonce'], t['input'][:200])"
+    },
+    {
+      "time": "2026-12-27T00:27:36.346Z",
       "message": "PY"
     },
     {
-      "time": "2026-12-27T00:27:29.014Z",
-      "message": "139238048 1361"
+      "time": "2026-12-27T00:27:36.347Z",
+      "message": "code 0x"
     },
     {
-      "time": "2026-12-27T00:27:29.014Z",
-      "message": "139238049 1361"
+      "time": "2026-12-27T00:27:36.347Z",
+      "message": "139238048 bal 842210098.0580428"
     },
     {
-      "time": "2026-12-27T00:27:29.014Z",
-      "message": "139429808 1363"
-    },
-    {
-      "time": "2026-12-27T00:27:29.014Z",
-      "message": "139429809 1363"
+      "time": "2026-12-27T00:27:36.347Z",
+      "message": "139429808 bal 841885098.0580428"
     }
   ],
   "pending_tasks": [
@@ -78,5 +78,5 @@
     "0x4543c316b1374d4c1b3cd049d1123e9133204e0bfae0aef6450b08fdc9f2c1d3",
     "0xf70cfad4fb56806f2905e173c04a91c0d2b5f4fd5659019d0560d9cf8cf3cd66"
   ],
-  "updatedAt": "2026-12-27T00:27:29.014Z"
+  "updatedAt": "2026-12-27T00:27:36.347Z"
 }
