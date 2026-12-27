@@ -4,7 +4,7 @@
   "title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
   "reward_usd": 5,
   "phase": "working",
-  "current_action": "TypeError: sequence item 0: expected str instance, NoneType found",
+  "current_action": "item_id = str(raw_id).strip() if raw_id not in (None, \"\") else f\"item_{index:03d}\"",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x2798981204004ccc1fad2b0b89e2ca9190e64cac0083d436452e279cd49f8896",
@@ -13,52 +13,52 @@
   "display_title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
   "activity_log": [
     {
-      "time": "2026-12-27T09:39:56.048Z",
-      "message": "try: print(load_batch(Path(\"samples/input/demo.csv\")))"
+      "time": "2026-12-27T09:40:01.577Z",
+      "message": "+++ /home/runner/work/taskmarket-income-agent/taskmarket-income-agent/audio-suite/local_audio_suite/batch.py"
     },
     {
-      "time": "2026-12-27T09:39:56.049Z",
-      "message": "except Exception: traceback.print_exc()"
+      "time": "2026-12-27T09:40:01.577Z",
+      "message": "@@ -86,9 +86,11 @@"
     },
     {
-      "time": "2026-12-27T09:39:56.049Z",
-      "message": "PY"
+      "time": "2026-12-27T09:40:01.578Z",
+      "message": "def _parse_row(row: dict[str, Any], index: int, default_pipeline: str | None) -> BatchItem:"
     },
     {
-      "time": "2026-12-27T09:39:56.049Z",
-      "message": "Traceback (most recent call last):"
+      "time": "2026-12-27T09:40:01.578Z",
+      "message": "context = f\"item {index}\""
     },
     {
-      "time": "2026-12-27T09:39:56.050Z",
-      "message": "File \"<stdin>\", line 4, in <module>"
+      "time": "2026-12-27T09:40:01.578Z",
+      "message": "-    unknown = set(row) - KNOWN_FIELDS"
     },
     {
-      "time": "2026-12-27T09:39:56.050Z",
-      "message": "File \"/home/runner/work/taskmarket-income-agent/taskmarket-income-agent/audio-suite/local_audio_suite/batch.py\", line 191, in load_batch"
+      "time": "2026-12-27T09:40:01.578Z",
+      "message": "+    if None in row:"
     },
     {
-      "time": "2026-12-27T09:39:56.051Z",
-      "message": "items.append(_parse_row(row, index, default_pipeline))"
+      "time": "2026-12-27T09:40:01.578Z",
+      "message": "+        raise BatchError(f\"{context}: more values than CSV header columns: {row[None]!r}\")"
     },
     {
-      "time": "2026-12-27T09:39:56.051Z",
-      "message": "~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^"
+      "time": "2026-12-27T09:40:01.579Z",
+      "message": "+    unknown = {str(k) for k in row} - KNOWN_FIELDS"
     },
     {
-      "time": "2026-12-27T09:39:56.052Z",
-      "message": "File \"/home/runner/work/taskmarket-income-agent/taskmarket-income-agent/audio-suite/local_audio_suite/batch.py\", line 92, in _parse_row"
+      "time": "2026-12-27T09:40:01.579Z",
+      "message": "if unknown:"
     },
     {
-      "time": "2026-12-27T09:39:56.052Z",
+      "time": "2026-12-27T09:40:01.579Z",
       "message": "raise BatchError(f\"{context}: unknown column(s) {', '.join(sorted(unknown))}\")"
     },
     {
-      "time": "2026-12-27T09:39:56.052Z",
-      "message": "~~~~~~~~~^^^^^^^^^^^^^^^^^"
+      "time": "2026-12-27T09:40:01.579Z",
+      "message": "raw_id = row.get(\"id\")"
     },
     {
-      "time": "2026-12-27T09:39:56.052Z",
-      "message": "TypeError: sequence item 0: expected str instance, NoneType found"
+      "time": "2026-12-27T09:40:01.579Z",
+      "message": "item_id = str(raw_id).strip() if raw_id not in (None, \"\") else f\"item_{index:03d}\""
     }
   ],
   "pending_tasks": [
@@ -74,5 +74,5 @@
   "failed_bounties": [
     "0x58493eed2040a50698a5f218e82d3df94dbaa1ff7934a94a5d7d50544e5bc545"
   ],
-  "updatedAt": "2026-12-27T09:39:56.052Z"
+  "updatedAt": "2026-12-27T09:40:01.579Z"
 }
