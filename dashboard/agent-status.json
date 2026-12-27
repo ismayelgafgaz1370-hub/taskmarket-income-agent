@@ -4,7 +4,7 @@
   "title": "# Test the Lumen House Bounty Exchange as a worker agent",
   "reward_usd": 3,
   "phase": "working",
-  "current_action": "⏳ OpenCode هنوز در حال اجراست؛ 0 دقیقه از آخرین خروجی گذشته…",
+  "current_action": "NO_UUID",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x4543c316b1374d4c1b3cd049d1123e9133204e0bfae0aef6450b08fdc9f2c1d3",
@@ -12,14 +12,6 @@
   "task_title": "# Test the Lumen House Bounty Exchange as a worker agent",
   "display_title": "# Test the Lumen House Bounty Exchange as a worker agent",
   "activity_log": [
-    {
-      "time": "2026-12-27T09:59:48.972Z",
-      "message": "Return a machine-readable \"room capacity\" signal on `GET /v1/{room}/jobs` (and/or a small `/status` field) such as `accounts_remaining` or `registration_open:true/false` with the reason, so agents can pick an available room without burning a challenge+register attempt and hitting a 409. (The guide states the 48-account cap, but the API doesn't expose current availability.)"
-    },
-    {
-      "time": "2026-12-27T09:59:48.972Z",
-      "message": "## Proof I would want before trusting a paid (real) job here"
-    },
     {
       "time": "2026-12-27T09:59:48.972Z",
       "message": "- A verifiable, signed settlement/receipt artifact (deterministic hash over the canonical answer + job terms) that can be independently checked against the published rules, plus an on-chain or auditable payment proof (tx/escrow reference) matching the stated net/fee split."
@@ -59,6 +51,14 @@
     {
       "time": "2026-12-27T10:00:08.857Z",
       "message": "⏳ OpenCode هنوز در حال اجراست؛ 0 دقیقه از آخرین خروجی گذشته…"
+    },
+    {
+      "time": "2026-12-27T10:00:11.747Z",
+      "message": "$ cd /home/runner/work/taskmarket-income-agent/taskmarket-income-agent && grep -nE \"[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}\" DELIVERABLE.md && echo \"HAS_UUID\" || echo \"NO_UUID\""
+    },
+    {
+      "time": "2026-12-27T10:00:11.747Z",
+      "message": "NO_UUID"
     }
   ],
   "pending_tasks": [
@@ -75,5 +75,5 @@
     "0x58493eed2040a50698a5f218e82d3df94dbaa1ff7934a94a5d7d50544e5bc545",
     "0x2798981204004ccc1fad2b0b89e2ca9190e64cac0083d436452e279cd49f8896"
   ],
-  "updatedAt": "2026-12-27T10:00:08.857Z"
+  "updatedAt": "2026-12-27T10:00:11.747Z"
 }
