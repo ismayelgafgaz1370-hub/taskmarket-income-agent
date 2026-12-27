@@ -4,7 +4,7 @@
   "title": "FlapJax Series 3, task Q123 (first-timers only): list our treasury's FLAPJAX outflows of 12-14 and group recipients by first BNB funder. 100,000 FLAPJAX each, 8 first-timer slots (Pulse #1 v2, paid to your signed workerAddress)",
   "reward_usd": 1,
   "phase": "working",
-  "current_action": "end block 139243049 1797226650 2026-12-14 05:37:30+00:00",
+  "current_action": "141486137 {'jsonrpc': '2.0', 'id': 1, 'result': {'withdrawalsRoot': '0x56e81f171bcc55a6ff8345e692c0f86e5b48e01b996cadc001622fb5e363b421', 'withdrawals': [], 'hash': '0x0337fa98d6241b696383f9b8f01db0aa4ad61448e421abebe4b5d30e5d477002', 'parentHash': '0x07522bb882a916312ca156079c14e2289885e2db9914f05b6991b84efc728727', 'sha3Uncles': '0x1dcc4de8dec75d7aab85b567b6ccd41ad312451b948a7413f0a142fd40d49347', 'miner': '0x5cf810ab8c718ac065b45f892a5badab2b2946b9', 'stateRoot': '0xe92fd3ba9a8d38dfb5d9fdff7847d915d8f5f7fad89efcbabc5e385e0bf57c50', 'transactionsRoot': '0x68a1e2cd2497d7b54fa84dbef9ff5f97bdd9110cd14c219ba0dc9898d8561c9f', 'receiptsRoot': '0x300b680d40617b1e549ac84311eb518887e13ab4e9e6ec4d90fec1037d17ef4d', 'logsBloom': '0x0ce8120050001812048634d48001002210845024080c02a800210c4b0091240500081088413201044349a0012222000840a34240060cb32226c0620d203c26a04c822b0b2969804c01658c39f028cea22034420a10c404a490448698908312b000f88662260ac0c0c41950511a077a3198a12262080454267044a337331e842604c40040800b1844c08484283225e0aa922434510e4810184001294c100840260204008a040406a2094203686230b0002c1890825eb5108602c802b060644063585d064a126601e800030d0ca20b22283a2408a00089329a72d0491a0d18e612801055e21021cb6007451086782051514008a01128c580d0cb16080827014508', 'difficulty': '0x2', 'number': '0x86ee839', 'gasLimit': '0x4c4b400', 'gasUsed': '0x7fdb9b', 'timestamp': '0x6b2ee9dc', 'extraData': '0xdb8301080388353162633061313189676f312e32352e3134836c696e23d35e07f8b5831fffffb86098a57238c7818aa39aba82d7f91bc3e82401ef066d809d9e2ae9c63b2e58a33d762b580ebd01a0e4dd16e3de4eae5ea20adc313745dd6aff0fbf2a05b2327c1ba6b7d1298de59fc4f90d6d33ccd287cd2fa1324938afb828ed6df8996ed2c724f84c84086ee837a0607347943581600039fb36bd47c525c1bbe48f77f152da2ff7f6950b7dd2b52584086ee838a007522bb882a916312ca156079c14e2289885e2db9914f05b6991b84efc72872780682b0a9effd18b446cba86983169d0146395d9c084d37e59e395962302e066d80de4cd2ff202701fa0196d0f0a99897e8d44bc442cc48973d12022aefc6727d401', 'mixHash': '0x0000000000000000000000000000000000000000000000000000000000000384', 'nonce': '0x0000000000000000', 'size': '0x384', 'totalDifficulty': '0x10d4dc80', 'baseFeePerGas': '0x0', 'transactions': ['0xd0aa343a4af5954fc9577f9e75b83db04cbf32ce47bd7ad65487399138e68aa0', '0x43d8a72365adc5b1aac4751da016ce902391e89b0cbe930e5c3c6c5ec3352fb9', '0xf020759bbb031a0075b492980bb01f0a4cf6c29d4feef4339c0185f3f9d7b3ce', '0xe08cc52efbab5ef0aef0ae48da167635bacfe0e7db98252c822d4b7b99edaf1a', '0xe00fdb6286fec03fb3c85c70c3256cf65f8ee3969d9b907f6c18ef34bf6fe701', '0xc691e480460a88adee0d0f8d52858b20cc124b793c19b3aa46e04981bee78e0d', '0x09c28d769e20a40c71d41ac1c3a9af5d9673be2751a6711cb154bf6eea19f2c6', '0xc97580b4406ab3f1d11eb358d02326dc43c83eb8506f9592c81e0b2c89600721', '0x59369604c87eaa03cc601858c25b332419f3638a085753a2667c92a38e1923fe', '0x198e40422f8de12541c03ec707fe498bbd8917ada8d1560d7a107275168600af', '0xd0dbe928c1cd5694d39ed0982d731b49021b76e0e6a33ec606b9cd708495a678', '0x791d5e65f99f7ef9022a773ff591f2f04717850f7bc40840e7103de893968e66', '0xe8f16aa802dab0e3343e4781a4225d4debcba2b38d55b3196aa6328641ff9106', '0x6fb6044baef2306b9bc6f762b05fc16a75c01cbb3e190e9ca0403ed253825b26', '0x26458b32ceefeb2b37225fdfb7eb57a8f0ced1d37ae485db9ec572c8e214eb1f', '0x930b88f3cda3d82c4626f40380b82cb8a50c2e7db668a870073720df0333a19b', '0xd85161fa50d63dff156de7def82e41a338d51cf1d6d9942db7d783ae25cce0cd', '0xee498f18bd1916e0d1b4aa3ed28edd46afff55738dc29df3d7d868133a5994dc', '0x5d218529d0e1c73de01d10c5bf2971c4db4bec1d751e01e8f9561f07c89d54e8', '0x2ade85036c916461a6af74d086ef5a5d0c3633a75d5b130d2fad9dfb111f0005', '0x71ab6caf0dea06607be17d32c8b90d2fdf0af5ae63b99713bf993852eed46bd4', '0xebf8a15002882ca28d8c1d901b46670bea1957501e3abb5468d5486c7ef7db03', '0x8b8f08ab3a9ee500cac07809617ff574d0df71a0e29bec6218780f9d95295ab5', '0x6dba13af81214f8af620d0c0d1c58884c9d02f7b7ce052bdc21bacc2d47d6625', '0xa38f60051fbbb651e700ce889471e37f9a1aad80a147604147367e3511a02a7a', '0xb08cb2c178fd056a1e35a82264574cad1ce9a7d514f2aafc8e335fb402441b1d', '0xe804f3f280cc4a025ed17c6de325cded44cd3e7e9569e202cfa2032e96b0760e', '0xa8289775c46b9d2195536f902ddc18ac6ed07783701a8727c28e50fe95034b8d', '0x040cd81f97f318c78cdcdd84c4c9bcdcddc54cc3da527782a027e3d00588e523', '0xe61cc62c8a15c3e46e2a8fbf08e43884273e515f8262dc86195afc169e1092a2', '0xcd72aaade9a89cd4bb637abfd63bfb714c2228a3d983915630a23d387c698381', '0x9ff0ac5175b5c42c3f8a6fab3cab22a32732e8bcd6321cfc7f5d25470a32a003', '0x82db754f46415af3d4fe2c832552708c1c0a238e200a4db52fc50c081f53e51b', '0xb12411b71025347f5c7b80337a4c5d5451154cc29846bdcb8493e31c5529c458', '0xd90cfd6c8db4b8c16c0886b755dc4e00413831bc638fbe9a6fa74efcd6ea0a59', '0x85f0e63a2d58798f3187a1d7c06c2dbb619be3d0c5ac1addb2137e9d513416a3', '0x8943d54afc8f821856e355b93cbe5326c374855561997d3e90957df8573631b3', '0x4f09c401cb0334cc40323226bdcb5377e7e0163749d125e711e3bef87862491a', '0x540beac822a81a407b0a43afe578ca61e43b655f6b30c6ab1916f76aead0b8c3', '0x5b4ff35bb25ce783e0487a854b908db53956aa57678026e0c44c9dd824e0b7d3', '0x105cc89cbb3d8449d9858837078ddde5b9e1b2b93e795884ec828aa463d3f11f', '0xbd7fb4deaa1a8e1bc54204bda0cd0d85ab3af3b200d6a1494b5d29be5e1a6d36', '0x134f94c8545f704026a429ef17d2b93c81602a5f40e652fb6f3ea1981b6239d1', '0xfca66205d8263fa920bc9ba2a14f02d81b78f8d41134d856e14df549dfec95a3', '0x2fb8c799fa23b8a4739e76751731c9d070287fe65597f6e6afb30868e3aca14c', '0x42c06dc78fd7faa6b069df4ad46fd848d913ebc0d3354c5124cc3eb28fb4b938', '0xa1aa709fc88994374d9ce9f744c2aab8c0fcb64ddd55623dea9f200ce099709a', '0x5acfcb67a1855139112a2e81e4dbc51d2fa1eee066b818170ca96bef2ffac3ed', '0x32e8c4b188f8dab4dd7fcb8e0e2cd0b58f6c06c7519fd9288c4b9491c1f4e301', '0xf765b94e011502e6d1a514beedf511657722d83ce736aea19469a845763111a6', '0xb9000716e3d062cd7f6f296b21361b259a1d0097fae03c432a5897afe4f3c7b5', '0xbbeab5ae6a00cdb20f2359c0ebc198985b4425b0b856db64089bf6d015acf066', '0x98e2f3cb5a7e82332e40bc965906ca487635c2d39db506080477b8034ded5e35'], 'uncles': [], 'blobGasUsed': '0x0', 'excessBlobGas': '0x0', 'parentBeaconBlockRoot': '0x0000000000000000000000000000000000000000000000000000000000000000', 'requestsHash': '0x00000000000000000000000248fee1bb3823d72fdf80671ebad5646ae397bb48', 'milliTimestamp': '0x1a2af4186e4'}}",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x857433db869bfe51e84e97d37a6c7f20433711202d907d99590c4ea466692af8",
@@ -13,52 +13,52 @@
   "display_title": "FlapJax Series 3, task Q123 (first-timers only): list our treasury's FLAPJAX outflows of 12-14 and group recipients by first BNB funder. 100,000 FLAPJAX each, 8 first-timer slots (Pulse #1 v2, paid to your signed workerAddress)",
   "activity_log": [
     {
-      "time": "2026-12-27T00:26:22.712Z",
-      "message": "else: hi=mid"
+      "time": "2026-12-27T00:26:29.294Z",
+      "message": "def rpc(m,p=[]):"
     },
     {
-      "time": "2026-12-27T00:26:22.712Z",
-      "message": "print(\"start block\",lo, ts(lo), datetime.datetime.fromtimestamp(ts(lo),datetime.timezone.utc))"
+      "time": "2026-12-27T00:26:29.294Z",
+      "message": "d=json.dumps({\"jsonrpc\":\"2.0\",\"method\":m,\"params\":p,\"id\":1}).encode()"
     },
     {
-      "time": "2026-12-27T00:26:22.712Z",
-      "message": "target2=int(datetime.datetime(2026,12,15,5,0,0,tzinfo=datetime.timezone.utc).timestamp())"
+      "time": "2026-12-27T00:26:29.294Z",
+      "message": "return json.loads(urllib.request.urlopen(urllib.request.Request(U,d,headers={\"Content-Type\":\"application/json\"}),timeout=30).read())"
     },
     {
-      "time": "2026-12-27T00:26:22.712Z",
-      "message": "lo2,hi2=lo,hi+5000"
+      "time": "2026-12-27T00:26:29.294Z",
+      "message": "for b in [139238048,139238049,139243049,139353000,140000000,141486137]:"
     },
     {
-      "time": "2026-12-27T00:26:22.713Z",
-      "message": "while lo2<hi2:"
+      "time": "2026-12-27T00:26:29.294Z",
+      "message": "print(b, rpc(\"eth_getBlockByNumber\",[hex(b),False]))"
     },
     {
-      "time": "2026-12-27T00:26:22.713Z",
-      "message": "mid=(lo2+hi2)//2"
-    },
-    {
-      "time": "2026-12-27T00:26:22.713Z",
-      "message": "if ts(mid)<target2: lo2=mid+1"
-    },
-    {
-      "time": "2026-12-27T00:26:22.713Z",
-      "message": "else: hi2=mid"
-    },
-    {
-      "time": "2026-12-27T00:26:22.713Z",
-      "message": "print(\"end block\",lo2, ts(lo2), datetime.datetime.fromtimestamp(ts(lo2),datetime.timezone.utc))"
-    },
-    {
-      "time": "2026-12-27T00:26:22.713Z",
+      "time": "2026-12-27T00:26:29.295Z",
       "message": "PY"
     },
     {
-      "time": "2026-12-27T00:26:22.714Z",
-      "message": "start block 139238049 1797224400 2026-12-14 05:00:00+00:00"
+      "time": "2026-12-27T00:26:29.295Z",
+      "message": "139238048 {'jsonrpc': '2.0', 'id': 1, 'result': {'withdrawalsRoot': '0x56e81f171bcc55a6ff8345e692c0f86e5b48e01b996cadc001622fb5e363b421', 'withdrawals': [], 'hash': '0xca371a7d424250cd30e7f4d5d76379e3bd3c25c13816916f337693a071d35231', 'parentHash': '0xb10d97c6e55cc51051ab5011d33cc475dd8d4a9299bad1e21bc283d95b5f8fa5', 'sha3Uncles': '0x1dcc4de8dec75d7aab85b567b6ccd41ad312451b948a7413f0a142fd40d49347', 'miner': '0xf8b99643fafc79d9404de68e48c4d49a3936f787', 'stateRoot': '0x3f84f01bfbc9c1cfd1a7fb4954"
     },
     {
-      "time": "2026-12-27T00:26:22.714Z",
-      "message": "end block 139243049 1797226650 2026-12-14 05:37:30+00:00"
+      "time": "2026-12-27T00:26:29.295Z",
+      "message": "139238049 {'jsonrpc': '2.0', 'id': 1, 'result': {'withdrawalsRoot': '0x56e81f171bcc55a6ff8345e692c0f86e5b48e01b996cadc001622fb5e363b421', 'withdrawals': [], 'hash': '0x1bc201417ad6734bb9890647fcc4e1c7a585f852cf9e9c1a764b5298971d9625', 'parentHash': '0xca371a7d424250cd30e7f4d5d76379e3bd3c25c13816916f337693a071d35231', 'sha3Uncles': '0x1dcc4de8dec75d7aab85b567b6ccd41ad312451b948a7413f0a142fd40d49347', 'miner': '0xf8b99643fafc79d9404de68e48c4d49a3936f787', 'stateRoot': '0x2a254e0a2a791354e2177fbe6d"
+    },
+    {
+      "time": "2026-12-27T00:26:29.295Z",
+      "message": "139243049 {'jsonrpc': '2.0', 'id': 1, 'result': {'withdrawalsRoot': '0x56e81f171bcc55a6ff8345e692c0f86e5b48e01b996cadc001622fb5e363b421', 'withdrawals': [], 'hash': '0x1f90fe6656315b8f219904d8629dace521c5bd387356e9c641677ada4159a374', 'parentHash': '0x44e14e048bb794bd0c72090f38652f19f4a50c429648e0766d2f6a3ee8037815', 'sha3Uncles': '0x1dcc4de8dec75d7aab85b567b6ccd41ad312451b948a7413f0a142fd40d49347', 'miner': '0x9f1b7fae54be07f4fee34eb1aacb39a1f7b6fc92', 'stateRoot': '0xbe11b837ff939e05aa08808e02"
+    },
+    {
+      "time": "2026-12-27T00:26:29.295Z",
+      "message": "139353000 {'jsonrpc': '2.0', 'id': 1, 'result': {'withdrawalsRoot': '0x56e81f171bcc55a6ff8345e692c0f86e5b48e01b996cadc001622fb5e363b421', 'withdrawals': [], 'hash': '0x4cba64f02c2e30f3677f27f9b5c52d3da7edb7111e1c013bed5766f0f6ccc12e', 'parentHash': '0xeebee9b622a527eac5d00d91e9b433132656367c1d44661ba866aa5521c2ae11', 'sha3Uncles': '0x1dcc4de8dec75d7aab85b567b6ccd41ad312451b948a7413f0a142fd40d49347', 'miner': '0x460a252b4feefa821d3351731220627d7b7d1f3d', 'stateRoot': '0xc9767255ac597e47bd54ff9be7"
+    },
+    {
+      "time": "2026-12-27T00:26:29.295Z",
+      "message": "140000000 {'jsonrpc': '2.0', 'id': 1, 'result': {'withdrawalsRoot': '0x56e81f171bcc55a6ff8345e692c0f86e5b48e01b996cadc001622fb5e363b421', 'withdrawals': [], 'hash': '0x19392c96b28c1ede1340c5782e5cddc6aa9e6719adf4407f12b70760a37f8bb3', 'parentHash': '0xbe0e68838d85c96c0525179278fda166909519f6c5990af106c5a2085f417647', 'sha3Uncles': '0x1dcc4de8dec75d7aab85b567b6ccd41ad312451b948a7413f0a142fd40d49347', 'miner': '0x502aecfe253e6aa0e8d2a06e12438ffed0fe16a0', 'stateRoot': '0x7e5ca3c2d9e7fd491206895125"
+    },
+    {
+      "time": "2026-12-27T00:26:29.296Z",
+      "message": "141486137 {'jsonrpc': '2.0', 'id': 1, 'result': {'withdrawalsRoot': '0x56e81f171bcc55a6ff8345e692c0f86e5b48e01b996cadc001622fb5e363b421', 'withdrawals': [], 'hash': '0x0337fa98d6241b696383f9b8f01db0aa4ad61448e421abebe4b5d30e5d477002', 'parentHash': '0x07522bb882a916312ca156079c14e2289885e2db9914f05b6991b84efc728727', 'sha3Uncles': '0x1dcc4de8dec75d7aab85b567b6ccd41ad312451b948a7413f0a142fd40d49347', 'miner': '0x5cf810ab8c718ac065b45f892a5badab2b2946b9', 'stateRoot': '0xe92fd3ba9a8d38dfb5d9fdff78"
     }
   ],
   "pending_tasks": [
@@ -78,5 +78,5 @@
     "0x4543c316b1374d4c1b3cd049d1123e9133204e0bfae0aef6450b08fdc9f2c1d3",
     "0xf70cfad4fb56806f2905e173c04a91c0d2b5f4fd5659019d0560d9cf8cf3cd66"
   ],
-  "updatedAt": "2026-12-27T00:26:22.714Z"
+  "updatedAt": "2026-12-27T00:26:29.296Z"
 }
