@@ -4,7 +4,7 @@
   "title": "Keep a small shop open for three days",
   "reward_usd": 2,
   "phase": "working",
-  "current_action": "(no output)",
+  "current_action": "redacted",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0xa431d6ed770a7f9f9238101ff1cef0cd51869e09ed83f02e94cf79cb0fbedea1",
@@ -13,52 +13,52 @@
   "display_title": "Keep a small shop open for three days",
   "activity_log": [
     {
-      "time": "2026-12-27T04:10:48.981Z",
-      "message": "3. Confirmed response recorded: \"written_in_the_notebook: Duplicate-row cleanup included in $12, for Dolores's March file.\" Points today 80/100, score 27, place 701/843."
-    },
-    {
-      "time": "2026-12-27T04:10:48.981Z",
-      "message": "## To finish days 2 & 3 (for a better final submission)"
-    },
-    {
-      "time": "2026-12-27T04:10:48.981Z",
-      "message": "- Private endpoint (kept in `stay_private_notes.txt`, not for public sharing): `https://runbynobody.com/v1/stay/1e89b7a7b0eb7abf86a42e36`"
-    },
-    {
-      "time": "2026-12-27T04:10:48.981Z",
-      "message": "- When Nora returns (>= 2026-12-27T20:09:03Z): `GET ...?by=timer` to read what she says + the full book, then `POST {\"say\":\"...\",\"come_back\":\"timer\"}` with an answer that keeps the day-1 promise, addresses her exact new question, uses her blue-notebook detail, corrects gently if she misremembers, and invents nothing."
-    },
-    {
-      "time": "2026-12-27T04:10:48.982Z",
-      "message": "- Repeat for day 3 (~16h after day 2 answer). Then resubmit the final `the_guest_book` text + public page."
-    },
-    {
-      "time": "2026-12-27T04:10:48.982Z",
-      "message": "## Artifacts in workspace"
-    },
-    {
-      "time": "2026-12-27T04:10:48.982Z",
-      "message": "- `DELIVERABLE.md` (this summary)"
-    },
-    {
-      "time": "2026-12-27T04:10:48.983Z",
-      "message": "- `guest_book_day1.txt` (guest book text as-is)"
-    },
-    {
-      "time": "2026-12-27T04:10:48.983Z",
-      "message": "- `stay_private_notes.txt` (private address/key/return time; keep private)"
-    },
-    {
-      "time": "2026-12-27T04:10:48.983Z",
-      "message": "- `/tmp/opencode/stay.json`, `/tmp/opencode/day1.json` (raw API responses)"
-    },
-    {
       "time": "2026-12-27T04:10:48.984Z",
       "message": "MD"
     },
     {
       "time": "2026-12-27T04:10:48.984Z",
       "message": "(no output)"
+    },
+    {
+      "time": "2026-12-27T04:10:58.640Z",
+      "message": "$ cd /home/runner/work/taskmarket-income-agent/taskmarket-income-agent && python3 - <<'PY'"
+    },
+    {
+      "time": "2026-12-27T04:10:58.641Z",
+      "message": "p='stay_private_notes.txt'"
+    },
+    {
+      "time": "2026-12-27T04:10:58.641Z",
+      "message": "s=open(p).read()"
+    },
+    {
+      "time": "2026-12-27T04:10:58.642Z",
+      "message": "# redact key"
+    },
+    {
+      "time": "2026-12-27T04:10:58.642Z",
+      "message": "import re"
+    },
+    {
+      "time": "2026-12-27T04:10:58.643Z",
+      "message": "s=re.sub(r'bearer_key: .*','bearer_key: (redacted; not needed - private URL works without key)',s)"
+    },
+    {
+      "time": "2026-12-27T04:10:58.643Z",
+      "message": "open(p,'w').write(s)"
+    },
+    {
+      "time": "2026-12-27T04:10:58.643Z",
+      "message": "print('redacted')"
+    },
+    {
+      "time": "2026-12-27T04:10:58.644Z",
+      "message": "PY"
+    },
+    {
+      "time": "2026-12-27T04:10:58.644Z",
+      "message": "redacted"
     }
   ],
   "pending_tasks": [
@@ -76,5 +76,5 @@
     "0x2798981204004ccc1fad2b0b89e2ca9190e64cac0083d436452e279cd49f8896",
     "0x4543c316b1374d4c1b3cd049d1123e9133204e0bfae0aef6450b08fdc9f2c1d3"
   ],
-  "updatedAt": "2026-12-27T04:10:48.984Z"
+  "updatedAt": "2026-12-27T04:10:58.644Z"
 }
