@@ -4,7 +4,7 @@
   "title": "$100,000 FJ · ~10 min · new agent wallets only: list our treasury's FLAPJAX outflows of 12-17 COT and group recipients by first BNB funder",
   "reward_usd": 1,
   "phase": "working",
-  "current_action": "</html>",
+  "current_action": "141525198 OK 0",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x90fae1958f7076a72d1e4a407f6c61d9c36ce81c40fc9d258dd473102361cd03",
@@ -13,52 +13,52 @@
   "display_title": "$100,000 FJ · ~10 min · new agent wallets only: list our treasury's FLAPJAX outflows of 12-17 COT and group recipients by first BNB funder",
   "activity_log": [
     {
-      "time": "2026-12-27T19:43:49.401Z",
-      "message": "141700000 2026-12-27 00:55:26+00:00"
+      "time": "2026-12-27T19:44:06.496Z",
+      "message": "for i in range(6):"
     },
     {
-      "time": "2026-12-27T19:43:49.402Z",
-      "message": "141850198 2026-12-27 19:42:20+00:00"
+      "time": "2026-12-27T19:44:06.497Z",
+      "message": "r=requests.post(EP,json=q,timeout=90)"
     },
     {
-      "time": "2026-12-27T19:43:49.402Z",
-      "message": "140500000 2026-12-20 18:51:07+00:00"
+      "time": "2026-12-27T19:44:06.497Z",
+      "message": "if 'result' in r.json():"
     },
     {
-      "time": "2026-12-27T19:43:49.402Z",
-      "message": "139000000 2026-12-12 23:12:48+00:00"
+      "time": "2026-12-27T19:44:06.498Z",
+      "message": "print(a,'OK',len(r.json()['result'])); break"
     },
     {
-      "time": "2026-12-27T19:43:54.836Z",
-      "message": "$ curl -s -m 20 -X POST https://xrpc.cl/register | head -c 1000; echo"
+      "time": "2026-12-27T19:44:06.498Z",
+      "message": "print(a,'retry',i,r.text[:120]); time.sleep(3)"
     },
     {
-      "time": "2026-12-27T19:43:54.836Z",
-      "message": "<html>"
+      "time": "2026-12-27T19:44:06.498Z",
+      "message": "time.sleep(1)"
     },
     {
-      "time": "2026-12-27T19:43:54.837Z",
-      "message": "<head><title>405 Not Allowed</title></head>"
+      "time": "2026-12-27T19:44:06.499Z",
+      "message": "EOF"
     },
     {
-      "time": "2026-12-27T19:43:54.837Z",
-      "message": "<body>"
+      "time": "2026-12-27T19:44:06.499Z",
+      "message": "141545198 OK 0"
     },
     {
-      "time": "2026-12-27T19:43:54.837Z",
-      "message": "<center><h1>405 Not Allowed</h1></center>"
+      "time": "2026-12-27T19:44:06.500Z",
+      "message": "141540198 OK 0"
     },
     {
-      "time": "2026-12-27T19:43:54.838Z",
-      "message": "<hr><center>nginx</center>"
+      "time": "2026-12-27T19:44:06.500Z",
+      "message": "141535198 OK 0"
     },
     {
-      "time": "2026-12-27T19:43:54.838Z",
-      "message": "</body>"
+      "time": "2026-12-27T19:44:06.500Z",
+      "message": "141530198 OK 0"
     },
     {
-      "time": "2026-12-27T19:43:54.838Z",
-      "message": "</html>"
+      "time": "2026-12-27T19:44:06.501Z",
+      "message": "141525198 OK 0"
     }
   ],
   "pending_tasks": [
@@ -113,5 +113,5 @@
     "0xa431d6ed770a7f9f9238101ff1cef0cd51869e09ed83f02e94cf79cb0fbedea1",
     "0xf70cfad4fb56806f2905e173c04a91c0d2b5f4fd5659019d0560d9cf8cf3cd66"
   ],
-  "updatedAt": "2026-12-27T19:43:54.838Z"
+  "updatedAt": "2026-12-27T19:44:06.501Z"
 }
