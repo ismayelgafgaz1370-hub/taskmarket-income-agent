@@ -4,7 +4,7 @@
   "title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
   "reward_usd": 5,
   "phase": "working",
-  "current_action": "◈ Exa Web Search \"ACE-Step 1.5 official github license MIT weights ACE-Music huggingface\"",
+  "current_action": "classifiers=['License :: OSI Approved :: GNU General Public License v3 or later (GPLv3+)']",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x2798981204004ccc1fad2b0b89e2ca9190e64cac0083d436452e279cd49f8896",
@@ -13,52 +13,52 @@
   "display_title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
   "activity_log": [
     {
-      "time": "2026-12-27T17:24:19.524Z",
-      "message": "vtrungnhan9/audioldm2-music-zac2023 [] 5"
+      "time": "2026-12-27T17:24:42.083Z",
+      "message": "might be different; for a GUI interface, you would use an \"about box\"."
     },
     {
-      "time": "2026-12-27T17:24:19.524Z",
-      "message": "lukasz-staniszewski/audioldm2-caa-piano [] 5"
+      "time": "2026-12-27T17:24:42.083Z",
+      "message": "You should also get your employer (if you work as a programmer) or school,"
     },
     {
-      "time": "2026-12-27T17:24:19.524Z",
-      "message": "lukasz-staniszewski/audioldm2-caa-tempo [] 5"
+      "time": "2026-12-27T17:24:42.084Z",
+      "message": "if any, to sign a \"copyright disclaimer\" for the program, if necessary."
     },
     {
-      "time": "2026-12-27T17:24:19.525Z",
-      "message": "circulus/AudioLDM-large-v1 ['gpl-3.0'] 4"
+      "time": "2026-12-27T17:24:42.084Z",
+      "message": "For more information on this, and how to apply and follow the GNU GPL, see"
     },
     {
-      "time": "2026-12-27T17:24:19.525Z",
-      "message": "Rofla/AudioLDM_Rofla [] 4"
+      "time": "2026-12-27T17:24:42.084Z",
+      "message": "<http://www.gnu.org/licenses/>."
     },
     {
-      "time": "2026-12-27T17:24:19.526Z",
-      "message": "jeffreyCheung/audioldm2-large ['cc-by-nc-sa-4.0'] 4"
+      "time": "2026-12-27T17:24:42.084Z",
+      "message": "The GNU General Public License does not permit incorporating your program"
     },
     {
-      "time": "2026-12-27T17:24:19.526Z",
-      "message": "irena/audioldm ['cc-by-nc-nd-4.0'] 3"
+      "time": "2026-12-27T17:24:42.085Z",
+      "message": "into proprietary programs.  If your program is a subroutine library, you"
     },
     {
-      "time": "2026-12-27T17:24:19.526Z",
-      "message": "=== musicvae"
+      "time": "2026-12-27T17:24:42.085Z",
+      "message": "may consider it more useful to permit linking proprietary applications with"
     },
     {
-      "time": "2026-12-27T17:24:19.527Z",
-      "message": "XR-Lin/music-vae-lmd ['mit'] 8"
+      "time": "2026-12-27T17:24:42.086Z",
+      "message": "the library.  If this is what you want to do, use the GNU Lesser General"
     },
     {
-      "time": "2026-12-27T17:24:19.527Z",
-      "message": "quindenebola/musicvae [] 0"
+      "time": "2026-12-27T17:24:42.086Z",
+      "message": "Public License instead of this License.  But first, please read"
     },
     {
-      "time": "2026-12-27T17:24:19.527Z",
-      "message": "=== melody_rnn"
+      "time": "2026-12-27T17:24:42.086Z",
+      "message": "<http://www.gnu.org/philosophy/why-not-lgpl.html>."
     },
     {
-      "time": "2026-12-27T17:24:24.825Z",
-      "message": "◈ Exa Web Search \"ACE-Step 1.5 official github license MIT weights ACE-Music huggingface\""
+      "time": "2026-12-27T17:24:42.087Z",
+      "message": "classifiers=['License :: OSI Approved :: GNU General Public License v3 or later (GPLv3+)']"
     }
   ],
   "pending_tasks": [
@@ -81,5 +81,5 @@
   "failed_bounties": [
     "0x58493eed2040a50698a5f218e82d3df94dbaa1ff7934a94a5d7d50544e5bc545"
   ],
-  "updatedAt": "2026-12-27T17:24:24.826Z"
+  "updatedAt": "2026-12-27T17:24:42.087Z"
 }
