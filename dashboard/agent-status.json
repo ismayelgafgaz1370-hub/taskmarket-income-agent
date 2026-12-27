@@ -4,7 +4,7 @@
   "title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
   "reward_usd": 5,
   "phase": "working",
-  "current_action": "voice.json 0.0 MB",
+  "current_action": "\"people.json\",",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x2798981204004ccc1fad2b0b89e2ca9190e64cac0083d436452e279cd49f8896",
@@ -13,52 +13,52 @@
   "display_title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
   "activity_log": [
     {
-      "time": "2026-12-27T09:35:51.126Z",
-      "message": "NOTICE.txt 0.0 MB"
+      "time": "2026-12-27T09:35:56.685Z",
+      "message": "\"decoder-0.onnx\","
     },
     {
-      "time": "2026-12-27T09:35:51.127Z",
-      "message": "README.md 0.0 MB"
+      "time": "2026-12-27T09:35:56.685Z",
+      "message": "+        \"decoder-0.onnx.data\","
     },
     {
-      "time": "2026-12-27T09:35:51.127Z",
-      "message": "cmudict.dict 3.62 MB"
+      "time": "2026-12-27T09:35:56.685Z",
+      "message": "\"decoder-1.onnx\","
     },
     {
-      "time": "2026-12-27T09:35:51.127Z",
-      "message": "example.py 0.0 MB"
+      "time": "2026-12-27T09:35:56.685Z",
+      "message": "+        \"decoder-1.onnx.data\","
     },
     {
-      "time": "2026-12-27T09:35:51.127Z",
-      "message": "flow.onnx 18.26 MB"
+      "time": "2026-12-27T09:35:56.686Z",
+      "message": "\"decoder-2.onnx\","
     },
     {
-      "time": "2026-12-27T09:35:51.127Z",
-      "message": "samples/ava.mp3 0.07 MB"
+      "time": "2026-12-27T09:35:56.686Z",
+      "message": "+        \"decoder-2.onnx.data\","
     },
     {
-      "time": "2026-12-27T09:35:51.128Z",
-      "message": "samples/ivy.mp3 0.07 MB"
+      "time": "2026-12-27T09:35:56.686Z",
+      "message": "\"decoder-3.onnx\","
     },
     {
-      "time": "2026-12-27T09:35:51.128Z",
-      "message": "samples/leo.mp3 0.07 MB"
+      "time": "2026-12-27T09:35:56.687Z",
+      "message": "+        \"decoder-3.onnx.data\","
     },
     {
-      "time": "2026-12-27T09:35:51.128Z",
-      "message": "samples/max.mp3 0.08 MB"
+      "time": "2026-12-27T09:35:56.687Z",
+      "message": "\"sound.json\","
     },
     {
-      "time": "2026-12-27T09:35:51.128Z",
-      "message": "sound.onnx 18.0 MB"
+      "time": "2026-12-27T09:35:56.687Z",
+      "message": "\"pages.bin\","
     },
     {
-      "time": "2026-12-27T09:35:51.129Z",
-      "message": "text.onnx 6.83 MB"
+      "time": "2026-12-27T09:35:56.687Z",
+      "message": "\"vocab.txt\","
     },
     {
-      "time": "2026-12-27T09:35:51.129Z",
-      "message": "voice.json 0.0 MB"
+      "time": "2026-12-27T09:35:56.688Z",
+      "message": "\"people.json\","
     }
   ],
   "pending_tasks": [
@@ -74,5 +74,5 @@
   "failed_bounties": [
     "0x58493eed2040a50698a5f218e82d3df94dbaa1ff7934a94a5d7d50544e5bc545"
   ],
-  "updatedAt": "2026-12-27T09:35:51.129Z"
+  "updatedAt": "2026-12-27T09:35:56.688Z"
 }
