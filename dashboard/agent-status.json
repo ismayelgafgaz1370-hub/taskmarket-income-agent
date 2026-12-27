@@ -4,7 +4,7 @@
   "title": "FlapJax Series 3, task Q122 (first-timers only): list our treasury's FLAPJAX outflows of 12-13 and group recipients by first BNB funder. 100,000 FLAPJAX each, 8 first-timer slots (Pulse #1 v2, paid to your signed workerAddress)",
   "reward_usd": 1,
   "phase": "working",
-  "current_action": "https://bsc-dataseed.binance.org/ 50 {'code': -32005, 'message': 'limit exceeded'} 0",
+  "current_action": "table {",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0xf70cfad4fb56806f2905e173c04a91c0d2b5f4fd5659019d0560d9cf8cf3cd66",
@@ -13,52 +13,52 @@
   "display_title": "FlapJax Series 3, task Q122 (first-timers only): list our treasury's FLAPJAX outflows of 12-13 and group recipients by first BNB funder. 100,000 FLAPJAX each, 8 first-timer slots (Pulse #1 v2, paid to your signed workerAddress)",
   "activity_log": [
     {
-      "time": "2026-12-27T19:19:36.186Z",
-      "message": "https://bsc-rpc.publicnode.com 1 {'code': -32602, 'message': 'Archive requests require a personal token. Get one at: https://www.allnodes.com/publicnode'} 0"
+      "time": "2026-12-27T19:19:40.287Z",
+      "message": "-moz-osx-font-smoothing: grayscale;"
     },
     {
-      "time": "2026-12-27T19:19:36.186Z",
-      "message": "https://bsc-rpc.publicnode.com 10 {'code': -32602, 'message': 'Archive requests require a personal token. Get one at: https://www.allnodes.com/publicnode'} 0"
+      "time": "2026-12-27T19:19:40.289Z",
+      "message": "background-color: #241775;"
     },
     {
-      "time": "2026-12-27T19:19:36.186Z",
-      "message": "https://bsc-rpc.publicnode.com 50 {'code': -32602, 'message': 'Archive requests require a personal token. Get one at: https://www.allnodes.com/publicnode'} 0"
+      "time": "2026-12-27T19:19:40.289Z",
+      "message": "}"
     },
     {
-      "time": "2026-12-27T19:19:36.187Z",
-      "message": "https://1rpc.io/bnb 1 {'code': -32000, 'message': 'header not found'} 0"
+      "time": "2026-12-27T19:19:40.289Z",
+      "message": "h1, h2, h3, h4, h5, h6 {"
     },
     {
-      "time": "2026-12-27T19:19:36.187Z",
-      "message": "https://1rpc.io/bnb 10 {'code': -32000, 'message': 'header not found'} 0"
+      "time": "2026-12-27T19:19:40.290Z",
+      "message": "font-family: 'Poppins', sans-serif;"
     },
     {
-      "time": "2026-12-27T19:19:36.187Z",
-      "message": "https://1rpc.io/bnb 50 {'code': -32000, 'message': 'header not found'} 0"
+      "time": "2026-12-27T19:19:40.290Z",
+      "message": "font-size: 1.5em;"
     },
     {
-      "time": "2026-12-27T19:19:36.188Z",
-      "message": "https://bsc.drpc.org 1 {'message': 'Unknown state. First available state is 1', 'code': 27} 0"
+      "time": "2026-12-27T19:19:40.290Z",
+      "message": "}"
     },
     {
-      "time": "2026-12-27T19:19:36.188Z",
-      "message": "https://bsc.drpc.org 10 {'message': 'You reached Public endpoint rate limit, please upgrade to paid plan', 'code': 15} 0"
+      "time": "2026-12-27T19:19:40.290Z",
+      "message": "code {"
     },
     {
-      "time": "2026-12-27T19:19:36.188Z",
-      "message": "https://bsc.drpc.org 50 {'message': 'You reached Public endpoint rate limit, please upgrade to paid plan', 'code': 15} 0"
+      "time": "2026-12-27T19:19:40.291Z",
+      "message": "font-family: 'JetBrains Mono', monospace;"
     },
     {
-      "time": "2026-12-27T19:19:36.188Z",
-      "message": "https://bsc-dataseed.binance.org/ 1 {'code': -32005, 'message': 'limit exceeded'} 0"
+      "time": "2026-12-27T19:19:40.291Z",
+      "message": "padding: 5px;"
     },
     {
-      "time": "2026-12-27T19:19:36.189Z",
-      "message": "https://bsc-dataseed.binance.org/ 10 {'code': -32005, 'message': 'limit exceeded'} 0"
+      "time": "2026-12-27T19:19:40.292Z",
+      "message": "}"
     },
     {
-      "time": "2026-12-27T19:19:36.189Z",
-      "message": "https://bsc-dataseed.binance.org/ 50 {'code': -32005, 'message': 'limit exceeded'} 0"
+      "time": "2026-12-27T19:19:40.292Z",
+      "message": "table {"
     }
   ],
   "pending_tasks": [
@@ -105,5 +105,5 @@
     "0x4543c316b1374d4c1b3cd049d1123e9133204e0bfae0aef6450b08fdc9f2c1d3",
     "0xa431d6ed770a7f9f9238101ff1cef0cd51869e09ed83f02e94cf79cb0fbedea1"
   ],
-  "updatedAt": "2026-12-27T19:19:36.189Z"
+  "updatedAt": "2026-12-27T19:19:40.292Z"
 }
