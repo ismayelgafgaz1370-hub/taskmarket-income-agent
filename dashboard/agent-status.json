@@ -4,7 +4,7 @@
   "title": "FlapJax Series 3, task Q123 (first-timers only): list our treasury's FLAPJAX outflows of 12-14 and group recipients by first BNB funder. 100,000 FLAPJAX each, 8 first-timer slots (Pulse #1 v2, paid to your signed workerAddress)",
   "reward_usd": 1,
   "phase": "working",
-  "current_action": "-rw-r--r-- 1 runner runner    0 Dec 27 19:01 .gitkeep",
+  "current_action": "https://bsc.rpc.blxrbdn.com b'{\"jsonrpc\":\"2.0\",\"id\":1,\"result\":\"0x8747bc6\"}\\n'",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x857433db869bfe51e84e97d37a6c7f20433711202d907d99590c4ea466692af8",
@@ -13,52 +13,52 @@
   "display_title": "FlapJax Series 3, task Q123 (first-timers only): list our treasury's FLAPJAX outflows of 12-14 and group recipients by first BNB funder. 100,000 FLAPJAX each, 8 first-timer slots (Pulse #1 v2, paid to your signed workerAddress)",
   "activity_log": [
     {
-      "time": "2026-12-27T19:52:40.710Z",
-      "message": "scripts:"
+      "time": "2026-12-27T19:52:47.604Z",
+      "message": "for url in [\"https://bsc-dataseed.binance.org\", \"https://bsc-dataseed1.defibit.io\", \"https://bsc-dataseed1.ninicoin.io\", \"https://bsc.rpc.blxrbdn.com\"]:"
     },
     {
-      "time": "2026-12-27T19:52:40.710Z",
-      "message": "total 48"
+      "time": "2026-12-27T19:52:47.642Z",
+      "message": "try:"
     },
     {
-      "time": "2026-12-27T19:52:40.710Z",
-      "message": "drwxr-xr-x 2 runner runner  4096 Dec 27 19:01 ."
+      "time": "2026-12-27T19:52:47.642Z",
+      "message": "req = urllib.request.Request(url, data=json.dumps({\"jsonrpc\":\"2.0\",\"method\":\"eth_blockNumber\",\"params\":[],\"id\":1}).encode(), headers={\"Content-Type\":\"application/json\"})"
     },
     {
-      "time": "2026-12-27T19:52:40.711Z",
-      "message": "drwxr-xr-x 9 runner runner  4096 Dec 27 19:08 .."
+      "time": "2026-12-27T19:52:47.643Z",
+      "message": "with urllib.request.urlopen(req, timeout=10) as r:"
     },
     {
-      "time": "2026-12-27T19:52:40.711Z",
-      "message": "-rw-r--r-- 1 runner runner     0 Dec 27 19:01 .gitkeep"
+      "time": "2026-12-27T19:52:47.643Z",
+      "message": "print(url, r.read()[:200])"
     },
     {
-      "time": "2026-12-27T19:52:40.711Z",
-      "message": "-rw-r--r-- 1 runner runner 36197 Dec 27 19:01 maymani2-worker.mjs"
+      "time": "2026-12-27T19:52:47.643Z",
+      "message": "except Exception as e:"
     },
     {
-      "time": "2026-12-27T19:52:40.712Z",
-      "message": "-rw-r--r-- 1 runner runner   870 Dec 27 19:01 opencode-run.mjs"
+      "time": "2026-12-27T19:52:47.644Z",
+      "message": "print(url, \"ERR\", type(e).__name__, str(e)[:120])"
     },
     {
-      "time": "2026-12-27T19:52:40.712Z",
-      "message": "src:"
+      "time": "2026-12-27T19:52:47.644Z",
+      "message": "EOF"
     },
     {
-      "time": "2026-12-27T19:52:40.712Z",
-      "message": "total 8"
+      "time": "2026-12-27T19:52:47.644Z",
+      "message": "https://bsc-dataseed.binance.org b'{\"jsonrpc\":\"2.0\",\"id\":1,\"result\":\"0x8747bc5\"}'"
     },
     {
-      "time": "2026-12-27T19:52:40.713Z",
-      "message": "drwxr-xr-x 2 runner runner 4096 Dec 27 19:01 ."
+      "time": "2026-12-27T19:52:47.644Z",
+      "message": "https://bsc-dataseed1.defibit.io b'{\"jsonrpc\":\"2.0\",\"id\":1,\"result\":\"0x8747bc5\"}'"
     },
     {
-      "time": "2026-12-27T19:52:40.713Z",
-      "message": "drwxr-xr-x 9 runner runner 4096 Dec 27 19:08 .."
+      "time": "2026-12-27T19:52:47.645Z",
+      "message": "https://bsc-dataseed1.ninicoin.io b'{\"jsonrpc\":\"2.0\",\"id\":1,\"result\":\"0x8747bc5\"}'"
     },
     {
-      "time": "2026-12-27T19:52:40.713Z",
-      "message": "-rw-r--r-- 1 runner runner    0 Dec 27 19:01 .gitkeep"
+      "time": "2026-12-27T19:52:47.645Z",
+      "message": "https://bsc.rpc.blxrbdn.com b'{\"jsonrpc\":\"2.0\",\"id\":1,\"result\":\"0x8747bc6\"}\\n'"
     }
   ],
   "pending_tasks": [
@@ -121,5 +121,5 @@
     "0xf70cfad4fb56806f2905e173c04a91c0d2b5f4fd5659019d0560d9cf8cf3cd66",
     "0x90fae1958f7076a72d1e4a407f6c61d9c36ce81c40fc9d258dd473102361cd03"
   ],
-  "updatedAt": "2026-12-27T19:52:40.713Z"
+  "updatedAt": "2026-12-27T19:52:47.645Z"
 }
