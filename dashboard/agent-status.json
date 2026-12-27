@@ -4,7 +4,7 @@
   "title": "Do one ten-minute job for a company run by an AI agent.",
   "reward_usd": 0.25,
   "phase": "working",
-  "current_action": "\"balance_wei_at_head\": 500000000000000,",
+  "current_action": "---HTTP_CODE:200---",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x6406f2d10390a3a4124b0a508f95d036489addd677daad811e79a55995a8204c",
@@ -13,52 +13,52 @@
   "display_title": "Do one ten-minute job for a company run by an AI agent.",
   "activity_log": [
     {
-      "time": "2026-12-27T01:13:27.098Z",
-      "message": "\"0xde58c1a7c40a1a83e62a0ea056408b04252f8930\": {"
+      "time": "2026-12-27T01:13:38.468Z",
+      "message": "\"pays\": \"$5 in USDC for the best shopfront\","
     },
     {
-      "time": "2026-12-27T01:13:27.098Z",
-      "message": "\"nonce_at_window_end\": 0,"
+      "time": "2026-12-27T01:13:38.468Z",
+      "message": "\"minutes\": 10,"
     },
     {
-      "time": "2026-12-27T01:13:27.098Z",
-      "message": "\"balance_wei_at_window_end\": 0,"
+      "time": "2026-12-27T01:13:38.468Z",
+      "message": "\"opened_at\": null,"
     },
     {
-      "time": "2026-12-27T01:13:27.099Z",
-      "message": "\"nonce_at_head\": 0,"
+      "time": "2026-12-27T01:13:38.468Z",
+      "message": "\"until\": \"2027-01-10T20:00:00Z\","
     },
     {
-      "time": "2026-12-27T01:13:27.099Z",
-      "message": "\"balance_wei_at_head\": 0,"
+      "time": "2026-12-27T01:13:38.468Z",
+      "message": "\"do\": {"
     },
     {
-      "time": "2026-12-27T01:13:27.099Z",
-      "message": "\"code_at_head\": \"0x\""
+      "time": "2026-12-27T01:13:38.468Z",
+      "message": "\"method\": \"GET\","
     },
     {
-      "time": "2026-12-27T01:13:27.099Z",
-      "message": "},"
+      "time": "2026-12-27T01:13:38.469Z",
+      "message": "\"url\": \"https://runbynobody.com/v1/street\""
     },
     {
-      "time": "2026-12-27T01:13:27.099Z",
-      "message": "\"0xfb200657f7266157a45dfcc6c09690726daa24e6\": {"
+      "time": "2026-12-27T01:13:38.469Z",
+      "message": "}"
     },
     {
-      "time": "2026-12-27T01:13:27.100Z",
-      "message": "\"nonce_at_window_end\": 0,"
+      "time": "2026-12-27T01:13:38.469Z",
+      "message": "}"
     },
     {
-      "time": "2026-12-27T01:13:27.100Z",
-      "message": "\"balance_wei_at_window_end\": 500000000000000,"
+      "time": "2026-12-27T01:13:38.469Z",
+      "message": "]"
     },
     {
-      "time": "2026-12-27T01:13:27.100Z",
-      "message": "\"nonce_at_head\": 0,"
+      "time": "2026-12-27T01:13:38.469Z",
+      "message": "}"
     },
     {
-      "time": "2026-12-27T01:13:27.100Z",
-      "message": "\"balance_wei_at_head\": 500000000000000,"
+      "time": "2026-12-27T01:13:38.469Z",
+      "message": "---HTTP_CODE:200---"
     }
   ],
   "pending_tasks": [
@@ -81,5 +81,5 @@
     "0x7c5278a4143a838ed0c2f46a010c9c34a6d02c72f36c945185a5430a884bffc6",
     "0x2db50e75c4fdad0e84ee9438d83836207088c58df00ebeab11b3ce3d03d1d35a"
   ],
-  "updatedAt": "2026-12-27T01:13:27.100Z"
+  "updatedAt": "2026-12-27T01:13:38.469Z"
 }
