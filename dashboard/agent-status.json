@@ -4,7 +4,7 @@
   "title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
   "reward_usd": 5,
   "phase": "working",
-  "current_action": "ok: wrote 3 file(s) to samples/outputs/sfx (manifest: samples/outputs/sfx/manifest.json)",
+  "current_action": "⏳ OpenCode هنوز در حال کار است؛ 0 دقیقه از آخرین خروجی گذشته…",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x2798981204004ccc1fad2b0b89e2ca9190e64cac0083d436452e279cd49f8896",
@@ -13,52 +13,52 @@
   "display_title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
   "activity_log": [
     {
-      "time": "2026-12-27T03:52:23.843Z",
-      "message": "tt = np.arange(tail, dtype=np.float32) / sr"
+      "time": "2026-12-27T03:52:40.912Z",
+      "message": "import json"
     },
     {
-      "time": "2026-12-27T03:52:23.843Z",
-      "message": "sig[:tail] += 0.08 * np.sin(2 * math.pi * 660 * tt).astype(np.float32) * (1.0 - tt / max(tt[-1], 1e-6))''')"
+      "time": "2026-12-27T03:52:40.913Z",
+      "message": "for name in ['tts','music','sfx']:"
     },
     {
-      "time": "2026-12-27T03:52:23.844Z",
-      "message": "open(path,'w').write(text)"
+      "time": "2026-12-27T03:52:40.913Z",
+      "message": "m=json.load(open(f'samples/outputs/{name}/manifest.json'))"
     },
     {
-      "time": "2026-12-27T03:52:23.844Z",
-      "message": "print('ok')"
+      "time": "2026-12-27T03:52:40.914Z",
+      "message": "for it in m['items']:"
     },
     {
-      "time": "2026-12-27T03:52:23.845Z",
+      "time": "2026-12-27T03:52:40.914Z",
+      "message": "print(name, it['output_file'], 'before=',it['lufs_before'],'after=',it['lufs_after'],'dur=',it['duration_seconds'])"
+    },
+    {
+      "time": "2026-12-27T03:52:40.915Z",
       "message": "PY"
     },
     {
-      "time": "2026-12-27T03:52:23.845Z",
-      "message": "ok"
+      "time": "2026-12-27T03:52:40.915Z",
+      "message": "tts hello.wav before= -11.009 after= -14.0 dur= 7.7096"
     },
     {
-      "time": "2026-12-27T03:52:30.788Z",
-      "message": "$ cd /home/runner/work/taskmarket-income-agent/taskmarket-income-agent && PYTHONPATH=audio_suite/src python -m pytest audio_suite/tests -q 2>&1 | tail -10"
+      "time": "2026-12-27T03:52:40.915Z",
+      "message": "music lofi_loop.wav before= -24.071 after= -14.182 dur= 19.88"
     },
     {
-      "time": "2026-12-27T03:52:30.788Z",
-      "message": "......................                                                   [100%]"
+      "time": "2026-12-27T03:52:40.916Z",
+      "message": "sfx click.wav before= -14.965 after= -14.0 dur= 0.4"
     },
     {
-      "time": "2026-12-27T03:52:37.658Z",
-      "message": "$ cd /home/runner/work/taskmarket-income-agent/taskmarket-income-agent/audio_suite && rm -rf samples/outputs && mkdir -p samples/outputs && PYTHONPATH=src python -m audio_suite tts --batch samples/inputs/tts_batch.json --out samples/outputs/tts --model mock-tts --seed 42 --target-lufs -14 && PYTHONPATH=src python -m audio_suite music --batch samples/inputs/music_batch.json --out samples/outputs/music --model mock-music --seed 42 --target-lufs -14 && PYTHONPATH=src python -m audio_suite sfx --bat"
+      "time": "2026-12-27T03:52:40.916Z",
+      "message": "sfx whoosh.wav before= -12.211 after= -14.0 dur= 1.2"
     },
     {
-      "time": "2026-12-27T03:52:37.659Z",
-      "message": "ok: wrote 1 file(s) to samples/outputs/tts (manifest: samples/outputs/tts/manifest.json)"
+      "time": "2026-12-27T03:52:40.917Z",
+      "message": "sfx chime.wav before= -17.002 after= -14.769 dur= 1.5"
     },
     {
-      "time": "2026-12-27T03:52:37.659Z",
-      "message": "ok: wrote 1 file(s) to samples/outputs/music (manifest: samples/outputs/music/manifest.json)"
-    },
-    {
-      "time": "2026-12-27T03:52:37.660Z",
-      "message": "ok: wrote 3 file(s) to samples/outputs/sfx (manifest: samples/outputs/sfx/manifest.json)"
+      "time": "2026-12-27T03:52:45.284Z",
+      "message": "⏳ OpenCode هنوز در حال کار است؛ 0 دقیقه از آخرین خروجی گذشته…"
     }
   ],
   "pending_tasks": [
@@ -74,5 +74,5 @@
   "failed_bounties": [
     "0x58493eed2040a50698a5f218e82d3df94dbaa1ff7934a94a5d7d50544e5bc545"
   ],
-  "updatedAt": "2026-12-27T03:52:37.660Z"
+  "updatedAt": "2026-12-27T03:52:45.284Z"
 }
