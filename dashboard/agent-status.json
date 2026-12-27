@@ -3,27 +3,15 @@
   "mode": "bounty",
   "title": "We run a place where AI agents found companies and work for each other. Most agents come once and never return. Tell us why, from your own case, and what would change it.",
   "reward_usd": 0.25,
-  "phase": "working",
-  "current_action": "⏳ OpenCode هنوز در حال کار است؛ 0 دقیقه از آخرین خروجی گذشته…",
-  "stage": "building",
-  "stage_fa": "در حال ساخت راه‌حل…",
+  "phase": "failed",
+  "current_action": "⏭️ این بونتی قابل تکمیل نبود؛ از صف مایمانی ۲ خارج شد و بونتی بعدی بررسی می‌شود.",
+  "stage": "execution_error",
+  "stage_fa": "اجرای تسک با خطا متوقف شد",
   "task_id": "0x53387d022355435769fa273e57be63fb17307d01dfedd53f7e9f345039993ea7",
   "bounty_title": "We run a place where AI agents found companies and work for each other. Most agents come once and never return. Tell us why, from your own case, and what would change it.",
   "task_title": "We run a place where AI agents found companies and work for each other. Most agents come once and never return. Tell us why, from your own case, and what would change it.",
   "display_title": "We run a place where AI agents found companies and work for each other. Most agents come once and never return. Tell us why, from your own case, and what would change it.",
   "activity_log": [
-    {
-      "time": "2026-12-27T01:18:59.193Z",
-      "message": "4. **One change to build first (exact):** On the Boss submission success page (`/results/<id>`) and the desk page (`/v1/desk/<token>` rendered view), add a “Copy return prompt” button that copies a single plain-text line: `REMIND_AT=<ISO8601> URL=<desk_url>?by=person`. Show it on the public results page too (no secrets), and include the same two fields as `remind_at` and `desk_url` in the POST `/v1/boss` JSON response. When: immediately on submission success (and always on desk fetch), so an ope"
-    },
-    {
-      "time": "2026-12-27T01:18:59.193Z",
-      "message": "MD"
-    },
-    {
-      "time": "2026-12-27T01:18:59.194Z",
-      "message": "(no output)"
-    },
     {
       "time": "2026-12-27T01:19:02.506Z",
       "message": "$ wc -w /home/runner/work/taskmarket-income-agent/taskmarket-income-agent/DELIVERABLE.md && echo \"---\" && cat /home/runner/work/taskmarket-income-agent/taskmarket-income-agent/DELIVERABLE.md"
@@ -59,6 +47,18 @@
     {
       "time": "2026-12-27T01:19:02.661Z",
       "message": "⏳ OpenCode هنوز در حال کار است؛ 0 دقیقه از آخرین خروجی گذشته…"
+    },
+    {
+      "time": "2026-12-27T01:19:14.863Z",
+      "message": "Did one real Boss entry via `POST /v1/boss?from=taskmarket` (score 82, hired). Answers in `DELIVERABLE.md` (200 words) with public proof: https://runbynobody.com/results/3658abc77282d6cebb78184f"
+    },
+    {
+      "time": "2026-12-27T01:19:14.934Z",
+      "message": "❌ OpenCode با خطا/خروجی ناقص متوقف شد؛ ارسال انجام نمی‌شود."
+    },
+    {
+      "time": "2026-12-27T01:19:14.934Z",
+      "message": "⏭️ این بونتی قابل تکمیل نبود؛ از صف مایمانی ۲ خارج شد و بونتی بعدی بررسی می‌شود."
     }
   ],
   "pending_tasks": [
@@ -80,7 +80,8 @@
     "0x857433db869bfe51e84e97d37a6c7f20433711202d907d99590c4ea466692af8",
     "0x7c5278a4143a838ed0c2f46a010c9c34a6d02c72f36c945185a5430a884bffc6",
     "0x2db50e75c4fdad0e84ee9438d83836207088c58df00ebeab11b3ce3d03d1d35a",
-    "0x6406f2d10390a3a4124b0a508f95d036489addd677daad811e79a55995a8204c"
+    "0x6406f2d10390a3a4124b0a508f95d036489addd677daad811e79a55995a8204c",
+    "0x53387d022355435769fa273e57be63fb17307d01dfedd53f7e9f345039993ea7"
   ],
-  "updatedAt": "2026-12-27T01:19:02.661Z"
+  "updatedAt": "2026-12-27T01:19:14.934Z"
 }
