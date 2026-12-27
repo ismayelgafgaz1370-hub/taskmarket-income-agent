@@ -4,7 +4,7 @@
   "title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
   "reward_usd": 5,
   "phase": "working",
-  "current_action": "ModuleNotFoundError: No module named 'num2words'",
+  "current_action": "note: This error originates from a subprocess, and is likely not a problem with pip.",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x2798981204004ccc1fad2b0b89e2ca9190e64cac0083d436452e279cd49f8896",
@@ -13,52 +13,52 @@
   "display_title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
   "activity_log": [
     {
-      "time": "2026-12-27T17:25:55.542Z",
-      "message": "p=g2p(s)"
+      "time": "2026-12-27T17:26:10.401Z",
+      "message": "error: subprocess-exited-with-error"
     },
     {
-      "time": "2026-12-27T17:25:55.542Z",
-      "message": "print(s, '->', p)"
+      "time": "2026-12-27T17:26:10.402Z",
+      "message": "× pip subprocess to install build dependencies did not run successfully."
     },
     {
-      "time": "2026-12-27T17:25:55.542Z",
-      "message": "ids=[v.get(c) for c in p]"
+      "time": "2026-12-27T17:26:10.402Z",
+      "message": "│ exit code: 1"
     },
     {
-      "time": "2026-12-27T17:25:55.543Z",
-      "message": "print('  missing:', sorted(set(c for c,i in zip(p,ids) if i is None)))"
+      "time": "2026-12-27T17:26:10.403Z",
+      "message": "╰─> See above for output."
     },
     {
-      "time": "2026-12-27T17:25:55.543Z",
-      "message": "style=np.fromfile('/tmp/opencode/kokoro/voices_af_heart.bin',dtype=np.float32)"
+      "time": "2026-12-27T17:26:10.403Z",
+      "message": "note: This error originates from a subprocess, and is likely not a problem with pip."
     },
     {
-      "time": "2026-12-27T17:25:55.543Z",
-      "message": "print('style shape',style.shape, style.reshape(-1,256).mean(axis=0).shape)"
+      "time": "2026-12-27T17:26:10.403Z",
+      "message": "[end of output]"
     },
     {
-      "time": "2026-12-27T17:25:55.544Z",
-      "message": "PY"
+      "time": "2026-12-27T17:26:10.404Z",
+      "message": "note: This error originates from a subprocess, and is likely not a problem with pip."
     },
     {
-      "time": "2026-12-27T17:25:55.544Z",
-      "message": "Traceback (most recent call last):"
+      "time": "2026-12-27T17:26:10.404Z",
+      "message": "error: subprocess-exited-with-error"
     },
     {
-      "time": "2026-12-27T17:25:55.545Z",
-      "message": "File \"<stdin>\", line 2, in <module>"
+      "time": "2026-12-27T17:26:10.404Z",
+      "message": "× pip subprocess to install build dependencies did not run successfully."
     },
     {
-      "time": "2026-12-27T17:25:55.545Z",
-      "message": "File \"/home/runner/.local/lib/python3.14/site-packages/misaki/en.py\", line 3, in <module>"
+      "time": "2026-12-27T17:26:10.405Z",
+      "message": "│ exit code: 1"
     },
     {
-      "time": "2026-12-27T17:25:55.545Z",
-      "message": "from num2words import num2words"
+      "time": "2026-12-27T17:26:10.405Z",
+      "message": "╰─> See above for output."
     },
     {
-      "time": "2026-12-27T17:25:55.546Z",
-      "message": "ModuleNotFoundError: No module named 'num2words'"
+      "time": "2026-12-27T17:26:10.405Z",
+      "message": "note: This error originates from a subprocess, and is likely not a problem with pip."
     }
   ],
   "pending_tasks": [
@@ -81,5 +81,5 @@
   "failed_bounties": [
     "0x58493eed2040a50698a5f218e82d3df94dbaa1ff7934a94a5d7d50544e5bc545"
   ],
-  "updatedAt": "2026-12-27T17:25:55.546Z"
+  "updatedAt": "2026-12-27T17:26:10.405Z"
 }
