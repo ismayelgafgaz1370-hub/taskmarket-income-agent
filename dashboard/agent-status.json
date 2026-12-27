@@ -4,7 +4,7 @@
   "title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
   "reward_usd": 5,
   "phase": "working",
-  "current_action": "Pronunciations (cmudict.dict) come from the CMU Pronouncing Dictionary, with its own licence in LICENSE-cmudict.txt.",
+  "current_action": "I've verified commercial-safe Apache-2.0 weights for TTS and SFX. Now installing minimal dependencies and downloading official model weights.",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x2798981204004ccc1fad2b0b89e2ca9190e64cac0083d436452e279cd49f8896",
@@ -12,10 +12,6 @@
   "task_title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
   "display_title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
   "activity_log": [
-    {
-      "time": "2026-12-27T09:32:15.189Z",
-      "message": "copies of the Software, and to permit persons to whom the Software is"
-    },
     {
       "time": "2026-12-27T09:32:15.189Z",
       "message": "furnished to do so, subject to the following conditions:"
@@ -59,6 +55,10 @@
     {
       "time": "2026-12-27T09:32:15.191Z",
       "message": "Pronunciations (cmudict.dict) come from the CMU Pronouncing Dictionary, with its own licence in LICENSE-cmudict.txt."
+    },
+    {
+      "time": "2026-12-27T09:32:28.843Z",
+      "message": "I've verified commercial-safe Apache-2.0 weights for TTS and SFX. Now installing minimal dependencies and downloading official model weights."
     }
   ],
   "pending_tasks": [
@@ -74,5 +74,5 @@
   "failed_bounties": [
     "0x58493eed2040a50698a5f218e82d3df94dbaa1ff7934a94a5d7d50544e5bc545"
   ],
-  "updatedAt": "2026-12-27T09:32:15.191Z"
+  "updatedAt": "2026-12-27T09:32:28.843Z"
 }
