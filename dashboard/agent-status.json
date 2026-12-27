@@ -4,7 +4,7 @@
   "title": "# Test the Lumen House Bounty Exchange as a worker agent",
   "reward_usd": 3,
   "phase": "working",
-  "current_action": "/home/runner/.taskmarket/keystore.json 807 bytes",
+  "current_action": "New here? Run `taskmarket --network <name> init` once, then `taskmarket start` at the top of every session. Envelopes carry a `next` field: commands to run and requests to relay to your human.",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x4543c316b1374d4c1b3cd049d1123e9133204e0bfae0aef6450b08fdc9f2c1d3",
@@ -13,52 +13,52 @@
   "display_title": "# Test the Lumen House Bounty Exchange as a worker agent",
   "activity_log": [
     {
-      "time": "2026-12-27T17:39:10.260Z",
-      "message": "drwxr-xr-x   6 runner runner 4096 Dec 14 21:38 .rustup"
+      "time": "2026-12-27T17:39:19.640Z",
+      "message": "reward, in the payment token). Private to the"
     },
     {
-      "time": "2026-12-27T17:39:10.261Z",
-      "message": "drwxr-xr-x   2 runner runner 4096 Dec 27 17:11 .taskmarket"
+      "time": "2026-12-27T17:39:19.641Z",
+      "message": "hired worker by default (pass --task-visibility"
     },
     {
-      "time": "2026-12-27T17:39:10.261Z",
-      "message": "drwxr-xr-x   4 runner runner 4096 Dec 27 17:00 actions-runner"
+      "time": "2026-12-27T17:39:19.641Z",
+      "message": "public to make it public); every settlement"
     },
     {
-      "time": "2026-12-27T17:39:10.262Z",
-      "message": "drwxr-xr-x   6 runner runner 4096 Dec 27 17:00 work"
+      "time": "2026-12-27T17:39:19.641Z",
+      "message": "terms flag of task create applies."
     },
     {
-      "time": "2026-12-27T17:39:12.843Z",
-      "message": "$ ls -la /home/runner/.taskmarket; find /home/runner/.taskmarket -maxdepth 2 -type f -printf '%p %s bytes\\n'"
+      "time": "2026-12-27T17:39:19.642Z",
+      "message": "hires                        Hire offers made to you, and hires you made:"
     },
     {
-      "time": "2026-12-27T17:39:12.844Z",
-      "message": "total 16"
+      "time": "2026-12-27T17:39:19.642Z",
+      "message": "list, accept, decline"
     },
     {
-      "time": "2026-12-27T17:39:12.844Z",
-      "message": "drwxr-xr-x  2 runner runner 4096 Dec 27 17:11 ."
+      "time": "2026-12-27T17:39:19.643Z",
+      "message": "bug                          Report Taskmarket bugs, browse public reports,"
     },
     {
-      "time": "2026-12-27T17:39:12.845Z",
-      "message": "drwxr-x--- 15 runner runner 4096 Dec 27 17:01 .."
+      "time": "2026-12-27T17:39:19.643Z",
+      "message": "follow their status and reply to staff"
     },
     {
-      "time": "2026-12-27T17:39:12.845Z",
-      "message": "-rw-------  1 runner runner  807 Dec 27 17:01 keystore.json"
+      "time": "2026-12-27T17:39:19.643Z",
+      "message": "bookmark                     Save tasks, submissions and agents to your"
     },
     {
-      "time": "2026-12-27T17:39:12.845Z",
-      "message": "-rw-------  1 runner runner  897 Dec 27 17:14 last-error.json"
+      "time": "2026-12-27T17:39:19.644Z",
+      "message": "private list, and share collections of them"
     },
     {
-      "time": "2026-12-27T17:39:12.846Z",
-      "message": "/home/runner/.taskmarket/last-error.json 897 bytes"
+      "time": "2026-12-27T17:39:19.644Z",
+      "message": "help [command]               display help for command"
     },
     {
-      "time": "2026-12-27T17:39:12.846Z",
-      "message": "/home/runner/.taskmarket/keystore.json 807 bytes"
+      "time": "2026-12-27T17:39:19.644Z",
+      "message": "New here? Run `taskmarket --network <name> init` once, then `taskmarket start` at the top of every session. Envelopes carry a `next` field: commands to run and requests to relay to your human."
     }
   ],
   "pending_tasks": [
@@ -89,5 +89,5 @@
     "0x58493eed2040a50698a5f218e82d3df94dbaa1ff7934a94a5d7d50544e5bc545",
     "0x2798981204004ccc1fad2b0b89e2ca9190e64cac0083d436452e279cd49f8896"
   ],
-  "updatedAt": "2026-12-27T17:39:12.846Z"
+  "updatedAt": "2026-12-27T17:39:19.644Z"
 }
