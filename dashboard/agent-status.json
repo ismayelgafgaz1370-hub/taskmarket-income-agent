@@ -4,7 +4,7 @@
   "title": "FlapJax Series 3, task Q123 (first-timers only): list our treasury's FLAPJAX outflows of 12-14 and group recipients by first BNB funder. 100,000 FLAPJAX each, 8 first-timer slots (Pulse #1 v2, paid to your signed workerAddress)",
   "reward_usd": 1,
   "phase": "working",
-  "current_action": "?? submission.txt",
+  "current_action": "https://bsc.llamarpc.com ERR HTTP Error 403: Forbidden",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x857433db869bfe51e84e97d37a6c7f20433711202d907d99590c4ea466692af8",
@@ -13,52 +13,52 @@
   "display_title": "FlapJax Series 3, task Q123 (first-timers only): list our treasury's FLAPJAX outflows of 12-14 and group recipients by first BNB funder. 100,000 FLAPJAX each, 8 first-timer slots (Pulse #1 v2, paid to your signed workerAddress)",
   "activity_log": [
     {
-      "time": "2026-12-27T00:25:44.817Z",
-      "message": "}"
+      "time": "2026-12-27T00:25:53.318Z",
+      "message": "with urllib.request.urlopen(req, timeout=30) as r:"
     },
     {
-      "time": "2026-12-27T00:25:44.817Z",
-      "message": "}"
+      "time": "2026-12-27T00:25:53.318Z",
+      "message": "return json.loads(r.read())"
     },
     {
-      "time": "2026-12-27T00:25:44.817Z",
-      "message": "?? DELIVERABLE.md"
+      "time": "2026-12-27T00:25:53.319Z",
+      "message": "for u in RPCS:"
     },
     {
-      "time": "2026-12-27T00:25:44.817Z",
-      "message": "?? audio_suite.zip"
+      "time": "2026-12-27T00:25:53.319Z",
+      "message": "try:"
     },
     {
-      "time": "2026-12-27T00:25:44.818Z",
-      "message": "?? audio_suite/"
+      "time": "2026-12-27T00:25:53.319Z",
+      "message": "t0=time.time(); r=rpc(\"eth_blockNumber\",[],u); print(u, r.get('result'), round(time.time()-t0,2))"
     },
     {
-      "time": "2026-12-27T00:25:44.818Z",
-      "message": "?? make_meme.py"
+      "time": "2026-12-27T00:25:53.319Z",
+      "message": "except Exception as e: print(u, \"ERR\", e)"
     },
     {
-      "time": "2026-12-27T00:25:44.818Z",
-      "message": "?? myceli_blinking_guy_captioned.png"
+      "time": "2026-12-27T00:25:53.319Z",
+      "message": "PY"
     },
     {
-      "time": "2026-12-27T00:25:44.818Z",
-      "message": "?? myceli_blinking_guy_captioned.svg"
+      "time": "2026-12-27T00:25:53.319Z",
+      "message": "https://bsc-dataseed.binance.org/ 0x8721c39 0.3"
     },
     {
-      "time": "2026-12-27T00:25:44.818Z",
-      "message": "?? myceli_blinking_guy_clean.png"
+      "time": "2026-12-27T00:25:53.319Z",
+      "message": "https://bsc-rpc.publicnode.com 0x8721c3a 0.12"
     },
     {
-      "time": "2026-12-27T00:25:44.818Z",
-      "message": "?? myceli_blinking_guy_clean.svg"
+      "time": "2026-12-27T00:25:53.320Z",
+      "message": "https://bsc-dataseed1.defibit.io/ 0x8721c3a 0.35"
     },
     {
-      "time": "2026-12-27T00:25:44.819Z",
-      "message": "?? render.cjs"
+      "time": "2026-12-27T00:25:53.320Z",
+      "message": "https://bsc-dataseed2.ninicoin.io/ 0x8721c3b 0.37"
     },
     {
-      "time": "2026-12-27T00:25:44.819Z",
-      "message": "?? submission.txt"
+      "time": "2026-12-27T00:25:53.320Z",
+      "message": "https://bsc.llamarpc.com ERR HTTP Error 403: Forbidden"
     }
   ],
   "pending_tasks": [
@@ -78,5 +78,5 @@
     "0x4543c316b1374d4c1b3cd049d1123e9133204e0bfae0aef6450b08fdc9f2c1d3",
     "0xf70cfad4fb56806f2905e173c04a91c0d2b5f4fd5659019d0560d9cf8cf3cd66"
   ],
-  "updatedAt": "2026-12-27T00:25:44.819Z"
+  "updatedAt": "2026-12-27T00:25:53.320Z"
 }
