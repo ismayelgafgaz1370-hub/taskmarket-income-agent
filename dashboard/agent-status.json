@@ -4,7 +4,7 @@
   "title": "FlapJax Series 3, task Q123 (first-timers only): list our treasury's FLAPJAX outflows of 12-14 and group recipients by first BNB funder. 100,000 FLAPJAX each, 8 first-timer slots (Pulse #1 v2, paid to your signed workerAddress)",
   "reward_usd": 1,
   "phase": "working",
-  "current_action": "first block >=19:00 UTC 141844553 1798398000 2026-12-27 19:00:00+00:00",
+  "current_action": "Exception: {'code': -32005, 'message': 'limit exceeded'}",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x857433db869bfe51e84e97d37a6c7f20433711202d907d99590c4ea466692af8",
@@ -13,52 +13,52 @@
   "display_title": "FlapJax Series 3, task Q123 (first-timers only): list our treasury's FLAPJAX outflows of 12-14 and group recipients by first BNB funder. 100,000 FLAPJAX each, 8 first-timer slots (Pulse #1 v2, paid to your signed workerAddress)",
   "activity_log": [
     {
-      "time": "2026-12-27T19:52:59.650Z",
-      "message": "else: hi=mid"
+      "time": "2026-12-27T19:53:06.880Z",
+      "message": "print(\"logs in 17-19 UTC:\",len(logs))"
     },
     {
-      "time": "2026-12-27T19:52:59.650Z",
-      "message": "print(\"first block >=17:00 UTC\", lo, ts(lo), datetime.datetime.fromtimestamp(ts(lo),datetime.timezone.utc))"
+      "time": "2026-12-27T19:53:06.880Z",
+      "message": "for l in logs:"
     },
     {
-      "time": "2026-12-27T19:52:59.650Z",
-      "message": "lo2, hi2 = lo, 141851599"
+      "time": "2026-12-27T19:53:06.880Z",
+      "message": "b=rpc(\"eth_getBlockByNumber\",[l[\"blockNumber\"],False])"
     },
     {
-      "time": "2026-12-27T19:52:59.651Z",
-      "message": "while lo2<hi2:"
+      "time": "2026-12-27T19:53:06.881Z",
+      "message": "t=int(b[\"timestamp\"],16)"
     },
     {
-      "time": "2026-12-27T19:52:59.651Z",
-      "message": "mid=(lo2+hi2)//2"
+      "time": "2026-12-27T19:53:06.881Z",
+      "message": "cot=t-5*3600"
     },
     {
-      "time": "2026-12-27T19:52:59.651Z",
-      "message": "if ts(mid)<t1: lo2=mid+1"
+      "time": "2026-12-27T19:53:06.881Z",
+      "message": "print(l[\"transactionHash\"], int(l[\"blockNumber\"],16), datetime.datetime.fromtimestamp(t,datetime.timezone.utc).strftime(\"%Y-%m-%d %H:%M:%S UTC\"), datetime.datetime.fromtimestamp(cot,datetime.timezone.utc).strftime(\"%H:%M:%S COT\"), \"to=\"+l[\"topics\"][2][-40:], int(l[\"data\"],16)/1e18)"
     },
     {
-      "time": "2026-12-27T19:52:59.652Z",
-      "message": "else: hi2=mid"
-    },
-    {
-      "time": "2026-12-27T19:52:59.652Z",
-      "message": "print(\"first block >=19:00 UTC\", lo2, ts(lo2), datetime.datetime.fromtimestamp(ts(lo2),datetime.timezone.utc))"
-    },
-    {
-      "time": "2026-12-27T19:52:59.652Z",
+      "time": "2026-12-27T19:53:06.882Z",
       "message": "EOF"
     },
     {
-      "time": "2026-12-27T19:52:59.653Z",
-      "message": "targets 1798390800 1798398000"
+      "time": "2026-12-27T19:53:06.882Z",
+      "message": "Traceback (most recent call last):"
     },
     {
-      "time": "2026-12-27T19:52:59.653Z",
-      "message": "first block >=17:00 UTC 141828554 1798390800 2026-12-27 17:00:00+00:00"
+      "time": "2026-12-27T19:53:06.882Z",
+      "message": "File \"<stdin>\", line 15, in <module>"
     },
     {
-      "time": "2026-12-27T19:52:59.654Z",
-      "message": "first block >=19:00 UTC 141844553 1798398000 2026-12-27 19:00:00+00:00"
+      "time": "2026-12-27T19:53:06.882Z",
+      "message": "File \"<stdin>\", line 14, in scan"
+    },
+    {
+      "time": "2026-12-27T19:53:06.883Z",
+      "message": "File \"<stdin>\", line 11, in rpc"
+    },
+    {
+      "time": "2026-12-27T19:53:06.883Z",
+      "message": "Exception: {'code': -32005, 'message': 'limit exceeded'}"
     }
   ],
   "pending_tasks": [
@@ -121,5 +121,5 @@
     "0xf70cfad4fb56806f2905e173c04a91c0d2b5f4fd5659019d0560d9cf8cf3cd66",
     "0x90fae1958f7076a72d1e4a407f6c61d9c36ce81c40fc9d258dd473102361cd03"
   ],
-  "updatedAt": "2026-12-27T19:52:59.654Z"
+  "updatedAt": "2026-12-27T19:53:06.883Z"
 }
