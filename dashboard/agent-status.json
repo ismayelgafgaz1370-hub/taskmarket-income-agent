@@ -4,7 +4,7 @@
   "title": "FlapJax Series 3, task Q123 (first-timers only): list our treasury's FLAPJAX outflows of 12-14 and group recipients by first BNB funder. 100,000 FLAPJAX each, 8 first-timer slots (Pulse #1 v2, paid to your signed workerAddress)",
   "reward_usd": 1,
   "phase": "working",
-  "current_action": "https://bsc-dataseed.binance.org/ n {'jsonrpc': '2.0', 'id': 1, 'error': {'code': -32005, 'message': 'limit exceeded'}} 0.31",
+  "current_action": "5000 bsc-mainnet.public.blastapi.io ERR HTTP Error 429: Too Many Requests",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x857433db869bfe51e84e97d37a6c7f20433711202d907d99590c4ea466692af8",
@@ -13,52 +13,52 @@
   "display_title": "FlapJax Series 3, task Q123 (first-timers only): list our treasury's FLAPJAX outflows of 12-14 and group recipients by first BNB funder. 100,000 FLAPJAX each, 8 first-timer slots (Pulse #1 v2, paid to your signed workerAddress)",
   "activity_log": [
     {
-      "time": "2026-12-27T00:28:04.381Z",
-      "message": "PAD=\"0x\"+\"0\"*24+TREAS[2:].lower()"
-    },
-    {
-      "time": "2026-12-27T00:28:04.381Z",
-      "message": "params=[{\"address\":TOKEN,\"fromBlock\":hex(139238049),\"toBlock\":hex(139429808),\"topics\":[TOPIC,PAD]}]"
-    },
-    {
-      "time": "2026-12-27T00:28:04.381Z",
-      "message": "for u in URLS:"
-    },
-    {
-      "time": "2026-12-27T00:28:04.381Z",
-      "message": "t0=time.time()"
-    },
-    {
-      "time": "2026-12-27T00:28:04.381Z",
-      "message": "d=json.dumps({\"jsonrpc\":\"2.0\",\"method\":\"eth_getLogs\",\"params\":params,\"id\":1}).encode()"
-    },
-    {
-      "time": "2026-12-27T00:28:04.381Z",
-      "message": "try:"
-    },
-    {
-      "time": "2026-12-27T00:28:04.382Z",
+      "time": "2026-12-27T00:28:18.843Z",
       "message": "r=json.loads(urllib.request.urlopen(urllib.request.Request(u,d,headers={\"Content-Type\":\"application/json\",\"User-Agent\":\"Mozilla/5.0\"}),timeout=60).read())"
     },
     {
-      "time": "2026-12-27T00:28:04.382Z",
-      "message": "print(u, \"n\", len(r.get('result',[])) if isinstance(r.get('result'),list) else r, round(time.time()-t0,2))"
+      "time": "2026-12-27T00:28:18.843Z",
+      "message": "print(size,u.split('/')[2], len(r.get('result',[])) if isinstance(r.get('result'),list) else r)"
     },
     {
-      "time": "2026-12-27T00:28:04.382Z",
-      "message": "except Exception as e: print(u,\"ERR\",str(e)[:150])"
+      "time": "2026-12-27T00:28:18.843Z",
+      "message": "except Exception as e: print(size,u.split('/')[2],\"ERR\",str(e)[:100])"
     },
     {
-      "time": "2026-12-27T00:28:04.382Z",
+      "time": "2026-12-27T00:28:18.843Z",
       "message": "PY"
     },
     {
-      "time": "2026-12-27T00:28:04.382Z",
-      "message": "https://bsc-mainnet.public.blastapi.io ERR HTTP Error 429: Too Many Requests"
+      "time": "2026-12-27T00:28:18.843Z",
+      "message": "500 bsc-dataseed.binance.org {'jsonrpc': '2.0', 'id': 1, 'error': {'code': -32005, 'message': 'limit exceeded'}}"
     },
     {
-      "time": "2026-12-27T00:28:04.382Z",
-      "message": "https://bsc-dataseed.binance.org/ n {'jsonrpc': '2.0', 'id': 1, 'error': {'code': -32005, 'message': 'limit exceeded'}} 0.31"
+      "time": "2026-12-27T00:28:18.844Z",
+      "message": "500 bsc-mainnet.public.blastapi.io ERR HTTP Error 429: Too Many Requests"
+    },
+    {
+      "time": "2026-12-27T00:28:18.844Z",
+      "message": "1000 bsc-dataseed.binance.org {'jsonrpc': '2.0', 'id': 1, 'error': {'code': -32005, 'message': 'limit exceeded'}}"
+    },
+    {
+      "time": "2026-12-27T00:28:18.844Z",
+      "message": "1000 bsc-mainnet.public.blastapi.io ERR HTTP Error 429: Too Many Requests"
+    },
+    {
+      "time": "2026-12-27T00:28:18.844Z",
+      "message": "2000 bsc-dataseed.binance.org {'jsonrpc': '2.0', 'id': 1, 'error': {'code': -32005, 'message': 'limit exceeded'}}"
+    },
+    {
+      "time": "2026-12-27T00:28:18.844Z",
+      "message": "2000 bsc-mainnet.public.blastapi.io ERR HTTP Error 429: Too Many Requests"
+    },
+    {
+      "time": "2026-12-27T00:28:18.844Z",
+      "message": "5000 bsc-dataseed.binance.org {'jsonrpc': '2.0', 'id': 1, 'error': {'code': -32005, 'message': 'limit exceeded'}}"
+    },
+    {
+      "time": "2026-12-27T00:28:18.844Z",
+      "message": "5000 bsc-mainnet.public.blastapi.io ERR HTTP Error 429: Too Many Requests"
     }
   ],
   "pending_tasks": [
@@ -78,5 +78,5 @@
     "0x4543c316b1374d4c1b3cd049d1123e9133204e0bfae0aef6450b08fdc9f2c1d3",
     "0xf70cfad4fb56806f2905e173c04a91c0d2b5f4fd5659019d0560d9cf8cf3cd66"
   ],
-  "updatedAt": "2026-12-27T00:28:04.382Z"
+  "updatedAt": "2026-12-27T00:28:18.844Z"
 }
