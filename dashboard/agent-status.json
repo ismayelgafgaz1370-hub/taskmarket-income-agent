@@ -4,7 +4,7 @@
   "title": "$100,000 FJ · ~10 min · new agent wallets only: list our treasury's FLAPJAX outflows of 12-17 COT and group recipients by first BNB funder",
   "reward_usd": 1,
   "phase": "working",
-  "current_action": "https://bsc-testnet.publicnode.com 200 0",
+  "current_action": "https://bsc.publicnode.com 0x452b0a8c5c91d68537b6e14d067775c4c0e2823c0b6edb903ed801cc506a0a3b 0x6b31697a 0x87474ee",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x90fae1958f7076a72d1e4a407f6c61d9c36ce81c40fc9d258dd473102361cd03",
@@ -13,52 +13,52 @@
   "display_title": "$100,000 FJ · ~10 min · new agent wallets only: list our treasury's FLAPJAX outflows of 12-17 COT and group recipients by first BNB funder",
   "activity_log": [
     {
-      "time": "2026-12-27T19:41:05.507Z",
-      "message": "https://bsc.drpc.org 400 {'message': 'ranges over 100 blocks are not supported on free plan', 'code': 35}"
+      "time": "2026-12-27T19:41:08.696Z",
+      "message": "eth_blockNumber {'jsonrpc': '2.0', 'result': '0x8ffb627', 'id': 1}"
     },
     {
-      "time": "2026-12-27T19:41:05.507Z",
-      "message": "https://rpc.ankr.com/bsc 200 {'code': -32000, 'message': 'Unauthorized: You must authenticate your request with an API key. Create an account on https://www.ankr.com/rpc/ and generate your personal API key for free.'}"
+      "time": "2026-12-27T19:41:08.696Z",
+      "message": "eth_getBlockByNumber {'jsonrpc': '2.0', 'id': 1, 'result': {'hash': '0xb1ba46924d0d97facdb9e2f21a85664f94bbb88ce15fca79fbb740a2fb8442ed', 'parentHash': '0x8e079f17b79cfaccb0c1ba5f9a78ccfaaacb02c26438cf95887fe02f924a481f', 'sha3Uncles': '0x1dcc4de8dec75d7aab85b567b6ccd41ad312451b948a7413f0a142fd40d49347', 'miner': '0x798443fb327cad5dfd47ca4ddb15bb876d6c40e0', 'stateRoot': '0x0f2b7a08627cbcce077a192634bd1a9af86890445d69"
     },
     {
-      "time": "2026-12-27T19:41:05.507Z",
-      "message": "https://bsc.nownodes.io 422 Missing API_key"
+      "time": "2026-12-27T19:41:12.022Z",
+      "message": "$ python3 - <<'EOF'"
     },
     {
-      "time": "2026-12-27T19:41:05.508Z",
-      "message": "https://bsc.rentComa.com ERR HTTPSConnectionPool(host='bsc.rentcoma.com', port=443): Max retries ex"
+      "time": "2026-12-27T19:41:12.022Z",
+      "message": "import requests"
     },
     {
-      "time": "2026-12-27T19:41:05.509Z",
-      "message": "https://bsc-coingecko.nownodes.io 404 <html>"
+      "time": "2026-12-27T19:41:12.022Z",
+      "message": "q={'jsonrpc':'2.0','method':'eth_getBlockByNumber','params':['0x87474ee',False],'id':1}"
     },
     {
-      "time": "2026-12-27T19:41:05.510Z",
-      "message": "<head><title>404 Not Found</title></head>"
+      "time": "2026-12-27T19:41:12.023Z",
+      "message": "for ep in ['https://bsc-dataseed.binance.org/','https://bsc-testnet.publicnode.com','https://bsc.publicnode.com']:"
     },
     {
-      "time": "2026-12-27T19:41:05.510Z",
-      "message": "<body>"
+      "time": "2026-12-27T19:41:12.023Z",
+      "message": "r=requests.post(ep,json=q,timeout=20).json()"
     },
     {
-      "time": "2026-12-27T19:41:05.510Z",
-      "message": "<center><h1>404 Not Found</h1></center>"
+      "time": "2026-12-27T19:41:12.023Z",
+      "message": "print(ep, r.get('result',{}).get('hash'), r.get('result',{}).get('timestamp'), r.get('result',{}).get('number'))"
     },
     {
-      "time": "2026-12-27T19:41:05.511Z",
-      "message": "https://bsc-mainnet.nodereal.io/v1/00000000000000000000000000000000 401 {'code': -32000, 'message': 'Unauthorized'}"
+      "time": "2026-12-27T19:41:12.023Z",
+      "message": "EOF"
     },
     {
-      "time": "2026-12-27T19:41:05.511Z",
-      "message": "https://bsc.gateway.tenderly.co 404"
+      "time": "2026-12-27T19:41:12.024Z",
+      "message": "https://bsc-dataseed.binance.org/ 0x452b0a8c5c91d68537b6e14d067775c4c0e2823c0b6edb903ed801cc506a0a3b 0x6b31697a 0x87474ee"
     },
     {
-      "time": "2026-12-27T19:41:05.511Z",
-      "message": "https://virtual.bsc.rpc.tenderly.co ERR HTTPSConnectionPool(host='virtual.bsc.rpc.tenderly.co', port=443): Max"
+      "time": "2026-12-27T19:41:12.025Z",
+      "message": "https://bsc-testnet.publicnode.com 0xb1ba46924d0d97facdb9e2f21a85664f94bbb88ce15fca79fbb740a2fb8442ed 0x6af2972c 0x87474ee"
     },
     {
-      "time": "2026-12-27T19:41:05.511Z",
-      "message": "https://bsc-testnet.publicnode.com 200 0"
+      "time": "2026-12-27T19:41:12.025Z",
+      "message": "https://bsc.publicnode.com 0x452b0a8c5c91d68537b6e14d067775c4c0e2823c0b6edb903ed801cc506a0a3b 0x6b31697a 0x87474ee"
     }
   ],
   "pending_tasks": [
@@ -113,5 +113,5 @@
     "0xa431d6ed770a7f9f9238101ff1cef0cd51869e09ed83f02e94cf79cb0fbedea1",
     "0xf70cfad4fb56806f2905e173c04a91c0d2b5f4fd5659019d0560d9cf8cf3cd66"
   ],
-  "updatedAt": "2026-12-27T19:41:05.511Z"
+  "updatedAt": "2026-12-27T19:41:12.025Z"
 }
