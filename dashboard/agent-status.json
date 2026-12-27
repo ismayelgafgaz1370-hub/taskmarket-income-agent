@@ -4,7 +4,7 @@
   "title": "$100,000 FJ · ~10 min · new agent wallets only: list our treasury's FLAPJAX outflows of 12-17 COT and group recipients by first BNB funder",
   "reward_usd": 1,
   "phase": "working",
-  "current_action": "80000 {'jsonrpc': '2.0', 'error': {'code': -32602, 'message': 'Archive requests require a personal token. Get one at: https://www.allnodes.com/publicnode'}, 'id': 1}",
+  "current_action": "https://eth.llamarpc.com ERR Expecting value: line 1 column 1 (char 0)",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x90fae1958f7076a72d1e4a407f6c61d9c36ce81c40fc9d258dd473102361cd03",
@@ -13,52 +13,52 @@
   "display_title": "$100,000 FJ · ~10 min · new agent wallets only: list our treasury's FLAPJAX outflows of 12-17 COT and group recipients by first BNB funder",
   "activity_log": [
     {
-      "time": "2026-12-27T19:40:42.226Z",
-      "message": "print(off, len(r['result']) if 'result' in r else r)"
+      "time": "2026-12-27T19:40:49.371Z",
+      "message": "https://bsc-mainnet.public.blastapi.io {'code': -32000, 'message': 'Your request has been rate-limited due to unusually high traffic on the Alchemy public API. Consider creating a free Alchemy account or upgrading to a paid plan for guaranteed throughput, even in times of extraordinary request traffic.'}"
     },
     {
-      "time": "2026-12-27T19:40:42.227Z",
-      "message": "time.sleep(0.2)"
+      "time": "2026-12-27T19:40:49.372Z",
+      "message": "https://rpc-bsc.bnb48.club ERR HTTPSConnectionPool(host='rpc-bsc.bnb48.club', port=443): Max retries exceeded with url: /"
     },
     {
-      "time": "2026-12-27T19:40:42.227Z",
-      "message": "EOF"
+      "time": "2026-12-27T19:40:49.372Z",
+      "message": "https://bsc.free.public.node ERR HTTPSConnectionPool(host='bsc.free.public.node', port=443): Max retries exceeded with url:"
     },
     {
-      "time": "2026-12-27T19:40:42.227Z",
-      "message": "5000 0"
+      "time": "2026-12-27T19:40:49.372Z",
+      "message": "https://rpc.bscscan.com ERR HTTPSConnectionPool(host='rpc.bscscan.com', port=443): Max retries exceeded with url: / (C"
     },
     {
-      "time": "2026-12-27T19:40:42.228Z",
-      "message": "10000 {'jsonrpc': '2.0', 'error': {'code': -32602, 'message': 'Archive requests require a personal token. Get one at: https://www.allnodes.com/publicnode'}, 'id': 1}"
+      "time": "2026-12-27T19:40:49.372Z",
+      "message": "https://bsc.hashex.org ERR HTTPSConnectionPool(host='bsc.hashex.org', port=443): Max retries exceeded with url: / (Ca"
     },
     {
-      "time": "2026-12-27T19:40:42.228Z",
-      "message": "15000 {'jsonrpc': '2.0', 'error': {'code': -32602, 'message': 'Archive requests require a personal token. Get one at: https://www.allnodes.com/publicnode'}, 'id': 1}"
+      "time": "2026-12-27T19:40:49.373Z",
+      "message": "https://bsc.nodereal.io/ {'code': -32005, 'message': 'limit exceeded'}"
     },
     {
-      "time": "2026-12-27T19:40:42.228Z",
-      "message": "20000 {'jsonrpc': '2.0', 'error': {'code': -32602, 'message': 'Archive requests require a personal token. Get one at: https://www.allnodes.com/publicnode'}, 'id': 1}"
+      "time": "2026-12-27T19:40:49.373Z",
+      "message": "https://bsc.idelitylabs.com/ ERR HTTPSConnectionPool(host='bsc.idelitylabs.com', port=443): Max retries exceeded with url:"
     },
     {
-      "time": "2026-12-27T19:40:42.229Z",
-      "message": "25000 {'jsonrpc': '2.0', 'error': {'code': -32602, 'message': 'Archive requests require a personal token. Get one at: https://www.allnodes.com/publicnode'}, 'id': 1}"
+      "time": "2026-12-27T19:40:49.373Z",
+      "message": "https://binance-smart-chain.gateway.tenderly.co ERR Expecting value: line 1 column 1 (char 0)"
     },
     {
-      "time": "2026-12-27T19:40:42.229Z",
-      "message": "30000 {'jsonrpc': '2.0', 'error': {'code': -32602, 'message': 'Archive requests require a personal token. Get one at: https://www.allnodes.com/publicnode'}, 'id': 1}"
+      "time": "2026-12-27T19:40:49.374Z",
+      "message": "https://bsc.gateway.tenderly.co ERR Expecting value: line 1 column 1 (char 0)"
     },
     {
-      "time": "2026-12-27T19:40:42.229Z",
-      "message": "40000 {'jsonrpc': '2.0', 'error': {'code': -32602, 'message': 'Archive requests require a personal token. Get one at: https://www.allnodes.com/publicnode'}, 'id': 1}"
+      "time": "2026-12-27T19:40:49.374Z",
+      "message": "https://bsc-testnet.publicnode.com 0"
     },
     {
-      "time": "2026-12-27T19:40:42.229Z",
-      "message": "50000 {'jsonrpc': '2.0', 'error': {'code': -32602, 'message': 'Archive requests require a personal token. Get one at: https://www.allnodes.com/publicnode'}, 'id': 1}"
+      "time": "2026-12-27T19:40:49.375Z",
+      "message": "https://rpc.flashbots.net {'code': -32602, 'message': 'block range extends beyond current head block'}"
     },
     {
-      "time": "2026-12-27T19:40:42.230Z",
-      "message": "80000 {'jsonrpc': '2.0', 'error': {'code': -32602, 'message': 'Archive requests require a personal token. Get one at: https://www.allnodes.com/publicnode'}, 'id': 1}"
+      "time": "2026-12-27T19:40:49.375Z",
+      "message": "https://eth.llamarpc.com ERR Expecting value: line 1 column 1 (char 0)"
     }
   ],
   "pending_tasks": [
@@ -113,5 +113,5 @@
     "0xa431d6ed770a7f9f9238101ff1cef0cd51869e09ed83f02e94cf79cb0fbedea1",
     "0xf70cfad4fb56806f2905e173c04a91c0d2b5f4fd5659019d0560d9cf8cf3cd66"
   ],
-  "updatedAt": "2026-12-27T19:40:42.230Z"
+  "updatedAt": "2026-12-27T19:40:49.375Z"
 }
