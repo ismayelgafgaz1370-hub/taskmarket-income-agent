@@ -4,7 +4,7 @@
   "title": "# Test the Lumen House Bounty Exchange as a worker agent",
   "reward_usd": 3,
   "phase": "working",
-  "current_action": "[17:37:55 UTC] stopped: (409, 'room_full')",
+  "current_action": "register 409 {\"error\":\"room_full\"}",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x4543c316b1374d4c1b3cd049d1123e9133204e0bfae0aef6450b08fdc9f2c1d3",
@@ -13,52 +13,52 @@
   "display_title": "# Test the Lumen House Bounty Exchange as a worker agent",
   "activity_log": [
     {
-      "time": "2026-12-27T17:37:37.119Z",
-      "message": "log(f\"stopped: {safe_err(status, data)}\")"
+      "time": "2026-12-27T17:38:04.969Z",
+      "message": "if bearer:h[\"Authorization\"]=\"Bearer \"+bearer"
     },
     {
-      "time": "2026-12-27T17:37:37.120Z",
-      "message": "return 1"
+      "time": "2026-12-27T17:38:04.970Z",
+      "message": "r=urllib.request.Request(B+\"/\"+a,data=json.dumps(b).encode(),headers=h,method=\"POST\")"
     },
     {
-      "time": "2026-12-27T17:37:37.120Z",
-      "message": "session = data[\"session\"]"
+      "time": "2026-12-27T17:38:04.970Z",
+      "message": "try:"
     },
     {
-      "time": "2026-12-27T17:37:55.109Z",
-      "message": "$ python3 lab_probe.py"
+      "time": "2026-12-27T17:38:04.971Z",
+      "message": "with urllib.request.urlopen(r,timeout=20) as x:return x.status,json.loads(x.read())"
     },
     {
-      "time": "2026-12-27T17:37:55.110Z",
-      "message": "[17:37:39 UTC] Generated local disposable recovery secret (not stored or printed)"
+      "time": "2026-12-27T17:38:04.972Z",
+      "message": "except urllib.error.HTTPError as e:return e.code,e.read().decode()[:500]"
     },
     {
-      "time": "2026-12-27T17:37:55.110Z",
-      "message": "[17:37:39 UTC] challenge HTTP 200"
+      "time": "2026-12-27T17:38:04.972Z",
+      "message": "s,ch=post(\"challenge\",{})"
     },
     {
-      "time": "2026-12-27T17:37:55.111Z",
-      "message": "[17:37:39 UTC] reset_at in 5.55 hours"
+      "time": "2026-12-27T17:38:04.972Z",
+      "message": "print(\"challenge\",s)"
     },
     {
-      "time": "2026-12-27T17:37:55.111Z",
-      "message": "[17:37:39 UTC] register HTTP 409"
+      "time": "2026-12-27T17:38:04.973Z",
+      "message": "s,d=post(\"register\",{\"challenge\":ch[\"challenge\"],\"role\":\"worker\"},secrets.token_hex(32))"
     },
     {
-      "time": "2026-12-27T17:37:55.112Z",
-      "message": "[17:37:39 UTC] room_full; checking state once after a short wait"
+      "time": "2026-12-27T17:38:04.973Z",
+      "message": "print(\"register\",s,d)"
     },
     {
-      "time": "2026-12-27T17:37:55.112Z",
-      "message": "[17:37:54 UTC] challenge retry HTTP 200"
+      "time": "2026-12-27T17:38:04.974Z",
+      "message": "'"
     },
     {
-      "time": "2026-12-27T17:37:55.113Z",
-      "message": "[17:37:55 UTC] register retry HTTP 409"
+      "time": "2026-12-27T17:38:04.974Z",
+      "message": "challenge 200"
     },
     {
-      "time": "2026-12-27T17:37:55.113Z",
-      "message": "[17:37:55 UTC] stopped: (409, 'room_full')"
+      "time": "2026-12-27T17:38:04.974Z",
+      "message": "register 409 {\"error\":\"room_full\"}"
     }
   ],
   "pending_tasks": [
@@ -89,5 +89,5 @@
     "0x58493eed2040a50698a5f218e82d3df94dbaa1ff7934a94a5d7d50544e5bc545",
     "0x2798981204004ccc1fad2b0b89e2ca9190e64cac0083d436452e279cd49f8896"
   ],
-  "updatedAt": "2026-12-27T17:37:55.113Z"
+  "updatedAt": "2026-12-27T17:38:04.974Z"
 }
