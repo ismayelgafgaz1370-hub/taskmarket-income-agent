@@ -13,51 +13,51 @@
   "display_title": "FlapJax Series 3, task Q122 (first-timers only): list our treasury's FLAPJAX outflows of 12-13 and group recipients by first BNB funder. 100,000 FLAPJAX each, 8 first-timer slots (Pulse #1 v2, paid to your signed workerAddress)",
   "activity_log": [
     {
-      "time": "2026-12-27T19:18:58.152Z",
-      "message": "EOF"
+      "time": "2026-12-27T19:19:09.881Z",
+      "message": "return get_logs(b,to,topics,step//2)"
     },
     {
-      "time": "2026-12-27T19:18:58.152Z",
-      "message": "python3 /tmp/opencode/q122/logs.py"
+      "time": "2026-12-27T19:19:09.881Z",
+      "message": "File \"/tmp/opencode/q122/logs.py\", line 24, in get_logs"
     },
     {
-      "time": "2026-12-27T19:18:58.153Z",
-      "message": "Traceback (most recent call last):"
+      "time": "2026-12-27T19:19:09.882Z",
+      "message": "return get_logs(b,to,topics,step//2)"
     },
     {
-      "time": "2026-12-27T19:18:58.153Z",
-      "message": "File \"/tmp/opencode/q122/logs.py\", line 23, in <module>"
+      "time": "2026-12-27T19:19:09.882Z",
+      "message": "File \"/tmp/opencode/q122/logs.py\", line 24, in get_logs"
     },
     {
-      "time": "2026-12-27T19:18:58.153Z",
-      "message": "logs=get_logs(start,end,[T0,pad(TR)])"
+      "time": "2026-12-27T19:19:09.882Z",
+      "message": "return get_logs(b,to,topics,step//2)"
     },
     {
-      "time": "2026-12-27T19:18:58.153Z",
-      "message": "File \"/tmp/opencode/q122/logs.py\", line 18, in get_logs"
+      "time": "2026-12-27T19:19:09.882Z",
+      "message": "[Previous line repeated 2 more times]"
     },
     {
-      "time": "2026-12-27T19:18:58.153Z",
+      "time": "2026-12-27T19:19:09.883Z",
+      "message": "File \"/tmp/opencode/q122/logs.py\", line 21, in get_logs"
+    },
+    {
+      "time": "2026-12-27T19:19:09.883Z",
       "message": "out += rpc(\"eth_getLogs\",[{\"address\":TOKEN,\"fromBlock\":hex(b),\"toBlock\":hex(e),\"topics\":topics}])"
     },
     {
-      "time": "2026-12-27T19:18:58.154Z",
+      "time": "2026-12-27T19:19:09.883Z",
       "message": "~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^"
     },
     {
-      "time": "2026-12-27T19:18:58.154Z",
-      "message": "File \"/tmp/opencode/q122/logs.py\", line 6, in rpc"
+      "time": "2026-12-27T19:19:09.883Z",
+      "message": "File \"/tmp/opencode/q122/logs.py\", line 10, in rpc"
     },
     {
-      "time": "2026-12-27T19:18:58.154Z",
-      "message": "if \"error\" in d: raise RuntimeError(d[\"error\"])"
+      "time": "2026-12-27T19:19:09.884Z",
+      "message": "raise RuntimeError(d[\"error\"])"
     },
     {
-      "time": "2026-12-27T19:18:58.154Z",
-      "message": "^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^"
-    },
-    {
-      "time": "2026-12-27T19:18:58.155Z",
+      "time": "2026-12-27T19:19:09.884Z",
       "message": "RuntimeError: {'code': -32005, 'message': 'limit exceeded'}"
     }
   ],
@@ -105,5 +105,5 @@
     "0x4543c316b1374d4c1b3cd049d1123e9133204e0bfae0aef6450b08fdc9f2c1d3",
     "0xa431d6ed770a7f9f9238101ff1cef0cd51869e09ed83f02e94cf79cb0fbedea1"
   ],
-  "updatedAt": "2026-12-27T19:18:58.155Z"
+  "updatedAt": "2026-12-27T19:19:09.884Z"
 }
