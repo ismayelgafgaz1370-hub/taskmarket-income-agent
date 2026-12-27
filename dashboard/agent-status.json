@@ -4,7 +4,7 @@
   "title": "$100,000 FJ · ~10 min · new agent wallets only: list our treasury's FLAPJAX outflows of 12-17 COT and group recipients by first BNB funder",
   "reward_usd": 1,
   "phase": "working",
-  "current_action": "⏳ OpenCode در حال اجراست؛ 0 دقیقه از آخرین خروجی گذشته…",
+  "current_action": "RuntimeError: failed block 141250450",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x90fae1958f7076a72d1e4a407f6c61d9c36ce81c40fc9d258dd473102361cd03",
@@ -13,52 +13,52 @@
   "display_title": "$100,000 FJ · ~10 min · new agent wallets only: list our treasury's FLAPJAX outflows of 12-17 COT and group recipients by first BNB funder",
   "activity_log": [
     {
-      "time": "2026-12-27T19:35:39.693Z",
-      "message": "except Exception as e: return ('exc',str(e)[:60])"
+      "time": "2026-12-27T19:36:49.913Z",
+      "message": "~~~~~~~~~~~~~~~~~^^"
     },
     {
-      "time": "2026-12-27T19:35:39.693Z",
-      "message": "bs=list(range(141400000,141410000,50))"
+      "time": "2026-12-27T19:36:49.913Z",
+      "message": "File \"/usr/lib/python3.14/concurrent/futures/_base.py\", line 395, in __get_result"
     },
     {
-      "time": "2026-12-27T19:35:39.694Z",
-      "message": "t=time.time()"
+      "time": "2026-12-27T19:36:49.913Z",
+      "message": "raise self._exception"
     },
     {
-      "time": "2026-12-27T19:35:39.723Z",
-      "message": "with concurrent.futures.ThreadPoolExecutor(max_workers=20) as ex:"
+      "time": "2026-12-27T19:36:49.914Z",
+      "message": "File \"/usr/lib/python3.14/concurrent/futures/thread.py\", line 86, in run"
     },
     {
-      "time": "2026-12-27T19:35:39.724Z",
-      "message": "res=list(ex.map(f,bs))"
+      "time": "2026-12-27T19:36:49.914Z",
+      "message": "result = ctx.run(self.task)"
     },
     {
-      "time": "2026-12-27T19:35:39.724Z",
-      "message": "print('elapsed',time.time()-t, collections.Counter(x[0] for x in res))"
+      "time": "2026-12-27T19:36:49.914Z",
+      "message": "File \"/usr/lib/python3.14/concurrent/futures/thread.py\", line 73, in run"
     },
     {
-      "time": "2026-12-27T19:35:39.724Z",
-      "message": "print('logs',sum(len(x[1]) for x in res if x[0]=='ok'))"
+      "time": "2026-12-27T19:36:49.915Z",
+      "message": "return fn(*args, **kwargs)"
     },
     {
-      "time": "2026-12-27T19:35:39.724Z",
-      "message": "EOF"
+      "time": "2026-12-27T19:36:49.915Z",
+      "message": "File \"/tmp/opencode/q125/scan.py\", line 32, in work"
     },
     {
-      "time": "2026-12-27T19:35:39.725Z",
-      "message": "elapsed 3.51576828956604 Counter({'ok': 130, 'exc': 70})"
+      "time": "2026-12-27T19:36:49.915Z",
+      "message": "r=call(b,span)"
     },
     {
-      "time": "2026-12-27T19:35:39.725Z",
-      "message": "logs 0"
+      "time": "2026-12-27T19:36:49.916Z",
+      "message": "File \"/tmp/opencode/q125/scan.py\", line 24, in call"
     },
     {
-      "time": "2026-12-27T19:35:47.470Z",
-      "message": "Scanning BSC logs for treasury FLAPJAX outflows over the last ~3 days."
+      "time": "2026-12-27T19:36:49.916Z",
+      "message": "raise RuntimeError('failed block '+str(b))"
     },
     {
-      "time": "2026-12-27T19:36:25.178Z",
-      "message": "⏳ OpenCode در حال اجراست؛ 0 دقیقه از آخرین خروجی گذشته…"
+      "time": "2026-12-27T19:36:49.916Z",
+      "message": "RuntimeError: failed block 141250450"
     }
   ],
   "pending_tasks": [
@@ -113,5 +113,5 @@
     "0xa431d6ed770a7f9f9238101ff1cef0cd51869e09ed83f02e94cf79cb0fbedea1",
     "0xf70cfad4fb56806f2905e173c04a91c0d2b5f4fd5659019d0560d9cf8cf3cd66"
   ],
-  "updatedAt": "2026-12-27T19:36:25.178Z"
+  "updatedAt": "2026-12-27T19:36:49.916Z"
 }
