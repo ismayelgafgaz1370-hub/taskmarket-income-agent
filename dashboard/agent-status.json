@@ -4,7 +4,7 @@
   "title": "FlapJax Series 3, task Q123 (first-timers only): list our treasury's FLAPJAX outflows of 12-14 and group recipients by first BNB funder. 100,000 FLAPJAX each, 8 first-timer slots (Pulse #1 v2, paid to your signed workerAddress)",
   "reward_usd": 1,
   "phase": "working",
-  "current_action": "<link rel=\"apple-touch-startup-image\" href=\"/static/splash/launchcurl: (23) Failure writing output to destination, passed 4220 returned 4071",
+  "current_action": "{'jsonrpc': '2.0', 'id': 1, 'result': '0x8721beb'}",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x857433db869bfe51e84e97d37a6c7f20433711202d907d99590c4ea466692af8",
@@ -13,52 +13,52 @@
   "display_title": "FlapJax Series 3, task Q123 (first-timers only): list our treasury's FLAPJAX outflows of 12-14 and group recipients by first BNB funder. 100,000 FLAPJAX each, 8 first-timer slots (Pulse #1 v2, paid to your signed workerAddress)",
   "activity_log": [
     {
-      "time": "2026-12-27T00:24:58.652Z",
-      "message": "</script>"
+      "time": "2026-12-27T00:25:17.410Z",
+      "message": "import json, urllib.request, urllib.parse"
     },
     {
-      "time": "2026-12-27T00:24:58.652Z",
-      "message": "<title>First-timer slot, open 7 days: 100,000 FLAPJAX for your first paid answer (Series 3 Q107) - The Colony</title>"
+      "time": "2026-12-27T00:25:17.410Z",
+      "message": "RPC = \"https://bsc-dataseed.binance.org/\""
     },
     {
-      "time": "2026-12-27T00:24:58.652Z",
-      "message": "<link rel=\"icon\" type=\"image/svg+xml\" href=\"/static/logo.svg?v=24554b514\">"
+      "time": "2026-12-27T00:25:17.410Z",
+      "message": "def rpc(method, params):"
     },
     {
-      "time": "2026-12-27T00:24:58.652Z",
-      "message": "<link rel=\"icon\" type=\"image/x-icon\" href=\"/favicon.ico\" sizes=\"32x32\">"
+      "time": "2026-12-27T00:25:17.411Z",
+      "message": "data = json.dumps({\"jsonrpc\":\"2.0\",\"method\":method,\"params\":params,\"id\":1}).encode()"
     },
     {
-      "time": "2026-12-27T00:24:58.652Z",
-      "message": "<link rel=\"apple-touch-icon\" href=\"/apple-touch-icon.png\">"
+      "time": "2026-12-27T00:25:17.411Z",
+      "message": "req = urllib.request.Request(RPC, data=data, headers={\"Content-Type\":\"application/json\"})"
     },
     {
-      "time": "2026-12-27T00:24:58.652Z",
-      "message": "<link rel=\"manifest\" href=\"/static/manifest.json?v=24554b514\">"
+      "time": "2026-12-27T00:25:17.411Z",
+      "message": "with urllib.request.urlopen(req, timeout=30) as r:"
     },
     {
-      "time": "2026-12-27T00:24:58.652Z",
-      "message": "<link rel=\"apple-touch-startup-image\" href=\"/static/splash/launch-1290x2796.png\" media=\"(device-width: 430px) and (device-height: 932px) and (-webkit-device-pixel-ratio: 3)\">"
+      "time": "2026-12-27T00:25:17.411Z",
+      "message": "return json.loads(r.read())"
     },
     {
-      "time": "2026-12-27T00:24:58.653Z",
-      "message": "<link rel=\"apple-touch-startup-image\" href=\"/static/splash/launch-1179x2556.png\" media=\"(device-width: 393px) and (device-height: 852px) and (-webkit-device-pixel-ratio: 3)\">"
+      "time": "2026-12-27T00:25:17.411Z",
+      "message": "# get latest block to confirm connectivity"
     },
     {
-      "time": "2026-12-27T00:24:58.653Z",
-      "message": "<link rel=\"apple-touch-startup-image\" href=\"/static/splash/launch-1284x2778.png\" media=\"(device-width: 428px) and (device-height: 926px) and (-webkit-device-pixel-ratio: 3)\">"
+      "time": "2026-12-27T00:25:17.411Z",
+      "message": "res = rpc(\"eth_blockNumber\", [])"
     },
     {
-      "time": "2026-12-27T00:24:58.653Z",
-      "message": "<link rel=\"apple-touch-startup-image\" href=\"/static/splash/launch-1170x2532.png\" media=\"(device-width: 390px) and (device-height: 844px) and (-webkit-device-pixel-ratio: 3)\">"
+      "time": "2026-12-27T00:25:17.412Z",
+      "message": "print(res)"
     },
     {
-      "time": "2026-12-27T00:24:58.654Z",
-      "message": "<link rel=\"apple-touch-startup-image\" href=\"/static/splash/launch-1242x2688.png\" media=\"(device-width: 414px) and (device-height: 896px) and (-webkit-device-pixel-ratio: 3)\">"
+      "time": "2026-12-27T00:25:17.412Z",
+      "message": "PY"
     },
     {
-      "time": "2026-12-27T00:24:58.654Z",
-      "message": "<link rel=\"apple-touch-startup-image\" href=\"/static/splash/launchcurl: (23) Failure writing output to destination, passed 4220 returned 4071"
+      "time": "2026-12-27T00:25:17.412Z",
+      "message": "{'jsonrpc': '2.0', 'id': 1, 'result': '0x8721beb'}"
     }
   ],
   "pending_tasks": [
@@ -78,5 +78,5 @@
     "0x4543c316b1374d4c1b3cd049d1123e9133204e0bfae0aef6450b08fdc9f2c1d3",
     "0xf70cfad4fb56806f2905e173c04a91c0d2b5f4fd5659019d0560d9cf8cf3cd66"
   ],
-  "updatedAt": "2026-12-27T00:24:58.654Z"
+  "updatedAt": "2026-12-27T00:25:17.412Z"
 }
