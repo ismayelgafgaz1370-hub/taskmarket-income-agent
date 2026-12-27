@@ -4,7 +4,7 @@
   "title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
   "reward_usd": 5,
   "phase": "working",
-  "current_action": "bm_daniel 6b3194bbceffb746733cbc22c8f593dd44e401a71d53895a2dca891bc595a1e8 522240",
+  "current_action": "drwxr-xr-x  2 runner runner 4096 Dec 27 17:28 tests",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x2798981204004ccc1fad2b0b89e2ca9190e64cac0083d436452e279cd49f8896",
@@ -12,38 +12,6 @@
   "task_title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
   "display_title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
   "activity_log": [
-    {
-      "time": "2026-12-27T17:28:39.393Z",
-      "message": "rev='1939ad2a8e416c0acfeecc08a694d14ef25f2231'"
-    },
-    {
-      "time": "2026-12-27T17:28:39.394Z",
-      "message": "base=f'https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/resolve/{rev}/'"
-    },
-    {
-      "time": "2026-12-27T17:28:39.394Z",
-      "message": "for v in ['af_heart','af_bella','am_michael','bf_emma','bm_daniel']:"
-    },
-    {
-      "time": "2026-12-27T17:28:39.395Z",
-      "message": "f=f'voices/{v}.bin'; out='/tmp/opencode/kokoro/voices_'+v+'.bin'"
-    },
-    {
-      "time": "2026-12-27T17:28:39.395Z",
-      "message": "if not os.path.exists(out): urllib.request.urlretrieve(base+f,out)"
-    },
-    {
-      "time": "2026-12-27T17:28:39.396Z",
-      "message": "print(v, hashlib.sha256(open(out,'rb').read()).hexdigest(), os.path.getsize(out))"
-    },
-    {
-      "time": "2026-12-27T17:28:39.396Z",
-      "message": "PY"
-    },
-    {
-      "time": "2026-12-27T17:28:39.397Z",
-      "message": "af_heart d583ccff3cdca2f7fae535cb998ac07e9fcb90f09737b9a41fa2734ec44a8f0b 522240"
-    },
     {
       "time": "2026-12-27T17:28:39.397Z",
       "message": "af_bella f69d836209b78eb8c66e75e3cda491e26ea838a3674257e9d4e5703cbaf55c8b 522240"
@@ -59,6 +27,38 @@
     {
       "time": "2026-12-27T17:28:39.399Z",
       "message": "bm_daniel 6b3194bbceffb746733cbc22c8f593dd44e401a71d53895a2dca891bc595a1e8 522240"
+    },
+    {
+      "time": "2026-12-27T17:28:57.680Z",
+      "message": "I'm setting up the `local_audio_suite` package with verified Apache-2.0/MIT models and an offline procedural path."
+    },
+    {
+      "time": "2026-12-27T17:28:57.685Z",
+      "message": "$ mkdir -p local_audio_suite/las local_audio_suite/tests local_audio_suite/samples/inputs local_audio_suite/samples/outputs && ls -la local_audio_suite"
+    },
+    {
+      "time": "2026-12-27T17:28:57.686Z",
+      "message": "total 20"
+    },
+    {
+      "time": "2026-12-27T17:28:57.686Z",
+      "message": "drwxr-xr-x  5 runner runner 4096 Dec 27 17:28 ."
+    },
+    {
+      "time": "2026-12-27T17:28:57.686Z",
+      "message": "drwxr-xr-x 10 runner runner 4096 Dec 27 17:28 .."
+    },
+    {
+      "time": "2026-12-27T17:28:57.687Z",
+      "message": "drwxr-xr-x  2 runner runner 4096 Dec 27 17:28 las"
+    },
+    {
+      "time": "2026-12-27T17:28:57.688Z",
+      "message": "drwxr-xr-x  4 runner runner 4096 Dec 27 17:28 samples"
+    },
+    {
+      "time": "2026-12-27T17:28:57.688Z",
+      "message": "drwxr-xr-x  2 runner runner 4096 Dec 27 17:28 tests"
     }
   ],
   "pending_tasks": [
@@ -81,5 +81,5 @@
   "failed_bounties": [
     "0x58493eed2040a50698a5f218e82d3df94dbaa1ff7934a94a5d7d50544e5bc545"
   ],
-  "updatedAt": "2026-12-27T17:28:39.399Z"
+  "updatedAt": "2026-12-27T17:28:57.688Z"
 }
