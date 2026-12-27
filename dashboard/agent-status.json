@@ -13,51 +13,51 @@
   "display_title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
   "activity_log": [
     {
-      "time": "2026-12-27T03:41:47.119Z",
-      "message": "def test_duplicate_id_raises(tmp_path: Path):"
+      "time": "2026-12-27T03:41:56.869Z",
+      "message": "assert item[\"duration_seconds\"] > 1.5"
     },
     {
-      "time": "2026-12-27T03:41:47.119Z",
-      "message": "p = tmp_path / \"b.json\""
+      "time": "2026-12-27T03:41:56.869Z",
+      "message": "assert \"mock-music\" in item[\"model\"]"
     },
     {
-      "time": "2026-12-27T03:41:47.120Z",
-      "message": "p.write_text(json.dumps([{\"id\": \"a\", \"text\": \"hi\"}, {\"id\": \"a\", \"text\": \"yo\"}]), encoding=\"utf-8\")"
+      "time": "2026-12-27T03:41:56.870Z",
+      "message": "assert (out / item[\"output_file\"]).exists()"
     },
     {
-      "time": "2026-12-27T03:41:47.120Z",
-      "message": "with pytest.raises(ValueError, match=\"Duplicate id\"):"
+      "time": "2026-12-27T03:41:56.870Z",
+      "message": "def test_manifest_fields_sfx(tmp_path: Path):"
     },
     {
-      "time": "2026-12-27T03:41:47.120Z",
-      "message": "load_batch(p, \"tts\")"
+      "time": "2026-12-27T03:41:56.870Z",
+      "message": "out = tmp_path / \"out\""
     },
     {
-      "time": "2026-12-27T03:41:47.121Z",
-      "message": "def test_empty_batch_raises(tmp_path: Path):"
+      "time": "2026-12-27T03:41:56.871Z",
+      "message": "run_sfx_batch(_make_sfx_batch(tmp_path), out, model_name=\"mock-sfx\", seed=42)"
     },
     {
-      "time": "2026-12-27T03:41:47.121Z",
-      "message": "p = tmp_path / \"b.json\""
+      "time": "2026-12-27T03:41:56.871Z",
+      "message": "m = json.loads((out / \"manifest.json\").read_text(encoding=\"utf-8\"))"
     },
     {
-      "time": "2026-12-27T03:41:47.121Z",
-      "message": "p.write_text(\"[]\", encoding=\"utf-8\")"
+      "time": "2026-12-27T03:41:56.871Z",
+      "message": "item = m[\"items\"][0]"
     },
     {
-      "time": "2026-12-27T03:41:47.121Z",
-      "message": "with pytest.raises(ValueError, match=\"Batch is empty\"):"
+      "time": "2026-12-27T03:41:56.872Z",
+      "message": "assert item[\"input\"][\"prompt\"] == \"ui click\""
     },
     {
-      "time": "2026-12-27T03:41:47.122Z",
-      "message": "load_batch(p, \"tts\")"
+      "time": "2026-12-27T03:41:56.872Z",
+      "message": "assert (out / item[\"output_file\"]).exists()"
     },
     {
-      "time": "2026-12-27T03:41:47.122Z",
+      "time": "2026-12-27T03:41:56.872Z",
       "message": "PY"
     },
     {
-      "time": "2026-12-27T03:41:47.122Z",
+      "time": "2026-12-27T03:41:56.873Z",
       "message": "(no output)"
     }
   ],
@@ -74,5 +74,5 @@
   "failed_bounties": [
     "0x58493eed2040a50698a5f218e82d3df94dbaa1ff7934a94a5d7d50544e5bc545"
   ],
-  "updatedAt": "2026-12-27T03:41:47.122Z"
+  "updatedAt": "2026-12-27T03:41:56.873Z"
 }
