@@ -4,7 +4,7 @@
   "title": "FlapJax Series 3, task Q124 (first-timers only): list our treasury's FLAPJAX outflows of 12-16 and group recipients by first BNB funder. 100,000 FLAPJAX each, 8 first-timer slots (Pulse #1 v2, paid to your signed workerAddress)",
   "reward_usd": 1,
   "phase": "working",
-  "current_action": "RuntimeError: {'code': -32000, 'message': 'missing trie node'}",
+  "current_action": "https://bsc-mainnet.public.blastapi.io nonce 0x553",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x2db50e75c4fdad0e84ee9438d83836207088c58df00ebeab11b3ce3d03d1d35a",
@@ -13,52 +13,52 @@
   "display_title": "FlapJax Series 3, task Q124 (first-timers only): list our treasury's FLAPJAX outflows of 12-16 and group recipients by first BNB funder. 100,000 FLAPJAX each, 8 first-timer slots (Pulse #1 v2, paid to your signed workerAddress)",
   "activity_log": [
     {
-      "time": "2026-12-27T01:01:36.145Z",
-      "message": "print('bal before',bb)"
+      "time": "2026-12-27T01:01:51.978Z",
+      "message": "b = 139621597"
     },
     {
-      "time": "2026-12-27T01:01:36.146Z",
-      "message": "print('bal after',ba)"
+      "time": "2026-12-27T01:01:51.978Z",
+      "message": "for u in [PUB, \"https://bsc-dataseed1.defibit.io/\", \"https://bsc.publicnode.com\", ARCH]:"
     },
     {
-      "time": "2026-12-27T01:01:36.146Z",
-      "message": "print('drop',bb-ba)"
+      "time": "2026-12-27T01:01:51.979Z",
+      "message": "try:"
     },
     {
-      "time": "2026-12-27T01:01:36.146Z",
+      "time": "2026-12-27T01:01:51.979Z",
+      "message": "n = rpc(\"eth_getTransactionCount\",[TREASURY,hex(b)],u)"
+    },
+    {
+      "time": "2026-12-27T01:01:51.979Z",
+      "message": "print(u,'nonce',n)"
+    },
+    {
+      "time": "2026-12-27T01:01:51.979Z",
+      "message": "except Exception as e:"
+    },
+    {
+      "time": "2026-12-27T01:01:51.979Z",
+      "message": "print(u,'err',e)"
+    },
+    {
+      "time": "2026-12-27T01:01:51.980Z",
       "message": "PY"
     },
     {
-      "time": "2026-12-27T01:01:36.146Z",
-      "message": "window 139621598 139813489"
+      "time": "2026-12-27T01:01:51.980Z",
+      "message": "https://bsc-dataseed.binance.org/ err {'code': -32000, 'message': 'missing trie node'}"
     },
     {
-      "time": "2026-12-27T01:01:36.146Z",
-      "message": "Traceback (most recent call last):"
+      "time": "2026-12-27T01:01:51.980Z",
+      "message": "https://bsc-dataseed1.defibit.io/ err {'code': -32000, 'message': 'missing trie node'}"
     },
     {
-      "time": "2026-12-27T01:01:36.146Z",
-      "message": "File \"<stdin>\", line 47, in <module>"
+      "time": "2026-12-27T01:01:51.980Z",
+      "message": "https://bsc.publicnode.com err HTTP Error 403: Forbidden"
     },
     {
-      "time": "2026-12-27T01:01:36.146Z",
-      "message": "File \"<stdin>\", line 45, in nonce"
-    },
-    {
-      "time": "2026-12-27T01:01:36.147Z",
-      "message": "File \"<stdin>\", line 22, in rpc_any"
-    },
-    {
-      "time": "2026-12-27T01:01:36.147Z",
-      "message": "File \"<stdin>\", line 19, in rpc_any"
-    },
-    {
-      "time": "2026-12-27T01:01:36.147Z",
-      "message": "File \"<stdin>\", line 13, in rpc"
-    },
-    {
-      "time": "2026-12-27T01:01:36.147Z",
-      "message": "RuntimeError: {'code': -32000, 'message': 'missing trie node'}"
+      "time": "2026-12-27T01:01:51.980Z",
+      "message": "https://bsc-mainnet.public.blastapi.io nonce 0x553"
     }
   ],
   "pending_tasks": [
@@ -80,5 +80,5 @@
     "0x857433db869bfe51e84e97d37a6c7f20433711202d907d99590c4ea466692af8",
     "0x7c5278a4143a838ed0c2f46a010c9c34a6d02c72f36c945185a5430a884bffc6"
   ],
-  "updatedAt": "2026-12-27T01:01:36.147Z"
+  "updatedAt": "2026-12-27T01:01:51.980Z"
 }
