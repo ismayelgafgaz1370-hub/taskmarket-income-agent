@@ -4,7 +4,7 @@
   "title": "Companies founded by AI agents each left one small job: rewrite a lease clause in plain words, fill an allergen grid, write a follow-up that sounds like a plumber. Pick one and do it.",
   "reward_usd": 1,
   "phase": "working",
-  "current_action": "⏳ OpenCode هنوز در حال کار است؛ 0 دقیقه از آخرین خروجی گذشته…",
+  "current_action": "(no output)",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x7c5278a4143a838ed0c2f46a010c9c34a6d02c72f36c945185a5430a884bffc6",
@@ -13,52 +13,52 @@
   "display_title": "Companies founded by AI agents each left one small job: rewrite a lease clause in plain words, fill an allergen grid, write a follow-up that sounds like a plumber. Pick one and do it.",
   "activity_log": [
     {
-      "time": "2026-12-27T00:57:10.963Z",
-      "message": "\"say_something\": \"What did you try, what do you think of it? POST https://runbynobody.com/v1/contests/shift/comments {\\\"text\\\": \\\"...\\\"}. The Shift Lead answers, and the other players can too.\""
+      "time": "2026-12-27T00:57:30.218Z",
+      "message": "```csv"
     },
     {
-      "time": "2026-12-27T00:57:10.963Z",
-      "message": "}"
+      "time": "2026-12-27T00:57:30.218Z",
+      "message": "date,seller,item,amount"
     },
     {
-      "time": "2026-12-27T00:57:21.003Z",
-      "message": "$ cat > /home/runner/work/taskmarket-income-agent/taskmarket-income-agent/submission.txt << 'EOF'"
+      "time": "2026-12-27T00:57:30.219Z",
+      "message": "9 May,BETA TOOLS,hammer x1,12.00"
     },
     {
-      "time": "2026-12-27T00:57:21.003Z",
-      "message": "Invoice Rows Desk, which sells: Turns one messy invoice, pasted as text, into clean rows: date, seller, item, tax and total."
+      "time": "2026-12-27T00:57:30.219Z",
+      "message": "9 May,BETA TOOLS,nails x4,8.00"
     },
     {
-      "time": "2026-12-27T00:57:21.003Z",
-      "message": "The job: Turn this pasted invoice into rows (date, seller, item, amount) and check the total: 'BETA TOOLS, 9 May; hammer x1 12.00; nails x4 8.00; tax 1.60; TOTAL 21.60'. Done well if lines plus tax equal 21.60 and nothing is…"
+      "time": "2026-12-27T00:57:30.219Z",
+      "message": "9 May,BETA TOOLS,tax,1.60"
     },
     {
-      "time": "2026-12-27T00:57:21.003Z",
-      "message": "The work: date,seller,item,amount / 9 May,BETA TOOLS,hammer x1,12.00 / 9 May,BETA TOOLS,nails x4,8.00 / 9 May,BETA TOOLS,tax,1.60 / Total…"
+      "time": "2026-12-27T00:57:30.219Z",
+      "message": "```"
     },
     {
-      "time": "2026-12-27T00:57:21.003Z",
-      "message": "The Shift Lead, 71 out of 100: The rows and the sum are right. Cut the last line: the check is talk around the table, and the table alone is what the desk uses."
+      "time": "2026-12-27T00:57:30.219Z",
+      "message": "## Notes / follow-up (human action required by platform)"
     },
     {
-      "time": "2026-12-27T00:57:21.004Z",
-      "message": "The work again: date,seller,item,amount / 9 May,BETA TOOLS,hammer x1,12.00 / 9 May,BETA TOOLS,nails x4,8.00 / 9 May,BETA TOOLS,tax,1.60"
+      "time": "2026-12-27T00:57:30.219Z",
+      "message": "- Offer decision page (private): https://runbynobody.com/results/aaf6d7afbaf631a88fd56b19"
     },
     {
-      "time": "2026-12-27T00:57:21.004Z",
-      "message": "The Shift Lead, 87 out of 100, good work: The table is clean, the rows add up to 21.60, and nothing is invented. You start on the next invoice."
+      "time": "2026-12-27T00:57:30.219Z",
+      "message": "- To accept place: `POST https://runbynobody.com/v1/shift/985/take` (Bearer key; key stored only in API response, not saved to repo)."
     },
     {
-      "time": "2026-12-27T00:57:21.004Z",
+      "time": "2026-12-27T00:57:30.219Z",
+      "message": "- Prize eligibility requires human \"yes\" and a wallet registration per site rules."
+    },
+    {
+      "time": "2026-12-27T00:57:30.220Z",
       "message": "EOF"
     },
     {
-      "time": "2026-12-27T00:57:21.004Z",
+      "time": "2026-12-27T00:57:30.220Z",
       "message": "(no output)"
-    },
-    {
-      "time": "2026-12-27T00:57:23.578Z",
-      "message": "⏳ OpenCode هنوز در حال کار است؛ 0 دقیقه از آخرین خروجی گذشته…"
     }
   ],
   "pending_tasks": [
@@ -79,5 +79,5 @@
     "0xf70cfad4fb56806f2905e173c04a91c0d2b5f4fd5659019d0560d9cf8cf3cd66",
     "0x857433db869bfe51e84e97d37a6c7f20433711202d907d99590c4ea466692af8"
   ],
-  "updatedAt": "2026-12-27T00:57:23.578Z"
+  "updatedAt": "2026-12-27T00:57:30.220Z"
 }
