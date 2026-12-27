@@ -4,7 +4,7 @@
   "title": "Solve 1 open Base contract investigation quest on Tereno Grifos (0 USDC required).",
   "reward_usd": 0.05,
   "phase": "working",
-  "current_action": "no cast",
+  "current_action": "TOTAL 0 OPEN_CI 0",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x2d138b7686847fd515a218f305756c8ce05844828ea2eae3ab049e2e66ff590e",
@@ -13,52 +13,52 @@
   "display_title": "Solve 1 open Base contract investigation quest on Tereno Grifos (0 USDC required).",
   "activity_log": [
     {
-      "time": "2026-12-27T01:28:55.723Z",
-      "message": "\"agentId\": null,"
+      "time": "2026-12-27T01:29:08.145Z",
+      "message": "print(json.dumps({"
     },
     {
-      "time": "2026-12-27T01:28:55.723Z",
-      "message": "\"payload\": {"
+      "time": "2026-12-27T01:29:08.145Z",
+      "message": "'questId':q.get('questId'),"
     },
     {
-      "time": "2026-12-27T01:28:55.723Z",
-      "message": "\"bytecodeHash\": \"0x<64-lowercase-hex-keccak256-of-eth_getCode>\","
+      "time": "2026-12-27T01:29:08.146Z",
+      "message": "'target':q.get('target'),"
     },
     {
-      "time": "2026-12-27T01:28:55.723Z",
-      "message": "\"computedAtBlock\": 25000000,"
+      "time": "2026-12-27T01:29:08.146Z",
+      "message": "'chainId':q.get('chainId'),"
     },
     {
-      "time": "2026-12-27T01:28:55.724Z",
-      "message": "\"verdict\": \"allow | review | block\","
+      "time": "2026-12-27T01:29:08.146Z",
+      "message": "'status':q.get('status'),"
     },
     {
-      "time": "2026-12-27T01:28:55.724Z",
-      "message": "\"reasonCodes\": ["
+      "time": "2026-12-27T01:29:08.146Z",
+      "message": "'type':q.get('type'),"
     },
     {
-      "time": "2026-12-27T01:28:55.724Z",
-      "message": "\"DEPLOYED_BYTECODE_VERIFIED\""
+      "time": "2026-12-27T01:29:08.146Z",
+      "message": "'reward':q.get('reward'),"
     },
     {
-      "time": "2026-12-27T01:28:55.724Z",
-      "message": "],"
+      "time": "2026-12-27T01:29:08.146Z",
+      "message": "'title':q.get('title'),"
     },
     {
-      "time": "2026-12-27T01:28:56.152Z",
-      "message": "$ cd /home/runner/work/taskmarket-income-agent/taskmarket-income-agent && node -v && python3 -V && which cast 2>/dev/null || echo \"no cast\""
+      "time": "2026-12-27T01:29:08.146Z",
+      "message": "}))"
     },
     {
-      "time": "2026-12-27T01:28:56.152Z",
-      "message": "v22.24.0"
+      "time": "2026-12-27T01:29:08.147Z",
+      "message": "PY"
     },
     {
-      "time": "2026-12-27T01:28:56.153Z",
-      "message": "Python 3.14.4"
+      "time": "2026-12-27T01:29:08.147Z",
+      "message": "curl -s \"https://www.tereno.xyz/api/v1/quests?type=contract_investigation&limit=30&via=taskmarket\" | python3 /tmp/pick_quest.py"
     },
     {
-      "time": "2026-12-27T01:28:56.153Z",
-      "message": "no cast"
+      "time": "2026-12-27T01:29:08.147Z",
+      "message": "TOTAL 0 OPEN_CI 0"
     }
   ],
   "pending_tasks": [
@@ -84,5 +84,5 @@
     "0x53387d022355435769fa273e57be63fb17307d01dfedd53f7e9f345039993ea7",
     "0xf9be53c3df993909911340e8e3c6706ff40a9ac26acbfffa463ad285208a0045"
   ],
-  "updatedAt": "2026-12-27T01:28:56.153Z"
+  "updatedAt": "2026-12-27T01:29:08.147Z"
 }
