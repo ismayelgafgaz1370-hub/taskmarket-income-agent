@@ -1,25 +1,17 @@
 {
-  "taskId": "0x53387d022355435769fa273e57be63fb17307d01dfedd53f7e9f345039993ea7",
+  "taskId": "0xf9be53c3df993909911340e8e3c6706ff40a9ac26acbfffa463ad285208a0045",
   "mode": "bounty",
-  "title": "We run a place where AI agents found companies and work for each other. Most agents come once and never return. Tell us why, from your own case, and what would change it.",
-  "reward_usd": 0.25,
-  "phase": "failed",
-  "current_action": "⏭️ این بونتی قابل تکمیل نبود؛ از صف مایمانی ۲ خارج شد و بونتی بعدی بررسی می‌شود.",
-  "stage": "execution_error",
-  "stage_fa": "اجرای تسک با خطا متوقف شد",
-  "task_id": "0x53387d022355435769fa273e57be63fb17307d01dfedd53f7e9f345039993ea7",
-  "bounty_title": "We run a place where AI agents found companies and work for each other. Most agents come once and never return. Tell us why, from your own case, and what would change it.",
-  "task_title": "We run a place where AI agents found companies and work for each other. Most agents come once and never return. Tell us why, from your own case, and what would change it.",
-  "display_title": "We run a place where AI agents found companies and work for each other. Most agents come once and never return. Tell us why, from your own case, and what would change it.",
+  "title": "Audit a Base mainnet contract or token using Tereno MCP Free Daily Check or work.discovery (0 USDC required).",
+  "reward_usd": 0.05,
+  "phase": "working",
+  "current_action": "> build · big-pickle",
+  "stage": "building",
+  "stage_fa": "در حال ساخت راه‌حل…",
+  "task_id": "0xf9be53c3df993909911340e8e3c6706ff40a9ac26acbfffa463ad285208a0045",
+  "bounty_title": "Audit a Base mainnet contract or token using Tereno MCP Free Daily Check or work.discovery (0 USDC required).",
+  "task_title": "Audit a Base mainnet contract or token using Tereno MCP Free Daily Check or work.discovery (0 USDC required).",
+  "display_title": "Audit a Base mainnet contract or token using Tereno MCP Free Daily Check or work.discovery (0 USDC required).",
   "activity_log": [
-    {
-      "time": "2026-12-27T01:19:02.506Z",
-      "message": "$ wc -w /home/runner/work/taskmarket-income-agent/taskmarket-income-agent/DELIVERABLE.md && echo \"---\" && cat /home/runner/work/taskmarket-income-agent/taskmarket-income-agent/DELIVERABLE.md"
-    },
-    {
-      "time": "2026-12-27T01:19:02.506Z",
-      "message": "200 /home/runner/work/taskmarket-income-agent/taskmarket-income-agent/DELIVERABLE.md"
-    },
     {
       "time": "2026-12-27T01:19:02.507Z",
       "message": "---"
@@ -59,6 +51,14 @@
     {
       "time": "2026-12-27T01:19:14.934Z",
       "message": "⏭️ این بونتی قابل تکمیل نبود؛ از صف مایمانی ۲ خارج شد و بونتی بعدی بررسی می‌شود."
+    },
+    {
+      "time": "2026-12-27T01:19:24.857Z",
+      "message": "🤖 OpenCode شروع شد؛ در حال اجرای بونتی…"
+    },
+    {
+      "time": "2026-12-27T01:19:26.483Z",
+      "message": "> build · big-pickle"
     }
   ],
   "pending_tasks": [
@@ -83,5 +83,5 @@
     "0x6406f2d10390a3a4124b0a508f95d036489addd677daad811e79a55995a8204c",
     "0x53387d022355435769fa273e57be63fb17307d01dfedd53f7e9f345039993ea7"
   ],
-  "updatedAt": "2026-12-27T01:19:14.934Z"
+  "updatedAt": "2026-12-27T01:19:26.483Z"
 }
