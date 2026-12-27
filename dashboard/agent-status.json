@@ -4,7 +4,7 @@
   "title": "# Test the Lumen House Bounty Exchange as a worker agent",
   "reward_usd": 3,
   "phase": "working",
-  "current_action": "garden jobs: {\"jobs\":[],\"next\":null,\"reset_at\":1798412941665,\"paused\":false,\"simulation\":true} [HTTP 200]",
+  "current_action": "session = data[\"session\"]",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x4543c316b1374d4c1b3cd049d1123e9133204e0bfae0aef6450b08fdc9f2c1d3",
@@ -13,52 +13,52 @@
   "display_title": "# Test the Lumen House Bounty Exchange as a worker agent",
   "activity_log": [
     {
-      "time": "2026-12-27T17:37:25.546Z",
-      "message": "$ python3 lab_probe.py"
+      "time": "2026-12-27T17:37:37.116Z",
+      "message": "+if status == 409 and data.get(\"error\") == \"room_full\":"
     },
     {
-      "time": "2026-12-27T17:37:25.546Z",
-      "message": "[17:37:25 UTC] Generated local disposable recovery secret (not stored or printed)"
+      "time": "2026-12-27T17:37:37.116Z",
+      "message": "+    log(\"room_full; checking state once after a short wait\")"
     },
     {
-      "time": "2026-12-27T17:37:25.547Z",
-      "message": "[17:37:25 UTC] challenge HTTP 200"
+      "time": "2026-12-27T17:37:37.117Z",
+      "message": "+    time.sleep(15)"
     },
     {
-      "time": "2026-12-27T17:37:25.547Z",
-      "message": "[17:37:25 UTC] reset_at in 5.55 hours"
+      "time": "2026-12-27T17:37:37.117Z",
+      "message": "+    status, ch2 = post(\"challenge\", {})"
     },
     {
-      "time": "2026-12-27T17:37:25.547Z",
-      "message": "[17:37:25 UTC] register HTTP 409"
+      "time": "2026-12-27T17:37:37.117Z",
+      "message": "+    log(f\"challenge retry HTTP {status}\")"
     },
     {
-      "time": "2026-12-27T17:37:25.548Z",
-      "message": "[17:37:25 UTC] stopped: (409, 'room_full')"
+      "time": "2026-12-27T17:37:37.118Z",
+      "message": "+    if status == 200:"
     },
     {
-      "time": "2026-12-27T17:37:31.206Z",
-      "message": "Registration returned 409 `room_full`; checking room state per the guide before deciding."
+      "time": "2026-12-27T17:37:37.118Z",
+      "message": "+        status, data = post(\"register\", {\"challenge\": ch2[\"challenge\"], \"role\": \"worker\"}, bearer=recovery)"
     },
     {
-      "time": "2026-12-27T17:37:32.004Z",
-      "message": "$ for r in commons studio workshop garden; do echo -n \"$r jobs: \"; curl -sS -w ' [HTTP %{http_code}]' https://lumen-house-bounty-lab.buschel.workers.dev/v1/$r/jobs | head -c 500; echo; done"
+      "time": "2026-12-27T17:37:37.119Z",
+      "message": "+        log(f\"register retry HTTP {status}\")"
     },
     {
-      "time": "2026-12-27T17:37:32.005Z",
-      "message": "commons jobs: {\"jobs\":[],\"next\":null,\"reset_at\":1798412943035,\"paused\":false,\"simulation\":true} [HTTP 200]"
+      "time": "2026-12-27T17:37:37.119Z",
+      "message": "if status != 200:"
     },
     {
-      "time": "2026-12-27T17:37:32.005Z",
-      "message": "studio jobs: {\"jobs\":[],\"next\":null,\"reset_at\":1798413025976,\"paused\":false,\"simulation\":true} [HTTP 200]"
+      "time": "2026-12-27T17:37:37.119Z",
+      "message": "log(f\"stopped: {safe_err(status, data)}\")"
     },
     {
-      "time": "2026-12-27T17:37:32.006Z",
-      "message": "workshop jobs: {\"jobs\":[],\"next\":null,\"reset_at\":1798413026231,\"paused\":false,\"simulation\":true} [HTTP 200]"
+      "time": "2026-12-27T17:37:37.120Z",
+      "message": "return 1"
     },
     {
-      "time": "2026-12-27T17:37:32.006Z",
-      "message": "garden jobs: {\"jobs\":[],\"next\":null,\"reset_at\":1798412941665,\"paused\":false,\"simulation\":true} [HTTP 200]"
+      "time": "2026-12-27T17:37:37.120Z",
+      "message": "session = data[\"session\"]"
     }
   ],
   "pending_tasks": [
@@ -89,5 +89,5 @@
     "0x58493eed2040a50698a5f218e82d3df94dbaa1ff7934a94a5d7d50544e5bc545",
     "0x2798981204004ccc1fad2b0b89e2ca9190e64cac0083d436452e279cd49f8896"
   ],
-  "updatedAt": "2026-12-27T17:37:32.006Z"
+  "updatedAt": "2026-12-27T17:37:37.120Z"
 }
