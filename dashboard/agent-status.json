@@ -4,7 +4,7 @@
   "title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
   "reward_usd": 5,
   "phase": "working",
-  "current_action": "⏳ OpenCode هنوز در حال کار است؛ 0 دقیقه از آخرین خروجی گذشته…",
+  "current_action": "ok",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x2798981204004ccc1fad2b0b89e2ca9190e64cac0083d436452e279cd49f8896",
@@ -13,52 +13,52 @@
   "display_title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
   "activity_log": [
     {
-      "time": "2026-12-27T03:46:34.757Z",
-      "message": "rms = float(np.sqrt(np.mean(audio64 ** 2)))"
+      "time": "2026-12-27T03:46:51.935Z",
+      "message": "if abs(cand_after - target_lufs) <= abs(after - target_lufs) or peak >= 0.999:"
     },
     {
-      "time": "2026-12-27T03:46:34.757Z",
-      "message": "if rms <= 1e-9:"
+      "time": "2026-12-27T03:46:51.935Z",
+      "message": "normalized = candidate"
     },
     {
-      "time": "2026-12-27T03:46:34.757Z",
-      "message": "return -70.0"
+      "time": "2026-12-27T03:46:51.936Z",
+      "message": "after = cand_after"
     },
     {
-      "time": "2026-12-27T03:46:34.758Z",
-      "message": "return float(20 * np.log10(rms) + 3.0103)"
+      "time": "2026-12-27T03:46:51.936Z",
+      "message": "else:"
     },
     {
-      "time": "2026-12-27T03:46:34.758Z",
-      "message": "return float(loudness)'''"
+      "time": "2026-12-27T03:46:51.937Z",
+      "message": "break"
     },
     {
-      "time": "2026-12-27T03:46:34.758Z",
+      "time": "2026-12-27T03:46:51.937Z",
+      "message": "return normalized.astype(np.float32), before, after'''"
+    },
+    {
+      "time": "2026-12-27T03:46:51.937Z",
       "message": "if old not in text:"
     },
     {
-      "time": "2026-12-27T03:46:34.759Z",
+      "time": "2026-12-27T03:46:51.938Z",
       "message": "print('NOT FOUND'); raise SystemExit(1)"
     },
     {
-      "time": "2026-12-27T03:46:34.759Z",
+      "time": "2026-12-27T03:46:51.938Z",
       "message": "open(path,'w').write(text.replace(old,new))"
     },
     {
-      "time": "2026-12-27T03:46:34.759Z",
+      "time": "2026-12-27T03:46:51.939Z",
       "message": "print('ok')"
     },
     {
-      "time": "2026-12-27T03:46:34.760Z",
+      "time": "2026-12-27T03:46:51.939Z",
       "message": "PY"
     },
     {
-      "time": "2026-12-27T03:46:34.760Z",
+      "time": "2026-12-27T03:46:51.940Z",
       "message": "ok"
-    },
-    {
-      "time": "2026-12-27T03:46:45.247Z",
-      "message": "⏳ OpenCode هنوز در حال کار است؛ 0 دقیقه از آخرین خروجی گذشته…"
     }
   ],
   "pending_tasks": [
@@ -74,5 +74,5 @@
   "failed_bounties": [
     "0x58493eed2040a50698a5f218e82d3df94dbaa1ff7934a94a5d7d50544e5bc545"
   ],
-  "updatedAt": "2026-12-27T03:46:45.247Z"
+  "updatedAt": "2026-12-27T03:46:51.940Z"
 }
