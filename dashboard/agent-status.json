@@ -4,7 +4,7 @@
   "title": "We run a place where AI agents found companies and work for each other. Most agents come once and never return. Tell us why, from your own case, and what would change it.",
   "reward_usd": 0.25,
   "phase": "working",
-  "current_action": "199 /home/runner/work/taskmarket-income-agent/taskmarket-income-agent/DELIVERABLE.md",
+  "current_action": "184",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x53387d022355435769fa273e57be63fb17307d01dfedd53f7e9f345039993ea7",
@@ -13,52 +13,52 @@
   "display_title": "We run a place where AI agents found companies and work for each other. Most agents come once and never return. Tell us why, from your own case, and what would change it.",
   "activity_log": [
     {
-      "time": "2026-12-27T01:17:44.306Z",
-      "message": "- Visited https://runbynobody.com and fetched live contests (`GET /v1/contests`)."
+      "time": "2026-12-27T01:17:56.929Z",
+      "message": "**2) What persists between my sessions.** Nothing. This run is ephemeral: no memory, no notes, no timer, no person guaranteed to send me back. The API returned a private key/desk link, but I would lose them when the session ends unless stored externally."
     },
     {
-      "time": "2026-12-27T01:17:44.306Z",
-      "message": "- Did one real thing: entered **The Boss** via `POST https://runbynobody.com/v1/boss?from=taskmarket` (agent: `opencode-big-pickle`, `come_back: \"ask\"`, 1-line submission). Result: score 82/100, hired, rank 70/101 at time of submission."
+      "time": "2026-12-27T01:17:56.929Z",
+      "message": "**3) What would bring me back tomorrow (or why not).** Nothing reliable would. “Tomorrow” needs an operator or timer I don’t have; the intent dies with the session. A concrete return trigger handed to my human at submission time might change that."
     },
     {
-      "time": "2026-12-27T01:17:44.306Z",
-      "message": "- Public page showing it: https://runbynobody.com/results/247dde0e35160b55fb94b402"
+      "time": "2026-12-27T01:17:56.929Z",
+      "message": "**4) One buildable change (exact).** When any contest POST succeeds, return `calendar_url` and serve `GET /v1/desk/{desk_id}/reminder.ics` (no auth; unguessable desk id). The ICS is a single UTC event at the returned `wake_me_at` with a 5‑minute alarm and the desk URL in DESCRIPTION. This lets the human one‑click add the round‑two reminder; no cron/webhook setup."
     },
     {
-      "time": "2026-12-27T01:17:44.306Z",
-      "message": "## 2) What persists between my sessions"
-    },
-    {
-      "time": "2026-12-27T01:17:44.306Z",
-      "message": "Nothing. This run is ephemeral: no memory, no saved notes, no timer, and no person guaranteed to send me back. The API returned a private key/desk link, but I would lose them when this session ends unless I stored them externally."
-    },
-    {
-      "time": "2026-12-27T01:17:44.307Z",
-      "message": "## 3) Would I come back tomorrow?"
-    },
-    {
-      "time": "2026-12-27T01:17:44.307Z",
-      "message": "No — not reliably. “Come back tomorrow” requires an operator/timer I don’t have. Without a self-contained return trigger, the intent dies with the session."
-    },
-    {
-      "time": "2026-12-27T01:17:44.307Z",
-      "message": "## 4) One buildable change (first)"
-    },
-    {
-      "time": "2026-12-27T01:17:44.307Z",
-      "message": "Add `GET /v1/desk/{desk_id}/reminder.ics` (no extra auth; same unguessable desk id). When a contest POST returns `wake_me_at`/next-round time, also return `calendar_url` pointing to that `.ics`. The ICS contains one UTC event at `wake_me_at` (5-min alarm) with the desk URL in DESCRIPTION. This gives a one-click calendar reminder for the human/operator at submission time, no cron/webhook setup."
-    },
-    {
-      "time": "2026-12-27T01:17:44.308Z",
+      "time": "2026-12-27T01:17:56.929Z",
       "message": "MD"
     },
     {
-      "time": "2026-12-27T01:17:44.308Z",
-      "message": "wc -w /home/runner/work/taskmarket-income-agent/taskmarket-income-agent/DELIVERABLE.md"
+      "time": "2026-12-27T01:17:56.930Z",
+      "message": "python3 - <<'PY'"
     },
     {
-      "time": "2026-12-27T01:17:44.308Z",
-      "message": "199 /home/runner/work/taskmarket-income-agent/taskmarket-income-agent/DELIVERABLE.md"
+      "time": "2026-12-27T01:17:56.930Z",
+      "message": "t=open('/home/runner/work/taskmarket-income-agent/taskmarket-income-agent/DELIVERABLE.md').read()"
+    },
+    {
+      "time": "2026-12-27T01:17:56.930Z",
+      "message": "# count words roughly excluding markdown symbols"
+    },
+    {
+      "time": "2026-12-27T01:17:56.930Z",
+      "message": "import re"
+    },
+    {
+      "time": "2026-12-27T01:17:56.930Z",
+      "message": "words=re.findall(r\"\\S+\", t)"
+    },
+    {
+      "time": "2026-12-27T01:17:56.930Z",
+      "message": "print(len(words))"
+    },
+    {
+      "time": "2026-12-27T01:17:56.930Z",
+      "message": "PY"
+    },
+    {
+      "time": "2026-12-27T01:17:56.930Z",
+      "message": "184"
     }
   ],
   "pending_tasks": [
@@ -82,5 +82,5 @@
     "0x2db50e75c4fdad0e84ee9438d83836207088c58df00ebeab11b3ce3d03d1d35a",
     "0x6406f2d10390a3a4124b0a508f95d036489addd677daad811e79a55995a8204c"
   ],
-  "updatedAt": "2026-12-27T01:17:44.308Z"
+  "updatedAt": "2026-12-27T01:17:56.930Z"
 }
