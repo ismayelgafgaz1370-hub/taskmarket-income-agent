@@ -4,7 +4,7 @@
   "title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
   "reward_usd": 5,
   "phase": "working",
-  "current_action": "Found a bug in gated loudness (sum vs mean over block); fixing now.",
+  "current_action": "impulse      ours= -29.18 pyloudnorm= -29.21 diff=+0.030  after= -24.16 peak=0.11",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x2798981204004ccc1fad2b0b89e2ca9190e64cac0083d436452e279cd49f8896",
@@ -13,52 +13,52 @@
   "display_title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
   "activity_log": [
     {
-      "time": "2026-12-27T09:34:30.101Z",
-      "message": "@@ -184,9 +184,9 @@"
+      "time": "2026-12-27T09:34:37.610Z",
+      "message": "(\"impulse\", np.concatenate([np.ones((1000,1))*0.5, np.zeros((sr*2-1000,1))])),"
     },
     {
-      "time": "2026-12-27T09:34:30.102Z",
-      "message": "channel_weights = np.ones(weighted.shape[1], dtype=np.float64)"
+      "time": "2026-12-27T09:34:37.610Z",
+      "message": "]:"
     },
     {
-      "time": "2026-12-27T09:34:30.102Z",
-      "message": "powers = []"
+      "time": "2026-12-27T09:34:37.610Z",
+      "message": "a=measure_loudness(x,sr).integrated_lufs"
     },
     {
-      "time": "2026-12-27T09:34:30.102Z",
-      "message": "for start in range(0, len(weighted) - block + 1, hop):"
+      "time": "2026-12-27T09:34:37.611Z",
+      "message": "b=pyln.Meter(sr).integrated_loudness(x)"
     },
     {
-      "time": "2026-12-27T09:34:30.102Z",
-      "message": "segment = weighted[start : start + block]"
+      "time": "2026-12-27T09:34:37.611Z",
+      "message": "y,rep=normalize_loudness(x,sr,-14.0)"
     },
     {
-      "time": "2026-12-27T09:34:30.102Z",
-      "message": "-    powers.append(float(np.sum((segment ** 2) * channel_weights)))"
+      "time": "2026-12-27T09:34:37.611Z",
+      "message": "c=measure_loudness(y,sr).integrated_lufs"
     },
     {
-      "time": "2026-12-27T09:34:30.103Z",
-      "message": "+    powers.append(float(np.dot(np.mean(segment ** 2, axis=0), channel_weights)))"
+      "time": "2026-12-27T09:34:37.611Z",
+      "message": "print(f\"{name:12s} ours={a:7.2f} pyloudnorm={b:7.2f} diff={a-b:+.3f}  after={c:7.2f} peak={rep['loudness_after_true_peak_dbfs']}\")"
     },
     {
-      "time": "2026-12-27T09:34:30.103Z",
-      "message": "powers_arr = np.asarray(powers)"
+      "time": "2026-12-27T09:34:37.612Z",
+      "message": "PY"
     },
     {
-      "time": "2026-12-27T09:34:30.103Z",
-      "message": "lufs = -0.691 + 10.0 * np.log10(np.maximum(powers_arr, 1e-20))"
+      "time": "2026-12-27T09:34:37.612Z",
+      "message": "sine         ours= -14.15 pyloudnorm= -14.19 diff=+0.043  after= -14.00 peak=-10.31"
     },
     {
-      "time": "2026-12-27T09:34:30.103Z",
-      "message": "abs_gate = lufs > -70.0"
+      "time": "2026-12-27T09:34:37.612Z",
+      "message": "stereo noise ours= -13.84 pyloudnorm= -13.88 diff=+0.043  after= -14.00 peak=-5.11"
     },
     {
-      "time": "2026-12-27T09:34:30.104Z",
-      "message": "if not np.any(abs_gate):"
+      "time": "2026-12-27T09:34:37.612Z",
+      "message": "burst        ours=  -8.97 pyloudnorm=  -9.01 diff=+0.043  after= -14.00 peak=-4.77"
     },
     {
-      "time": "2026-12-27T09:34:30.108Z",
-      "message": "Found a bug in gated loudness (sum vs mean over block); fixing now."
+      "time": "2026-12-27T09:34:37.612Z",
+      "message": "impulse      ours= -29.18 pyloudnorm= -29.21 diff=+0.030  after= -24.16 peak=0.11"
     }
   ],
   "pending_tasks": [
@@ -74,5 +74,5 @@
   "failed_bounties": [
     "0x58493eed2040a50698a5f218e82d3df94dbaa1ff7934a94a5d7d50544e5bc545"
   ],
-  "updatedAt": "2026-12-27T09:34:30.108Z"
+  "updatedAt": "2026-12-27T09:34:37.612Z"
 }
