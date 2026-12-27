@@ -4,7 +4,7 @@
   "title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
   "reward_usd": 5,
   "phase": "working",
-  "current_action": "sounds it learned from. No part of that model is in these files, and no real recordings were used.",
+  "current_action": "soundfile 0.14.0 requires-python: >=3.10 deps: ['cffi>=1.0', 'numpy', 'typing-extensions']",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x2798981204004ccc1fad2b0b89e2ca9190e64cac0083d436452e279cd49f8896",
@@ -13,52 +13,52 @@
   "display_title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
   "activity_log": [
     {
-      "time": "2026-12-27T09:31:22.948Z",
-      "message": "OptimAI Sound Edge"
+      "time": "2026-12-27T09:31:27.470Z",
+      "message": "import json, urllib.request"
     },
     {
-      "time": "2026-12-27T09:31:22.948Z",
-      "message": "Copyright 2026 OptimAI"
+      "time": "2026-12-27T09:31:27.470Z",
+      "message": "for p in [\"kokoro\",\"misaki\",\"onnxruntime\",\"soundfile\"]:"
     },
     {
-      "time": "2026-12-27T09:31:22.948Z",
-      "message": "Licensed under the Apache License, Version 2.0 (see LICENSE)."
+      "time": "2026-12-27T09:31:27.471Z",
+      "message": "try:"
     },
     {
-      "time": "2026-12-27T09:31:22.948Z",
-      "message": "These files include work by others, changed by us:"
+      "time": "2026-12-27T09:31:27.471Z",
+      "message": "d=json.load(urllib.request.urlopen(f\"https://pypi.org/pypi/{p}/json\",timeout=15))"
     },
     {
-      "time": "2026-12-27T09:31:22.949Z",
-      "message": "decoder-0.onnx to decoder-3.onnx"
+      "time": "2026-12-27T09:31:27.471Z",
+      "message": "v=d[\"info\"][\"version\"]; req=d[\"info\"].get(\"requires_dist\",[])"
     },
     {
-      "time": "2026-12-27T09:31:22.949Z",
-      "message": "The decoder of OpenMOSS-Team/MOSS-Audio-Tokenizer-Nano, Apache License 2.0."
+      "time": "2026-12-27T09:31:27.472Z",
+      "message": "print(p, v, \"requires-python:\", d[\"info\"].get(\"requires_python\"), \"deps:\", req[:12])"
     },
     {
-      "time": "2026-12-27T09:31:22.949Z",
-      "message": "Changed: split in four, exported to ONNX, weights stored in 16 bits. pages.bin holds its code tables."
+      "time": "2026-12-27T09:31:27.472Z",
+      "message": "except Exception as e: print(p,e)"
     },
     {
-      "time": "2026-12-27T09:31:22.949Z",
-      "message": "reader.onnx and vocab.txt"
+      "time": "2026-12-27T09:31:27.472Z",
+      "message": "PY"
     },
     {
-      "time": "2026-12-27T09:31:22.950Z",
-      "message": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2, Apache License 2.0."
+      "time": "2026-12-27T09:31:27.472Z",
+      "message": "kokoro 0.9.4 requires-python: <3.13,>=3.10 deps: ['huggingface-hub', 'loguru', 'misaki[en]>=0.9.4', 'numpy', 'torch', 'transformers']"
     },
     {
-      "time": "2026-12-27T09:31:22.950Z",
-      "message": "Changed: trained further, word list cut to 60,000 pieces and written as text, exported to ONNX, weights stored in 8 bits."
+      "time": "2026-12-27T09:31:27.473Z",
+      "message": "misaki 0.9.4 requires-python: <3.13,>=3.8 deps: ['addict', 'regex', 'espeakng-loader; extra == \"en\"', 'num2words; extra == \"en\"', 'phonemizer-fork; extra == \"en\"', 'spacy; extra == \"en\"', 'spacy-curated-transformers; extra == \"en\"', 'mishkal-hebrew>=0.3.2; extra == \"he\"', 'fugashi; extra == \"ja\"', 'jaconv; extra == \"ja\"', 'mojimoji; extra == \"ja\"', 'pyopenjtalk; extra == \"ja\"']"
     },
     {
-      "time": "2026-12-27T09:31:22.950Z",
-      "message": "student.onnx is our own network. It was taught by OpenMOSS-Team/MOSS-SoundEffect-v2.0 (Apache License 2.0), which made the"
+      "time": "2026-12-27T09:31:27.473Z",
+      "message": "onnxruntime 1.32.0 requires-python: >=3.11 deps: ['flatbuffers', 'numpy>=1.21.6', 'packaging', 'protobuf>=4.25.8', 'sympy; extra == \"symbolic\"', 'ml_dtypes; extra == \"quantization\"']"
     },
     {
-      "time": "2026-12-27T09:31:22.950Z",
-      "message": "sounds it learned from. No part of that model is in these files, and no real recordings were used."
+      "time": "2026-12-27T09:31:27.473Z",
+      "message": "soundfile 0.14.0 requires-python: >=3.10 deps: ['cffi>=1.0', 'numpy', 'typing-extensions']"
     }
   ],
   "pending_tasks": [
@@ -74,5 +74,5 @@
   "failed_bounties": [
     "0x58493eed2040a50698a5f218e82d3df94dbaa1ff7934a94a5d7d50544e5bc545"
   ],
-  "updatedAt": "2026-12-27T09:31:22.950Z"
+  "updatedAt": "2026-12-27T09:31:27.473Z"
 }
