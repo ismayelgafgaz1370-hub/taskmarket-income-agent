@@ -4,7 +4,7 @@
   "title": "😂 Recreate Your Favorite Meme with Myceli",
   "reward_usd": 5,
   "phase": "working",
-  "current_action": "diff bbox (only caption area expected): (0, 1030, 1600, 1200)",
+  "current_action": "</section>",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x58493eed2040a50698a5f218e82d3df94dbaa1ff7934a94a5d7d50544e5bc545",
@@ -13,52 +13,52 @@
   "display_title": "😂 Recreate Your Favorite Meme with Myceli",
   "activity_log": [
     {
-      "time": "2026-12-27T03:30:55.528Z",
-      "message": "from PIL import Image"
+      "time": "2026-12-27T03:31:03.712Z",
+      "message": "<div class=\"label\">🎯 بونتی در حال کار</div>"
     },
     {
-      "time": "2026-12-27T03:30:55.528Z",
-      "message": "a=Image.open('meme-this-is-fine-captioned.png')"
+      "time": "2026-12-27T03:31:03.713Z",
+      "message": "<div id=\"currentBounty\" class=\"value\" style=\"font-size:19px;margin-bottom:12px\">در حال دریافت…</div>"
     },
     {
-      "time": "2026-12-27T03:30:55.529Z",
-      "message": "b=Image.open('meme-this-is-fine-no-text.png')"
+      "time": "2026-12-27T03:31:03.713Z",
+      "message": "<div class=\"row\"><div><div class=\"label\">⚡ وضعیت فعلی Agent</div><div id=\"current\" class=\"value\" style=\"font-size:18px\">در حال بررسی…</div></div><div id=\"agentBadge\" class=\"status run\">در حال بررسی</div></div>"
     },
     {
-      "time": "2026-12-27T03:30:55.529Z",
-      "message": "print(a.size, b.size, a.mode, b.mode)"
+      "time": "2026-12-27T03:31:03.713Z",
+      "message": "<div id=\"currentNote\" class=\"small\" style=\"margin-top:7px\">وضعیت زنده هر ۲۰ ثانیه به‌روزرسانی می‌شود.</div>"
     },
     {
-      "time": "2026-12-27T03:30:55.530Z",
-      "message": "# check that difference is only in caption band"
+      "time": "2026-12-27T03:31:03.713Z",
+      "message": "<div id=\"liveStages\" class=\"steps\" style=\"margin-top:10px\">"
     },
     {
-      "time": "2026-12-27T03:30:55.530Z",
-      "message": "from PIL import ImageChops"
+      "time": "2026-12-27T03:31:03.714Z",
+      "message": "<div class=\"step\"><span>۱. بررسی و انتخاب بونتی</span><b id=\"stage1\" class=\"warn\">⬜</b></div>"
     },
     {
-      "time": "2026-12-27T03:30:55.531Z",
-      "message": "diff=ImageChops.difference(a.convert('RGB'),b.convert('RGB'))"
+      "time": "2026-12-27T03:31:03.714Z",
+      "message": "<div class=\"step\"><span>۲. ساخت راه‌حل</span><b id=\"stage2\" class=\"warn\">⬜</b></div>"
     },
     {
-      "time": "2026-12-27T03:30:55.531Z",
-      "message": "bbox=diff.getbbox()"
+      "time": "2026-12-27T03:31:03.714Z",
+      "message": "<div class=\"step\"><span>۳. آزمایش و کنترل کیفیت</span><b id=\"stage3\" class=\"warn\">⬜</b></div>"
     },
     {
-      "time": "2026-12-27T03:30:55.531Z",
-      "message": "print('diff bbox (only caption area expected):', bbox)"
+      "time": "2026-12-27T03:31:03.715Z",
+      "message": "<div class=\"step\"><span>۴. ارسال بونتی</span><b id=\"stage4\" class=\"warn\">⬜</b></div>"
     },
     {
-      "time": "2026-12-27T03:30:55.532Z",
-      "message": "PY"
+      "time": "2026-12-27T03:31:03.715Z",
+      "message": "<div class=\"step\"><span>۵. انتظار داوری</span><b id=\"stage5\" class=\"warn\">⬜</b></div>"
     },
     {
-      "time": "2026-12-27T03:30:55.532Z",
-      "message": "(1600, 1200) (1600, 1200) RGB RGB"
+      "time": "2026-12-27T03:31:03.715Z",
+      "message": "</div>"
     },
     {
-      "time": "2026-12-27T03:30:55.533Z",
-      "message": "diff bbox (only caption area expected): (0, 1030, 1600, 1200)"
+      "time": "2026-12-27T03:31:03.716Z",
+      "message": "</section>"
     }
   ],
   "pending_tasks": [
@@ -72,5 +72,5 @@
   ],
   "pending_count": 1,
   "failed_bounties": [],
-  "updatedAt": "2026-12-27T03:30:55.533Z"
+  "updatedAt": "2026-12-27T03:31:03.716Z"
 }
