@@ -4,7 +4,7 @@
   "title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
   "reward_usd": 5,
   "phase": "working",
-  "current_action": "hello.wav before= -11.009 after= -14.0 dur= 7.7096",
+  "current_action": "ok",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x2798981204004ccc1fad2b0b89e2ca9190e64cac0083d436452e279cd49f8896",
@@ -13,52 +13,52 @@
   "display_title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
   "activity_log": [
     {
-      "time": "2026-12-27T03:46:17.513Z",
-      "message": "for it in m['items']:"
+      "time": "2026-12-27T03:46:34.756Z",
+      "message": "if not np.isfinite(loudness):"
     },
     {
-      "time": "2026-12-27T03:46:17.513Z",
-      "message": "print(it['output_file'], 'before=',it['lufs_before'],'after=',it['lufs_after'],'dur=',it['duration_seconds'])"
+      "time": "2026-12-27T03:46:34.757Z",
+      "message": "rms = float(np.sqrt(np.mean(audio64 ** 2)))"
     },
     {
-      "time": "2026-12-27T03:46:17.514Z",
+      "time": "2026-12-27T03:46:34.757Z",
+      "message": "if rms <= 1e-9:"
+    },
+    {
+      "time": "2026-12-27T03:46:34.757Z",
+      "message": "return -70.0"
+    },
+    {
+      "time": "2026-12-27T03:46:34.758Z",
+      "message": "return float(20 * np.log10(rms) + 3.0103)"
+    },
+    {
+      "time": "2026-12-27T03:46:34.758Z",
+      "message": "return float(loudness)'''"
+    },
+    {
+      "time": "2026-12-27T03:46:34.758Z",
+      "message": "if old not in text:"
+    },
+    {
+      "time": "2026-12-27T03:46:34.759Z",
+      "message": "print('NOT FOUND'); raise SystemExit(1)"
+    },
+    {
+      "time": "2026-12-27T03:46:34.759Z",
+      "message": "open(path,'w').write(text.replace(old,new))"
+    },
+    {
+      "time": "2026-12-27T03:46:34.759Z",
+      "message": "print('ok')"
+    },
+    {
+      "time": "2026-12-27T03:46:34.760Z",
       "message": "PY"
     },
     {
-      "time": "2026-12-27T03:46:17.514Z",
-      "message": "done"
-    },
-    {
-      "time": "2026-12-27T03:46:17.515Z",
-      "message": "=== samples/outputs/music/manifest.json ==="
-    },
-    {
-      "time": "2026-12-27T03:46:17.515Z",
-      "message": "lofi_loop.wav before= -16.936 after= -15.533 dur= 19.88"
-    },
-    {
-      "time": "2026-12-27T03:46:17.515Z",
-      "message": "=== samples/outputs/sfx/manifest.json ==="
-    },
-    {
-      "time": "2026-12-27T03:46:17.516Z",
-      "message": "click.wav before= -25.182 after= -23.779 dur= 0.4"
-    },
-    {
-      "time": "2026-12-27T03:46:17.516Z",
-      "message": "whoosh.wav before= -12.211 after= -14.0 dur= 1.2"
-    },
-    {
-      "time": "2026-12-27T03:46:17.516Z",
-      "message": "chime.wav before= -16.842 after= -15.439 dur= 1.5"
-    },
-    {
-      "time": "2026-12-27T03:46:17.517Z",
-      "message": "=== samples/outputs/tts/manifest.json ==="
-    },
-    {
-      "time": "2026-12-27T03:46:17.517Z",
-      "message": "hello.wav before= -11.009 after= -14.0 dur= 7.7096"
+      "time": "2026-12-27T03:46:34.760Z",
+      "message": "ok"
     }
   ],
   "pending_tasks": [
@@ -74,5 +74,5 @@
   "failed_bounties": [
     "0x58493eed2040a50698a5f218e82d3df94dbaa1ff7934a94a5d7d50544e5bc545"
   ],
-  "updatedAt": "2026-12-27T03:46:17.517Z"
+  "updatedAt": "2026-12-27T03:46:34.760Z"
 }
