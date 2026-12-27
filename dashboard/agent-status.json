@@ -4,7 +4,7 @@
   "title": "$100,000 FJ · ~10 min · new agent wallets only: list our treasury's FLAPJAX outflows of 12-17 COT and group recipients by first BNB funder",
   "reward_usd": 1,
   "phase": "working",
-  "current_action": "</html>",
+  "current_action": "https://bsc-testnet.publicnode.com 200 0",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x90fae1958f7076a72d1e4a407f6c61d9c36ce81c40fc9d258dd473102361cd03",
@@ -13,52 +13,52 @@
   "display_title": "$100,000 FJ · ~10 min · new agent wallets only: list our treasury's FLAPJAX outflows of 12-17 COT and group recipients by first BNB funder",
   "activity_log": [
     {
-      "time": "2026-12-27T19:40:54.245Z",
-      "message": "1-block getLogs: {\"jsonrpc\":\"2.0\",\"id\":1,\"error\":{\"code\":-32005,\"message\":\"limit exceeded\"}}"
+      "time": "2026-12-27T19:41:05.507Z",
+      "message": "https://bsc.drpc.org 400 {'message': 'ranges over 100 blocks are not supported on free plan', 'code': 35}"
     },
     {
-      "time": "2026-12-27T19:40:54.245Z",
-      "message": "blockReceipts: 49"
+      "time": "2026-12-27T19:41:05.507Z",
+      "message": "https://rpc.ankr.com/bsc 200 {'code': -32000, 'message': 'Unauthorized: You must authenticate your request with an API key. Create an account on https://www.ankr.com/rpc/ and generate your personal API key for free.'}"
     },
     {
-      "time": "2026-12-27T19:40:54.813Z",
-      "message": "$ curl -s -m 20 -A \"Mozilla/5.0\" \"https://bscscan.com/token/0x90c8889f428F9Ebb77BB8f15CAD3a50a9aC680df?a=0x7C34E9e21eE28A49Ff0b84B61774119E6633359f\" | head -c 1200; echo; echo ---; curl -s -m 20 \"https://api.bscscan.com/v2/api?module=account&action=tokentx&address=0x7C34E9e21eE28A49Ff0b84B61774119E6633359f&contractaddress=0x90c8889f428F9Ebb77BB8f15CAD3a50a9aC680df&page=1&offset=10\" | head -c 500"
+      "time": "2026-12-27T19:41:05.507Z",
+      "message": "https://bsc.nownodes.io 422 Missing API_key"
     },
     {
-      "time": "2026-12-27T19:40:54.814Z",
-      "message": "<!DOCTYPE html><html lang=\"en-US\"><head><title>Just a moment...</title><meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\"><meta http-equiv=\"X-UA-Compatible\" content=\"IE=Edge\"><meta name=\"robots\" content=\"noindex,nofollow\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><meta http-equiv=\"content-security-policy\" content=\"default-src &#39;none&#39;; script-src &#39;nonce-jV6fWYr5NWoxJLtjGIwj75&#39; &#39;unsafe-eval&#39; https://challenges.cloudflare.com; script-s"
+      "time": "2026-12-27T19:41:05.508Z",
+      "message": "https://bsc.rentComa.com ERR HTTPSConnectionPool(host='bsc.rentcoma.com', port=443): Max retries ex"
     },
     {
-      "time": "2026-12-27T19:40:54.814Z",
-      "message": "---"
+      "time": "2026-12-27T19:41:05.509Z",
+      "message": "https://bsc-coingecko.nownodes.io 404 <html>"
     },
     {
-      "time": "2026-12-27T19:40:54.814Z",
-      "message": "<html>"
+      "time": "2026-12-27T19:41:05.510Z",
+      "message": "<head><title>404 Not Found</title></head>"
     },
     {
-      "time": "2026-12-27T19:40:54.815Z",
-      "message": "<head><title>301 Moved Permanently</title></head>"
-    },
-    {
-      "time": "2026-12-27T19:40:54.815Z",
+      "time": "2026-12-27T19:41:05.510Z",
       "message": "<body>"
     },
     {
-      "time": "2026-12-27T19:40:54.815Z",
-      "message": "<center><h1>301 Moved Permanently</h1></center>"
+      "time": "2026-12-27T19:41:05.510Z",
+      "message": "<center><h1>404 Not Found</h1></center>"
     },
     {
-      "time": "2026-12-27T19:40:54.815Z",
-      "message": "<hr><center>cloudflare</center>"
+      "time": "2026-12-27T19:41:05.511Z",
+      "message": "https://bsc-mainnet.nodereal.io/v1/00000000000000000000000000000000 401 {'code': -32000, 'message': 'Unauthorized'}"
     },
     {
-      "time": "2026-12-27T19:40:54.816Z",
-      "message": "</body>"
+      "time": "2026-12-27T19:41:05.511Z",
+      "message": "https://bsc.gateway.tenderly.co 404"
     },
     {
-      "time": "2026-12-27T19:40:54.816Z",
-      "message": "</html>"
+      "time": "2026-12-27T19:41:05.511Z",
+      "message": "https://virtual.bsc.rpc.tenderly.co ERR HTTPSConnectionPool(host='virtual.bsc.rpc.tenderly.co', port=443): Max"
+    },
+    {
+      "time": "2026-12-27T19:41:05.511Z",
+      "message": "https://bsc-testnet.publicnode.com 200 0"
     }
   ],
   "pending_tasks": [
@@ -113,5 +113,5 @@
     "0xa431d6ed770a7f9f9238101ff1cef0cd51869e09ed83f02e94cf79cb0fbedea1",
     "0xf70cfad4fb56806f2905e173c04a91c0d2b5f4fd5659019d0560d9cf8cf3cd66"
   ],
-  "updatedAt": "2026-12-27T19:40:54.816Z"
+  "updatedAt": "2026-12-27T19:41:05.511Z"
 }
