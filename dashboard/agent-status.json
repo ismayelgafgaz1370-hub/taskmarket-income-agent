@@ -4,7 +4,7 @@
   "title": "FlapJax Series 3, task Q122 (first-timers only): list our treasury's FLAPJAX outflows of 12-13 and group recipients by first BNB funder. 100,000 FLAPJAX each, 8 first-timer slots (Pulse #1 v2, paid to your signed workerAddress)",
   "reward_usd": 1,
   "phase": "working",
-  "current_action": "RuntimeError: {'content': [{'type': 'text', 'text': '{\\n  \"ok\": false,\\n  \"error\": \"Etherscan API proxy rate limit exceeded\",\\n  \"details\": {\\n    \"httpStatus\": 429,\\n    \"rateLimitScope\": \"global-12h\",\\n    \"bodySnippet\": \"rate limit exceeded (global-12h cap)\"\\n  }\\n}'}], 'isError': True}",
+  "current_action": "◈ Exa Web Search \"public BSC archive node RPC eth_getLogs free no api key 2026\"",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0xf70cfad4fb56806f2905e173c04a91c0d2b5f4fd5659019d0560d9cf8cf3cd66",
@@ -12,18 +12,6 @@
   "task_title": "FlapJax Series 3, task Q122 (first-timers only): list our treasury's FLAPJAX outflows of 12-13 and group recipients by first BNB funder. 100,000 FLAPJAX each, 8 first-timer slots (Pulse #1 v2, paid to your signed workerAddress)",
   "display_title": "FlapJax Series 3, task Q122 (first-timers only): list our treasury's FLAPJAX outflows of 12-13 and group recipients by first BNB funder. 100,000 FLAPJAX each, 8 first-timer slots (Pulse #1 v2, paid to your signed workerAddress)",
   "activity_log": [
-    {
-      "time": "2026-12-27T19:25:03.026Z",
-      "message": "import sys,json; sys.path.insert(0,'/tmp/opencode/q122')"
-    },
-    {
-      "time": "2026-12-27T19:25:03.026Z",
-      "message": "from mcp import init,call"
-    },
-    {
-      "time": "2026-12-27T19:25:03.026Z",
-      "message": "init()"
-    },
     {
       "time": "2026-12-27T19:25:03.027Z",
       "message": "r=call(\"get_token_transfers\",{\"chainid\":\"56\",\"address\":\"0x7C34E9e21eE28A49Ff0b84B61774119E6633359f\",\"contractaddress\":\"0x90c8889f428F9Ebb77BB8f15CAD3a50a9aC680df\",\"startblock\":138854476,\"endblock\":139238048,\"page\":1,\"offset\":1000,\"sort\":\"asc\"})"
@@ -59,6 +47,18 @@
     {
       "time": "2026-12-27T19:25:03.029Z",
       "message": "RuntimeError: {'content': [{'type': 'text', 'text': '{\\n  \"ok\": false,\\n  \"error\": \"Etherscan API proxy rate limit exceeded\",\\n  \"details\": {\\n    \"httpStatus\": 429,\\n    \"rateLimitScope\": \"global-12h\",\\n    \"bodySnippet\": \"rate limit exceeded (global-12h cap)\"\\n  }\\n}'}], 'isError': True}"
+    },
+    {
+      "time": "2026-12-27T19:25:06.380Z",
+      "message": "$ curl -sL -m 20 -w \"\\nHTTP %{http_code}\\n\" \"https://bscscan.com/token/0x90c8889f428F9Ebb77BB8f15CAD3a50a9aC680df?a=0x7C34E9e21eE28A49Ff0b84B61774119E6633359f\" | head -c 800"
+    },
+    {
+      "time": "2026-12-27T19:25:06.380Z",
+      "message": "<!DOCTYPE html><html lang=\"en-US\"><head><title>Just a moment...</title><meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\"><meta http-equiv=\"X-UA-Compatible\" content=\"IE=Edge\"><meta name=\"robots\" content=\"noindex,nofollow\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><meta http-equiv=\"content-security-policy\" content=\"default-src &#39;none&#39;; script-src &#39;nonce-gbFUUbIzIkCNzzahVwrZLV&#39; &#39;unsafe-eval&#39; https://challenges.cloudflare.com; script-s"
+    },
+    {
+      "time": "2026-12-27T19:25:10.104Z",
+      "message": "◈ Exa Web Search \"public BSC archive node RPC eth_getLogs free no api key 2026\""
     }
   ],
   "pending_tasks": [
@@ -105,5 +105,5 @@
     "0x4543c316b1374d4c1b3cd049d1123e9133204e0bfae0aef6450b08fdc9f2c1d3",
     "0xa431d6ed770a7f9f9238101ff1cef0cd51869e09ed83f02e94cf79cb0fbedea1"
   ],
-  "updatedAt": "2026-12-27T19:25:03.029Z"
+  "updatedAt": "2026-12-27T19:25:10.104Z"
 }
