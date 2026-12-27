@@ -4,7 +4,7 @@
   "title": "FlapJax Series 3, task Q122 (first-timers only): list our treasury's FLAPJAX outflows of 12-13 and group recipients by first BNB funder. 100,000 FLAPJAX each, 8 first-timer slots (Pulse #1 v2, paid to your signed workerAddress)",
   "reward_usd": 1,
   "phase": "working",
-  "current_action": "0x97cd18b8 latest bal 0x0 nonce 0x0",
+  "current_action": "https://bsc.publicnode.com ERR HTTP Error 403: Forbidden",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0xf70cfad4fb56806f2905e173c04a91c0d2b5f4fd5659019d0560d9cf8cf3cd66",
@@ -13,52 +13,52 @@
   "display_title": "FlapJax Series 3, task Q122 (first-timers only): list our treasury's FLAPJAX outflows of 12-13 and group recipients by first BNB funder. 100,000 FLAPJAX each, 8 first-timer slots (Pulse #1 v2, paid to your signed workerAddress)",
   "activity_log": [
     {
-      "time": "2026-12-27T04:18:05.232Z",
-      "message": "bn = hex(b) if isinstance(b,int) else b"
+      "time": "2026-12-27T04:18:19.284Z",
+      "message": "print(u, 'ERR', str(e)[:80])"
     },
     {
-      "time": "2026-12-27T04:18:05.233Z",
-      "message": "bal=rpc('eth_getBalance',[addr, bn])"
-    },
-    {
-      "time": "2026-12-27T04:18:05.233Z",
-      "message": "nonce=rpc('eth_getTransactionCount',[addr, bn])"
-    },
-    {
-      "time": "2026-12-27T04:18:05.233Z",
-      "message": "print(addr[:10], b, 'bal', bal, 'nonce', nonce)"
-    },
-    {
-      "time": "2026-12-27T04:18:05.234Z",
+      "time": "2026-12-27T04:18:19.284Z",
       "message": "PY"
     },
     {
-      "time": "2026-12-27T04:18:05.234Z",
-      "message": "python3 /tmp/opencode/check3.py"
+      "time": "2026-12-27T04:18:19.284Z",
+      "message": "python3 /tmp/opencode/test_archive.py 2>&1 | tail -40"
     },
     {
-      "time": "2026-12-27T04:18:05.235Z",
-      "message": "0x9e4288e2 139059942 bal None nonce None"
+      "time": "2026-12-27T04:18:19.285Z",
+      "message": "https://rpc.ankr.com/bsc None {'code': -32000, 'message': 'Unauthorized: You must authenticate your request with an API key. Create an account on https://www.ankr.com/rpc/ and generate your personal API key for free.'}"
     },
     {
-      "time": "2026-12-27T04:18:05.235Z",
-      "message": "0x9e4288e2 139059943 bal None nonce None"
+      "time": "2026-12-27T04:18:19.285Z",
+      "message": "https://binance.llamarpc.com ERR <urlopen error [Errno -2] Name or service not known>"
     },
     {
-      "time": "2026-12-27T04:18:05.235Z",
-      "message": "0x9e4288e2 latest bal 0x0 nonce 0x0"
+      "time": "2026-12-27T04:18:19.286Z",
+      "message": "https://bsc-dataseed.binance.org None {'code': -32000, 'message': 'missing trie node'}"
     },
     {
-      "time": "2026-12-27T04:18:05.236Z",
-      "message": "0x97cd18b8 139202887 bal None nonce None"
+      "time": "2026-12-27T04:18:19.286Z",
+      "message": "https://bsc-dataseed2.defibit.io None {'code': -32000, 'message': 'missing trie node'}"
     },
     {
-      "time": "2026-12-27T04:18:05.236Z",
-      "message": "0x97cd18b8 139202888 bal None nonce None"
+      "time": "2026-12-27T04:18:19.287Z",
+      "message": "https://bsc-dataseed3.defibit.io None {'code': -32000, 'message': 'missing trie node'}"
     },
     {
-      "time": "2026-12-27T04:18:05.236Z",
-      "message": "0x97cd18b8 latest bal 0x0 nonce 0x0"
+      "time": "2026-12-27T04:18:19.287Z",
+      "message": "https://bsc-dataseed4.defibit.io None {'code': -32000, 'message': 'missing trie node'}"
+    },
+    {
+      "time": "2026-12-27T04:18:19.287Z",
+      "message": "https://endpoints.omniatech.io/v1/bsc/mainnet/public ERR HTTP Error 521: <none>"
+    },
+    {
+      "time": "2026-12-27T04:18:19.288Z",
+      "message": "https://1rpc.io/bnb ERR HTTP Error 403: Forbidden"
+    },
+    {
+      "time": "2026-12-27T04:18:19.288Z",
+      "message": "https://bsc.publicnode.com ERR HTTP Error 403: Forbidden"
     }
   ],
   "pending_tasks": [
@@ -77,5 +77,5 @@
     "0x4543c316b1374d4c1b3cd049d1123e9133204e0bfae0aef6450b08fdc9f2c1d3",
     "0xa431d6ed770a7f9f9238101ff1cef0cd51869e09ed83f02e94cf79cb0fbedea1"
   ],
-  "updatedAt": "2026-12-27T04:18:05.236Z"
+  "updatedAt": "2026-12-27T04:18:19.288Z"
 }
