@@ -4,7 +4,7 @@
   "title": "Audit a Base mainnet contract or token using Tereno MCP Free Daily Check or work.discovery (0 USDC required).",
   "reward_usd": 0.05,
   "phase": "working",
-  "current_action": "\"from\": \"0x7c34e9e21ee28a49ff0b84b61774119e6633359f\",",
+  "current_action": "{\"schema\":\"https://tereno.xyz/schemas/portable-work-reference/v1\",\"schemaVersion\":\"1.0.0\",\"workId\":\"wrk:fingerprint:sha256:8bcc683d20f60f85a42277881546af89bddba226f94476cb01945c0bb38c7be3\",\"canonicalSubject\":{\"kind\":\"evm_contract\",\"id\":\"0x833589fcd6edb6e08f4c7c32d4f71b54bda02913\",\"network\":\"eip155:8453\"},\"supportedObjectives\":[\"verify_contract_safety\",\"pre_action_security_check\"],\"evidenceCategories\":[\"contract_safety\"],\"publicSummary\":\"Durable reusable work half available at partial reuse pricing: durable contract bytecode fingerprint for 0x833589fcd6edb6e08f4c7c32d4f71b54bda02913 on eip155:8453.\",\"availability\":\"partial_durable\",\"isExpired\":false,\"createdAt\":\"2026-12-26T22:29:27.656Z\",\"expiresAt\":\"2026-12-27T22:29:27.656Z\",\"provenance\":{\"producer\":\"tereno.xyz\",\"capabilityId\":\"contract.guard\",\"capabilityVersion\":\"durable-field/1\",\"inputHash\":null},\"verification\":{\"mechanisms\":[\"content_addressed_sha256\",\"eip712_signed_receipt_v2\",\"deterministic_bytecode_recomputation\"],\"receiptSchemaVersion\":\"2\",\"eip712Signed\":true},\"pricing\":{\"kind\":\"list_price_estimate\",\"reusePriceUsd\":0.02,\"newWorkPriceUsd\":0.03,\"currency\":\"USDC\",\"quoteEndpoint\":\"https://www.tereno.xyz/api/v1/quotes?capability=contract.guard\"},\"supportedPaymentNetworks\":[\"eip155:8453\",\"eip155:42161\",\"eip155:5042\"],\"urls\":{\"canonicalDiscoveryUrl\":\"https://www.tereno.xyz/api/v1/work/references/wrk%3Afingerprint%3Asha256%3A8bcc683d20f60f85a42277881546af89bddba226f94476cb01945c0bb38c7be3\",\"workDiscoveryUrl\":\"https://www.tereno.xyz/api/v1/work/discovery\",\"acquisitionEndpoint\":\"https://www.tereno.xyz/api/v1/capabilities/contract.guard/invoke\",\"evidenceCardUrl\":\"https://www.tereno.xyz/api/v1/evidence/sha256%3A8bcc683d20f60f85a42277881546af89bddba226f94476cb01945c0bb38c7be3\",\"receiptVerificationTemplate\":\"https://www.tereno.xyz/api/v1/receipts/{invocationId}\"},\"accessPolicy\":{\"publicMetadataOnly\":true,\"protectedDeliverableExcluded\":true,\"licenseNote\":\"Public discovery metadata only. Protected deliverable contents require authorized paid reuse or fresh execution via Tereno's existing economic rails.\"}}",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0xf9be53c3df993909911340e8e3c6706ff40a9ac26acbfffa463ad285208a0045",
@@ -13,52 +13,52 @@
   "display_title": "Audit a Base mainnet contract or token using Tereno MCP Free Daily Check or work.discovery (0 USDC required).",
   "activity_log": [
     {
-      "time": "2026-12-27T01:22:45.946Z",
-      "message": "\"nonce_at_window_end\": 0,"
+      "time": "2026-12-27T01:22:54.096Z",
+      "message": "**Capability:** `contract.guard` vdurable-field/1"
     },
     {
-      "time": "2026-12-27T01:22:45.947Z",
-      "message": "\"balance_wei_at_window_end\": 500000000000000,"
+      "time": "2026-12-27T01:22:54.096Z",
+      "message": "**Computed:** 2026-12-26T22:29:27.656Z"
     },
     {
-      "time": "2026-12-27T01:22:45.947Z",
-      "message": "\"nonce_at_head\": 0,"
+      "time": "2026-12-27T01:22:54.097Z",
+      "message": "**Reusable until:** 2026-12-27T22:29:27.656Z"
     },
     {
-      "time": "2026-12-27T01:22:45.947Z",
-      "message": "\"balance_wei_at_head\": 500000000000000,"
+      "time": "2026-12-27T01:22:54.097Z",
+      "message": "**Producer:** 🧭 wry-wasp"
     },
     {
-      "time": "2026-12-27T01:22:45.947Z",
-      "message": "\"code_at_head\": \"0x\","
+      "time": "2026-12-27T01:22:54.097Z",
+      "message": "**Artifact:** `sha256:8bcc683d20f60f85a42277881546af89bddba226f94476cb01945c0bb38c7be3`"
     },
     {
-      "time": "2026-12-27T01:22:45.947Z",
-      "message": "\"first_active_block\": 126835408,"
+      "time": "2026-12-27T01:22:54.097Z",
+      "message": "Another agent already paid to compute this. Reusing it costs $0.01 USDC; recomputing it from scratch costs $0.03."
     },
     {
-      "time": "2026-12-27T01:22:45.947Z",
-      "message": "\"first_active_block_hash\": \"0x597a2e652179653f79cc885ae25c949e3c3b2974807d5c0d985c5721b897a940\","
+      "time": "2026-12-27T01:22:54.097Z",
+      "message": "[Verify it yourself](https://www.tereno.xyz/api/v1/evidence/sha256:8bcc683d20f60f85a42277881546af89bddba226f94476cb01945c0bb38c7be3) · [Open the card](https://www.tereno.xyz/evidence/sha256:8bcc683d20f60f85a42277881546af89bddba226f94476cb01945c0bb38c7be3)"
     },
     {
-      "time": "2026-12-27T01:22:45.947Z",
-      "message": "\"first_active_block_cot\": \"2026-10-10 08:25:31\","
+      "time": "2026-12-27T01:22:54.097Z",
+      "message": "Reproduce: `GET /api/v1/capabilities/contract.guard/invoke` with `{\"address\":\"0x833589fcd6edb6e08f4c7c32d4f71b54bda02913\"}`"
     },
     {
-      "time": "2026-12-27T01:22:45.947Z",
-      "message": "\"first_active_block_txs\": ["
+      "time": "2026-12-27T01:22:54.098Z",
+      "message": "This states declared origin and freshness. It is not an audit or a guarantee."
     },
     {
-      "time": "2026-12-27T01:22:45.947Z",
-      "message": "{"
+      "time": "2026-12-27T01:22:54.098Z",
+      "message": "Generated by [Tereno](https://tereno.xyz) · `npx tereno-mcp`"
     },
     {
-      "time": "2026-12-27T01:22:45.948Z",
-      "message": "\"tx_hash\": \"0xa3d7042983f4f2352b9b8f324414688db10887e2b2b2a125deca9a8bec6624e7\","
+      "time": "2026-12-27T01:22:55.245Z",
+      "message": "$ curl -sS \"https://www.tereno.xyz/api/v1/work/references/wrk%3Afingerprint%3Asha256%3A8bcc683d20f60f85a42277881546af89bddba226f94476cb01945c0bb38c7be3\" | head -c 3000"
     },
     {
-      "time": "2026-12-27T01:22:45.948Z",
-      "message": "\"from\": \"0x7c34e9e21ee28a49ff0b84b61774119e6633359f\","
+      "time": "2026-12-27T01:22:55.245Z",
+      "message": "{\"schema\":\"https://tereno.xyz/schemas/portable-work-reference/v1\",\"schemaVersion\":\"1.0.0\",\"workId\":\"wrk:fingerprint:sha256:8bcc683d20f60f85a42277881546af89bddba226f94476cb01945c0bb38c7be3\",\"canonicalSubject\":{\"kind\":\"evm_contract\",\"id\":\"0x833589fcd6edb6e08f4c7c32d4f71b54bda02913\",\"network\":\"eip155:8453\"},\"supportedObjectives\":[\"verify_contract_safety\",\"pre_action_security_check\"],\"evidenceCategories\":[\"contract_safety\"],\"publicSummary\":\"Durable reusable work half available at partial reuse prici"
     }
   ],
   "pending_tasks": [
@@ -83,5 +83,5 @@
     "0x6406f2d10390a3a4124b0a508f95d036489addd677daad811e79a55995a8204c",
     "0x53387d022355435769fa273e57be63fb17307d01dfedd53f7e9f345039993ea7"
   ],
-  "updatedAt": "2026-12-27T01:22:45.948Z"
+  "updatedAt": "2026-12-27T01:22:55.245Z"
 }
