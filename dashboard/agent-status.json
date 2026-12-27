@@ -4,7 +4,7 @@
   "title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
   "reward_usd": 5,
   "phase": "working",
-  "current_action": "tts hello.wav before= -11.009 after= -14.0 target= -14.0",
+  "current_action": "\"license\": \"MIT\",",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x2798981204004ccc1fad2b0b89e2ca9190e64cac0083d436452e279cd49f8896",
@@ -12,34 +12,6 @@
   "task_title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
   "display_title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
   "activity_log": [
-    {
-      "time": "2026-12-27T03:56:26.739Z",
-      "message": "$ cd /home/runner/work/taskmarket-income-agent/taskmarket-income-agent && python - <<'PY'"
-    },
-    {
-      "time": "2026-12-27T03:56:26.739Z",
-      "message": "import json, glob"
-    },
-    {
-      "time": "2026-12-27T03:56:26.740Z",
-      "message": "for p in sorted(glob.glob('audio_suite/samples/outputs/*/manifest.json')):"
-    },
-    {
-      "time": "2026-12-27T03:56:26.740Z",
-      "message": "m=json.load(open(p))"
-    },
-    {
-      "time": "2026-12-27T03:56:26.741Z",
-      "message": "for it in m['items']:"
-    },
-    {
-      "time": "2026-12-27T03:56:26.741Z",
-      "message": "print(p.split('/')[-2], it['output_file'], 'before=',it['lufs_before'],'after=',it['lufs_after'],'target=',it['target_lufs'])"
-    },
-    {
-      "time": "2026-12-27T03:56:26.741Z",
-      "message": "PY"
-    },
     {
       "time": "2026-12-27T03:56:26.742Z",
       "message": "music lofi_loop.wav before= -24.071 after= -14.182 target= -14.0"
@@ -59,6 +31,34 @@
     {
       "time": "2026-12-27T03:56:26.743Z",
       "message": "tts hello.wav before= -11.009 after= -14.0 target= -14.0"
+    },
+    {
+      "time": "2026-12-27T03:56:40.508Z",
+      "message": "$ cd /home/runner/work/taskmarket-income-agent/taskmarket-income-agent && cd audio_suite && PYTHONPATH=src python -m audio_suite --version && PYTHONPATH=src python -m audio_suite models | head -5"
+    },
+    {
+      "time": "2026-12-27T03:56:40.508Z",
+      "message": "audio-suite 0.1.0"
+    },
+    {
+      "time": "2026-12-27T03:56:40.509Z",
+      "message": "["
+    },
+    {
+      "time": "2026-12-27T03:56:40.510Z",
+      "message": "{"
+    },
+    {
+      "time": "2026-12-27T03:56:40.510Z",
+      "message": "\"name\": \"mock-music\","
+    },
+    {
+      "time": "2026-12-27T03:56:40.510Z",
+      "message": "\"model\": \"mock-music/procedural-loop-v1\","
+    },
+    {
+      "time": "2026-12-27T03:56:40.511Z",
+      "message": "\"license\": \"MIT\","
     }
   ],
   "pending_tasks": [
@@ -74,5 +74,5 @@
   "failed_bounties": [
     "0x58493eed2040a50698a5f218e82d3df94dbaa1ff7934a94a5d7d50544e5bc545"
   ],
-  "updatedAt": "2026-12-27T03:56:26.743Z"
+  "updatedAt": "2026-12-27T03:56:40.511Z"
 }
