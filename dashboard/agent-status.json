@@ -4,7 +4,7 @@
   "title": "FlapJax Series 3, task Q122 (first-timers only): list our treasury's FLAPJAX outflows of 12-13 and group recipients by first BNB funder. 100,000 FLAPJAX each, 8 first-timer slots (Pulse #1 v2, paid to your signed workerAddress)",
   "reward_usd": 1,
   "phase": "working",
-  "current_action": "⏳ OpenCode در حال اجراست؛ 1 دقیقه از آخرین خروجی گذشته…",
+  "current_action": "</shell_metadata>",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0xf70cfad4fb56806f2905e173c04a91c0d2b5f4fd5659019d0560d9cf8cf3cd66",
@@ -13,52 +13,52 @@
   "display_title": "FlapJax Series 3, task Q122 (first-timers only): list our treasury's FLAPJAX outflows of 12-13 and group recipients by first BNB funder. 100,000 FLAPJAX each, 8 first-timer slots (Pulse #1 v2, paid to your signed workerAddress)",
   "activity_log": [
     {
-      "time": "2026-12-27T19:19:57.475Z",
-      "message": "if b[\"transactions\"]:"
-    },
-    {
-      "time": "2026-12-27T19:19:57.475Z",
-      "message": "tx=b[\"transactions\"][0]; print(\"tx0\",tx[\"hash\"],tx[\"from\"],tx.get(\"to\"),tx[\"input\"][:100])"
-    },
-    {
-      "time": "2026-12-27T19:19:57.475Z",
-      "message": "rc=rpc(\"eth_getTransactionReceipt\",[tx[\"hash\"]])"
-    },
-    {
-      "time": "2026-12-27T19:19:57.475Z",
-      "message": "print(\"receipt\",rc if not isinstance(rc,dict) else {k:rc[k] for k in [\"status\",\"blockNumber\",\"logs\"] if k in rc})"
-    },
-    {
-      "time": "2026-12-27T19:19:57.476Z",
+      "time": "2026-12-27T19:22:09.876Z",
       "message": "EOF"
     },
     {
-      "time": "2026-12-27T19:19:57.476Z",
-      "message": "<class 'dict'> dict_keys(['withdrawalsRoot', 'withdrawals', 'hash', 'parentHash', 'sha3Uncles', 'miner', 'stateRoot', 'transactionsRoot', 'receiptsRoot', 'logsBloom', 'difficulty', 'number', 'gasLimit', 'gasUsed', 'timestamp', 'extraData', 'mixHash', 'nonce', 'size', 'totalDifficulty', 'baseFeePerGas', 'transactions', 'uncles', 'blobGasUsed', 'excessBlobGas', 'parentBeaconBlockRoot', 'requestsHash', 'milliTimestamp'])"
+      "time": "2026-12-27T19:22:09.876Z",
+      "message": "python3 /tmp/opencode/q122/scan.py 138854476 139238048 /tmp/opencode/q122/cands.json"
     },
     {
-      "time": "2026-12-27T19:19:57.476Z",
-      "message": "txs 115 size?"
+      "time": "2026-12-27T19:22:09.877Z",
+      "message": "headers 5000 / 383573 cands 459 elapsed 6.5"
     },
     {
-      "time": "2026-12-27T19:19:57.477Z",
-      "message": "tx0 0x7ccc7d5461f3d971d09a6d259e795c42552bd33f6dec9cb4f83e6d5bbb8fe65e 0x4848489f0b2bedd788c696e2d79b6b69d7484848 0x4848489f0b2bedd788c696e2d79b6b69d7484848 0x426c6f636b206275696c74206279205075697373616e742c203438436c75620af09f8c90204578706c6f72652074686520"
+      "time": "2026-12-27T19:22:09.877Z",
+      "message": "headers 10000 / 383573 cands 897 elapsed 10.5"
     },
     {
-      "time": "2026-12-27T19:19:57.477Z",
-      "message": "receipt {'status': '0x1', 'blockNumber': '0x846c04c', 'logs': []}"
+      "time": "2026-12-27T19:22:09.877Z",
+      "message": "headers 15000 / 383573 cands 1270 elapsed 14.5"
     },
     {
-      "time": "2026-12-27T19:20:09.671Z",
-      "message": "`getLogs` is blocked on the public gateways, so I'll use block-header `logsBloom` filtering plus receipts — still complete and verifiable on-chain."
+      "time": "2026-12-27T19:22:09.877Z",
+      "message": "headers 20000 / 383573 cands 1746 elapsed 18.5"
     },
     {
-      "time": "2026-12-27T19:20:20.067Z",
-      "message": "⏳ OpenCode در حال اجراست؛ 0 دقیقه از آخرین خروجی گذشته…"
+      "time": "2026-12-27T19:22:09.878Z",
+      "message": "headers 25000 / 383573 cands 2197 elapsed 22.5"
     },
     {
-      "time": "2026-12-27T19:21:20.128Z",
-      "message": "⏳ OpenCode در حال اجراست؛ 1 دقیقه از آخرین خروجی گذشته…"
+      "time": "2026-12-27T19:22:09.878Z",
+      "message": "headers 30000 / 383573 cands 2653 elapsed 26.5"
+    },
+    {
+      "time": "2026-12-27T19:22:09.878Z",
+      "message": "headers 35000 / 383573 cands 3425 elapsed 30.6"
+    },
+    {
+      "time": "2026-12-27T19:22:09.879Z",
+      "message": "<shell_metadata>"
+    },
+    {
+      "time": "2026-12-27T19:22:09.879Z",
+      "message": "shell tool terminated command after exceeding timeout 120000 ms. If this command is expected to take longer and is not waiting for interactive input, retry with a larger timeout value in milliseconds."
+    },
+    {
+      "time": "2026-12-27T19:22:09.879Z",
+      "message": "</shell_metadata>"
     }
   ],
   "pending_tasks": [
@@ -105,5 +105,5 @@
     "0x4543c316b1374d4c1b3cd049d1123e9133204e0bfae0aef6450b08fdc9f2c1d3",
     "0xa431d6ed770a7f9f9238101ff1cef0cd51869e09ed83f02e94cf79cb0fbedea1"
   ],
-  "updatedAt": "2026-12-27T19:21:20.128Z"
+  "updatedAt": "2026-12-27T19:22:09.879Z"
 }
