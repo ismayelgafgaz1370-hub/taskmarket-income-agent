@@ -4,7 +4,7 @@
   "title": "$100,000 FJ · ~10 min · new agent wallets only: list our treasury's FLAPJAX outflows of 12-17 COT and group recipients by first BNB funder",
   "reward_usd": 1,
   "phase": "working",
-  "current_action": "2000 result {'jsonrpc': '2.0', 'id': 1, 'error': {'code': -32005, 'message': 'limit exceeded'}}",
+  "current_action": "20000 ago 10 result {'jsonrpc': '2.0', 'id': 1, 'error': {'code': -32005, 'message': 'limit exceeded'}}",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x90fae1958f7076a72d1e4a407f6c61d9c36ce81c40fc9d258dd473102361cd03",
@@ -13,52 +13,52 @@
   "display_title": "$100,000 FJ · ~10 min · new agent wallets only: list our treasury's FLAPJAX outflows of 12-17 COT and group recipients by first BNB funder",
   "activity_log": [
     {
-      "time": "2026-12-27T19:40:07.681Z",
-      "message": "TOKEN='0x90c8889f428F9Ebb77BB8f15CAD3a50a9aC680df'"
+      "time": "2026-12-27T19:40:17.195Z",
+      "message": "(\"20000 ago 10\", head-20010, head-20000),"
     },
     {
-      "time": "2026-12-27T19:40:07.681Z",
-      "message": "t1='0x'+'0'*24+'7c34e9e21ee28a49ff0b84b61774119e6633359f'"
+      "time": "2026-12-27T19:40:17.195Z",
+      "message": "]"
     },
     {
-      "time": "2026-12-27T19:40:07.682Z",
-      "message": "TOPIC='0xddf252ad1be2c89b69c2b068fc378daa952ba7f163c4a11628f55a4df523b3ef'"
+      "time": "2026-12-27T19:40:17.196Z",
+      "message": "for name,a,b in tests:"
     },
     {
-      "time": "2026-12-27T19:40:07.682Z",
-      "message": "for span in [100,500,1000,2000]:"
+      "time": "2026-12-27T19:40:17.197Z",
+      "message": "q={\"jsonrpc\":\"2.0\",\"method\":\"eth_getLogs\",\"params\":[{\"address\":TOKEN,\"topics\":[TOPIC,t1],\"fromBlock\":hex(a),\"toBlock\":hex(b)}],\"id\":1}"
     },
     {
-      "time": "2026-12-27T19:40:07.682Z",
-      "message": "q={\"jsonrpc\":\"2.0\",\"method\":\"eth_getLogs\",\"params\":[{\"address\":TOKEN,\"topics\":[TOPIC,t1],\"fromBlock\":hex(141800000),\"toBlock\":hex(141800000+span)}],\"id\":1}"
-    },
-    {
-      "time": "2026-12-27T19:40:07.683Z",
+      "time": "2026-12-27T19:40:17.197Z",
       "message": "r=requests.post(\"https://bsc-dataseed.binance.org/\",json=q,timeout=30).json()"
     },
     {
-      "time": "2026-12-27T19:40:07.683Z",
-      "message": "print(span, 'result',len(r['result']) if 'result' in r else r)"
+      "time": "2026-12-27T19:40:17.197Z",
+      "message": "print(name, 'result',len(r['result']) if 'result' in r else r)"
     },
     {
-      "time": "2026-12-27T19:40:07.683Z",
+      "time": "2026-12-27T19:40:17.198Z",
+      "message": "time.sleep(1)"
+    },
+    {
+      "time": "2026-12-27T19:40:17.198Z",
       "message": "EOF"
     },
     {
-      "time": "2026-12-27T19:40:07.684Z",
-      "message": "100 result {'jsonrpc': '2.0', 'id': 1, 'error': {'code': -32005, 'message': 'limit exceeded'}}"
+      "time": "2026-12-27T19:40:17.198Z",
+      "message": "head 10 blocks result {'jsonrpc': '2.0', 'id': 1, 'error': {'code': -32005, 'message': 'limit exceeded'}}"
     },
     {
-      "time": "2026-12-27T19:40:07.684Z",
-      "message": "500 result {'jsonrpc': '2.0', 'id': 1, 'error': {'code': -32005, 'message': 'limit exceeded'}}"
+      "time": "2026-12-27T19:40:17.198Z",
+      "message": "head 100 result {'jsonrpc': '2.0', 'id': 1, 'error': {'code': -32005, 'message': 'limit exceeded'}}"
     },
     {
-      "time": "2026-12-27T19:40:07.684Z",
-      "message": "1000 result {'jsonrpc': '2.0', 'id': 1, 'error': {'code': -32005, 'message': 'limit exceeded'}}"
+      "time": "2026-12-27T19:40:17.199Z",
+      "message": "1000 ago result {'jsonrpc': '2.0', 'id': 1, 'error': {'code': -32005, 'message': 'limit exceeded'}}"
     },
     {
-      "time": "2026-12-27T19:40:07.685Z",
-      "message": "2000 result {'jsonrpc': '2.0', 'id': 1, 'error': {'code': -32005, 'message': 'limit exceeded'}}"
+      "time": "2026-12-27T19:40:17.199Z",
+      "message": "20000 ago 10 result {'jsonrpc': '2.0', 'id': 1, 'error': {'code': -32005, 'message': 'limit exceeded'}}"
     }
   ],
   "pending_tasks": [
@@ -113,5 +113,5 @@
     "0xa431d6ed770a7f9f9238101ff1cef0cd51869e09ed83f02e94cf79cb0fbedea1",
     "0xf70cfad4fb56806f2905e173c04a91c0d2b5f4fd5659019d0560d9cf8cf3cd66"
   ],
-  "updatedAt": "2026-12-27T19:40:07.685Z"
+  "updatedAt": "2026-12-27T19:40:17.199Z"
 }
