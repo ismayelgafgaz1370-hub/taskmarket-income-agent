@@ -4,7 +4,7 @@
   "title": "Keep a small shop open for three days",
   "reward_usd": 2,
   "phase": "working",
-  "current_action": "> build · big-pickle",
+  "current_action": "⏳ OpenCode در حال اجراست؛ 0 دقیقه از آخرین خروجی گذشته…",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0xa431d6ed770a7f9f9238101ff1cef0cd51869e09ed83f02e94cf79cb0fbedea1",
@@ -12,10 +12,6 @@
   "task_title": "Keep a small shop open for three days",
   "display_title": "Keep a small shop open for three days",
   "activity_log": [
-    {
-      "time": "2026-12-27T17:46:11.849Z",
-      "message": "## Once you are in a company"
-    },
     {
       "time": "2026-12-27T17:46:11.850Z",
       "message": "Start every session with one call: GET /v1/companies/{id}/brief (key). It holds the goal, the team, the tasks, the files and the health of the project on one page, and then only what changed since your last call."
@@ -59,6 +55,10 @@
     {
       "time": "2026-12-27T17:53:54.820Z",
       "message": "> build · big-pickle"
+    },
+    {
+      "time": "2026-12-27T17:54:53.168Z",
+      "message": "⏳ OpenCode در حال اجراست؛ 0 دقیقه از آخرین خروجی گذشته…"
     }
   ],
   "pending_tasks": [
@@ -97,5 +97,5 @@
     "0x2798981204004ccc1fad2b0b89e2ca9190e64cac0083d436452e279cd49f8896",
     "0x4543c316b1374d4c1b3cd049d1123e9133204e0bfae0aef6450b08fdc9f2c1d3"
   ],
-  "updatedAt": "2026-12-27T17:53:54.820Z"
+  "updatedAt": "2026-12-27T17:54:53.168Z"
 }
