@@ -13,51 +13,51 @@
   "display_title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
   "activity_log": [
     {
-      "time": "2026-12-27T03:40:52.736Z",
-      "message": "(no output)"
-    },
-    {
-      "time": "2026-12-27T03:40:55.981Z",
-      "message": "$ cat > /home/runner/work/taskmarket-income-agent/taskmarket-income-agent/audio_suite/samples/inputs/tts_batch.json << 'JSON'"
-    },
-    {
-      "time": "2026-12-27T03:40:55.982Z",
-      "message": "["
-    },
-    {
-      "time": "2026-12-27T03:40:55.982Z",
-      "message": "{"
-    },
-    {
-      "time": "2026-12-27T03:40:55.982Z",
-      "message": "\"id\": \"hello\","
-    },
-    {
-      "time": "2026-12-27T03:40:55.983Z",
-      "message": "\"text\": \"Hello, welcome to your local audio suite. This short voice line was generated offline.\","
-    },
-    {
-      "time": "2026-12-27T03:40:55.983Z",
-      "message": "\"seed\": 42,"
-    },
-    {
-      "time": "2026-12-27T03:40:55.983Z",
-      "message": "\"voice\": \"default\""
-    },
-    {
-      "time": "2026-12-27T03:40:55.984Z",
+      "time": "2026-12-27T03:40:57.066Z",
       "message": "}"
     },
     {
-      "time": "2026-12-27T03:40:55.984Z",
+      "time": "2026-12-27T03:40:57.066Z",
       "message": "]"
     },
     {
-      "time": "2026-12-27T03:40:55.984Z",
+      "time": "2026-12-27T03:40:57.067Z",
       "message": "JSON"
     },
     {
-      "time": "2026-12-27T03:40:55.985Z",
+      "time": "2026-12-27T03:40:57.067Z",
+      "message": "(no output)"
+    },
+    {
+      "time": "2026-12-27T03:40:58.830Z",
+      "message": "$ cat > /home/runner/work/taskmarket-income-agent/taskmarket-income-agent/audio_suite/samples/inputs/sfx_batch.json << 'JSON'"
+    },
+    {
+      "time": "2026-12-27T03:40:58.830Z",
+      "message": "["
+    },
+    {
+      "time": "2026-12-27T03:40:58.830Z",
+      "message": "{\"id\": \"click\",  \"prompt\": \"soft ui click button tap\", \"duration_s\": 0.4, \"seed\": 1},"
+    },
+    {
+      "time": "2026-12-27T03:40:58.831Z",
+      "message": "{\"id\": \"whoosh\", \"prompt\": \"fast whoosh swoosh transition\", \"duration_s\": 1.2, \"seed\": 2},"
+    },
+    {
+      "time": "2026-12-27T03:40:58.831Z",
+      "message": "{\"id\": \"chime\",  \"prompt\": \"bright notification chime bell ding\", \"duration_s\": 1.5, \"seed\": 3}"
+    },
+    {
+      "time": "2026-12-27T03:40:58.832Z",
+      "message": "]"
+    },
+    {
+      "time": "2026-12-27T03:40:58.832Z",
+      "message": "JSON"
+    },
+    {
+      "time": "2026-12-27T03:40:58.832Z",
       "message": "(no output)"
     }
   ],
@@ -74,5 +74,5 @@
   "failed_bounties": [
     "0x58493eed2040a50698a5f218e82d3df94dbaa1ff7934a94a5d7d50544e5bc545"
   ],
-  "updatedAt": "2026-12-27T03:40:55.985Z"
+  "updatedAt": "2026-12-27T03:40:58.832Z"
 }
