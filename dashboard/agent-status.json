@@ -13,51 +13,51 @@
   "display_title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
   "activity_log": [
     {
-      "time": "2026-12-27T03:33:49.657Z",
-      "message": "-rw-r--r-- 1 runner runner    76 Dec 27 03:20 gradle.properties"
+      "time": "2026-12-27T03:35:41.745Z",
+      "message": "dev = [\"pytest>=8.0\"]"
     },
     {
-      "time": "2026-12-27T03:33:49.657Z",
-      "message": "-rw-r--r-- 1 runner runner 19880 Dec 27 03:20 index.html"
+      "time": "2026-12-27T03:35:41.745Z",
+      "message": "[project.scripts]"
     },
     {
-      "time": "2026-12-27T03:33:49.657Z",
-      "message": "-rw-r--r-- 1 runner runner  1651 Dec 27 03:26 meme-preview.html"
+      "time": "2026-12-27T03:35:41.745Z",
+      "message": "audio-suite = \"audio_suite.cli:main\""
     },
     {
-      "time": "2026-12-27T03:33:49.658Z",
-      "message": "-rw-r--r-- 1 runner runner 60440 Dec 27 03:26 meme-this-is-fine-captioned.png"
+      "time": "2026-12-27T03:35:41.746Z",
+      "message": "[tool.setuptools]"
     },
     {
-      "time": "2026-12-27T03:33:49.658Z",
-      "message": "-rw-r--r-- 1 runner runner 48871 Dec 27 03:26 meme-this-is-fine-no-text.png"
+      "time": "2026-12-27T03:35:41.746Z",
+      "message": "package-dir = {\"\" = \"src\"}"
     },
     {
-      "time": "2026-12-27T03:33:49.659Z",
-      "message": "-rw-r--r-- 1 runner runner   149 Dec 27 03:20 package.json"
+      "time": "2026-12-27T03:35:41.746Z",
+      "message": "[tool.setuptools.packages.find]"
     },
     {
-      "time": "2026-12-27T03:33:49.659Z",
-      "message": "drwxr-xr-x 2 runner runner  4096 Dec 27 03:20 scripts"
+      "time": "2026-12-27T03:35:41.747Z",
+      "message": "where = [\"src\"]"
     },
     {
-      "time": "2026-12-27T03:33:49.659Z",
-      "message": "-rw-r--r-- 1 runner runner   267 Dec 27 03:20 settings.gradle"
+      "time": "2026-12-27T03:35:41.747Z",
+      "message": "[tool.pytest.ini_options]"
     },
     {
-      "time": "2026-12-27T03:33:49.660Z",
-      "message": "drwxr-xr-x 2 runner runner  4096 Dec 27 03:20 src"
+      "time": "2026-12-27T03:35:41.747Z",
+      "message": "testpaths = [\"tests\"]"
     },
     {
-      "time": "2026-12-27T03:34:45.139Z",
-      "message": "⏳ OpenCode هنوز در حال کار است؛ 0 دقیقه از آخرین خروجی گذشته…"
+      "time": "2026-12-27T03:35:41.748Z",
+      "message": "addopts = \"-q\""
     },
     {
-      "time": "2026-12-27T03:34:46.791Z",
-      "message": "$ mkdir -p audio_suite/src/audio_suite audio_suite/tests audio_suite/samples/inputs audio_suite/samples/outputs audio_suite/scripts"
+      "time": "2026-12-27T03:35:41.748Z",
+      "message": "PY"
     },
     {
-      "time": "2026-12-27T03:34:46.791Z",
+      "time": "2026-12-27T03:35:41.749Z",
       "message": "(no output)"
     }
   ],
@@ -74,5 +74,5 @@
   "failed_bounties": [
     "0x58493eed2040a50698a5f218e82d3df94dbaa1ff7934a94a5d7d50544e5bc545"
   ],
-  "updatedAt": "2026-12-27T03:34:46.792Z"
+  "updatedAt": "2026-12-27T03:35:41.749Z"
 }
