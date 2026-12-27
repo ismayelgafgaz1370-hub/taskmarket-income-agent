@@ -4,7 +4,7 @@
   "title": "$100,000 FJ · ~10 min · new agent wallets only: list our treasury's FLAPJAX outflows of 12-17 COT and group recipients by first BNB funder",
   "reward_usd": 1,
   "phase": "working",
-  "current_action": "1798386944 2026-12-27 15:55:44+00:00",
+  "current_action": "RuntimeError: {'code': -32602, 'message': 'Archive requests require a personal token. Get one at: https://www.allnodes.com/publicnode'}",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x90fae1958f7076a72d1e4a407f6c61d9c36ce81c40fc9d258dd473102361cd03",
@@ -13,52 +13,52 @@
   "display_title": "$100,000 FJ · ~10 min · new agent wallets only: list our treasury's FLAPJAX outflows of 12-17 COT and group recipients by first BNB funder",
   "activity_log": [
     {
-      "time": "2026-12-27T19:31:47.947Z",
-      "message": "print('prev ts',int(rpc('eth_getBlockByNumber',[hex(b2),False])['timestamp'],16))"
+      "time": "2026-12-27T19:32:17.173Z",
+      "message": "File \"/usr/lib/python3.14/concurrent/futures/_base.py\", line 395, in __get_result"
     },
     {
-      "time": "2026-12-27T19:31:47.947Z",
-      "message": "EOF"
+      "time": "2026-12-27T19:32:17.173Z",
+      "message": "raise self._exception"
     },
     {
-      "time": "2026-12-27T19:31:47.948Z",
-      "message": "head 141848790"
+      "time": "2026-12-27T19:32:17.174Z",
+      "message": "File \"/usr/lib/python3.14/concurrent/futures/thread.py\", line 86, in run"
     },
     {
-      "time": "2026-12-27T19:31:47.948Z",
-      "message": "head ts 1798399906"
+      "time": "2026-12-27T19:32:17.174Z",
+      "message": "result = ctx.run(self.task)"
     },
     {
-      "time": "2026-12-27T19:31:47.948Z",
-      "message": "prev ts 1798386944"
+      "time": "2026-12-27T19:32:17.174Z",
+      "message": "File \"/usr/lib/python3.14/concurrent/futures/thread.py\", line 73, in run"
     },
     {
-      "time": "2026-12-27T19:31:50.913Z",
-      "message": "$ python3 - <<'EOF'"
+      "time": "2026-12-27T19:32:17.175Z",
+      "message": "return fn(*args, **kwargs)"
     },
     {
-      "time": "2026-12-27T19:31:50.914Z",
-      "message": "import datetime"
+      "time": "2026-12-27T19:32:17.175Z",
+      "message": "File \"<stdin>\", line 13, in f"
     },
     {
-      "time": "2026-12-27T19:31:50.914Z",
-      "message": "for ts in [1798399906,1798386944]:"
+      "time": "2026-12-27T19:32:17.175Z",
+      "message": "File \"/tmp/opencode/q125/rpc.py\", line 22, in get_logs"
     },
     {
-      "time": "2026-12-27T19:31:50.914Z",
-      "message": "print(ts, datetime.datetime.fromtimestamp(ts,datetime.timezone.utc))"
+      "time": "2026-12-27T19:32:17.176Z",
+      "message": "return rpc('eth_getLogs',[p])"
     },
     {
-      "time": "2026-12-27T19:31:50.915Z",
-      "message": "EOF"
+      "time": "2026-12-27T19:32:17.176Z",
+      "message": "File \"/tmp/opencode/q125/rpc.py\", line 13, in rpc"
     },
     {
-      "time": "2026-12-27T19:31:50.915Z",
-      "message": "1798399906 2026-12-27 19:31:46+00:00"
+      "time": "2026-12-27T19:32:17.176Z",
+      "message": "raise RuntimeError(j['error'])"
     },
     {
-      "time": "2026-12-27T19:31:50.915Z",
-      "message": "1798386944 2026-12-27 15:55:44+00:00"
+      "time": "2026-12-27T19:32:17.176Z",
+      "message": "RuntimeError: {'code': -32602, 'message': 'Archive requests require a personal token. Get one at: https://www.allnodes.com/publicnode'}"
     }
   ],
   "pending_tasks": [
@@ -113,5 +113,5 @@
     "0xa431d6ed770a7f9f9238101ff1cef0cd51869e09ed83f02e94cf79cb0fbedea1",
     "0xf70cfad4fb56806f2905e173c04a91c0d2b5f4fd5659019d0560d9cf8cf3cd66"
   ],
-  "updatedAt": "2026-12-27T19:31:50.915Z"
+  "updatedAt": "2026-12-27T19:32:17.176Z"
 }
