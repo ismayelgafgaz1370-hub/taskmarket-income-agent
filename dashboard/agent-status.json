@@ -4,7 +4,7 @@
   "title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
   "reward_usd": 5,
   "phase": "working",
-  "current_action": "> build · big-pickle",
+  "current_action": "- Opt-in weight download: `python3 scripts/fetch_models.py --dest .cache/models` (SHA-256 verified; `.cache/` excluded from the source zip).",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x2798981204004ccc1fad2b0b89e2ca9190e64cac0083d436452e279cd49f8896",
@@ -13,52 +13,52 @@
   "display_title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
   "activity_log": [
     {
-      "time": "2026-12-27T09:50:11.075Z",
-      "message": "?? DELIVERABLE.md"
+      "time": "2026-12-27T09:50:23.078Z",
+      "message": "- **Music:** bundled MIT `local-loop-v1` (`weights/music_weights.json`, procedural prompt-conditioned loop composer, no third-party audio samples); bundled MIT `mock-music`."
     },
     {
-      "time": "2026-12-27T09:50:11.076Z",
-      "message": "?? audio-suite/"
+      "time": "2026-12-27T09:50:23.078Z",
+      "message": "- **SFX:** `optimai-sound-edge` (Apache-2.0 weights, 118 MB CPU ONNX, 48 kHz stereo, 1–10 s, bit-for-bit verified); bundled MIT `mock-sfx`."
     },
     {
-      "time": "2026-12-27T09:50:11.076Z",
-      "message": "?? local-audio-suite.zip"
+      "time": "2026-12-27T09:50:23.079Z",
+      "message": "- Explicitly rejected and excluded: MusicGen (CC-BY-NC-4.0), AudioLDM/AudioLDM2 (CC-BY-NC-SA-4.0), Woosh (non-commercial weights despite Apache code), Stable Audio Open (community non-commercial). **No voice cloning** is offered."
     },
     {
-      "time": "2026-12-27T09:50:11.076Z",
-      "message": "?? meme_no_text.png"
+      "time": "2026-12-27T09:50:23.079Z",
+      "message": "- Output audio is MIT-licensed; `manifest.json` records the weight license used per item."
     },
     {
-      "time": "2026-12-27T09:50:11.076Z",
-      "message": "?? meme_with_caption.png"
+      "time": "2026-12-27T09:50:23.079Z",
+      "message": "## Shipped samples (`audio-suite/samples/output/`)"
     },
     {
-      "time": "2026-12-27T09:50:11.077Z",
-      "message": "?? screenshot.png"
+      "time": "2026-12-27T09:50:23.080Z",
+      "message": "Generated with `python3 -m local_audio_suite run --batch samples/input/demo.json --out samples/output --hardware-json samples/hardware.json`:"
     },
     {
-      "time": "2026-12-27T09:50:15.230Z",
-      "message": "⏳ OpenCode هنوز در حال اجراست؛ 0 دقیقه از آخرین خروجی گذشته…"
+      "time": "2026-12-27T09:50:23.080Z",
+      "message": "- `voiceover_ivy.wav` (6.28 s, -25.43 → -14.00 LUFS), `music_lofi_loop.wav` + `music_lofi_loop_mp3.mp3` (20.00 s, -18.84 → -14.00 LUFS), `sfx_wooden_door.wav` (3.50 s), `sfx_gravel_footsteps.wav` (3.00 s), `sfx_keyboard_typing.wav` (2.50 s, -14.21 LUFS), plus `manifest.json` and `samples/hardware.json`."
     },
     {
-      "time": "2026-12-27T09:50:15.570Z",
-      "message": "Done: `audio-suite/` plus root `DELIVERABLE.md` and `local-audio-suite.zip` (39 entries, excludes `.cache/`)."
+      "time": "2026-12-27T09:50:23.080Z",
+      "message": "Measured on `AMD EPYC 7763`, 4 CPU threads, Python 3.14.4, no GPU: TTS ~12.5 s per minute of audio, music ~3.9 s/min, SFX ~19–32 s/min — all faster than realtime."
     },
     {
-      "time": "2026-12-27T09:50:15.570Z",
-      "message": "38 tests pass both in-place and from the extracted zip; offline mock CLI verified with network blocked."
+      "time": "2026-12-27T09:50:23.081Z",
+      "message": "## Verification"
     },
     {
-      "time": "2026-12-27T09:50:15.571Z",
-      "message": "README, LICENSES, samples, and measured CPU runtimes are included."
+      "time": "2026-12-27T09:50:23.081Z",
+      "message": "- `cd audio-suite && python3 -m pytest -q` → **38 passed**, including a fresh-interpreter fully offline mock run with network blocked and no `onnxruntime` import."
     },
     {
-      "time": "2026-12-27T09:50:15.680Z",
-      "message": "⚠️ OpenCode تمام شد اما DELIVERABLE.md ساخته نشده؛ یک بار دیگر تلاش می‌کنم."
+      "time": "2026-12-27T09:50:23.081Z",
+      "message": "- Offline mock CLI: `python3 -m local_audio_suite run --batch samples/input/offline_mock.json --out /tmp/mock_out` (no downloads required)."
     },
     {
-      "time": "2026-12-27T09:50:17.341Z",
-      "message": "> build · big-pickle"
+      "time": "2026-12-27T09:50:23.081Z",
+      "message": "- Opt-in weight download: `python3 scripts/fetch_models.py --dest .cache/models` (SHA-256 verified; `.cache/` excluded from the source zip)."
     }
   ],
   "pending_tasks": [
@@ -74,5 +74,5 @@
   "failed_bounties": [
     "0x58493eed2040a50698a5f218e82d3df94dbaa1ff7934a94a5d7d50544e5bc545"
   ],
-  "updatedAt": "2026-12-27T09:50:17.341Z"
+  "updatedAt": "2026-12-27T09:50:23.081Z"
 }
