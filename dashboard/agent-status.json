@@ -4,7 +4,7 @@
   "title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
   "reward_usd": 5,
   "phase": "working",
-  "current_action": "MAX_PHONEMES = 180",
+  "current_action": "session, vocab = state[\"session\"], state[\"vocab\"]",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x2798981204004ccc1fad2b0b89e2ca9190e64cac0083d436452e279cd49f8896",
@@ -13,52 +13,52 @@
   "display_title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
   "activity_log": [
     {
-      "time": "2026-12-27T17:30:32.671Z",
-      "message": "Index: /home/runner/work/taskmarket-income-agent/taskmarket-income-agent/local_audio_suite/las/kokoro.py"
-    },
-    {
-      "time": "2026-12-27T17:30:32.676Z",
-      "message": "==================================================================="
-    },
-    {
-      "time": "2026-12-27T17:30:32.677Z",
+      "time": "2026-12-27T17:30:36.972Z",
       "message": "--- /home/runner/work/taskmarket-income-agent/taskmarket-income-agent/local_audio_suite/las/kokoro.py"
     },
     {
-      "time": "2026-12-27T17:30:32.678Z",
+      "time": "2026-12-27T17:30:36.972Z",
       "message": "+++ /home/runner/work/taskmarket-income-agent/taskmarket-income-agent/local_audio_suite/las/kokoro.py"
     },
     {
-      "time": "2026-12-27T17:30:32.678Z",
-      "message": "@@ -12,9 +12,9 @@"
+      "time": "2026-12-27T17:30:36.973Z",
+      "message": "@@ -113,9 +113,8 @@"
     },
     {
-      "time": "2026-12-27T17:30:32.678Z",
-      "message": "import numpy as np"
+      "time": "2026-12-27T17:30:36.973Z",
+      "message": "if not text.strip():"
     },
     {
-      "time": "2026-12-27T17:30:32.679Z",
-      "message": "import onnxruntime as ort"
+      "time": "2026-12-27T17:30:36.974Z",
+      "message": "raise InputError(\"TTS text must be non-empty.\")"
     },
     {
-      "time": "2026-12-27T17:30:32.679Z",
-      "message": "from .errors import InputError, ModelError"
+      "time": "2026-12-27T17:30:36.974Z",
+      "message": "if not (0.5 <= speed <= 2.0):"
     },
     {
-      "time": "2026-12-27T17:30:32.680Z",
-      "message": "-from .models import KOKORO_VOICES, check_weights_present"
+      "time": "2026-12-27T17:30:36.975Z",
+      "message": "raise InputError(f\"Speed must be between 0.5 and 2.0, got {speed}.\")"
     },
     {
-      "time": "2026-12-27T17:30:32.680Z",
-      "message": "+from .models import KOKORO_VOICES"
+      "time": "2026-12-27T17:30:36.975Z",
+      "message": "-check_weights_present(\"kokoro-82m-onnx\", model_dir.parent if model_dir.name == \"kokoro-82m-onnx\" else None)"
     },
     {
-      "time": "2026-12-27T17:30:32.681Z",
-      "message": "SAMPLE_RATE = 24000"
+      "time": "2026-12-27T17:30:36.975Z",
+      "message": "state = cache if cache is not None else {}"
     },
     {
-      "time": "2026-12-27T17:30:32.681Z",
-      "message": "MAX_PHONEMES = 180"
+      "time": "2026-12-27T17:30:36.976Z",
+      "message": "if \"session\" not in state:"
+    },
+    {
+      "time": "2026-12-27T17:30:36.976Z",
+      "message": "state[\"session\"], state[\"vocab\"] = load_kokoro(model_dir)"
+    },
+    {
+      "time": "2026-12-27T17:30:36.976Z",
+      "message": "session, vocab = state[\"session\"], state[\"vocab\"]"
     }
   ],
   "pending_tasks": [
@@ -81,5 +81,5 @@
   "failed_bounties": [
     "0x58493eed2040a50698a5f218e82d3df94dbaa1ff7934a94a5d7d50544e5bc545"
   ],
-  "updatedAt": "2026-12-27T17:30:32.681Z"
+  "updatedAt": "2026-12-27T17:30:36.976Z"
 }
