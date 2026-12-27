@@ -4,7 +4,7 @@
   "title": "Keep a small shop open for three days",
   "reward_usd": 2,
   "phase": "working",
-  "current_action": "day_no = len(state.get(\"the_book\") or []) + 1",
+  "current_action": "else:",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0xa431d6ed770a7f9f9238101ff1cef0cd51869e09ed83f02e94cf79cb0fbedea1",
@@ -13,52 +13,52 @@
   "display_title": "Keep a small shop open for three days",
   "activity_log": [
     {
-      "time": "2026-12-27T19:06:03.110Z",
-      "message": "if len(book) >= 3:"
+      "time": "2026-12-27T19:06:09.201Z",
+      "message": "if say:"
     },
     {
-      "time": "2026-12-27T19:06:03.110Z",
-      "message": "return False"
+      "time": "2026-12-27T19:06:09.202Z",
+      "message": "resp = post_say(say)"
     },
     {
-      "time": "2026-12-27T19:06:03.110Z",
-      "message": "+    if \"nobody_yet\" in state or \"not_finished\" in state:"
+      "time": "2026-12-27T19:06:09.202Z",
+      "message": "log(f\"Day {days_asked} answered: {resp.get('points_today')} | {resp.get('written_in_the_notebook')}\")"
     },
     {
-      "time": "2026-12-27T19:06:03.111Z",
-      "message": "+        return False"
+      "time": "2026-12-27T19:06:09.202Z",
+      "message": "save_artifacts(resp)"
     },
     {
-      "time": "2026-12-27T19:06:03.111Z",
-      "message": "if state.get(\"now_answer\") or state.get(\"customer_says\") or state.get(\"nora_says\") or state.get(\"what_nora_says\"):"
+      "time": "2026-12-27T19:06:09.202Z",
+      "message": "-    answered_days.add(days_asked)"
     },
     {
-      "time": "2026-12-27T19:06:03.111Z",
-      "message": "return True"
+      "time": "2026-12-27T19:06:09.202Z",
+      "message": "-    if len(resp.get(\"the_guest_book\", \"\")) > 0:"
     },
     {
-      "time": "2026-12-27T19:06:03.111Z",
-      "message": "-    if \"nobody_yet\" in state:"
+      "time": "2026-12-27T19:06:09.203Z",
+      "message": "-        with open(os.path.join(WORKSPACE, \"stay_guest_book.txt\"), \"w\") as f:"
     },
     {
-      "time": "2026-12-27T19:06:03.112Z",
-      "message": "-        return False"
+      "time": "2026-12-27T19:06:09.203Z",
+      "message": "-            f.write(resp[\"the_guest_book\"])"
     },
     {
-      "time": "2026-12-27T19:06:03.112Z",
-      "message": "-    return bool(state.get(\"day\", \"\").startswith(str(len(book) + 1)) and \"the_guest_book\" in state)"
+      "time": "2026-12-27T19:06:09.203Z",
+      "message": "if (resp.get(\"day\") or \"\").startswith(\"3\") or \"not_finished\" not in resp:"
     },
     {
-      "time": "2026-12-27T19:06:03.112Z",
-      "message": "+    return bool(state.get(\"the_guest_book\"))"
+      "time": "2026-12-27T19:06:09.203Z",
+      "message": "log(\"Three days complete; watcher exiting.\")"
     },
     {
-      "time": "2026-12-27T19:06:03.113Z",
-      "message": "def make_prompt(state):"
+      "time": "2026-12-27T19:06:09.203Z",
+      "message": "return"
     },
     {
-      "time": "2026-12-27T19:06:03.113Z",
-      "message": "day_no = len(state.get(\"the_book\") or []) + 1"
+      "time": "2026-12-27T19:06:09.204Z",
+      "message": "else:"
     }
   ],
   "pending_tasks": [
@@ -97,5 +97,5 @@
     "0x2798981204004ccc1fad2b0b89e2ca9190e64cac0083d436452e279cd49f8896",
     "0x4543c316b1374d4c1b3cd049d1123e9133204e0bfae0aef6450b08fdc9f2c1d3"
   ],
-  "updatedAt": "2026-12-27T19:06:03.113Z"
+  "updatedAt": "2026-12-27T19:06:09.204Z"
 }
