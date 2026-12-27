@@ -1,0 +1,85 @@
+{
+  "taskId": "0x2798981204004ccc1fad2b0b89e2ca9190e64cac0083d436452e279cd49f8896",
+  "mode": "bounty",
+  "title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
+  "reward_usd": 5,
+  "phase": "working",
+  "current_action": "=== https://api.github.com/repos/magenta/magenta/contents/magenta/models/music_vae",
+  "stage": "building",
+  "stage_fa": "در حال ساخت راه‌حل…",
+  "task_id": "0x2798981204004ccc1fad2b0b89e2ca9190e64cac0083d436452e279cd49f8896",
+  "bounty_title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
+  "task_title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
+  "display_title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
+  "activity_log": [
+    {
+      "time": "2026-12-27T17:24:09.992Z",
+      "message": "try:"
+    },
+    {
+      "time": "2026-12-27T17:24:09.992Z",
+      "message": "d=urllib.request.urlopen(u,timeout=15).read().decode('utf8','replace')"
+    },
+    {
+      "time": "2026-12-27T17:24:09.992Z",
+      "message": "import re"
+    },
+    {
+      "time": "2026-12-27T17:24:09.993Z",
+      "message": "links=set(re.findall(r'https?://[^\\s\"\\'<>]+', d))"
+    },
+    {
+      "time": "2026-12-27T17:24:09.993Z",
+      "message": "print('===',u)"
+    },
+    {
+      "time": "2026-12-27T17:24:09.994Z",
+      "message": "for l in sorted(links):"
+    },
+    {
+      "time": "2026-12-27T17:24:09.994Z",
+      "message": "if any(k in l for k in ['magentadata','.mag','checkpoints']): print(' ',l[:180])"
+    },
+    {
+      "time": "2026-12-27T17:24:09.995Z",
+      "message": "except Exception as e: print('ERR',u,e)"
+    },
+    {
+      "time": "2026-12-27T17:24:09.995Z",
+      "message": "PY"
+    },
+    {
+      "time": "2026-12-27T17:24:09.995Z",
+      "message": "=== https://magenta.tensorflow.org/music-vae"
+    },
+    {
+      "time": "2026-12-27T17:24:09.996Z",
+      "message": "ERR https://magenta.tensorflow.org/melody-rnn HTTP Error 404: Not Found"
+    },
+    {
+      "time": "2026-12-27T17:24:09.996Z",
+      "message": "=== https://api.github.com/repos/magenta/magenta/contents/magenta/models/music_vae"
+    }
+  ],
+  "pending_tasks": [
+    {
+      "task_id": "0xe0d2384e0129b9b1e8123bd606a6c87da0b1b4bb6c3990f252a06a03cf6973eb",
+      "mode": "bounty",
+      "title": "qv4 replay probe 29306 #1",
+      "reward_usd": 0.001,
+      "status": "waiting_for_review_or_payment"
+    },
+    {
+      "task_id": "0x58493eed2040a50698a5f218e82d3df94dbaa1ff7934a94a5d7d50544e5bc545",
+      "mode": "bounty",
+      "title": null,
+      "reward_usd": 0,
+      "status": "failed_permanently"
+    }
+  ],
+  "pending_count": 1,
+  "failed_bounties": [
+    "0x58493eed2040a50698a5f218e82d3df94dbaa1ff7934a94a5d7d50544e5bc545"
+  ],
+  "updatedAt": "2026-12-27T17:24:09.996Z"
+}
