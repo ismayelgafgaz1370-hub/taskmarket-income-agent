@@ -13,51 +13,51 @@
   "display_title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
   "activity_log": [
     {
-      "time": "2026-12-27T03:38:53.618Z",
-      "message": "if \"seed\" in item and item[\"seed\"] is not None:"
+      "time": "2026-12-27T03:39:01.489Z",
+      "message": "\"mock-sfx\": MockSFX,"
     },
     {
-      "time": "2026-12-27T03:38:53.618Z",
-      "message": "item[\"seed\"] = int(item[\"seed\"])"
+      "time": "2026-12-27T03:39:01.490Z",
+      "message": "}"
     },
     {
-      "time": "2026-12-27T03:38:53.619Z",
-      "message": "if \"duration_s\" in item and item[\"duration_s\"] is not None:"
+      "time": "2026-12-27T03:39:01.490Z",
+      "message": "def get_model(name: str):"
     },
     {
-      "time": "2026-12-27T03:38:53.619Z",
-      "message": "item[\"duration_s\"] = float(item[\"duration_s\"])"
+      "time": "2026-12-27T03:39:01.490Z",
+      "message": "try:"
     },
     {
-      "time": "2026-12-27T03:38:53.619Z",
-      "message": "if item[\"duration_s\"] <= 0:"
+      "time": "2026-12-27T03:39:01.491Z",
+      "message": "cls = MODEL_REGISTRY[name]"
     },
     {
-      "time": "2026-12-27T03:38:53.620Z",
-      "message": "raise ValueError(f\"Batch item '{item_id}' has non-positive duration_s\")"
+      "time": "2026-12-27T03:39:01.491Z",
+      "message": "except KeyError as e:"
     },
     {
-      "time": "2026-12-27T03:38:53.620Z",
-      "message": "normalized.append(item)"
+      "time": "2026-12-27T03:39:01.491Z",
+      "message": "available = \", \".join(sorted(MODEL_REGISTRY))"
     },
     {
-      "time": "2026-12-27T03:38:53.620Z",
-      "message": "if not normalized:"
+      "time": "2026-12-27T03:39:01.492Z",
+      "message": "raise ValueError(f\"Unknown model '{name}'. Available: {available}\") from e"
     },
     {
-      "time": "2026-12-27T03:38:53.621Z",
-      "message": "raise ValueError(\"Batch is empty\")"
+      "time": "2026-12-27T03:39:01.492Z",
+      "message": "return cls()"
     },
     {
-      "time": "2026-12-27T03:38:53.621Z",
-      "message": "return normalized"
+      "time": "2026-12-27T03:39:01.493Z",
+      "message": "__all__ = [\"MockTTS\", \"SileroTTS\", \"MockMusic\", \"MockSFX\", \"MODEL_REGISTRY\", \"get_model\"]"
     },
     {
-      "time": "2026-12-27T03:38:53.621Z",
+      "time": "2026-12-27T03:39:01.493Z",
       "message": "PY"
     },
     {
-      "time": "2026-12-27T03:38:53.622Z",
+      "time": "2026-12-27T03:39:01.493Z",
       "message": "(no output)"
     }
   ],
@@ -74,5 +74,5 @@
   "failed_bounties": [
     "0x58493eed2040a50698a5f218e82d3df94dbaa1ff7934a94a5d7d50544e5bc545"
   ],
-  "updatedAt": "2026-12-27T03:38:53.622Z"
+  "updatedAt": "2026-12-27T03:39:01.493Z"
 }
