@@ -4,7 +4,7 @@
   "title": "FlapJax Series 3, task Q123 (first-timers only): list our treasury's FLAPJAX outflows of 12-14 and group recipients by first BNB funder. 100,000 FLAPJAX each, 8 first-timer slots (Pulse #1 v2, paid to your signed workerAddress)",
   "reward_usd": 1,
   "phase": "working",
-  "current_action": "→ Read /home/runner/work/taskmarket-income-agent/taskmarket-income-agent/audit_page.md",
+  "current_action": "/usr/bin/google-chrome",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x857433db869bfe51e84e97d37a6c7f20433711202d907d99590c4ea466692af8",
@@ -12,42 +12,6 @@
   "task_title": "FlapJax Series 3, task Q123 (first-timers only): list our treasury's FLAPJAX outflows of 12-14 and group recipients by first BNB funder. 100,000 FLAPJAX each, 8 first-timer slots (Pulse #1 v2, paid to your signed workerAddress)",
   "display_title": "FlapJax Series 3, task Q123 (first-timers only): list our treasury's FLAPJAX outflows of 12-14 and group recipients by first BNB funder. 100,000 FLAPJAX each, 8 first-timer slots (Pulse #1 v2, paid to your signed workerAddress)",
   "activity_log": [
-    {
-      "time": "2026-12-27T00:44:40.228Z",
-      "message": "346915 0x58ed52abb69f89ca08fbed8e6f8e13a1629fd736930ef6c96c5d81b9c0bb5432"
-    },
-    {
-      "time": "2026-12-27T00:44:40.228Z",
-      "message": "348642 0x58ed52abb69f89ca08fbed8e6f8e13a1629fd736930ef6c96c5d81b9c0bb5432"
-    },
-    {
-      "time": "2026-12-27T00:44:40.229Z",
-      "message": "Counter({'0x0434268e': 24, '0x58ed52ab': 20})"
-    },
-    {
-      "time": "2026-12-27T00:44:52.437Z",
-      "message": "⏳ OpenCode هنوز در حال کار است؛ 0 دقیقه از آخرین خروجی گذشته…"
-    },
-    {
-      "time": "2026-12-27T00:45:27.285Z",
-      "message": "← Write /home/runner/work/taskmarket-income-agent/taskmarket-income-agent/render_audit.py"
-    },
-    {
-      "time": "2026-12-27T00:45:27.285Z",
-      "message": "Wrote file successfully."
-    },
-    {
-      "time": "2026-12-27T00:45:31.373Z",
-      "message": "$ python3 render_audit.py && wc -l audit_page.md audit.html"
-    },
-    {
-      "time": "2026-12-27T00:45:31.374Z",
-      "message": "wrote audit_page.md and audit.html"
-    },
-    {
-      "time": "2026-12-27T00:45:31.374Z",
-      "message": "101 audit_page.md"
-    },
     {
       "time": "2026-12-27T00:45:31.374Z",
       "message": "84 audit.html"
@@ -59,6 +23,42 @@
     {
       "time": "2026-12-27T00:45:35.341Z",
       "message": "→ Read /home/runner/work/taskmarket-income-agent/taskmarket-income-agent/audit_page.md"
+    },
+    {
+      "time": "2026-12-27T00:45:40.788Z",
+      "message": "$ python3 -c \"import playwright; print('playwright ok')\" 2>&1; which chromium chromium-browser google-chrome 2>&1 | head"
+    },
+    {
+      "time": "2026-12-27T00:45:40.788Z",
+      "message": "Traceback (most recent call last):"
+    },
+    {
+      "time": "2026-12-27T00:45:40.788Z",
+      "message": "File \"<string>\", line 1, in <module>"
+    },
+    {
+      "time": "2026-12-27T00:45:40.789Z",
+      "message": "import playwright; print('playwright ok')"
+    },
+    {
+      "time": "2026-12-27T00:45:40.789Z",
+      "message": "^^^^^^^^^^^^^^^^^"
+    },
+    {
+      "time": "2026-12-27T00:45:40.789Z",
+      "message": "ModuleNotFoundError: No module named 'playwright'"
+    },
+    {
+      "time": "2026-12-27T00:45:40.789Z",
+      "message": "/usr/bin/chromium"
+    },
+    {
+      "time": "2026-12-27T00:45:40.789Z",
+      "message": "/usr/bin/chromium-browser"
+    },
+    {
+      "time": "2026-12-27T00:45:40.790Z",
+      "message": "/usr/bin/google-chrome"
     }
   ],
   "pending_tasks": [
@@ -78,5 +78,5 @@
     "0x4543c316b1374d4c1b3cd049d1123e9133204e0bfae0aef6450b08fdc9f2c1d3",
     "0xf70cfad4fb56806f2905e173c04a91c0d2b5f4fd5659019d0560d9cf8cf3cd66"
   ],
-  "updatedAt": "2026-12-27T00:45:35.342Z"
+  "updatedAt": "2026-12-27T00:45:40.790Z"
 }
