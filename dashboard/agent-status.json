@@ -4,7 +4,7 @@
   "title": "FlapJax Series 3, task Q123 (first-timers only): list our treasury's FLAPJAX outflows of 12-14 and group recipients by first BNB funder. 100,000 FLAPJAX each, 8 first-timer slots (Pulse #1 v2, paid to your signed workerAddress)",
   "reward_usd": 1,
   "phase": "working",
-  "current_action": "TypeError: rpc() missing 1 required positional argument: 'p'",
+  "current_action": "end block 139243049 1797226650 2026-12-14 05:37:30+00:00",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x857433db869bfe51e84e97d37a6c7f20433711202d907d99590c4ea466692af8",
@@ -13,52 +13,52 @@
   "display_title": "FlapJax Series 3, task Q123 (first-timers only): list our treasury's FLAPJAX outflows of 12-14 and group recipients by first BNB funder. 100,000 FLAPJAX each, 8 first-timer slots (Pulse #1 v2, paid to your signed workerAddress)",
   "activity_log": [
     {
-      "time": "2026-12-27T00:26:06.116Z",
+      "time": "2026-12-27T00:26:22.712Z",
+      "message": "else: hi=mid"
+    },
+    {
+      "time": "2026-12-27T00:26:22.712Z",
       "message": "print(\"start block\",lo, ts(lo), datetime.datetime.fromtimestamp(ts(lo),datetime.timezone.utc))"
     },
     {
-      "time": "2026-12-27T00:26:06.116Z",
+      "time": "2026-12-27T00:26:22.712Z",
       "message": "target2=int(datetime.datetime(2026,12,15,5,0,0,tzinfo=datetime.timezone.utc).timestamp())"
     },
     {
-      "time": "2026-12-27T00:26:06.116Z",
+      "time": "2026-12-27T00:26:22.712Z",
       "message": "lo2,hi2=lo,hi+5000"
     },
     {
-      "time": "2026-12-27T00:26:06.116Z",
+      "time": "2026-12-27T00:26:22.713Z",
       "message": "while lo2<hi2:"
     },
     {
-      "time": "2026-12-27T00:26:06.116Z",
+      "time": "2026-12-27T00:26:22.713Z",
       "message": "mid=(lo2+hi2)//2"
     },
     {
-      "time": "2026-12-27T00:26:06.116Z",
+      "time": "2026-12-27T00:26:22.713Z",
       "message": "if ts(mid)<target2: lo2=mid+1"
     },
     {
-      "time": "2026-12-27T00:26:06.116Z",
+      "time": "2026-12-27T00:26:22.713Z",
       "message": "else: hi2=mid"
     },
     {
-      "time": "2026-12-27T00:26:06.116Z",
+      "time": "2026-12-27T00:26:22.713Z",
       "message": "print(\"end block\",lo2, ts(lo2), datetime.datetime.fromtimestamp(ts(lo2),datetime.timezone.utc))"
     },
     {
-      "time": "2026-12-27T00:26:06.117Z",
+      "time": "2026-12-27T00:26:22.713Z",
       "message": "PY"
     },
     {
-      "time": "2026-12-27T00:26:06.117Z",
-      "message": "Traceback (most recent call last):"
+      "time": "2026-12-27T00:26:22.714Z",
+      "message": "start block 139238049 1797224400 2026-12-14 05:00:00+00:00"
     },
     {
-      "time": "2026-12-27T00:26:06.117Z",
-      "message": "File \"<stdin>\", line 8, in <module>"
-    },
-    {
-      "time": "2026-12-27T00:26:06.117Z",
-      "message": "TypeError: rpc() missing 1 required positional argument: 'p'"
+      "time": "2026-12-27T00:26:22.714Z",
+      "message": "end block 139243049 1797226650 2026-12-14 05:37:30+00:00"
     }
   ],
   "pending_tasks": [
@@ -78,5 +78,5 @@
     "0x4543c316b1374d4c1b3cd049d1123e9133204e0bfae0aef6450b08fdc9f2c1d3",
     "0xf70cfad4fb56806f2905e173c04a91c0d2b5f4fd5659019d0560d9cf8cf3cd66"
   ],
-  "updatedAt": "2026-12-27T00:26:06.117Z"
+  "updatedAt": "2026-12-27T00:26:22.714Z"
 }
