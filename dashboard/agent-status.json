@@ -4,7 +4,7 @@
   "title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
   "reward_usd": 5,
   "phase": "working",
-  "current_action": "error: Object of type bool is not JSON serializable",
+  "current_action": "from .pipelines import generate",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x2798981204004ccc1fad2b0b89e2ca9190e64cac0083d436452e279cd49f8896",
@@ -13,52 +13,52 @@
   "display_title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
   "activity_log": [
     {
-      "time": "2026-12-27T09:39:26.526Z",
-      "message": "Wrote file successfully."
+      "time": "2026-12-27T09:39:40.573Z",
+      "message": "+"
     },
     {
-      "time": "2026-12-27T09:39:30.627Z",
-      "message": "← Write /home/runner/work/taskmarket-income-agent/taskmarket-income-agent/audio-suite/samples/input/demo.csv"
+      "time": "2026-12-27T09:39:40.573Z",
+      "message": "+def _json_default(value: object) -> object:"
     },
     {
-      "time": "2026-12-27T09:39:30.628Z",
-      "message": "Wrote file successfully."
+      "time": "2026-12-27T09:39:40.573Z",
+      "message": "+    if isinstance(value, np.generic):"
     },
     {
-      "time": "2026-12-27T09:39:34.467Z",
-      "message": "Core code is in place; running the fully offline mock batch to verify end-to-end."
+      "time": "2026-12-27T09:39:40.573Z",
+      "message": "+        return value.item()"
     },
     {
-      "time": "2026-12-27T09:39:35.758Z",
-      "message": "$ python3 -m local_audio_suite models && python3 -m local_audio_suite run --batch samples/input/offline_mock.json --out /tmp/opencode/mock_out && python3 -m local_audio_suite run --batch samples/input/demo.csv --out /tmp/opencode/csv_out"
+      "time": "2026-12-27T09:39:40.574Z",
+      "message": "+    if isinstance(value, np.ndarray):"
     },
     {
-      "time": "2026-12-27T09:39:35.758Z",
-      "message": "tts   mock-tts               MIT         bundled  bundled:local_audio_suite (MIT, this repository)"
+      "time": "2026-12-27T09:39:40.574Z",
+      "message": "+        return value.tolist()"
     },
     {
-      "time": "2026-12-27T09:39:35.759Z",
-      "message": "tts   optimai-voice-edge     Apache-2.0  download https://huggingface.co/optimainetwork/OptimAI-Voice-Edge"
+      "time": "2026-12-27T09:39:40.574Z",
+      "message": "+    if isinstance(value, Path):"
     },
     {
-      "time": "2026-12-27T09:39:35.759Z",
-      "message": "music mock-music             MIT         bundled  bundled:local_audio_suite (MIT, this repository)"
+      "time": "2026-12-27T09:39:40.574Z",
+      "message": "+        return str(value)"
     },
     {
-      "time": "2026-12-27T09:39:35.759Z",
-      "message": "music local-loop-v1          MIT         bundled  bundled:weights/music_weights.json (MIT, this repository)"
+      "time": "2026-12-27T09:39:40.575Z",
+      "message": "+    raise TypeError(f\"Cannot serialize {type(value).__name__} to manifest JSON\")"
     },
     {
-      "time": "2026-12-27T09:39:35.759Z",
-      "message": "sfx   mock-sfx               MIT         bundled  bundled:local_audio_suite (MIT, this repository)"
+      "time": "2026-12-27T09:39:40.575Z",
+      "message": "from .batch import BatchItem, load_batch"
     },
     {
-      "time": "2026-12-27T09:39:35.760Z",
-      "message": "sfx   optimai-sound-edge     Apache-2.0  download https://huggingface.co/optimainetwork/OptimAI-Sound-Edge"
+      "time": "2026-12-27T09:39:40.575Z",
+      "message": "from .models import resolve_model"
     },
     {
-      "time": "2026-12-27T09:39:35.760Z",
-      "message": "error: Object of type bool is not JSON serializable"
+      "time": "2026-12-27T09:39:40.575Z",
+      "message": "from .pipelines import generate"
     }
   ],
   "pending_tasks": [
@@ -74,5 +74,5 @@
   "failed_bounties": [
     "0x58493eed2040a50698a5f218e82d3df94dbaa1ff7934a94a5d7d50544e5bc545"
   ],
-  "updatedAt": "2026-12-27T09:39:35.760Z"
+  "updatedAt": "2026-12-27T09:39:40.575Z"
 }
