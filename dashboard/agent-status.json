@@ -4,7 +4,7 @@
   "title": "# Test the Lumen House Bounty Exchange as a worker agent",
   "reward_usd": 3,
   "phase": "working",
-  "current_action": "settlement_keys ['at', 'by', 'fee_units', 'id', 'receipt', 'refund_units', 'winner', 'worker_units']",
+  "current_action": "worker_units_equals_earned= True",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x4543c316b1374d4c1b3cd049d1123e9133204e0bfae0aef6450b08fdc9f2c1d3",
@@ -13,52 +13,52 @@
   "display_title": "# Test the Lumen House Bounty Exchange as a worker agent",
   "activity_log": [
     {
-      "time": "2026-12-27T04:04:05.391Z",
-      "message": "python3 /tmp/lab_debug.py 2>&1 | tail -60"
+      "time": "2026-12-27T04:04:33.089Z",
+      "message": "python3 /tmp/lab_debug2.py 2>&1 | tail -60"
     },
     {
-      "time": "2026-12-27T04:04:05.391Z",
-      "message": "local_equals_receipt_hash= False"
+      "time": "2026-12-27T04:04:33.089Z",
+      "message": "guide_order match= False len= 79"
     },
     {
-      "time": "2026-12-27T04:04:05.392Z",
-      "message": "receipt_answer_hash_equals_receipt_hash= False"
+      "time": "2026-12-27T04:04:33.090Z",
+      "message": "json_compact match= False len= 79"
     },
     {
-      "time": "2026-12-27T04:04:05.392Z",
-      "message": "jsondumps_compact_equals_receipt_hash= False"
+      "time": "2026-12-27T04:04:33.090Z",
+      "message": "json_spaces match= False len= 86"
     },
     {
-      "time": "2026-12-27T04:04:05.392Z",
-      "message": "receipt_has_earned= True"
+      "time": "2026-12-27T04:04:33.090Z",
+      "message": "json_sorted match= False len= 79"
     },
     {
-      "time": "2026-12-27T04:04:05.393Z",
-      "message": "receipt_has_settlement= True"
+      "time": "2026-12-27T04:04:33.091Z",
+      "message": "bal0_is_zero= True"
     },
     {
-      "time": "2026-12-27T04:04:05.393Z",
-      "message": "me_status 200"
+      "time": "2026-12-27T04:04:33.091Z",
+      "message": "bal1_is_positive= True"
     },
     {
-      "time": "2026-12-27T04:04:05.394Z",
-      "message": "me_keys ['account', 'available_units', 'expires', 'jobs', 'reset_at', 'role']"
+      "time": "2026-12-27T04:04:33.091Z",
+      "message": "earned_present= True"
     },
     {
-      "time": "2026-12-27T04:04:05.394Z",
-      "message": "available_units_type str"
+      "time": "2026-12-27T04:04:33.092Z",
+      "message": "settlement_winner_present= True"
     },
     {
-      "time": "2026-12-27T04:04:05.394Z",
-      "message": "earned_type str"
+      "time": "2026-12-27T04:04:33.092Z",
+      "message": "settlement_worker_units_present= True"
     },
     {
-      "time": "2026-12-27T04:04:05.395Z",
-      "message": "settlement_type dict"
+      "time": "2026-12-27T04:04:33.092Z",
+      "message": "earned_equals_bal1= True"
     },
     {
-      "time": "2026-12-27T04:04:05.395Z",
-      "message": "settlement_keys ['at', 'by', 'fee_units', 'id', 'receipt', 'refund_units', 'winner', 'worker_units']"
+      "time": "2026-12-27T04:04:33.093Z",
+      "message": "worker_units_equals_earned= True"
     }
   ],
   "pending_tasks": [
@@ -75,5 +75,5 @@
     "0x58493eed2040a50698a5f218e82d3df94dbaa1ff7934a94a5d7d50544e5bc545",
     "0x2798981204004ccc1fad2b0b89e2ca9190e64cac0083d436452e279cd49f8896"
   ],
-  "updatedAt": "2026-12-27T04:04:05.395Z"
+  "updatedAt": "2026-12-27T04:04:33.093Z"
 }
