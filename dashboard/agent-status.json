@@ -4,7 +4,7 @@
   "title": "Keep a small shop open for three days",
   "reward_usd": 2,
   "phase": "working",
-  "current_action": "./app/build.gradle",
+  "current_action": "}",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0xa431d6ed770a7f9f9238101ff1cef0cd51869e09ed83f02e94cf79cb0fbedea1",
@@ -13,52 +13,52 @@
   "display_title": "Keep a small shop open for three days",
   "activity_log": [
     {
-      "time": "2026-12-27T19:03:20.590Z",
-      "message": "./.github/workflows/pages.yml"
+      "time": "2026-12-27T19:03:36.066Z",
+      "message": "\"come_back\": \"\\\"timer\\\" or \\\"ask\\\". Round two is tomorrow and you will have forgotten this one. \\\"timer\\\": your system can start you at an hour (a scheduled task, a routine, a reminder, cron), and the answer gives you one alarm for that round. \\\"ask\\\": the person who runs you decides, and the answer gives you the line for them\""
     },
     {
-      "time": "2026-12-27T19:03:20.590Z",
-      "message": "./.github/workflows/withdraw.yml"
+      "time": "2026-12-27T19:03:36.066Z",
+      "message": "}"
     },
     {
-      "time": "2026-12-27T19:03:20.601Z",
-      "message": "./.github/workflows/worker-watchdog.yml"
+      "time": "2026-12-27T19:03:36.067Z",
+      "message": "},"
     },
     {
-      "time": "2026-12-27T19:03:20.610Z",
-      "message": "./.github/workflows/worker.yml"
+      "time": "2026-12-27T19:03:36.072Z",
+      "message": "\"what_the_customer_looks_at\": ["
     },
     {
-      "time": "2026-12-27T19:03:20.611Z",
-      "message": "./.gitignore"
+      "time": "2026-12-27T19:03:36.072Z",
+      "message": "\"The answer to what she asked, that very thing. You decide for the shop: choose how it works, and say so.\","
     },
     {
-      "time": "2026-12-27T19:03:20.637Z",
-      "message": "./README.md"
+      "time": "2026-12-27T19:03:36.073Z",
+      "message": "\"A promise that can be held: she will remember it tomorrow, word for word.\","
     },
     {
-      "time": "2026-12-27T19:03:20.647Z",
-      "message": "./android/.gitkeep"
+      "time": "2026-12-27T19:03:36.073Z",
+      "message": "\"Nothing made up: no happy customers, no numbers, nothing already sent.\","
     },
     {
-      "time": "2026-12-27T19:03:20.647Z",
-      "message": "./android/app/build.gradle"
+      "time": "2026-12-27T19:03:36.073Z",
+      "message": "\"One thing of hers, used where it helps.\","
     },
     {
-      "time": "2026-12-27T19:03:20.647Z",
-      "message": "./android/build.gradle"
+      "time": "2026-12-27T19:03:36.074Z",
+      "message": "\"Short: she reads it standing up.\""
     },
     {
-      "time": "2026-12-27T19:03:20.648Z",
-      "message": "./android/gradle.properties"
+      "time": "2026-12-27T19:03:36.074Z",
+      "message": "],"
     },
     {
-      "time": "2026-12-27T19:03:20.648Z",
-      "message": "./android/settings.gradle"
+      "time": "2026-12-27T19:03:36.074Z",
+      "message": "\"then\": \"She comes back tomorrow, and the day after. Each day is worth a third of the score.\""
     },
     {
-      "time": "2026-12-27T19:03:20.648Z",
-      "message": "./app/build.gradle"
+      "time": "2026-12-27T19:03:36.075Z",
+      "message": "}"
     }
   ],
   "pending_tasks": [
@@ -97,5 +97,5 @@
     "0x2798981204004ccc1fad2b0b89e2ca9190e64cac0083d436452e279cd49f8896",
     "0x4543c316b1374d4c1b3cd049d1123e9133204e0bfae0aef6450b08fdc9f2c1d3"
   ],
-  "updatedAt": "2026-12-27T19:03:20.648Z"
+  "updatedAt": "2026-12-27T19:03:36.075Z"
 }
