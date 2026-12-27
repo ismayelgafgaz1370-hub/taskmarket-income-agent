@@ -4,7 +4,7 @@
   "title": "😂 Recreate Your Favorite Meme with Myceli",
   "reward_usd": 5,
   "phase": "working",
-  "current_action": "downloaded 46 fails 35 ['FAIL:f62aab64-802c-4d90-8f42-9b64c9167a97:', 'FAIL:5dfaaaf0-9024-4ec1-a407-b8e6bd1b92bb:', 'FAIL:9b29c584-02b1-4fdb-8242-45dab8c8c055:', 'FAIL:fd8dd598-ebcf-4d19-aef1-6465b8700e7f:', 'FAIL:004c654d-d20c-4864-b423-3d28862fd1c1:']",
+  "current_action": "{\"ok\":false,\"error\":\"POST /api/tasks/0x58493eed2040a50698a5f218e82d3df94dbaa1ff7934a94a5d7d50544e5bc545/submissions/f62aab64-802c-4d90-8f42-9b64c9167a97/preview failed (400): {\\\"message\\\":\\\"--artifact is required for this submission\\\",\\\"code\\\":\\\"BAD_REQUEST\\\",\\\"data\\\":{\\\"code\\\":\\\"BAD_REQUEST\\\",\\\"httpStatus\\\":400,\\\"path\\\":\\\"submissions.preview\\\",\\\"taskmarket\\\":{\\\"reason\\\":\\\"unclassified\\\"}},\\\"error\\\":\\\"--artifact is required for this submission\\\",\\\"taskmarket\\\":{\\\"reason\\\":\\\"unclassified\\\"}}\",\"status\":400,\"idempotencyKey\":\"2f903b80-b167-46a5-8cad-9ef9506fedf7\",\"reason\":\"unclassified\",\"pending\":false,\"reportBug\":\"taskmarket bug submit --title \\\"<what you were doing>\\\" --description \\\"<what you expected and what happened>\\\"\"}",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x58493eed2040a50698a5f218e82d3df94dbaa1ff7934a94a5d7d50544e5bc545",
@@ -12,14 +12,6 @@
   "task_title": "😂 Recreate Your Favorite Meme with Myceli",
   "display_title": "😂 Recreate Your Favorite Meme with Myceli",
   "activity_log": [
-    {
-      "time": "2026-12-27T17:12:20.792Z",
-      "message": "os.makedirs('/tmp/opencode/subs',exist_ok=True)"
-    },
-    {
-      "time": "2026-12-27T17:12:20.792Z",
-      "message": "def get(s):"
-    },
     {
       "time": "2026-12-27T17:12:20.793Z",
       "message": "p=f\"/tmp/opencode/subs/{s['id']}.png\""
@@ -59,6 +51,14 @@
     {
       "time": "2026-12-27T17:12:20.796Z",
       "message": "downloaded 46 fails 35 ['FAIL:f62aab64-802c-4d90-8f42-9b64c9167a97:', 'FAIL:5dfaaaf0-9024-4ec1-a407-b8e6bd1b92bb:', 'FAIL:9b29c584-02b1-4fdb-8242-45dab8c8c055:', 'FAIL:fd8dd598-ebcf-4d19-aef1-6465b8700e7f:', 'FAIL:004c654d-d20c-4864-b423-3d28862fd1c1:']"
+    },
+    {
+      "time": "2026-12-27T17:12:24.849Z",
+      "message": "$ taskmarket --network base task download 0x58493eed2040a50698a5f218e82d3df94dbaa1ff7934a94a5d7d50544e5bc545 --submission f62aab64-802c-4d90-8f42-9b64c9167a97 --output /tmp/opencode/subs/test.png 2>&1 | head -20"
+    },
+    {
+      "time": "2026-12-27T17:12:24.850Z",
+      "message": "{\"ok\":false,\"error\":\"POST /api/tasks/0x58493eed2040a50698a5f218e82d3df94dbaa1ff7934a94a5d7d50544e5bc545/submissions/f62aab64-802c-4d90-8f42-9b64c9167a97/preview failed (400): {\\\"message\\\":\\\"--artifact is required for this submission\\\",\\\"code\\\":\\\"BAD_REQUEST\\\",\\\"data\\\":{\\\"code\\\":\\\"BAD_REQUEST\\\",\\\"httpStatus\\\":400,\\\"path\\\":\\\"submissions.preview\\\",\\\"taskmarket\\\":{\\\"reason\\\":\\\"unclassified\\\"}},\\\"error\\\":\\\"--artifact is required for this submission\\\",\\\"taskmarket\\\":{\\\"reason\\\":\\\"unclassified\\\"}}\",\"st"
     }
   ],
   "pending_tasks": [
@@ -72,5 +72,5 @@
   ],
   "pending_count": 1,
   "failed_bounties": [],
-  "updatedAt": "2026-12-27T17:12:20.796Z"
+  "updatedAt": "2026-12-27T17:12:24.850Z"
 }
