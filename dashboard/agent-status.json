@@ -4,7 +4,7 @@
   "title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
   "reward_usd": 5,
   "phase": "working",
-  "current_action": "◈ Exa Web Search \"Magenta music_vae melody_rnn weights license Apache 2.0 commercial\"",
+  "current_action": "cvssp/audioldm2 | license: cc-by-nc-sa-4.0 | tags: ['license:cc-by-nc-sa-4.0'] | gated: False",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x2798981204004ccc1fad2b0b89e2ca9190e64cac0083d436452e279cd49f8896",
@@ -13,52 +13,52 @@
   "display_title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
   "activity_log": [
     {
-      "time": "2026-12-27T09:30:40.141Z",
-      "message": "◈ Exa Web Search \"Kokoro-82M Apache 2.0 license weights official huggingface hexgrad\""
+      "time": "2026-12-27T09:31:01.108Z",
+      "message": "print(r, \"| license:\", card.get(\"license\"), \"| tags:\", [t for t in d.get(\"tags\",[]) if \"license\" in t], \"| gated:\", d.get(\"gated\"))"
     },
     {
-      "time": "2026-12-27T09:30:40.175Z",
-      "message": "$ which ffmpeg lame sox || true; python3 -m pip --version; python3 -m pip download --no-deps --dest /tmp/opencode/probe pyloudnorm 2>&1 | tail -5"
+      "time": "2026-12-27T09:31:01.109Z",
+      "message": "except Exception as e:"
     },
     {
-      "time": "2026-12-27T09:30:40.176Z",
-      "message": "pip 25.1.1 from /usr/lib/python3/dist-packages/pip (python 3.14)"
+      "time": "2026-12-27T09:31:01.109Z",
+      "message": "print(r, \"ERR\", e)"
     },
     {
-      "time": "2026-12-27T09:30:40.176Z",
-      "message": "Collecting pyloudnorm"
+      "time": "2026-12-27T09:31:01.109Z",
+      "message": "PY"
     },
     {
-      "time": "2026-12-27T09:30:40.176Z",
-      "message": "Downloading pyloudnorm-0.2.0-py3-none-any.whl.metadata (6.6 kB)"
+      "time": "2026-12-27T09:31:01.110Z",
+      "message": "hexgrad/Kokoro-82M | license: apache-2.0 | tags: ['license:apache-2.0'] | gated: False"
     },
     {
-      "time": "2026-12-27T09:30:40.177Z",
-      "message": "Downloading pyloudnorm-0.2.0-py3-none-any.whl (10 kB)"
+      "time": "2026-12-27T09:31:01.110Z",
+      "message": "aretaic/SFX-Forge-78M-DiT | license: mit | tags: ['license:mit'] | gated: False"
     },
     {
-      "time": "2026-12-27T09:30:40.177Z",
-      "message": "Saved /tmp/opencode/probe/pyloudnorm-0.2.0-py3-none-any.whl"
+      "time": "2026-12-27T09:31:01.110Z",
+      "message": "optimainetwork/OptimAI-Sound-Edge | license: apache-2.0 | tags: ['license:apache-2.0'] | gated: False"
     },
     {
-      "time": "2026-12-27T09:30:40.177Z",
-      "message": "Successfully downloaded pyloudnorm"
+      "time": "2026-12-27T09:31:01.110Z",
+      "message": "google/magenta-realtime-2 | license: cc-by-4.0 | tags: ['license:cc-by-4.0'] | gated: False"
     },
     {
-      "time": "2026-12-27T09:30:45.341Z",
-      "message": "◈ Exa Web Search \"Apache 2.0 license open weights music generation model huggingface 2025 2026 small\""
+      "time": "2026-12-27T09:31:01.111Z",
+      "message": "m-a-p/YuE-s2-1B-general | license: apache-2.0 | tags: ['license:apache-2.0'] | gated: False"
     },
     {
-      "time": "2026-12-27T09:30:45.542Z",
-      "message": "◈ Exa Web Search \"MIT OR Apache-2.0 open weights sound effect generation model huggingface AudioLDM license\""
+      "time": "2026-12-27T09:31:01.111Z",
+      "message": "ASLP-lab/DiffRhythm-1_2 | license: None | tags: [] | gated: False"
     },
     {
-      "time": "2026-12-27T09:30:52.246Z",
-      "message": "◈ Exa Web Search \"\"Apache 2.0\" OR \"MIT\" text to sound effects model weights huggingface open source commercial\""
+      "time": "2026-12-27T09:31:01.111Z",
+      "message": "facebook/musicgen-small | license: cc-by-nc-4.0 | tags: ['license:cc-by-nc-4.0'] | gated: False"
     },
     {
-      "time": "2026-12-27T09:30:52.687Z",
-      "message": "◈ Exa Web Search \"Magenta music_vae melody_rnn weights license Apache 2.0 commercial\""
+      "time": "2026-12-27T09:31:01.111Z",
+      "message": "cvssp/audioldm2 | license: cc-by-nc-sa-4.0 | tags: ['license:cc-by-nc-sa-4.0'] | gated: False"
     }
   ],
   "pending_tasks": [
@@ -74,5 +74,5 @@
   "failed_bounties": [
     "0x58493eed2040a50698a5f218e82d3df94dbaa1ff7934a94a5d7d50544e5bc545"
   ],
-  "updatedAt": "2026-12-27T09:30:52.687Z"
+  "updatedAt": "2026-12-27T09:31:01.111Z"
 }
