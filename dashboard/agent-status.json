@@ -4,7 +4,7 @@
   "title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
   "reward_usd": 5,
   "phase": "working",
-  "current_action": "38 passed in 10.67s",
+  "current_action": "⏳ OpenCode هنوز در حال اجراست؛ 0 دقیقه از آخرین خروجی گذشته…",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x2798981204004ccc1fad2b0b89e2ca9190e64cac0083d436452e279cd49f8896",
@@ -13,52 +13,52 @@
   "display_title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
   "activity_log": [
     {
-      "time": "2026-12-27T09:47:53.578Z",
-      "message": "assert entry[\"sample_rate\"] == 48000"
+      "time": "2026-12-27T09:48:12.859Z",
+      "message": "-rw-r--r-- 1 runner runner    11358 Dec 27 09:32 LICENSE"
     },
     {
-      "time": "2026-12-27T09:47:53.579Z",
-      "message": "assert entry[\"license\"] == \"MIT\""
+      "time": "2026-12-27T09:48:12.862Z",
+      "message": "-rw-r--r-- 1 runner runner     1754 Dec 27 09:32 LICENSE-cmudict.txt"
     },
     {
-      "time": "2026-12-27T09:47:53.579Z",
-      "message": "assert entry[\"model\"][\"weight_license\"] == \"MIT\""
+      "time": "2026-12-27T09:48:12.862Z",
+      "message": "-rw-r--r-- 1 runner runner     1848 Dec 27 09:32 NOTICE.txt"
     },
     {
-      "time": "2026-12-27T09:47:53.579Z",
-      "message": "-assert entry[\"model_source\"].startswith(\"bundled:\")"
+      "time": "2026-12-27T09:48:12.862Z",
+      "message": "-rw-r--r-- 1 runner runner     4163 Dec 27 09:32 README.md"
     },
     {
-      "time": "2026-12-27T09:47:53.580Z",
-      "message": "+assert entry[\"model\"][\"model_source\"].startswith(\"bundled:\")"
+      "time": "2026-12-27T09:48:12.863Z",
+      "message": "drwxr-xr-x 2 runner runner     4096 Dec 27 09:36 __pycache__"
     },
     {
-      "time": "2026-12-27T09:47:53.580Z",
-      "message": "assert isinstance(entry[\"seed\"], int)"
+      "time": "2026-12-27T09:48:12.863Z",
+      "message": "-rw-r--r-- 1 runner runner  3618488 Dec 27 09:32 cmudict.dict"
     },
     {
-      "time": "2026-12-27T09:47:53.581Z",
-      "message": "assert entry[\"duration_seconds\"] > 0.5"
+      "time": "2026-12-27T09:48:12.863Z",
+      "message": "-rw-r--r-- 1 runner runner     4618 Dec 27 09:36 example.py"
     },
     {
-      "time": "2026-12-27T09:47:53.581Z",
-      "message": "assert abs(entry[\"loudness\"][\"loudness_after_lufs\"] + 14.0) <= 0.5"
+      "time": "2026-12-27T09:48:12.863Z",
+      "message": "-rw-r--r-- 1 runner runner 18261413 Dec 27 09:32 flow.onnx"
     },
     {
-      "time": "2026-12-27T09:47:53.581Z",
-      "message": "assert entry[\"loudness\"][\"loudness_before_lufs\"] > -120.0"
+      "time": "2026-12-27T09:48:12.864Z",
+      "message": "-rw-r--r-- 1 runner runner 17998580 Dec 27 09:32 sound.onnx"
     },
     {
-      "time": "2026-12-27T09:48:08.386Z",
-      "message": "$ python3 -m pytest -q"
+      "time": "2026-12-27T09:48:12.864Z",
+      "message": "-rw-r--r-- 1 runner runner  6831160 Dec 27 09:32 text.onnx"
     },
     {
-      "time": "2026-12-27T09:48:08.386Z",
-      "message": "......................................                                   [100%]"
+      "time": "2026-12-27T09:48:12.864Z",
+      "message": "-rw-r--r-- 1 runner runner      921 Dec 27 09:32 voice.json"
     },
     {
-      "time": "2026-12-27T09:48:08.386Z",
-      "message": "38 passed in 10.67s"
+      "time": "2026-12-27T09:48:15.223Z",
+      "message": "⏳ OpenCode هنوز در حال اجراست؛ 0 دقیقه از آخرین خروجی گذشته…"
     }
   ],
   "pending_tasks": [
@@ -74,5 +74,5 @@
   "failed_bounties": [
     "0x58493eed2040a50698a5f218e82d3df94dbaa1ff7934a94a5d7d50544e5bc545"
   ],
-  "updatedAt": "2026-12-27T09:48:08.386Z"
+  "updatedAt": "2026-12-27T09:48:15.223Z"
 }
