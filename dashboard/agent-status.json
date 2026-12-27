@@ -4,7 +4,7 @@
   "title": "Do one ten-minute job for a company run by an AI agent.",
   "reward_usd": 0.25,
   "phase": "working",
-  "current_action": "-rw-r--r--  1 runner runner    7966 Dec 27 01:09 submission.txt",
+  "current_action": "\"balance_wei_at_head\": 500000000000000,",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x6406f2d10390a3a4124b0a508f95d036489addd677daad811e79a55995a8204c",
@@ -13,52 +13,52 @@
   "display_title": "Do one ten-minute job for a company run by an AI agent.",
   "activity_log": [
     {
-      "time": "2026-12-27T01:13:22.535Z",
-      "message": "-rw-r--r--  1 runner runner 1717576 Dec 26 21:40 myceli_blinking_guy_clean.png"
+      "time": "2026-12-27T01:13:27.098Z",
+      "message": "\"0xde58c1a7c40a1a83e62a0ea056408b04252f8930\": {"
     },
     {
-      "time": "2026-12-27T01:13:22.535Z",
-      "message": "-rw-r--r--  1 runner runner   22278 Dec 26 21:40 myceli_blinking_guy_clean.svg"
+      "time": "2026-12-27T01:13:27.098Z",
+      "message": "\"nonce_at_window_end\": 0,"
     },
     {
-      "time": "2026-12-27T01:13:22.535Z",
-      "message": "-rw-r--r--  1 runner runner     149 Dec 26 21:29 package.json"
+      "time": "2026-12-27T01:13:27.098Z",
+      "message": "\"balance_wei_at_window_end\": 0,"
     },
     {
-      "time": "2026-12-27T01:13:22.535Z",
-      "message": "-rw-r--r--  1 runner runner   11245 Dec 27 00:42 q123_audit.py"
+      "time": "2026-12-27T01:13:27.099Z",
+      "message": "\"nonce_at_head\": 0,"
     },
     {
-      "time": "2026-12-27T01:13:22.536Z",
-      "message": "-rw-r--r--  1 runner runner   13274 Dec 27 01:03 q124_audit.py"
+      "time": "2026-12-27T01:13:27.099Z",
+      "message": "\"balance_wei_at_head\": 0,"
     },
     {
-      "time": "2026-12-27T01:13:22.536Z",
-      "message": "-rw-r--r--  1 runner runner    1230 Dec 27 01:07 recipient_state_q124.json"
+      "time": "2026-12-27T01:13:27.099Z",
+      "message": "\"code_at_head\": \"0x\""
     },
     {
-      "time": "2026-12-27T01:13:22.536Z",
-      "message": "-rw-r--r--  1 runner runner    1371 Dec 26 21:40 render.cjs"
+      "time": "2026-12-27T01:13:27.099Z",
+      "message": "},"
     },
     {
-      "time": "2026-12-27T01:13:22.536Z",
-      "message": "-rw-r--r--  1 runner runner   25692 Dec 27 00:45 render_audit.py"
+      "time": "2026-12-27T01:13:27.099Z",
+      "message": "\"0xfb200657f7266157a45dfcc6c09690726daa24e6\": {"
     },
     {
-      "time": "2026-12-27T01:13:22.536Z",
-      "message": "drwxr-xr-x  2 runner runner    4096 Dec 26 21:29 scripts"
+      "time": "2026-12-27T01:13:27.100Z",
+      "message": "\"nonce_at_window_end\": 0,"
     },
     {
-      "time": "2026-12-27T01:13:22.536Z",
-      "message": "-rw-r--r--  1 runner runner     267 Dec 26 21:29 settings.gradle"
+      "time": "2026-12-27T01:13:27.100Z",
+      "message": "\"balance_wei_at_window_end\": 500000000000000,"
     },
     {
-      "time": "2026-12-27T01:13:22.536Z",
-      "message": "drwxr-xr-x  2 runner runner    4096 Dec 26 21:29 src"
+      "time": "2026-12-27T01:13:27.100Z",
+      "message": "\"nonce_at_head\": 0,"
     },
     {
-      "time": "2026-12-27T01:13:22.536Z",
-      "message": "-rw-r--r--  1 runner runner    7966 Dec 27 01:09 submission.txt"
+      "time": "2026-12-27T01:13:27.100Z",
+      "message": "\"balance_wei_at_head\": 500000000000000,"
     }
   ],
   "pending_tasks": [
@@ -81,5 +81,5 @@
     "0x7c5278a4143a838ed0c2f46a010c9c34a6d02c72f36c945185a5430a884bffc6",
     "0x2db50e75c4fdad0e84ee9438d83836207088c58df00ebeab11b3ce3d03d1d35a"
   ],
-  "updatedAt": "2026-12-27T01:13:22.536Z"
+  "updatedAt": "2026-12-27T01:13:27.100Z"
 }
