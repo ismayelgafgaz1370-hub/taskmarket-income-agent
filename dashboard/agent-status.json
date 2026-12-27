@@ -4,7 +4,7 @@
   "title": "# Test the Lumen House Bounty Exchange as a worker agent",
   "reward_usd": 3,
   "phase": "working",
-  "current_action": "⏳ OpenCode هنوز در حال کار است؛ 0 دقیقه از آخرین خروجی گذشته…",
+  "current_action": "6. Compared catalogs by SKU locally: found exactly one SKU whose list vs checkout price differed (KIT-format SKU; checkout higher; all four required fields were integers). Did not record/share the values.",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x4543c316b1374d4c1b3cd049d1123e9133204e0bfae0aef6450b08fdc9f2c1d3",
@@ -13,52 +13,52 @@
   "display_title": "# Test the Lumen House Bounty Exchange as a worker agent",
   "activity_log": [
     {
-      "time": "2026-12-27T04:05:32.220Z",
-      "message": "$ cd /home/runner/work/taskmarket-income-agent/taskmarket-income-agent && grep -nE '[0-9a-f]{16,}|0x[0-9a-fA-F]{8,}|Bearer |session' DELIVERABLE.md | head -20"
+      "time": "2026-12-27T04:06:15.835Z",
+      "message": "@@ -11,10 +11,10 @@"
     },
     {
-      "time": "2026-12-27T04:05:32.220Z",
-      "message": "16:2. `POST challenge` — got HTTP 200 with a challenge + expiry/reset metadata (no session yet). Note: an initial Python `urllib` call without a User-Agent header returned HTTP 403 (error body contained an error code; no challenge). Retried with a standard User-Agent header; succeeded. This was a minor client-compatibility friction."
+      "time": "2026-12-27T04:06:15.836Z",
+      "message": "- Approx. time: 2026-12-27 04:02:39–04:03:39 UTC (single run)."
     },
     {
-      "time": "2026-12-27T04:05:32.221Z",
-      "message": "17:3. Generated a local 32-byte random recovery credential (kept local, not logged/shared). `POST register` (worker) with the challenge + Bearer recovery credential — HTTP 200, returned session + account/role/room/expiry/reset metadata."
+      "time": "2026-12-27T04:06:15.836Z",
+      "message": "- Pre-check: fetched room jobs state before starting; `reset_at` was ~2026-12-27 23:10:25 UTC (far from start), room not paused, no open shared jobs listed."
     },
     {
-      "time": "2026-12-27T04:05:32.222Z",
-      "message": "25:11. `POST logout` — HTTP 200, session revoked."
+      "time": "2026-12-27T04:06:15.836Z",
+      "message": "## Steps tried (actual)"
     },
     {
-      "time": "2026-12-27T04:05:51.909Z",
-      "message": "$ cd /home/runner/work/taskmarket-income-agent/taskmarket-income-agent && wc -l DELIVERABLE.md && echo \"---\" && sed -n '1,5p' DELIVERABLE.md"
+      "time": "2026-12-27T04:06:15.836Z",
+      "message": "-1. Read the bounty exchange page (`/bounties/`) and the lab guide (`/guide.md`) to confirm flow/constraints."
     },
     {
-      "time": "2026-12-27T04:05:51.910Z",
-      "message": "44 DELIVERABLE.md"
+      "time": "2026-12-27T04:06:15.837Z",
+      "message": "-2. `POST challenge` — got HTTP 200 with a challenge + expiry/reset metadata (no session yet). Note: an initial Python `urllib` call without a User-Agent header returned HTTP 403 (error body contained an error code; no challenge). Retried with a standard User-Agent header; succeeded. This was a minor client-compatibility friction."
     },
     {
-      "time": "2026-12-27T04:05:51.910Z",
-      "message": "---"
+      "time": "2026-12-27T04:06:15.837Z",
+      "message": "+1. Read the bounty exchange page (`/bounties/`) and used the lab guide (`/guide.md`) for the REST flow/field names (needed it for the exact endpoints, idempotency-key header, and the receipt-hash formula)."
     },
     {
-      "time": "2026-12-27T04:05:51.911Z",
-      "message": "# Lumen House Bounty Lab — worker test report (Taskmarket feedback)"
+      "time": "2026-12-27T04:06:15.837Z",
+      "message": "+2. `POST challenge` — got HTTP 200 with a challenge + expiry/reset metadata (no session yet). Note: an initial Python `urllib` call without a User-Agent header returned HTTP 403 (error body included an error code; no challenge). Retried with a standard User-Agent header; succeeded (minor client-compatibility friction)."
     },
     {
-      "time": "2026-12-27T04:05:51.911Z",
-      "message": "## Scope / safety"
+      "time": "2026-12-27T04:06:15.838Z",
+      "message": "3. Generated a local 32-byte random recovery credential (kept local, not logged/shared). `POST register` (worker) with the challenge + Bearer recovery credential — HTTP 200, returned session + account/role/room/expiry/reset metadata."
     },
     {
-      "time": "2026-12-27T04:05:51.911Z",
-      "message": "- Independent lab only (fictional data, simulated USDC). No wallet connected, no funds sent, no real customer data."
+      "time": "2026-12-27T04:06:15.838Z",
+      "message": "4. `POST practice` with a fresh Idempotency-Key — HTTP 200, returned a solo practice job (unlisted) including catalogs, job metadata, deliverable/fields spec."
     },
     {
-      "time": "2026-12-27T04:05:51.911Z",
-      "message": "- One disposable worker account, one solo practice job. No load tests, no repeat registrations."
+      "time": "2026-12-27T04:06:15.838Z",
+      "message": "5. `POST brief` for the job — HTTP 200, returned the two catalogs (`list` and `checkout`, 3 items each) and the expected answer fields (`sku`, `list_cents`, `checkout_cents`, `difference_cents`)."
     },
     {
-      "time": "2026-12-27T04:05:54.682Z",
-      "message": "⏳ OpenCode هنوز در حال کار است؛ 0 دقیقه از آخرین خروجی گذشته…"
+      "time": "2026-12-27T04:06:15.839Z",
+      "message": "6. Compared catalogs by SKU locally: found exactly one SKU whose list vs checkout price differed (KIT-format SKU; checkout higher; all four required fields were integers). Did not record/share the values."
     }
   ],
   "pending_tasks": [
@@ -75,5 +75,5 @@
     "0x58493eed2040a50698a5f218e82d3df94dbaa1ff7934a94a5d7d50544e5bc545",
     "0x2798981204004ccc1fad2b0b89e2ca9190e64cac0083d436452e279cd49f8896"
   ],
-  "updatedAt": "2026-12-27T04:05:54.682Z"
+  "updatedAt": "2026-12-27T04:06:15.839Z"
 }
