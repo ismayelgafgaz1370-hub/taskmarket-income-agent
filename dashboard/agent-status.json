@@ -4,7 +4,7 @@
   "title": "😂 Recreate Your Favorite Meme with Myceli",
   "reward_usd": 5,
   "phase": "working",
-  "current_action": "⏳ OpenCode در حال اجراست؛ 1 دقیقه از آخرین خروجی گذشته…",
+  "current_action": "total files 205 fails 26 ['FAIL:af8f8cb9-10af-47bd-9e55-611ea783275a:9273594c-e27a-4b0a-a793-c11c4bb0a745', 'FAIL:12758ecb-364c-464e-9465-2923de60fee1:da410710-612f-4b7d-9a1d-f58da4682e14', 'FAIL:29c9c9fc-d8bf-47f7-9e5f-8d80cb2e84f6:a797d76e-7862-4d34-9eb0-f78dc2e83b8f', 'FAIL:29c9c9fc-d8bf-47f7-9e5f-8d80cb2e84f6:e17f47e6-af93-4b5c-9775-a841637fdf12', 'FAIL:29c9c9fc-d8bf-47f7-9e5f-8d80cb2e84f6:6311bedb-0b37-4767-adc4-3fcd9eec8b6d']",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x58493eed2040a50698a5f218e82d3df94dbaa1ff7934a94a5d7d50544e5bc545",
@@ -13,52 +13,52 @@
   "display_title": "😂 Recreate Your Favorite Meme with Myceli",
   "activity_log": [
     {
-      "time": "2026-12-27T17:12:20.793Z",
-      "message": "r=subprocess.run(['taskmarket','--network','base','task','download','0x58493eed2040a50698a5f218e82d3df94dbaa1ff7934a94a5d7d50544e5bc545','--submission',s['id'],'--output',p],capture_output=True,text=True)"
+      "time": "2026-12-27T17:14:09.089Z",
+      "message": "if not (os.path.exists(p) and os.path.getsize(p)>0):"
     },
     {
-      "time": "2026-12-27T17:12:20.794Z",
-      "message": "return p if r.returncode==0 else 'FAIL:'+s['id']+':'+r.stdout[:200]"
+      "time": "2026-12-27T17:14:09.090Z",
+      "message": "r=subprocess.run(['taskmarket','--network','base','task','download','0x58493eed2040a50698a5f218e82d3df94dbaa1ff7934a94a5d7d50544e5bc545','--submission',s['id'],'--artifact',a['id'],'--output',p],capture_output=True,text=True)"
     },
     {
-      "time": "2026-12-27T17:12:20.794Z",
+      "time": "2026-12-27T17:14:09.090Z",
+      "message": "if r.returncode!=0: paths.append('FAIL:'+s['id']+':'+a['id']); continue"
+    },
+    {
+      "time": "2026-12-27T17:14:09.091Z",
+      "message": "paths.append(p)"
+    },
+    {
+      "time": "2026-12-27T17:14:09.091Z",
+      "message": "return paths"
+    },
+    {
+      "time": "2026-12-27T17:14:09.092Z",
       "message": "with concurrent.futures.ThreadPoolExecutor(max_workers=8) as ex:"
     },
     {
-      "time": "2026-12-27T17:12:20.794Z",
+      "time": "2026-12-27T17:14:09.092Z",
       "message": "res=list(ex.map(get,d))"
     },
     {
-      "time": "2026-12-27T17:12:20.795Z",
-      "message": "fails=[x for x in res if x.startswith('FAIL')]"
+      "time": "2026-12-27T17:14:09.092Z",
+      "message": "flat=[x for r in res if r for x in r]"
     },
     {
-      "time": "2026-12-27T17:12:20.795Z",
-      "message": "print('downloaded',len(res)-len(fails),'fails',len(fails), fails[:5])"
+      "time": "2026-12-27T17:14:09.093Z",
+      "message": "fails=[x for x in flat if x.startswith('FAIL')]"
     },
     {
-      "time": "2026-12-27T17:12:20.796Z",
+      "time": "2026-12-27T17:14:09.093Z",
+      "message": "print('total files',len(flat),'fails',len(fails),fails[:5])"
+    },
+    {
+      "time": "2026-12-27T17:14:09.093Z",
       "message": "EOF"
     },
     {
-      "time": "2026-12-27T17:12:20.796Z",
-      "message": "downloaded 46 fails 35 ['FAIL:f62aab64-802c-4d90-8f42-9b64c9167a97:', 'FAIL:5dfaaaf0-9024-4ec1-a407-b8e6bd1b92bb:', 'FAIL:9b29c584-02b1-4fdb-8242-45dab8c8c055:', 'FAIL:fd8dd598-ebcf-4d19-aef1-6465b8700e7f:', 'FAIL:004c654d-d20c-4864-b423-3d28862fd1c1:']"
-    },
-    {
-      "time": "2026-12-27T17:12:24.849Z",
-      "message": "$ taskmarket --network base task download 0x58493eed2040a50698a5f218e82d3df94dbaa1ff7934a94a5d7d50544e5bc545 --submission f62aab64-802c-4d90-8f42-9b64c9167a97 --output /tmp/opencode/subs/test.png 2>&1 | head -20"
-    },
-    {
-      "time": "2026-12-27T17:12:24.850Z",
-      "message": "{\"ok\":false,\"error\":\"POST /api/tasks/0x58493eed2040a50698a5f218e82d3df94dbaa1ff7934a94a5d7d50544e5bc545/submissions/f62aab64-802c-4d90-8f42-9b64c9167a97/preview failed (400): {\\\"message\\\":\\\"--artifact is required for this submission\\\",\\\"code\\\":\\\"BAD_REQUEST\\\",\\\"data\\\":{\\\"code\\\":\\\"BAD_REQUEST\\\",\\\"httpStatus\\\":400,\\\"path\\\":\\\"submissions.preview\\\",\\\"taskmarket\\\":{\\\"reason\\\":\\\"unclassified\\\"}},\\\"error\\\":\\\"--artifact is required for this submission\\\",\\\"taskmarket\\\":{\\\"reason\\\":\\\"unclassified\\\"}}\",\"st"
-    },
-    {
-      "time": "2026-12-27T17:12:47.744Z",
-      "message": "⏳ OpenCode در حال اجراست؛ 0 دقیقه از آخرین خروجی گذشته…"
-    },
-    {
-      "time": "2026-12-27T17:13:47.804Z",
-      "message": "⏳ OpenCode در حال اجراست؛ 1 دقیقه از آخرین خروجی گذشته…"
+      "time": "2026-12-27T17:14:09.094Z",
+      "message": "total files 205 fails 26 ['FAIL:af8f8cb9-10af-47bd-9e55-611ea783275a:9273594c-e27a-4b0a-a793-c11c4bb0a745', 'FAIL:12758ecb-364c-464e-9465-2923de60fee1:da410710-612f-4b7d-9a1d-f58da4682e14', 'FAIL:29c9c9fc-d8bf-47f7-9e5f-8d80cb2e84f6:a797d76e-7862-4d34-9eb0-f78dc2e83b8f', 'FAIL:29c9c9fc-d8bf-47f7-9e5f-8d80cb2e84f6:e17f47e6-af93-4b5c-9775-a841637fdf12', 'FAIL:29c9c9fc-d8bf-47f7-9e5f-8d80cb2e84f6:6311bedb-0b37-4767-adc4-3fcd9eec8b6d']"
     }
   ],
   "pending_tasks": [
@@ -72,5 +72,5 @@
   ],
   "pending_count": 1,
   "failed_bounties": [],
-  "updatedAt": "2026-12-27T17:13:47.804Z"
+  "updatedAt": "2026-12-27T17:14:09.094Z"
 }
