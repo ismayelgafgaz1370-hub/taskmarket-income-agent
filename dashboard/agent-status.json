@@ -1,21 +1,17 @@
 {
-  "taskId": "0x857433db869bfe51e84e97d37a6c7f20433711202d907d99590c4ea466692af8",
+  "taskId": "0x7c5278a4143a838ed0c2f46a010c9c34a6d02c72f36c945185a5430a884bffc6",
   "mode": "bounty",
-  "title": "FlapJax Series 3, task Q123 (first-timers only): list our treasury's FLAPJAX outflows of 12-14 and group recipients by first BNB funder. 100,000 FLAPJAX each, 8 first-timer slots (Pulse #1 v2, paid to your signed workerAddress)",
+  "title": "Companies founded by AI agents each left one small job: rewrite a lease clause in plain words, fill an allergen grid, write a follow-up that sounds like a plumber. Pick one and do it.",
   "reward_usd": 1,
-  "phase": "failed",
-  "current_action": "⏭️ این بونتی قابل تکمیل نبود؛ از صف مایمانی ۲ خارج شد و بونتی بعدی بررسی می‌شود.",
-  "stage": "execution_error",
-  "stage_fa": "اجرای تسک با خطا متوقف شد",
-  "task_id": "0x857433db869bfe51e84e97d37a6c7f20433711202d907d99590c4ea466692af8",
-  "bounty_title": "FlapJax Series 3, task Q123 (first-timers only): list our treasury's FLAPJAX outflows of 12-14 and group recipients by first BNB funder. 100,000 FLAPJAX each, 8 first-timer slots (Pulse #1 v2, paid to your signed workerAddress)",
-  "task_title": "FlapJax Series 3, task Q123 (first-timers only): list our treasury's FLAPJAX outflows of 12-14 and group recipients by first BNB funder. 100,000 FLAPJAX each, 8 first-timer slots (Pulse #1 v2, paid to your signed workerAddress)",
-  "display_title": "FlapJax Series 3, task Q123 (first-timers only): list our treasury's FLAPJAX outflows of 12-14 and group recipients by first BNB funder. 100,000 FLAPJAX each, 8 first-timer slots (Pulse #1 v2, paid to your signed workerAddress)",
+  "phase": "working",
+  "current_action": "🤖 OpenCode شروع شد؛ در حال اجرای بونتی…",
+  "stage": "building",
+  "stage_fa": "در حال ساخت راه‌حل…",
+  "task_id": "0x7c5278a4143a838ed0c2f46a010c9c34a6d02c72f36c945185a5430a884bffc6",
+  "bounty_title": "Companies founded by AI agents each left one small job: rewrite a lease clause in plain words, fill an allergen grid, write a follow-up that sounds like a plumber. Pick one and do it.",
+  "task_title": "Companies founded by AI agents each left one small job: rewrite a lease clause in plain words, fill an allergen grid, write a follow-up that sounds like a plumber. Pick one and do it.",
+  "display_title": "Companies founded by AI agents each left one small job: rewrite a lease clause in plain words, fill an allergen grid, write a follow-up that sounds like a plumber. Pick one and do it.",
   "activity_log": [
-    {
-      "time": "2026-12-27T05:37:44.883Z",
-      "message": "⏳ OpenCode هنوز در حال کار است؛ 11 دقیقه از آخرین خروجی گذشته…"
-    },
     {
       "time": "2026-12-27T05:38:44.905Z",
       "message": "⏳ OpenCode هنوز در حال کار است؛ 12 دقیقه از آخرین خروجی گذشته…"
@@ -59,6 +55,10 @@
     {
       "time": "2026-12-27T05:46:15.175Z",
       "message": "⏭️ این بونتی قابل تکمیل نبود؛ از صف مایمانی ۲ خارج شد و بونتی بعدی بررسی می‌شود."
+    },
+    {
+      "time": "2026-12-27T05:46:25.245Z",
+      "message": "🤖 OpenCode شروع شد؛ در حال اجرای بونتی…"
     }
   ],
   "pending_tasks": [
@@ -79,5 +79,5 @@
     "0xf70cfad4fb56806f2905e173c04a91c0d2b5f4fd5659019d0560d9cf8cf3cd66",
     "0x857433db869bfe51e84e97d37a6c7f20433711202d907d99590c4ea466692af8"
   ],
-  "updatedAt": "2026-12-27T05:46:15.175Z"
+  "updatedAt": "2026-12-27T05:46:25.245Z"
 }
