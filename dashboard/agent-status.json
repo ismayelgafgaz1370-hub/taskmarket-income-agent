@@ -4,7 +4,7 @@
   "title": "FlapJax Series 3, task Q122 (first-timers only): list our treasury's FLAPJAX outflows of 12-13 and group recipients by first BNB funder. 100,000 FLAPJAX each, 8 first-timer slots (Pulse #1 v2, paid to your signed workerAddress)",
   "reward_usd": 1,
   "phase": "working",
-  "current_action": "⏳ OpenCode هنوز در حال کار است؛ 0 دقیقه از آخرین خروجی گذشته…",
+  "current_action": "ok",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0xf70cfad4fb56806f2905e173c04a91c0d2b5f4fd5659019d0560d9cf8cf3cd66",
@@ -13,52 +13,52 @@
   "display_title": "FlapJax Series 3, task Q122 (first-timers only): list our treasury's FLAPJAX outflows of 12-13 and group recipients by first BNB funder. 100,000 FLAPJAX each, 8 first-timer slots (Pulse #1 v2, paid to your signed workerAddress)",
   "activity_log": [
     {
-      "time": "2026-12-27T04:18:55.369Z",
-      "message": "for tx in blk.get('transactions',[]):"
+      "time": "2026-12-27T04:20:05.665Z",
+      "message": "\"uncovered_tx_note\":\"First treasury FLAPJAX outflow on 2026-12-13 COT (20,000 FLAPJAX, block 139059943). Named as the uncovered receipt for this claim; verifiers should confirm it is not already covered by an earlier accepted claim on Q122.\","
     },
     {
-      "time": "2026-12-27T04:18:55.369Z",
-      "message": "to=(tx.get('to') or '').lower()"
+      "time": "2026-12-27T04:20:05.666Z",
+      "message": "\"reproduction\":{"
     },
     {
-      "time": "2026-12-27T04:18:55.369Z",
-      "message": "if to==addr.lower():"
+      "time": "2026-12-27T04:20:05.666Z",
+      "message": "\"rpcs_used\":[\"https://bsc-dataseed.bnbchain.org\",\"https://bsc-rpc.publicnode.com\",\"https://bsc-dataseed1.defibit.io\",\"https://bsc-mainnet.public.blastapi.io\",\"https://bsc.meowrpc.com\"],"
     },
     {
-      "time": "2026-12-27T04:18:55.370Z",
-      "message": "val=int(tx.get('value','0x0'),16)"
+      "time": "2026-12-27T04:20:05.667Z",
+      "message": "\"methods\":[\"eth_getBlockByNumber\",\"eth_getTransactionCount\",\"eth_getTransactionByHash\",\"eth_getTransactionReceipt\",\"eth_getBalance\",\"eth_getCode\"],"
     },
     {
-      "time": "2026-12-27T04:18:55.370Z",
-      "message": "print(\" TO_TREASURY tx from\",tx['from'],\"value\",val/10**18,\"hash\",tx['hash'])"
+      "time": "2026-12-27T04:20:05.667Z",
+      "message": "\"how\":\"1) Binary-search block boundaries for 2026-12-13 00:00:00..23:59:59 COT (UTC-5). 2) Read treasury nonce at block before first and at last block (delta=3). 3) Binary-search each nonce increment to locate the 3 outbound tx blocks. 4) Fetch each tx+receipt; keep only FLAPJAX Transfer logs from treasury. 5) For each recipient, binary-search first block with balance>0 and first block with nonce>0; also check code/balance/nonce at latest.\""
     },
     {
-      "time": "2026-12-27T04:18:55.370Z",
+      "time": "2026-12-27T04:20:05.668Z",
+      "message": "}"
+    },
+    {
+      "time": "2026-12-27T04:20:05.668Z",
+      "message": "}"
+    },
+    {
+      "time": "2026-12-27T04:20:05.669Z",
+      "message": "open('/tmp/opencode/audit.json','w').write(json.dumps(data,indent=2))"
+    },
+    {
+      "time": "2026-12-27T04:20:05.669Z",
+      "message": "print('ok')"
+    },
+    {
+      "time": "2026-12-27T04:20:05.670Z",
       "message": "PY"
     },
     {
-      "time": "2026-12-27T04:18:55.371Z",
-      "message": "python3 /tmp/opencode/treasury.py 2>&1 | tail -60"
+      "time": "2026-12-27T04:20:05.670Z",
+      "message": "python3 /tmp/opencode/make_audit.py"
     },
     {
-      "time": "2026-12-27T04:18:55.371Z",
-      "message": "first_balance_block 123473817"
-    },
-    {
-      "time": "2026-12-27T04:18:55.372Z",
-      "message": "ts 1790125426 2026-09-23 01:03:46 UTC 2026-09-22 20:03:46 COT"
-    },
-    {
-      "time": "2026-12-27T04:18:55.372Z",
-      "message": "INCOMING 0x5ba434b40be6cfc7033bf8d4545320fa609a4268 value 0.12638071 hash 0xe0f7aeeedd38558ba63a596b8eb6b73e53af63d6282fc3e370160f3b2109bfd0 block 123473817"
-    },
-    {
-      "time": "2026-12-27T04:18:55.372Z",
-      "message": "TO_TREASURY tx from 0x5ba434b40be6cfc7033bf8d4545320fa609a4268 value 0.12638071 hash 0xe0f7aeeedd38558ba63a596b8eb6b73e53af63d6282fc3e370160f3b2109bfd0"
-    },
-    {
-      "time": "2026-12-27T04:19:02.735Z",
-      "message": "⏳ OpenCode هنوز در حال کار است؛ 0 دقیقه از آخرین خروجی گذشته…"
+      "time": "2026-12-27T04:20:05.671Z",
+      "message": "ok"
     }
   ],
   "pending_tasks": [
@@ -77,5 +77,5 @@
     "0x4543c316b1374d4c1b3cd049d1123e9133204e0bfae0aef6450b08fdc9f2c1d3",
     "0xa431d6ed770a7f9f9238101ff1cef0cd51869e09ed83f02e94cf79cb0fbedea1"
   ],
-  "updatedAt": "2026-12-27T04:19:02.735Z"
+  "updatedAt": "2026-12-27T04:20:05.671Z"
 }
