@@ -4,7 +4,7 @@
   "title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
   "reward_usd": 5,
   "phase": "working",
-  "current_action": "impulse orig max 1.0 over max 1.0",
+  "current_action": "burst orig 2.6086 over 2.6086 db 0.0",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x2798981204004ccc1fad2b0b89e2ca9190e64cac0083d436452e279cd49f8896",
@@ -13,52 +13,52 @@
   "display_title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
   "activity_log": [
     {
-      "time": "2026-12-27T09:44:05.940Z",
-      "message": "import numpy as np"
+      "time": "2026-12-27T09:44:18.192Z",
+      "message": "sr=48000;t=np.arange(sr)/sr"
     },
     {
-      "time": "2026-12-27T09:44:05.940Z",
-      "message": "from local_audio_suite.audio import oversample, _sinc_kernel"
-    },
-    {
-      "time": "2026-12-27T09:44:05.941Z",
-      "message": "h=_sinc_kernel(4); print(\"kernel sum\",h.sum(),\"max\",h.max())"
-    },
-    {
-      "time": "2026-12-27T09:44:05.941Z",
+      "time": "2026-12-27T09:44:18.192Z",
       "message": "for name,x in [(\"const\",np.ones(1000)),(\"square\",np.concatenate([np.zeros(100),np.ones(200),np.zeros(100)])),"
     },
     {
-      "time": "2026-12-27T09:44:05.941Z",
-      "message": "(\"impulse\",np.concatenate([[1.0],np.zeros(999)]))]:"
+      "time": "2026-12-27T09:44:18.192Z",
+      "message": "(\"sine20k\",0.5*np.sin(2*np.pi*20000*t)),(\"noise\",np.random.default_rng(3).normal(0,0.1,sr)),"
     },
     {
-      "time": "2026-12-27T09:44:05.941Z",
-      "message": "y=oversample(x)"
+      "time": "2026-12-27T09:44:18.193Z",
+      "message": "(\"burst\",np.concatenate([np.random.default_rng(3).normal(0,0.785,200),np.random.default_rng(4).normal(0,0.005,sr*3-200)]))]:"
     },
     {
-      "time": "2026-12-27T09:44:05.942Z",
-      "message": "print(name,\"orig max\",x.max(),\"over max\",round(float(y.max()),4))"
+      "time": "2026-12-27T09:44:18.193Z",
+      "message": "y=upsample_padded(x)"
     },
     {
-      "time": "2026-12-27T09:44:05.942Z",
+      "time": "2026-12-27T09:44:18.193Z",
+      "message": "print(name,\"orig\",round(float(np.max(np.abs(x))),4),\"over\",round(float(np.max(np.abs(y))),4),\"db\",round(20*np.log10(np.max(np.abs(y))/np.max(np.abs(x))),2))"
+    },
+    {
+      "time": "2026-12-27T09:44:18.194Z",
       "message": "PY"
     },
     {
-      "time": "2026-12-27T09:44:05.942Z",
-      "message": "kernel sum 4.000000000000001 max 0.9999926856037851"
+      "time": "2026-12-27T09:44:18.194Z",
+      "message": "const orig 1.0 over 1.1368 db 1.11"
     },
     {
-      "time": "2026-12-27T09:44:05.943Z",
-      "message": "const orig max 1.0 over max 1.1359"
+      "time": "2026-12-27T09:44:18.195Z",
+      "message": "square orig 1.0 over 1.1374 db 1.12"
     },
     {
-      "time": "2026-12-27T09:44:05.943Z",
-      "message": "square orig max 1.0 over max 1.1359"
+      "time": "2026-12-27T09:44:18.195Z",
+      "message": "sine20k orig 0.5 over 0.536 db 0.6"
     },
     {
-      "time": "2026-12-27T09:44:05.943Z",
-      "message": "impulse orig max 1.0 over max 1.0"
+      "time": "2026-12-27T09:44:18.195Z",
+      "message": "noise orig 0.4037 over 0.4341 db 0.63"
+    },
+    {
+      "time": "2026-12-27T09:44:18.195Z",
+      "message": "burst orig 2.6086 over 2.6086 db 0.0"
     }
   ],
   "pending_tasks": [
@@ -74,5 +74,5 @@
   "failed_bounties": [
     "0x58493eed2040a50698a5f218e82d3df94dbaa1ff7934a94a5d7d50544e5bc545"
   ],
-  "updatedAt": "2026-12-27T09:44:05.943Z"
+  "updatedAt": "2026-12-27T09:44:18.195Z"
 }
