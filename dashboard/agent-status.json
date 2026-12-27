@@ -4,7 +4,7 @@
   "title": "😂 Recreate Your Favorite Meme with Myceli",
   "reward_usd": 5,
   "phase": "working",
-  "current_action": "_",
+  "current_action": "⏳ OpenCode در حال اجراست؛ 0 دقیقه از آخرین خروجی گذشته…",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x58493eed2040a50698a5f218e82d3df94dbaa1ff7934a94a5d7d50544e5bc545",
@@ -13,52 +13,52 @@
   "display_title": "😂 Recreate Your Favorite Meme with Myceli",
   "activity_log": [
     {
-      "time": "2026-12-27T17:10:39.498Z",
-      "message": "SGX_AESM_ADDR"
+      "time": "2026-12-27T17:10:43.086Z",
+      "message": "- name: Save worker state"
     },
     {
-      "time": "2026-12-27T17:10:39.499Z",
-      "message": "SHELL"
+      "time": "2026-12-27T17:10:43.086Z",
+      "message": "if: always()"
     },
     {
-      "time": "2026-12-27T17:10:39.500Z",
-      "message": "SHLVL"
+      "time": "2026-12-27T17:10:43.086Z",
+      "message": "run: |"
     },
     {
-      "time": "2026-12-27T17:10:39.500Z",
-      "message": "SWIFT_PATH"
+      "time": "2026-12-27T17:10:43.087Z",
+      "message": "git config user.name \"github-actions[bot]\""
     },
     {
-      "time": "2026-12-27T17:10:39.501Z",
-      "message": "SYSTEMD_EXEC_PID"
+      "time": "2026-12-27T17:10:43.087Z",
+      "message": "git config user.email \"41898282+github-actions[bot]@users.noreply.github.com\""
     },
     {
-      "time": "2026-12-27T17:10:39.501Z",
-      "message": "TASKMARKET_NETWORK"
+      "time": "2026-12-27T17:10:43.087Z",
+      "message": "if [ -f /tmp/maymani2-work/state.json ]; then"
     },
     {
-      "time": "2026-12-27T17:10:39.502Z",
-      "message": "USER"
+      "time": "2026-12-27T17:10:43.088Z",
+      "message": "cp /tmp/maymani2-work/state.json dashboard/agent-status.json"
     },
     {
-      "time": "2026-12-27T17:10:39.502Z",
-      "message": "USE_BAZEL_FALLBACK_VERSION"
+      "time": "2026-12-27T17:10:43.088Z",
+      "message": "fi"
     },
     {
-      "time": "2026-12-27T17:10:39.502Z",
-      "message": "VCPKG_INSTALLATION_ROOT"
+      "time": "2026-12-27T17:10:43.088Z",
+      "message": "git add dashboard/agent-status.json"
     },
     {
-      "time": "2026-12-27T17:10:39.503Z",
-      "message": "XDG_CONFIG_HOME"
+      "time": "2026-12-27T17:10:43.089Z",
+      "message": "git diff --cached --quiet || git commit -m \"agent: final worker state\""
     },
     {
-      "time": "2026-12-27T17:10:39.503Z",
-      "message": "XDG_RUNTIME_DIR"
+      "time": "2026-12-27T17:10:43.089Z",
+      "message": "git push origin HEAD:main || true"
     },
     {
-      "time": "2026-12-27T17:10:39.504Z",
-      "message": "_"
+      "time": "2026-12-27T17:10:47.699Z",
+      "message": "⏳ OpenCode در حال اجراست؛ 0 دقیقه از آخرین خروجی گذشته…"
     }
   ],
   "pending_tasks": [
@@ -72,5 +72,5 @@
   ],
   "pending_count": 1,
   "failed_bounties": [],
-  "updatedAt": "2026-12-27T17:10:39.504Z"
+  "updatedAt": "2026-12-27T17:10:47.699Z"
 }
