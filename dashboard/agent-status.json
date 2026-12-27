@@ -4,7 +4,7 @@
   "title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
   "reward_usd": 5,
   "phase": "working",
-  "current_action": "import numpy as np",
+  "current_action": "\"\"\"Integrated loudness (LUFS) per ITU-R BS.1770-4 with absolute + relative gates.\"\"\"",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x2798981204004ccc1fad2b0b89e2ca9190e64cac0083d436452e279cd49f8896",
@@ -13,52 +13,52 @@
   "display_title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
   "activity_log": [
     {
-      "time": "2026-12-27T09:42:53.247Z",
-      "message": "← Edit /home/runner/work/taskmarket-income-agent/taskmarket-income-agent/audio-suite/local_audio_suite/audio.py"
+      "time": "2026-12-27T09:42:59.295Z",
+      "message": "+    \"\"\"Oversampled peak approximation to ITU-R BS.1770-4 true peak.\"\"\""
     },
     {
-      "time": "2026-12-27T09:42:53.247Z",
-      "message": "Index: /home/runner/work/taskmarket-income-agent/taskmarket-income-agent/audio-suite/local_audio_suite/audio.py"
+      "time": "2026-12-27T09:42:59.295Z",
+      "message": "+    if np.asarray(audio).size == 0:"
     },
     {
-      "time": "2026-12-27T09:42:53.247Z",
-      "message": "==================================================================="
+      "time": "2026-12-27T09:42:59.295Z",
+      "message": "return -120.0"
     },
     {
-      "time": "2026-12-27T09:42:53.247Z",
-      "message": "--- /home/runner/work/taskmarket-income-agent/taskmarket-income-agent/audio-suite/local_audio_suite/audio.py"
+      "time": "2026-12-27T09:42:59.296Z",
+      "message": "-    peak = 0.0"
     },
     {
-      "time": "2026-12-27T09:42:53.248Z",
-      "message": "+++ /home/runner/work/taskmarket-income-agent/taskmarket-income-agent/audio-suite/local_audio_suite/audio.py"
+      "time": "2026-12-27T09:42:59.296Z",
+      "message": "-    for ch in range(x.shape[1]):"
     },
     {
-      "time": "2026-12-27T09:42:53.248Z",
-      "message": "@@ -10,8 +10,9 @@"
+      "time": "2026-12-27T09:42:59.296Z",
+      "message": "-        spec = np.fft.rfft(x[:, ch])"
     },
     {
-      "time": "2026-12-27T09:42:53.248Z",
-      "message": "import math"
+      "time": "2026-12-27T09:42:59.297Z",
+      "message": "-        over = np.fft.irfft(spec, n=len(x) * factor) * factor"
     },
     {
-      "time": "2026-12-27T09:42:53.248Z",
-      "message": "import wave"
+      "time": "2026-12-27T09:42:59.297Z",
+      "message": "-        peak = max(peak, float(np.max(np.abs(over))))"
     },
     {
-      "time": "2026-12-27T09:42:53.249Z",
-      "message": "from dataclasses import dataclass"
+      "time": "2026-12-27T09:42:59.297Z",
+      "message": "-    return 20.0 * math.log10(max(peak, 1e-12))"
     },
     {
-      "time": "2026-12-27T09:42:53.249Z",
-      "message": "+from functools import lru_cache"
+      "time": "2026-12-27T09:42:59.297Z",
+      "message": "+    return 20.0 * math.log10(max(float(np.max(np.abs(oversample(audio, factor)))), 1e-12))"
     },
     {
-      "time": "2026-12-27T09:42:53.249Z",
-      "message": "from pathlib import Path"
+      "time": "2026-12-27T09:42:59.298Z",
+      "message": "def measure_loudness(audio: np.ndarray, sr: int) -> Loudness:"
     },
     {
-      "time": "2026-12-27T09:42:53.249Z",
-      "message": "import numpy as np"
+      "time": "2026-12-27T09:42:59.298Z",
+      "message": "\"\"\"Integrated loudness (LUFS) per ITU-R BS.1770-4 with absolute + relative gates.\"\"\""
     }
   ],
   "pending_tasks": [
@@ -74,5 +74,5 @@
   "failed_bounties": [
     "0x58493eed2040a50698a5f218e82d3df94dbaa1ff7934a94a5d7d50544e5bc545"
   ],
-  "updatedAt": "2026-12-27T09:42:53.249Z"
+  "updatedAt": "2026-12-27T09:42:59.298Z"
 }
