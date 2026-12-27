@@ -4,7 +4,7 @@
   "title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
   "reward_usd": 5,
   "phase": "working",
-  "current_action": "print(json.dumps(measure(), indent=2))",
+  "current_action": "......................                                                   [100%]",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x2798981204004ccc1fad2b0b89e2ca9190e64cac0083d436452e279cd49f8896",
@@ -12,38 +12,6 @@
   "task_title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
   "display_title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
   "activity_log": [
-    {
-      "time": "2026-12-27T03:55:50.669Z",
-      "message": "td=Path(td)"
-    },
-    {
-      "time": "2026-12-27T03:55:50.669Z",
-      "message": "for name, fn, batch, model in ["
-    },
-    {
-      "time": "2026-12-27T03:55:50.669Z",
-      "message": "(\"tts\", run_tts_batch, \"samples/inputs/tts_batch.json\", \"mock-tts\"),"
-    },
-    {
-      "time": "2026-12-27T03:55:50.669Z",
-      "message": "(\"music\", run_music_batch, \"samples/inputs/music_batch.json\", \"mock-music\"),"
-    },
-    {
-      "time": "2026-12-27T03:55:50.670Z",
-      "message": "(\"sfx\", run_sfx_batch, \"samples/inputs/sfx_batch.json\", \"mock-sfx\"),"
-    },
-    {
-      "time": "2026-12-27T03:55:50.670Z",
-      "message": "]:"
-    },
-    {
-      "time": "2026-12-27T03:55:50.670Z",
-      "message": "t0=time.perf_counter(); r=fn(batch, td/name, model_name=model, seed=42); wall=time.perf_counter()-t0"
-    },
-    {
-      "time": "2026-12-27T03:55:50.671Z",
-      "message": "dur=sum(x.duration_seconds for x in r)"
-    },
     {
       "time": "2026-12-27T03:55:50.671Z",
       "message": "rows.append({\"pipeline\":name,\"model\":model,\"audio_seconds\":round(dur,3),\"wall_seconds\":round(wall,4),\"seconds_per_min_audio\":round(wall/dur*60,4)})"
@@ -59,6 +27,38 @@
     {
       "time": "2026-12-27T03:55:50.672Z",
       "message": "print(json.dumps(measure(), indent=2))"
+    },
+    {
+      "time": "2026-12-27T03:56:06.704Z",
+      "message": "$ cd /home/runner/work/taskmarket-income-agent/taskmarket-income-agent && echo \"progress: packaging clean submission zip\" && rm -f local-audio-suite-submission.zip && zip -r local-audio-suite-submission.zip audio_suite -x \"*/__pycache__/*\" \"*/.pytest_cache/*\" \"*/.venv/*\" \"*/venv/*\" \"*/local_audio_suite.egg-info/*\" \"*.pyc\" >/tmp/zip.log && tail -2 /tmp/zip.log"
+    },
+    {
+      "time": "2026-12-27T03:56:06.705Z",
+      "message": "progress: packaging clean submission zip"
+    },
+    {
+      "time": "2026-12-27T03:56:06.706Z",
+      "message": "adding: audio_suite/samples/outputs/tts/hello.wav (deflated 15%)"
+    },
+    {
+      "time": "2026-12-27T03:56:06.706Z",
+      "message": "adding: audio_suite/LICENSE (deflated 41%)"
+    },
+    {
+      "time": "2026-12-27T03:56:08.648Z",
+      "message": "⏳ OpenCode هنوز در حال کار است؛ 0 دقیقه از آخرین خروجی گذشته…"
+    },
+    {
+      "time": "2026-12-27T03:56:09.095Z",
+      "message": "$ cd /home/runner/work/taskmarket-income-agent/taskmarket-income-agent && echo \"progress: verifying tests pass offline\" && cd audio_suite && PYTHONPATH=src python -m pytest -q 2>&1 | tail -5"
+    },
+    {
+      "time": "2026-12-27T03:56:09.095Z",
+      "message": "progress: verifying tests pass offline"
+    },
+    {
+      "time": "2026-12-27T03:56:09.096Z",
+      "message": "......................                                                   [100%]"
     }
   ],
   "pending_tasks": [
@@ -74,5 +74,5 @@
   "failed_bounties": [
     "0x58493eed2040a50698a5f218e82d3df94dbaa1ff7934a94a5d7d50544e5bc545"
   ],
-  "updatedAt": "2026-12-27T03:55:50.672Z"
+  "updatedAt": "2026-12-27T03:56:09.096Z"
 }
