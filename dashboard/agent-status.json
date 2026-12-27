@@ -4,7 +4,7 @@
   "title": "FlapJax Series 3, task Q122 (first-timers only): list our treasury's FLAPJAX outflows of 12-13 and group recipients by first BNB funder. 100,000 FLAPJAX each, 8 first-timer slots (Pulse #1 v2, paid to your signed workerAddress)",
   "reward_usd": 1,
   "phase": "working",
-  "current_action": "requests.exceptions.JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
+  "current_action": "RuntimeError: ('eth_getBlockByNumber', ['0x846c050', False], None)",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0xf70cfad4fb56806f2905e173c04a91c0d2b5f4fd5659019d0560d9cf8cf3cd66",
@@ -13,52 +13,52 @@
   "display_title": "FlapJax Series 3, task Q122 (first-timers only): list our treasury's FLAPJAX outflows of 12-13 and group recipients by first BNB funder. 100,000 FLAPJAX each, 8 first-timer slots (Pulse #1 v2, paid to your signed workerAddress)",
   "activity_log": [
     {
-      "time": "2026-12-27T19:23:39.520Z",
+      "time": "2026-12-27T19:24:00.450Z",
       "message": "return self.__get_result()"
     },
     {
-      "time": "2026-12-27T19:23:39.520Z",
+      "time": "2026-12-27T19:24:00.450Z",
       "message": "~~~~~~~~~~~~~~~~~^^"
     },
     {
-      "time": "2026-12-27T19:23:39.521Z",
+      "time": "2026-12-27T19:24:00.450Z",
       "message": "File \"/usr/lib/python3.14/concurrent/futures/_base.py\", line 395, in __get_result"
     },
     {
-      "time": "2026-12-27T19:23:39.521Z",
+      "time": "2026-12-27T19:24:00.451Z",
       "message": "raise self._exception"
     },
     {
-      "time": "2026-12-27T19:23:39.522Z",
+      "time": "2026-12-27T19:24:00.451Z",
       "message": "File \"/usr/lib/python3.14/concurrent/futures/thread.py\", line 86, in run"
     },
     {
-      "time": "2026-12-27T19:23:39.522Z",
+      "time": "2026-12-27T19:24:00.451Z",
       "message": "result = ctx.run(self.task)"
     },
     {
-      "time": "2026-12-27T19:23:39.523Z",
+      "time": "2026-12-27T19:24:00.452Z",
       "message": "File \"/usr/lib/python3.14/concurrent/futures/thread.py\", line 73, in run"
     },
     {
-      "time": "2026-12-27T19:23:39.523Z",
+      "time": "2026-12-27T19:24:00.452Z",
       "message": "return fn(*args, **kwargs)"
     },
     {
-      "time": "2026-12-27T19:23:39.524Z",
-      "message": "File \"<stdin>\", line 7, in h"
+      "time": "2026-12-27T19:24:00.452Z",
+      "message": "File \"<stdin>\", line 4, in h"
     },
     {
-      "time": "2026-12-27T19:23:39.524Z",
-      "message": "File \"/usr/lib/python3/dist-packages/requests/models.py\", line 980, in json"
+      "time": "2026-12-27T19:24:00.453Z",
+      "message": "File \"/tmp/opencode/q122/rpc.py\", line 41, in rpc"
     },
     {
-      "time": "2026-12-27T19:23:39.525Z",
-      "message": "raise RequestsJSONDecodeError(e.msg, e.doc, e.pos)"
+      "time": "2026-12-27T19:24:00.453Z",
+      "message": "raise RuntimeError((method,params,last))"
     },
     {
-      "time": "2026-12-27T19:23:39.525Z",
-      "message": "requests.exceptions.JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+      "time": "2026-12-27T19:24:00.453Z",
+      "message": "RuntimeError: ('eth_getBlockByNumber', ['0x846c050', False], None)"
     }
   ],
   "pending_tasks": [
@@ -105,5 +105,5 @@
     "0x4543c316b1374d4c1b3cd049d1123e9133204e0bfae0aef6450b08fdc9f2c1d3",
     "0xa431d6ed770a7f9f9238101ff1cef0cd51869e09ed83f02e94cf79cb0fbedea1"
   ],
-  "updatedAt": "2026-12-27T19:23:39.525Z"
+  "updatedAt": "2026-12-27T19:24:00.453Z"
 }
