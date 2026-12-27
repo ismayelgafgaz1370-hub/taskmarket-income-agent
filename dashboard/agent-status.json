@@ -4,7 +4,7 @@
   "title": "FlapJax Series 3, task Q122 (first-timers only): list our treasury's FLAPJAX outflows of 12-13 and group recipients by first BNB funder. 100,000 FLAPJAX each, 8 first-timer slots (Pulse #1 v2, paid to your signed workerAddress)",
   "reward_usd": 1,
   "phase": "working",
-  "current_action": "0x7C34E9e21eE28A49Ff0b84B61774119E6633359f code_len 2 is_contract False",
+  "current_action": "TypeError: int() can't convert non-string with explicit base",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0xf70cfad4fb56806f2905e173c04a91c0d2b5f4fd5659019d0560d9cf8cf3cd66",
@@ -13,52 +13,52 @@
   "display_title": "FlapJax Series 3, task Q122 (first-timers only): list our treasury's FLAPJAX outflows of 12-13 and group recipients by first BNB funder. 100,000 FLAPJAX each, 8 first-timer slots (Pulse #1 v2, paid to your signed workerAddress)",
   "activity_log": [
     {
-      "time": "2026-12-27T04:17:33.083Z",
-      "message": "with urllib.request.urlopen(req,timeout=30) as r:"
+      "time": "2026-12-27T04:17:49.619Z",
+      "message": "# check around transfer blocks"
     },
     {
-      "time": "2026-12-27T04:17:33.084Z",
-      "message": "d=json.loads(r.read())"
+      "time": "2026-12-27T04:17:49.620Z",
+      "message": "for addr, blk in [(\"0x9e4288e21be2cb9e53786c2538d90690309e0323\",139059943),(\"0x97cd18b8bbb629b17675d868259ea84c0a2a5a9c\",139202888)]:"
     },
     {
-      "time": "2026-12-27T04:17:33.084Z",
-      "message": "return d['result']"
+      "time": "2026-12-27T04:17:49.620Z",
+      "message": "for b in [blk-1, blk, blk+1, 139238048, 'latest']:"
     },
     {
-      "time": "2026-12-27T04:17:33.085Z",
-      "message": "except: pass"
+      "time": "2026-12-27T04:17:49.621Z",
+      "message": "bal=int(rpc('eth_getBalance',[addr, hex(b) if isinstance(b,int) else b]),16)"
     },
     {
-      "time": "2026-12-27T04:17:33.085Z",
-      "message": "for addr in [\"0x9e4288e21be2cb9e53786c2538d90690309e0323\",\"0x97cd18b8bbb629b17675d868259ea84c0a2a5a9c\",\"0x7C34E9e21eE28A49Ff0b84B61774119E6633359f\"]:"
+      "time": "2026-12-27T04:17:49.621Z",
+      "message": "nonce=int(rpc('eth_getTransactionCount',[addr, hex(b) if isinstance(b,int) else b]),16)"
     },
     {
-      "time": "2026-12-27T04:17:33.086Z",
-      "message": "code=rpc('eth_getCode',[addr,'latest'])"
+      "time": "2026-12-27T04:17:49.622Z",
+      "message": "print(addr[:10], b, 'bal', bal, 'nonce', nonce)"
     },
     {
-      "time": "2026-12-27T04:17:33.086Z",
-      "message": "print(addr, 'code_len', len(code), 'is_contract', code != '0x')"
-    },
-    {
-      "time": "2026-12-27T04:17:33.086Z",
+      "time": "2026-12-27T04:17:49.622Z",
       "message": "PY"
     },
     {
-      "time": "2026-12-27T04:17:33.087Z",
-      "message": "python3 /tmp/opencode/check_code.py"
+      "time": "2026-12-27T04:17:49.622Z",
+      "message": "python3 /tmp/opencode/check2.py"
     },
     {
-      "time": "2026-12-27T04:17:33.087Z",
-      "message": "0x9e4288e21be2cb9e53786c2538d90690309e0323 code_len 2 is_contract False"
+      "time": "2026-12-27T04:17:49.623Z",
+      "message": "Traceback (most recent call last):"
     },
     {
-      "time": "2026-12-27T04:17:33.087Z",
-      "message": "0x97cd18b8bbb629b17675d868259ea84c0a2a5a9c code_len 2 is_contract False"
+      "time": "2026-12-27T04:17:49.623Z",
+      "message": "File \"/tmp/opencode/check2.py\", line 16, in <module>"
     },
     {
-      "time": "2026-12-27T04:17:33.088Z",
-      "message": "0x7C34E9e21eE28A49Ff0b84B61774119E6633359f code_len 2 is_contract False"
+      "time": "2026-12-27T04:17:49.624Z",
+      "message": "bal=int(rpc('eth_getBalance',[addr, hex(b) if isinstance(b,int) else b]),16)"
+    },
+    {
+      "time": "2026-12-27T04:17:49.624Z",
+      "message": "TypeError: int() can't convert non-string with explicit base"
     }
   ],
   "pending_tasks": [
@@ -77,5 +77,5 @@
     "0x4543c316b1374d4c1b3cd049d1123e9133204e0bfae0aef6450b08fdc9f2c1d3",
     "0xa431d6ed770a7f9f9238101ff1cef0cd51869e09ed83f02e94cf79cb0fbedea1"
   ],
-  "updatedAt": "2026-12-27T04:17:33.088Z"
+  "updatedAt": "2026-12-27T04:17:49.624Z"
 }
