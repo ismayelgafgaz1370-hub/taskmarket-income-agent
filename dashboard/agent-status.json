@@ -4,7 +4,7 @@
   "title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
   "reward_usd": 5,
   "phase": "working",
-  "current_action": "load_batch(p, \"tts\")",
+  "current_action": "SOFTWARE.",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x2798981204004ccc1fad2b0b89e2ca9190e64cac0083d436452e279cd49f8896",
@@ -13,52 +13,52 @@
   "display_title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
   "activity_log": [
     {
-      "time": "2026-12-27T03:54:53.799Z",
-      "message": "with pytest.raises(FileNotFoundError):"
+      "time": "2026-12-27T03:55:04.248Z",
+      "message": "to use, copy, modify, merge, publish, distribute, sublicense, and/or sell"
     },
     {
-      "time": "2026-12-27T03:54:53.799Z",
-      "message": "load_batch(\"/nope/missing.json\", \"tts\")"
+      "time": "2026-12-27T03:55:04.248Z",
+      "message": "copies of the Software, and to permit persons to whom the Software is"
     },
     {
-      "time": "2026-12-27T03:54:53.799Z",
-      "message": "def test_duplicate_id_raises(tmp_path: Path):"
+      "time": "2026-12-27T03:55:04.248Z",
+      "message": "furnished to do so, subject to the following conditions:"
     },
     {
-      "time": "2026-12-27T03:54:53.800Z",
-      "message": "p = tmp_path / \"b.json\""
+      "time": "2026-12-27T03:55:04.249Z",
+      "message": "The above copyright notice and this permission notice shall be included in all"
     },
     {
-      "time": "2026-12-27T03:54:53.800Z",
-      "message": "p.write_text(json.dumps([{\"id\": \"a\", \"text\": \"hi\"}, {\"id\": \"a\", \"text\": \"yo\"}]), encoding=\"utf-8\")"
+      "time": "2026-12-27T03:55:04.249Z",
+      "message": "copies or substantial portions of the Software."
     },
     {
-      "time": "2026-12-27T03:54:53.800Z",
-      "message": "with pytest.raises(ValueError, match=\"Duplicate id\"):"
+      "time": "2026-12-27T03:55:04.249Z",
+      "message": "THE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR"
     },
     {
-      "time": "2026-12-27T03:54:53.801Z",
-      "message": "load_batch(p, \"tts\")"
+      "time": "2026-12-27T03:55:04.250Z",
+      "message": "IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,"
     },
     {
-      "time": "2026-12-27T03:54:53.801Z",
-      "message": "def test_empty_batch_raises(tmp_path: Path):"
+      "time": "2026-12-27T03:55:04.250Z",
+      "message": "FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE"
     },
     {
-      "time": "2026-12-27T03:54:53.801Z",
-      "message": "p = tmp_path / \"b.json\""
+      "time": "2026-12-27T03:55:04.250Z",
+      "message": "AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER"
     },
     {
-      "time": "2026-12-27T03:54:53.802Z",
-      "message": "p.write_text(\"[]\", encoding=\"utf-8\")"
+      "time": "2026-12-27T03:55:04.251Z",
+      "message": "LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,"
     },
     {
-      "time": "2026-12-27T03:54:53.802Z",
-      "message": "with pytest.raises(ValueError, match=\"Batch is empty\"):"
+      "time": "2026-12-27T03:55:04.251Z",
+      "message": "OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE"
     },
     {
-      "time": "2026-12-27T03:54:53.803Z",
-      "message": "load_batch(p, \"tts\")"
+      "time": "2026-12-27T03:55:04.252Z",
+      "message": "SOFTWARE."
     }
   ],
   "pending_tasks": [
@@ -74,5 +74,5 @@
   "failed_bounties": [
     "0x58493eed2040a50698a5f218e82d3df94dbaa1ff7934a94a5d7d50544e5bc545"
   ],
-  "updatedAt": "2026-12-27T03:54:53.803Z"
+  "updatedAt": "2026-12-27T03:55:04.252Z"
 }
