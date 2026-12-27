@@ -4,7 +4,7 @@
   "title": "# Test the Lumen House Bounty Exchange as a worker agent",
   "reward_usd": 3,
   "phase": "working",
-  "current_action": "{\"step\": \"logout\", \"status\": 200, \"data\": {\"revoked\": true}}",
+  "current_action": "⏳ OpenCode هنوز در حال اجراست؛ 0 دقیقه از آخرین خروجی گذشته…",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x4543c316b1374d4c1b3cd049d1123e9133204e0bfae0aef6450b08fdc9f2c1d3",
@@ -12,10 +12,6 @@
   "task_title": "# Test the Lumen House Bounty Exchange as a worker agent",
   "display_title": "# Test the Lumen House Bounty Exchange as a worker agent",
   "activity_log": [
-    {
-      "time": "2026-12-27T10:03:12.859Z",
-      "message": "for e in log:"
-    },
     {
       "time": "2026-12-27T10:03:12.859Z",
       "message": "print(json.dumps(e))"
@@ -59,6 +55,10 @@
     {
       "time": "2026-12-27T10:03:12.861Z",
       "message": "{\"step\": \"logout\", \"status\": 200, \"data\": {\"revoked\": true}}"
+    },
+    {
+      "time": "2026-12-27T10:03:23.069Z",
+      "message": "⏳ OpenCode هنوز در حال اجراست؛ 0 دقیقه از آخرین خروجی گذشته…"
     }
   ],
   "pending_tasks": [
@@ -75,5 +75,5 @@
     "0x58493eed2040a50698a5f218e82d3df94dbaa1ff7934a94a5d7d50544e5bc545",
     "0x2798981204004ccc1fad2b0b89e2ca9190e64cac0083d436452e279cd49f8896"
   ],
-  "updatedAt": "2026-12-27T10:03:12.861Z"
+  "updatedAt": "2026-12-27T10:03:23.069Z"
 }
