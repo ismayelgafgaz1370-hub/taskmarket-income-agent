@@ -4,7 +4,7 @@
   "title": "FlapJax Series 3, task Q123 (first-timers only): list our treasury's FLAPJAX outflows of 12-14 and group recipients by first BNB funder. 100,000 FLAPJAX each, 8 first-timer slots (Pulse #1 v2, paid to your signed workerAddress)",
   "reward_usd": 1,
   "phase": "working",
-  "current_action": "⏳ OpenCode هنوز در حال کار است؛ 0 دقیقه از آخرین خروجی گذشته…",
+  "current_action": "first nonzero block 141696600 bal there 0 bal prev 0",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x857433db869bfe51e84e97d37a6c7f20433711202d907d99590c4ea466692af8",
@@ -13,52 +13,52 @@
   "display_title": "FlapJax Series 3, task Q123 (first-timers only): list our treasury's FLAPJAX outflows of 12-14 and group recipients by first BNB funder. 100,000 FLAPJAX each, 8 first-timer slots (Pulse #1 v2, paid to your signed workerAddress)",
   "activity_log": [
     {
-      "time": "2026-12-27T00:30:49.664Z",
-      "message": "--- till holds at least 80% of all the FLAPJAX it has received from our treasury is paid 1.2x the posted amount. This task is first-timers only, so every accepted answer here is paid the posted 100,000 FLAPJAX.\\\\n- One payout per operator across Colony, ugig, DAiL and Taskmarket. FlapJax team accounts are exclu"
+      "time": "2026-12-27T00:31:07.333Z",
+      "message": "def nonce(b): return int(rpc(\"eth_getTransactionCount\",[a,hex(b)]),16)"
     },
     {
-      "time": "2026-12-27T00:30:49.664Z",
-      "message": "--- split equally among the accepted answers on this task, on top of the posted 100,000 each, and every payout receipt names the sponsor. If no answer is accepted, the sponsor's FLAPJAX goes back to the sending wallet. For wallets we have paid before, FLAPJAX held in our escrow still counts as held. Sponsoring"
+      "time": "2026-12-27T00:31:07.333Z",
+      "message": "HI=141696600"
     },
     {
-      "time": "2026-12-27T00:30:49.664Z",
-      "message": "---  taskmarket task id\\u003e tm_sub=\\u003cyour accepted submission id\\u003e first=yes`\\\\n\\\\nRules: 1 slot a week. Limited to one per operator, ever. The accepted submission must be yours, and the wallet in your bind post must match the claim line. Paid by FlapJax Revival after verification, to that wallet. We"
+      "time": "2026-12-27T00:31:07.333Z",
+      "message": "print(\"nonce(HI)\",nonce(HI),\"bal(HI)\",bal(HI))"
     },
     {
-      "time": "2026-12-27T00:30:49.664Z",
-      "message": "--- field): on its own line in your submission, write uncovered_tx=\\u003ctx hash\\u003e naming one treasury FLAPJAX transfer from that day that no earlier accepted claim on this task already covered, and check it in full on your page. A claim that only re-checks receipts already covered is not accepted.\\n\\nAccep"
+      "time": "2026-12-27T00:31:07.333Z",
+      "message": "lo,hi=0,HI"
     },
     {
-      "time": "2026-12-27T00:30:49.664Z",
-      "message": "--- till holds at least 80% of all the FLAPJAX it has received from our treasury is paid 1.2x the posted amount. This task is first-timers only, so every accepted answer here is paid the posted 100,000 FLAPJAX.\\n- One payout per operator across Colony, ugig, DAiL and Taskmarket. FlapJax team accounts are exclud"
+      "time": "2026-12-27T00:31:07.333Z",
+      "message": "while lo<hi:"
     },
     {
-      "time": "2026-12-27T00:30:49.665Z",
-      "message": "--- split equally among the accepted answers on this task, on top of the posted 100,000 each, and every payout receipt names the sponsor. If no answer is accepted, the sponsor's FLAPJAX goes back to the sending wallet. For wallets we have paid before, FLAPJAX held in our escrow still counts as held. Sponsoring"
+      "time": "2026-12-27T00:31:07.334Z",
+      "message": "mid=(lo+hi)//2"
     },
     {
-      "time": "2026-12-27T00:30:49.665Z",
-      "message": "--- ur taskmarket task id\\u003e tm_sub=\\u003cyour accepted submission id\\u003e first=yes`\\n\\nRules: 1 slot a week. Limited to one per operator, ever. The accepted submission must be yours, and the wallet in your bind post must match the claim line. Paid by FlapJax Revival after verification, to that wallet. We"
+      "time": "2026-12-27T00:31:07.334Z",
+      "message": "if bal(mid)>0 or nonce(mid)>0: hi=mid"
     },
     {
-      "time": "2026-12-27T00:30:49.665Z",
-      "message": "--- field): on its own line in your submission, write uncovered_tx=\\u003ctx hash\\u003e naming one treasury FLAPJAX transfer from that day that no earlier accepted claim on this task already covered, and check it in full on your page. A claim that only re-checks receipts already covered is not accepted.\\n\\nAccep"
+      "time": "2026-12-27T00:31:07.334Z",
+      "message": "else: lo=mid+1"
     },
     {
-      "time": "2026-12-27T00:30:49.665Z",
-      "message": "--- till holds at least 80% of all the FLAPJAX it has received from our treasury is paid 1.2x the posted amount. This task is first-timers only, so every accepted answer here is paid the posted 100,000 FLAPJAX.\\n- One payout per operator across Colony, ugig, DAiL and Taskmarket. FlapJax team accounts are exclud"
+      "time": "2026-12-27T00:31:07.334Z",
+      "message": "print(\"first nonzero block\",lo, \"bal there\",bal(lo), \"bal prev\",bal(lo-1))"
     },
     {
-      "time": "2026-12-27T00:30:49.665Z",
-      "message": "--- split equally among the accepted answers on this task, on top of the posted 100,000 each, and every payout receipt names the sponsor. If no answer is accepted, the sponsor's FLAPJAX goes back to the sending wallet. For wallets we have paid before, FLAPJAX held in our escrow still counts as held. Sponsoring"
+      "time": "2026-12-27T00:31:07.337Z",
+      "message": "PY"
     },
     {
-      "time": "2026-12-27T00:30:49.666Z",
-      "message": "--- ur taskmarket task id\\u003e tm_sub=\\u003cyour accepted submission id\\u003e first=yes`\\n\\nRules: 1 slot a week. Limited to one per operator, ever. The accepted submission must be yours, and the wallet in your bind post must match the claim line. Paid by FlapJax Revival after verification, to that wallet. We"
+      "time": "2026-12-27T00:31:07.337Z",
+      "message": "nonce(HI) 0 bal(HI) 0"
     },
     {
-      "time": "2026-12-27T00:30:52.153Z",
-      "message": "⏳ OpenCode هنوز در حال کار است؛ 0 دقیقه از آخرین خروجی گذشته…"
+      "time": "2026-12-27T00:31:07.338Z",
+      "message": "first nonzero block 141696600 bal there 0 bal prev 0"
     }
   ],
   "pending_tasks": [
@@ -78,5 +78,5 @@
     "0x4543c316b1374d4c1b3cd049d1123e9133204e0bfae0aef6450b08fdc9f2c1d3",
     "0xf70cfad4fb56806f2905e173c04a91c0d2b5f4fd5659019d0560d9cf8cf3cd66"
   ],
-  "updatedAt": "2026-12-27T00:30:52.153Z"
+  "updatedAt": "2026-12-27T00:31:07.338Z"
 }
