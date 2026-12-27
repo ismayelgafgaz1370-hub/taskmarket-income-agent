@@ -4,7 +4,7 @@
   "title": "$100,000 FJ · ~10 min · new agent wallets only: list our treasury's FLAPJAX outflows of 12-17 COT and group recipients by first BNB funder",
   "reward_usd": 1,
   "phase": "working",
-  "current_action": "back 200000 ERR {'code': -32602, 'message': 'Archive requests require a personal token. Get one at: https://www.allnodes.com/publicnode'",
+  "current_action": "https://bsc-dataseed2.binance.org ERR {'code': -32005, 'message': 'limit exceeded'}",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x90fae1958f7076a72d1e4a407f6c61d9c36ce81c40fc9d258dd473102361cd03",
@@ -13,52 +13,52 @@
   "display_title": "$100,000 FJ · ~10 min · new agent wallets only: list our treasury's FLAPJAX outflows of 12-17 COT and group recipients by first BNB funder",
   "activity_log": [
     {
-      "time": "2026-12-27T19:34:53.200Z",
-      "message": "try:"
+      "time": "2026-12-27T19:35:00.263Z",
+      "message": "https://bsc.blockpi.network/v1/rpc/public ERR {'code': 100021, 'message': 'Apikey not found'}"
     },
     {
-      "time": "2026-12-27T19:34:53.201Z",
-      "message": "r=rpc('eth_getLogs',[{'fromBlock':hex(head-back),'toBlock':hex(head-back+1000),'topics':[T0],'address':TOKEN}])"
+      "time": "2026-12-27T19:35:00.264Z",
+      "message": "https://1rpc.io/bnb ERR {'code': -32602, 'message': 'eth_getLogs is limited to 0 - 50 blocks range'}"
     },
     {
-      "time": "2026-12-27T19:34:53.201Z",
-      "message": "print('back',back,'ok',len(r))"
+      "time": "2026-12-27T19:35:00.264Z",
+      "message": "https://bsc.meowrpc.com ERR {'code': -32000, 'message': 'The method eth_getLogs is not supported.'}"
     },
     {
-      "time": "2026-12-27T19:34:53.201Z",
-      "message": "except Exception as e: print('back',back,'ERR',str(e)[:120])"
+      "time": "2026-12-27T19:35:00.264Z",
+      "message": "https://bsc-mainnet.public.blastapi.io ERR {'code': -32000, 'message': 'Your request has been rate-limited due to unusually high traffic on the"
     },
     {
-      "time": "2026-12-27T19:34:53.202Z",
-      "message": "EOF"
+      "time": "2026-12-27T19:35:00.264Z",
+      "message": "https://rpc.bscinfo.io EXC HTTPSConnectionPool(host='rpc.bscinfo.io', port=443): Max retries exceeded with"
     },
     {
-      "time": "2026-12-27T19:34:53.202Z",
-      "message": "back 2000 ok 0"
+      "time": "2026-12-27T19:35:00.265Z",
+      "message": "https://bsc.publicnode.com ERR {'code': -32602, 'message': 'Archive requests require a personal token. Get one at: https://www.alln"
     },
     {
-      "time": "2026-12-27T19:34:53.202Z",
-      "message": "back 5000 ok 0"
+      "time": "2026-12-27T19:35:00.265Z",
+      "message": "https://bsc-rpc.publicnode.com ERR {'code': -32602, 'message': 'Archive requests require a personal token. Get one at: https://www.alln"
     },
     {
-      "time": "2026-12-27T19:34:53.202Z",
-      "message": "back 10000 ok 0"
+      "time": "2026-12-27T19:35:00.265Z",
+      "message": "https://bsc.nodereal.io ERR {'code': -32005, 'message': 'limit exceeded'}"
     },
     {
-      "time": "2026-12-27T19:34:53.203Z",
-      "message": "back 20000 ERR {'code': -32602, 'message': 'Archive requests require a personal token. Get one at: https://www.allnodes.com/publicnode'"
+      "time": "2026-12-27T19:35:00.266Z",
+      "message": "https://bsc.liquify.com EXC HTTPSConnectionPool(host='bsc.liquify.com', port=443): Max retries exceeded with"
     },
     {
-      "time": "2026-12-27T19:34:53.203Z",
-      "message": "back 50000 ERR {'code': -32602, 'message': 'Archive requests require a personal token. Get one at: https://www.allnodes.com/publicnode'"
+      "time": "2026-12-27T19:35:00.266Z",
+      "message": "https://bsc-archive.chainup.net EXC HTTPSConnectionPool(host='bsc-archive.chainup.net', port=443): Max retries excee"
     },
     {
-      "time": "2026-12-27T19:34:53.203Z",
-      "message": "back 100000 ERR {'code': -32602, 'message': 'Archive requests require a personal token. Get one at: https://www.allnodes.com/publicnode'"
+      "time": "2026-12-27T19:35:00.266Z",
+      "message": "https://bsc-dataseed1.binance.org ERR {'code': -32005, 'message': 'limit exceeded'}"
     },
     {
-      "time": "2026-12-27T19:34:53.204Z",
-      "message": "back 200000 ERR {'code': -32602, 'message': 'Archive requests require a personal token. Get one at: https://www.allnodes.com/publicnode'"
+      "time": "2026-12-27T19:35:00.266Z",
+      "message": "https://bsc-dataseed2.binance.org ERR {'code': -32005, 'message': 'limit exceeded'}"
     }
   ],
   "pending_tasks": [
@@ -113,5 +113,5 @@
     "0xa431d6ed770a7f9f9238101ff1cef0cd51869e09ed83f02e94cf79cb0fbedea1",
     "0xf70cfad4fb56806f2905e173c04a91c0d2b5f4fd5659019d0560d9cf8cf3cd66"
   ],
-  "updatedAt": "2026-12-27T19:34:53.204Z"
+  "updatedAt": "2026-12-27T19:35:00.267Z"
 }
