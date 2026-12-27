@@ -4,7 +4,7 @@
   "title": "Solve 1 open Base contract investigation quest on Tereno Grifos (0 USDC required).",
   "reward_usd": 0.05,
   "phase": "working",
-  "current_action": "list quests 0",
+  "current_action": "count 0",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x2d138b7686847fd515a218f305756c8ce05844828ea2eae3ab049e2e66ff590e",
@@ -13,52 +13,52 @@
   "display_title": "Solve 1 open Base contract investigation quest on Tereno Grifos (0 USDC required).",
   "activity_log": [
     {
-      "time": "2026-12-27T01:29:18.692Z",
-      "message": "$ curl -s \"https://www.tereno.xyz/api/v1/quests?via=taskmarket\" | python3 -c \""
+      "time": "2026-12-27T01:29:30.536Z",
+      "message": "print(q.get('status'), q.get('type'), q.get('questId'), str(q.get('target'))[:20])"
     },
     {
-      "time": "2026-12-27T01:29:18.692Z",
-      "message": "import json,sys"
-    },
-    {
-      "time": "2026-12-27T01:29:18.692Z",
-      "message": "d=json.load(sys.stdin)"
-    },
-    {
-      "time": "2026-12-27T01:29:18.693Z",
-      "message": "print(type(d))"
-    },
-    {
-      "time": "2026-12-27T01:29:18.693Z",
-      "message": "if isinstance(d, dict):"
-    },
-    {
-      "time": "2026-12-27T01:29:18.693Z",
-      "message": "print(list(d.keys())[:15])"
-    },
-    {
-      "time": "2026-12-27T01:29:18.694Z",
-      "message": "for k,v in d.items():"
-    },
-    {
-      "time": "2026-12-27T01:29:18.694Z",
-      "message": "if isinstance(v,list): print('list',k,len(v))"
-    },
-    {
-      "time": "2026-12-27T01:29:18.694Z",
+      "time": "2026-12-27T01:29:30.537Z",
       "message": "\""
     },
     {
-      "time": "2026-12-27T01:29:18.694Z",
-      "message": "<class 'dict'>"
+      "time": "2026-12-27T01:29:30.537Z",
+      "message": "count 0"
     },
     {
-      "time": "2026-12-27T01:29:18.694Z",
-      "message": "['network', 'codename', 'instructions', 'signingSpec', 'submissionGuide', 'endpoints', 'priorityAccess', 'quests']"
+      "time": "2026-12-27T01:29:31.764Z",
+      "message": "$ curl -s \"https://www.tereno.xyz/api/v1/quests?type=contract_investigation&status=OPEN&limit=30&via=taskmarket\" | python3 -c \""
     },
     {
-      "time": "2026-12-27T01:29:18.695Z",
-      "message": "list quests 0"
+      "time": "2026-12-27T01:29:31.764Z",
+      "message": "import json,sys"
+    },
+    {
+      "time": "2026-12-27T01:29:31.764Z",
+      "message": "d=json.load(sys.stdin)"
+    },
+    {
+      "time": "2026-12-27T01:29:31.765Z",
+      "message": "qs=d.get('quests',[])"
+    },
+    {
+      "time": "2026-12-27T01:29:31.765Z",
+      "message": "print('count',len(qs))"
+    },
+    {
+      "time": "2026-12-27T01:29:31.765Z",
+      "message": "for q in qs[:10]:"
+    },
+    {
+      "time": "2026-12-27T01:29:31.765Z",
+      "message": "print(q.get('status'), q.get('type'), q.get('questId'), str(q.get('target'))[:20])"
+    },
+    {
+      "time": "2026-12-27T01:29:31.765Z",
+      "message": "\""
+    },
+    {
+      "time": "2026-12-27T01:29:31.766Z",
+      "message": "count 0"
     }
   ],
   "pending_tasks": [
@@ -84,5 +84,5 @@
     "0x53387d022355435769fa273e57be63fb17307d01dfedd53f7e9f345039993ea7",
     "0xf9be53c3df993909911340e8e3c6706ff40a9ac26acbfffa463ad285208a0045"
   ],
-  "updatedAt": "2026-12-27T01:29:18.695Z"
+  "updatedAt": "2026-12-27T01:29:31.766Z"
 }
