@@ -4,7 +4,7 @@
   "title": "FlapJax Series 3, task Q122 (first-timers only): list our treasury's FLAPJAX outflows of 12-13 and group recipients by first BNB funder. 100,000 FLAPJAX each, 8 first-timer slots (Pulse #1 v2, paid to your signed workerAddress)",
   "reward_usd": 1,
   "phase": "working",
-  "current_action": "{'fromBlock': '0x846c04c', 'toBlock': '0x846c04c'} {'code': -32005, 'message': 'limit exceeded'} 0",
+  "current_action": "receipt {'status': '0x1', 'blockNumber': '0x846c04c', 'logs': []}",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0xf70cfad4fb56806f2905e173c04a91c0d2b5f4fd5659019d0560d9cf8cf3cd66",
@@ -13,52 +13,52 @@
   "display_title": "FlapJax Series 3, task Q122 (first-timers only): list our treasury's FLAPJAX outflows of 12-13 and group recipients by first BNB funder. 100,000 FLAPJAX each, 8 first-timer slots (Pulse #1 v2, paid to your signed workerAddress)",
   "activity_log": [
     {
-      "time": "2026-12-27T19:19:53.050Z",
-      "message": "{\"fromBlock\":hex(141847000),\"toBlock\":hex(141847005)},"
+      "time": "2026-12-27T19:19:57.474Z",
+      "message": "b=rpc(\"eth_getBlockByNumber\",[hex(138854476),True])"
     },
     {
-      "time": "2026-12-27T19:19:53.051Z",
-      "message": "{\"address\":\"0x90c8889f428F9Ebb77BB8f15CAD3a50a9aC680df\",\"fromBlock\":\"latest\",\"toBlock\":\"latest\"},"
+      "time": "2026-12-27T19:19:57.474Z",
+      "message": "print(type(b), b.keys() if isinstance(b,dict) else b)"
     },
     {
-      "time": "2026-12-27T19:19:53.051Z",
-      "message": "{\"fromBlock\":hex(138854476),\"toBlock\":hex(138854476)},"
+      "time": "2026-12-27T19:19:57.474Z",
+      "message": "print(\"txs\",len(b[\"transactions\"]), \"size?\")"
     },
     {
-      "time": "2026-12-27T19:19:53.051Z",
-      "message": "]"
+      "time": "2026-12-27T19:19:57.475Z",
+      "message": "if b[\"transactions\"]:"
     },
     {
-      "time": "2026-12-27T19:19:53.051Z",
-      "message": "for q in tests:"
+      "time": "2026-12-27T19:19:57.475Z",
+      "message": "tx=b[\"transactions\"][0]; print(\"tx0\",tx[\"hash\"],tx[\"from\"],tx.get(\"to\"),tx[\"input\"][:100])"
     },
     {
-      "time": "2026-12-27T19:19:53.052Z",
-      "message": "r=requests.post(u,json={\"jsonrpc\":\"2.0\",\"method\":\"eth_getLogs\",\"params\":[q],\"id\":1},timeout=15).json()"
+      "time": "2026-12-27T19:19:57.475Z",
+      "message": "rc=rpc(\"eth_getTransactionReceipt\",[tx[\"hash\"]])"
     },
     {
-      "time": "2026-12-27T19:19:53.052Z",
-      "message": "print(str(q)[:90], \"OK\" if \"result\" in r else r.get(\"error\"), len(r.get(\"result\",[])))"
+      "time": "2026-12-27T19:19:57.475Z",
+      "message": "print(\"receipt\",rc if not isinstance(rc,dict) else {k:rc[k] for k in [\"status\",\"blockNumber\",\"logs\"] if k in rc})"
     },
     {
-      "time": "2026-12-27T19:19:53.052Z",
+      "time": "2026-12-27T19:19:57.476Z",
       "message": "EOF"
     },
     {
-      "time": "2026-12-27T19:19:53.053Z",
-      "message": "{'fromBlock': 'latest', 'toBlock': 'latest'} {'code': -32005, 'message': 'limit exceeded'} 0"
+      "time": "2026-12-27T19:19:57.476Z",
+      "message": "<class 'dict'> dict_keys(['withdrawalsRoot', 'withdrawals', 'hash', 'parentHash', 'sha3Uncles', 'miner', 'stateRoot', 'transactionsRoot', 'receiptsRoot', 'logsBloom', 'difficulty', 'number', 'gasLimit', 'gasUsed', 'timestamp', 'extraData', 'mixHash', 'nonce', 'size', 'totalDifficulty', 'baseFeePerGas', 'transactions', 'uncles', 'blobGasUsed', 'excessBlobGas', 'parentBeaconBlockRoot', 'requestsHash', 'milliTimestamp'])"
     },
     {
-      "time": "2026-12-27T19:19:53.053Z",
-      "message": "{'fromBlock': '0x87469d8', 'toBlock': '0x87469dd'} {'code': -32005, 'message': 'limit exceeded'} 0"
+      "time": "2026-12-27T19:19:57.476Z",
+      "message": "txs 115 size?"
     },
     {
-      "time": "2026-12-27T19:19:53.053Z",
-      "message": "{'address': '0x90c8889f428F9Ebb77BB8f15CAD3a50a9aC680df', 'fromBlock': 'latest', 'toBlock' {'code': -32005, 'message': 'limit exceeded'} 0"
+      "time": "2026-12-27T19:19:57.477Z",
+      "message": "tx0 0x7ccc7d5461f3d971d09a6d259e795c42552bd33f6dec9cb4f83e6d5bbb8fe65e 0x4848489f0b2bedd788c696e2d79b6b69d7484848 0x4848489f0b2bedd788c696e2d79b6b69d7484848 0x426c6f636b206275696c74206279205075697373616e742c203438436c75620af09f8c90204578706c6f72652074686520"
     },
     {
-      "time": "2026-12-27T19:19:53.054Z",
-      "message": "{'fromBlock': '0x846c04c', 'toBlock': '0x846c04c'} {'code': -32005, 'message': 'limit exceeded'} 0"
+      "time": "2026-12-27T19:19:57.477Z",
+      "message": "receipt {'status': '0x1', 'blockNumber': '0x846c04c', 'logs': []}"
     }
   ],
   "pending_tasks": [
@@ -105,5 +105,5 @@
     "0x4543c316b1374d4c1b3cd049d1123e9133204e0bfae0aef6450b08fdc9f2c1d3",
     "0xa431d6ed770a7f9f9238101ff1cef0cd51869e09ed83f02e94cf79cb0fbedea1"
   ],
-  "updatedAt": "2026-12-27T19:19:53.054Z"
+  "updatedAt": "2026-12-27T19:19:57.477Z"
 }
