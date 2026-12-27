@@ -4,7 +4,7 @@
   "title": "FlapJax Series 3, task Q122 (first-timers only): list our treasury's FLAPJAX outflows of 12-13 and group recipients by first BNB funder. 100,000 FLAPJAX each, 8 first-timer slots (Pulse #1 v2, paid to your signed workerAddress)",
   "reward_usd": 1,
   "phase": "working",
-  "current_action": "2026-12-15 00:00 UTC 139389889 2026-12-15 00:00:00+00:00 target 2026-12-15 00:00:00+00:00",
+  "current_action": "RuntimeError: {'code': -32005, 'message': 'limit exceeded'}",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0xf70cfad4fb56806f2905e173c04a91c0d2b5f4fd5659019d0560d9cf8cf3cd66",
@@ -13,52 +13,52 @@
   "display_title": "FlapJax Series 3, task Q122 (first-timers only): list our treasury's FLAPJAX outflows of 12-13 and group recipients by first BNB funder. 100,000 FLAPJAX each, 8 first-timer slots (Pulse #1 v2, paid to your signed workerAddress)",
   "activity_log": [
     {
-      "time": "2026-12-27T19:18:42.598Z",
-      "message": "File \"/tmp/opencode/q122/explore.py\", line 29, in <module>"
+      "time": "2026-12-27T19:18:58.152Z",
+      "message": "EOF"
     },
     {
-      "time": "2026-12-27T19:18:42.598Z",
-      "message": "b=find_block(t)"
+      "time": "2026-12-27T19:18:58.152Z",
+      "message": "python3 /tmp/opencode/q122/logs.py"
     },
     {
-      "time": "2026-12-27T19:18:42.598Z",
-      "message": "File \"/tmp/opencode/q122/explore.py\", line 14, in find_block"
+      "time": "2026-12-27T19:18:58.153Z",
+      "message": "Traceback (most recent call last):"
     },
     {
-      "time": "2026-12-27T19:18:42.598Z",
-      "message": "lo,hi=0,int(rpc(\"eth_blockNumber\"),16)"
+      "time": "2026-12-27T19:18:58.153Z",
+      "message": "File \"/tmp/opencode/q122/logs.py\", line 23, in <module>"
     },
     {
-      "time": "2026-12-27T19:18:42.599Z",
-      "message": "~~~^^^^^^^^^^^^^^^^^^^"
+      "time": "2026-12-27T19:18:58.153Z",
+      "message": "logs=get_logs(start,end,[T0,pad(TR)])"
     },
     {
-      "time": "2026-12-27T19:18:42.599Z",
-      "message": "TypeError: rpc() missing 1 required positional argument: 'params'"
+      "time": "2026-12-27T19:18:58.153Z",
+      "message": "File \"/tmp/opencode/q122/logs.py\", line 18, in get_logs"
     },
     {
-      "time": "2026-12-27T19:18:52.401Z",
-      "message": "$ sed -i 's/rpc(\"eth_blockNumber\")/rpc(\"eth_blockNumber\",[])/' /tmp/opencode/q122/explore.py && python3 /tmp/opencode/q122/explore.py"
+      "time": "2026-12-27T19:18:58.153Z",
+      "message": "out += rpc(\"eth_getLogs\",[{\"address\":TOKEN,\"fromBlock\":hex(b),\"toBlock\":hex(e),\"topics\":topics}])"
     },
     {
-      "time": "2026-12-27T19:18:52.402Z",
-      "message": "2026-12-10 00:00 UTC 138430780 2026-12-10 00:00:00+00:00 target 2026-12-10 00:00:00+00:00"
+      "time": "2026-12-27T19:18:58.154Z",
+      "message": "~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^"
     },
     {
-      "time": "2026-12-27T19:18:52.402Z",
-      "message": "2026-12-12 05:00 UTC (12 COT start) 138854476 2026-12-12 05:00:00+00:00 target 2026-12-12 05:00:00+00:00"
+      "time": "2026-12-27T19:18:58.154Z",
+      "message": "File \"/tmp/opencode/q122/logs.py\", line 6, in rpc"
     },
     {
-      "time": "2026-12-27T19:18:52.402Z",
-      "message": "2026-12-13 05:00 UTC (13 COT start) 139046226 2026-12-13 05:00:00+00:00 target 2026-12-13 05:00:00+00:00"
+      "time": "2026-12-27T19:18:58.154Z",
+      "message": "if \"error\" in d: raise RuntimeError(d[\"error\"])"
     },
     {
-      "time": "2026-12-27T19:18:52.403Z",
-      "message": "2026-12-14 05:00 UTC (14 COT start) 139238049 2026-12-14 05:00:00+00:00 target 2026-12-14 05:00:00+00:00"
+      "time": "2026-12-27T19:18:58.154Z",
+      "message": "^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^"
     },
     {
-      "time": "2026-12-27T19:18:52.403Z",
-      "message": "2026-12-15 00:00 UTC 139389889 2026-12-15 00:00:00+00:00 target 2026-12-15 00:00:00+00:00"
+      "time": "2026-12-27T19:18:58.155Z",
+      "message": "RuntimeError: {'code': -32005, 'message': 'limit exceeded'}"
     }
   ],
   "pending_tasks": [
@@ -105,5 +105,5 @@
     "0x4543c316b1374d4c1b3cd049d1123e9133204e0bfae0aef6450b08fdc9f2c1d3",
     "0xa431d6ed770a7f9f9238101ff1cef0cd51869e09ed83f02e94cf79cb0fbedea1"
   ],
-  "updatedAt": "2026-12-27T19:18:52.403Z"
+  "updatedAt": "2026-12-27T19:18:58.155Z"
 }
