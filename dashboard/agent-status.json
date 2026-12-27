@@ -4,7 +4,7 @@
   "title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
   "reward_usd": 5,
   "phase": "working",
-  "current_action": "),",
+  "current_action": "ModuleNotFoundError: No module named 'example'",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x2798981204004ccc1fad2b0b89e2ca9190e64cac0083d436452e279cd49f8896",
@@ -13,52 +13,52 @@
   "display_title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
   "activity_log": [
     {
-      "time": "2026-12-27T09:36:15.422Z",
-      "message": "\"decoder-0.onnx\","
+      "time": "2026-12-27T09:36:26.045Z",
+      "message": "import example as vex"
     },
     {
-      "time": "2026-12-27T09:36:15.422Z",
-      "message": "+    \"decoder-0.onnx.data\","
+      "time": "2026-12-27T09:36:26.045Z",
+      "message": "from local_audio_suite.adapters.optimai import OptimAIVoice, OptimAISound"
     },
     {
-      "time": "2026-12-27T09:36:15.423Z",
-      "message": "\"decoder-1.onnx\","
+      "time": "2026-12-27T09:36:26.045Z",
+      "message": "v1=vex.Voice(Path(\".cache/models/optimai-voice-edge\")); v2=OptimAIVoice(Path(\".cache/models/optimai-voice-edge\"))"
     },
     {
-      "time": "2026-12-27T09:36:15.423Z",
-      "message": "+    \"decoder-1.onnx.data\","
+      "time": "2026-12-27T09:36:26.045Z",
+      "message": "a=v1.read(\"Welcome to the local audio suite.\", voice=\"ivy\", seed=1); b=v2.read(\"Welcome to the local audio suite.\", voice=\"ivy\", seed=1)"
     },
     {
-      "time": "2026-12-27T09:36:15.423Z",
-      "message": "\"decoder-2.onnx\","
+      "time": "2026-12-27T09:36:26.046Z",
+      "message": "print(\"voice max diff\", float(np.max(np.abs(a-b))), \"lens\", len(a), len(b))"
     },
     {
-      "time": "2026-12-27T09:36:15.423Z",
-      "message": "+    \"decoder-2.onnx.data\","
+      "time": "2026-12-27T09:36:26.046Z",
+      "message": "s1=vex.Sound(Path(\".cache/models/optimai-sound-edge\")); s2=OptimAISound(Path(\".cache/models/optimai-sound-edge\"))"
     },
     {
-      "time": "2026-12-27T09:36:15.423Z",
-      "message": "\"decoder-3.onnx\","
+      "time": "2026-12-27T09:36:26.046Z",
+      "message": "c=s1.make(\"A wooden door creaks open and slams shut\", seconds=3.0, seed=7); d=s2.make(\"A wooden door creaks open and slams shut\", seconds=3.0, seed=7)"
     },
     {
-      "time": "2026-12-27T09:36:15.423Z",
-      "message": "+    \"decoder-3.onnx.data\","
+      "time": "2026-12-27T09:36:26.046Z",
+      "message": "print(\"sound max diff\", float(np.max(np.abs(c-d))), \"shapes\", c.shape, d.shape)"
     },
     {
-      "time": "2026-12-27T09:36:15.424Z",
-      "message": "\"sound.json\","
+      "time": "2026-12-27T09:36:26.047Z",
+      "message": "PY"
     },
     {
-      "time": "2026-12-27T09:36:15.424Z",
-      "message": "\"pages.bin\","
+      "time": "2026-12-27T09:36:26.047Z",
+      "message": "Traceback (most recent call last):"
     },
     {
-      "time": "2026-12-27T09:36:15.424Z",
-      "message": "\"vocab.txt\","
+      "time": "2026-12-27T09:36:26.047Z",
+      "message": "File \"<stdin>\", line 5, in <module>"
     },
     {
-      "time": "2026-12-27T09:36:15.424Z",
-      "message": "),"
+      "time": "2026-12-27T09:36:26.047Z",
+      "message": "ModuleNotFoundError: No module named 'example'"
     }
   ],
   "pending_tasks": [
@@ -74,5 +74,5 @@
   "failed_bounties": [
     "0x58493eed2040a50698a5f218e82d3df94dbaa1ff7934a94a5d7d50544e5bc545"
   ],
-  "updatedAt": "2026-12-27T09:36:15.424Z"
+  "updatedAt": "2026-12-27T09:36:26.047Z"
 }
