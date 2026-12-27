@@ -4,7 +4,7 @@
   "title": "FlapJax Series 3, task Q124 (first-timers only): list our treasury's FLAPJAX outflows of 12-16 and group recipients by first BNB funder. 100,000 FLAPJAX each, 8 first-timer slots (Pulse #1 v2, paid to your signed workerAddress)",
   "reward_usd": 1,
   "phase": "working",
-  "current_action": "289:        \"blocks_in_day\": end - start + 1,",
+  "current_action": "{'jsonrpc': '2.0', 'id': 1, 'result': '0x8722dda'}",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x2db50e75c4fdad0e84ee9438d83836207088c58df00ebeab11b3ce3d03d1d35a",
@@ -12,38 +12,6 @@
   "task_title": "FlapJax Series 3, task Q124 (first-timers only): list our treasury's FLAPJAX outflows of 12-16 and group recipients by first BNB funder. 100,000 FLAPJAX each, 8 first-timer slots (Pulse #1 v2, paid to your signed workerAddress)",
   "display_title": "FlapJax Series 3, task Q124 (first-timers only): list our treasury's FLAPJAX outflows of 12-16 and group recipients by first BNB funder. 100,000 FLAPJAX each, 8 first-timer slots (Pulse #1 v2, paid to your signed workerAddress)",
   "activity_log": [
-    {
-      "time": "2026-12-27T00:59:26.377Z",
-      "message": "123:        target = cur + 1"
-    },
-    {
-      "time": "2026-12-27T00:59:26.377Z",
-      "message": "127:            if nonce(TREASURY, mid) >= target:"
-    },
-    {
-      "time": "2026-12-27T00:59:26.377Z",
-      "message": "133:        cur = target"
-    },
-    {
-      "time": "2026-12-27T00:59:26.377Z",
-      "message": "162:    day_start_utc = int(datetime.datetime(2026, 12, 14, 5, 0, 0, tzinfo=datetime.timezone.utc).timestamp())"
-    },
-    {
-      "time": "2026-12-27T00:59:26.377Z",
-      "message": "163:    day_end_utc = int(datetime.datetime(2026, 12, 15, 5, 0, 0, tzinfo=datetime.timezone.utc).timestamp())"
-    },
-    {
-      "time": "2026-12-27T00:59:26.378Z",
-      "message": "164:    start = find_first_block_at_or_after(day_start_utc, 139000000, 140000000)"
-    },
-    {
-      "time": "2026-12-27T00:59:26.378Z",
-      "message": "165:    end = find_first_block_at_or_after(day_end_utc, start, 141000000) - 1"
-    },
-    {
-      "time": "2026-12-27T00:59:26.378Z",
-      "message": "180:    print(\"window\", start, end, flush=True)"
-    },
     {
       "time": "2026-12-27T00:59:26.378Z",
       "message": "240:            \"nonce_at_window_end\": nonce(addr, end),"
@@ -59,6 +27,38 @@
     {
       "time": "2026-12-27T00:59:26.378Z",
       "message": "289:        \"blocks_in_day\": end - start + 1,"
+    },
+    {
+      "time": "2026-12-27T00:59:43.493Z",
+      "message": "$ cd /home/runner/work/taskmarket-income-agent/taskmarket-income-agent && python3 - <<'PY'"
+    },
+    {
+      "time": "2026-12-27T00:59:43.493Z",
+      "message": "import json, urllib.request"
+    },
+    {
+      "time": "2026-12-27T00:59:43.494Z",
+      "message": "body=json.dumps({\"jsonrpc\":\"2.0\",\"method\":\"eth_blockNumber\",\"params\":[],\"id\":1}).encode()"
+    },
+    {
+      "time": "2026-12-27T00:59:43.494Z",
+      "message": "req=urllib.request.Request(\"https://bsc-dataseed.binance.org/\", data=body, headers={\"Content-Type\":\"application/json\"})"
+    },
+    {
+      "time": "2026-12-27T00:59:43.494Z",
+      "message": "with urllib.request.urlopen(req, timeout=20) as r:"
+    },
+    {
+      "time": "2026-12-27T00:59:43.494Z",
+      "message": "print(json.loads(r.read()))"
+    },
+    {
+      "time": "2026-12-27T00:59:43.494Z",
+      "message": "PY"
+    },
+    {
+      "time": "2026-12-27T00:59:43.494Z",
+      "message": "{'jsonrpc': '2.0', 'id': 1, 'result': '0x8722dda'}"
     }
   ],
   "pending_tasks": [
@@ -80,5 +80,5 @@
     "0x857433db869bfe51e84e97d37a6c7f20433711202d907d99590c4ea466692af8",
     "0x7c5278a4143a838ed0c2f46a010c9c34a6d02c72f36c945185a5430a884bffc6"
   ],
-  "updatedAt": "2026-12-27T00:59:26.378Z"
+  "updatedAt": "2026-12-27T00:59:43.494Z"
 }
