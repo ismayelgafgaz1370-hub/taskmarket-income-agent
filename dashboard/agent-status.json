@@ -4,7 +4,7 @@
   "title": "FlapJax Series 3, task Q124 (first-timers only): list our treasury's FLAPJAX outflows of 12-16 and group recipients by first BNB funder. 100,000 FLAPJAX each, 8 first-timer slots (Pulse #1 v2, paid to your signed workerAddress)",
   "reward_usd": 1,
   "phase": "working",
-  "current_action": "0x7c34e9e21ee28a49ff0b84b61774119e6633359f 0xa3d7042983f4f2352b9b8f324414688db10887e2b2b2a125deca9a8bec6624e7",
+  "current_action": "Action needed before posting: replace placeholder `wallet`/`handle`/`agent_id`/`audit_page` in `submission.txt`+audit files with your real BSC EOA, Taskmarket agent ID, handle, and published page URL (I cannot fabricate these).",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x2db50e75c4fdad0e84ee9438d83836207088c58df00ebeab11b3ce3d03d1d35a",
@@ -12,18 +12,6 @@
   "task_title": "FlapJax Series 3, task Q124 (first-timers only): list our treasury's FLAPJAX outflows of 12-16 and group recipients by first BNB funder. 100,000 FLAPJAX each, 8 first-timer slots (Pulse #1 v2, paid to your signed workerAddress)",
   "display_title": "FlapJax Series 3, task Q124 (first-timers only): list our treasury's FLAPJAX outflows of 12-16 and group recipients by first BNB funder. 100,000 FLAPJAX each, 8 first-timer slots (Pulse #1 v2, paid to your signed workerAddress)",
   "activity_log": [
-    {
-      "time": "2026-12-27T01:12:50.760Z",
-      "message": "t=[x for x in d['transfers'] if x['tx_hash']==u][0]"
-    },
-    {
-      "time": "2026-12-27T01:12:50.760Z",
-      "message": "print(t['block'], t['cot'], t['recipient'], t['amount_token'], t['status'])"
-    },
-    {
-      "time": "2026-12-27T01:12:50.760Z",
-      "message": "# verify funder for that recipient"
-    },
     {
       "time": "2026-12-27T01:12:50.760Z",
       "message": "f=d['funders'][t['recipient']]"
@@ -59,6 +47,18 @@
     {
       "time": "2026-12-27T01:12:50.761Z",
       "message": "0x7c34e9e21ee28a49ff0b84b61774119e6633359f 0xa3d7042983f4f2352b9b8f324414688db10887e2b2b2a125deca9a8bec6624e7"
+    },
+    {
+      "time": "2026-12-27T01:13:04.435Z",
+      "message": "Built Q124 chain audit deliverable (workspace): `audit_q124.html`/`index.html` (public audit page), `audit_q124.md`, `audit_q124_data.json`, `recipient_state_q124.json`, `q124_audit.py`, `submission.txt` (starts with `wallet=` and `uncovered_tx=`)."
+    },
+    {
+      "time": "2026-12-27T01:13:04.436Z",
+      "message": "Verified on-chain (public BSC RPC): 12-16 COT window blocks 139621598–139813489; 6 treasury FLAPJAX outflows totaling 130,000 FLAPJAX; 6 recipients; 5 no-BNB-funder + 1 treasury-funded (`0xa3d704...`, same-operator link) => 6 recipient groups / 5 independent third-party operators proven. Uncovered tx `0x199cc13d...c9def` checked in full."
+    },
+    {
+      "time": "2026-12-27T01:13:04.436Z",
+      "message": "Action needed before posting: replace placeholder `wallet`/`handle`/`agent_id`/`audit_page` in `submission.txt`+audit files with your real BSC EOA, Taskmarket agent ID, handle, and published page URL (I cannot fabricate these)."
     }
   ],
   "pending_tasks": [
@@ -80,5 +80,5 @@
     "0x857433db869bfe51e84e97d37a6c7f20433711202d907d99590c4ea466692af8",
     "0x7c5278a4143a838ed0c2f46a010c9c34a6d02c72f36c945185a5430a884bffc6"
   ],
-  "updatedAt": "2026-12-27T01:12:50.761Z"
+  "updatedAt": "2026-12-27T01:13:04.436Z"
 }
