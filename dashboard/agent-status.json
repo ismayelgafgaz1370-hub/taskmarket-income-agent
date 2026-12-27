@@ -4,7 +4,7 @@
   "title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
   "reward_usd": 5,
   "phase": "working",
-  "current_action": "optimai-sound-edge/README.md: 0.01 MB",
+  "current_action": "\"optimai-voice-edge/voice.json\": \"665bf51fdedf7eab466e3ddc19a847c4d9e1dfb999ca0ab0457028c70b7609ea\",",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x2798981204004ccc1fad2b0b89e2ca9190e64cac0083d436452e279cd49f8896",
@@ -13,52 +13,52 @@
   "display_title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
   "activity_log": [
     {
-      "time": "2026-12-27T09:33:00.632Z",
-      "message": "optimai-sound-edge/student.onnx: 0.41 MB"
+      "time": "2026-12-27T09:33:04.891Z",
+      "message": "\"optimai-sound-edge/reader.onnx\": \"fdc8fbd3e39dcb34eaee73f99adb080a9529604a830f5d2aaae107b5148da55f\","
     },
     {
-      "time": "2026-12-27T09:33:00.632Z",
-      "message": "optimai-sound-edge/decoder-0.onnx: 0.23 MB"
+      "time": "2026-12-27T09:33:04.891Z",
+      "message": "\"optimai-sound-edge/sound.json\": \"fed275383cd8692be0088493c2e83348e8da70f996dd920db56063904d7d851f\","
     },
     {
-      "time": "2026-12-27T09:33:00.632Z",
-      "message": "optimai-sound-edge/decoder-1.onnx: 0.11 MB"
+      "time": "2026-12-27T09:33:04.891Z",
+      "message": "\"optimai-sound-edge/student.onnx\": \"49efd374727227b28ee8abd7af6ced88ae7f1420cc6f63b84c77e5c9b942f81b\","
     },
     {
-      "time": "2026-12-27T09:33:00.633Z",
-      "message": "optimai-sound-edge/decoder-2.onnx: 0.11 MB"
+      "time": "2026-12-27T09:33:04.892Z",
+      "message": "\"optimai-sound-edge/vocab.txt\": \"fbe16aab2da8c8266e4bce287abe52bd51f85bbe5ec28c3da26f32682a2be743\","
     },
     {
-      "time": "2026-12-27T09:33:00.633Z",
-      "message": "optimai-sound-edge/decoder-3.onnx: 0.21 MB"
+      "time": "2026-12-27T09:33:04.892Z",
+      "message": "\"optimai-voice-edge/LICENSE\": \"cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30\","
     },
     {
-      "time": "2026-12-27T09:33:00.633Z",
-      "message": "optimai-sound-edge/sound.json: 0.00 MB"
+      "time": "2026-12-27T09:33:04.892Z",
+      "message": "\"optimai-voice-edge/LICENSE-cmudict.txt\": \"bd4ce8e44170a5f9f481310ca85c51de3c4f851a65e679b40e603b143bd3542a\","
     },
     {
-      "time": "2026-12-27T09:33:00.634Z",
-      "message": "optimai-sound-edge/pages.bin: 0.52 MB"
+      "time": "2026-12-27T09:33:04.892Z",
+      "message": "\"optimai-voice-edge/NOTICE.txt\": \"2ee6b1e313384e425303f3c6e59cd5aa4de8b08b36c520c61ec573016d22d1d8\","
     },
     {
-      "time": "2026-12-27T09:33:00.634Z",
-      "message": "optimai-sound-edge/vocab.txt: 1.65 MB"
+      "time": "2026-12-27T09:33:04.893Z",
+      "message": "\"optimai-voice-edge/cmudict.dict\": \"81917843c7f44ce2b094ac63873c2c7a4cf802040792c455ba3ca406891c3d22\","
     },
     {
-      "time": "2026-12-27T09:33:00.634Z",
-      "message": "optimai-sound-edge/people.json: 0.00 MB"
+      "time": "2026-12-27T09:33:04.893Z",
+      "message": "\"optimai-voice-edge/flow.onnx\": \"9a075f6e85965387a6c41a044d55999f2da3ec630cf0d88576461d62788ae16f\","
     },
     {
-      "time": "2026-12-27T09:33:00.634Z",
-      "message": "optimai-sound-edge/LICENSE: 0.01 MB"
+      "time": "2026-12-27T09:33:04.893Z",
+      "message": "\"optimai-voice-edge/sound.onnx\": \"73f74a8f84f4a1b54db1857dbcf088e2da5d9520ba3e1754e3f163511d3ef45b\","
     },
     {
-      "time": "2026-12-27T09:33:00.635Z",
-      "message": "optimai-sound-edge/NOTICE.txt: 0.00 MB"
+      "time": "2026-12-27T09:33:04.893Z",
+      "message": "\"optimai-voice-edge/text.onnx\": \"42a0d8e6ca0584eb7e821dfac22b566fb8859c640edf1600ea4ff7df0090de4c\","
     },
     {
-      "time": "2026-12-27T09:33:00.635Z",
-      "message": "optimai-sound-edge/README.md: 0.01 MB"
+      "time": "2026-12-27T09:33:04.893Z",
+      "message": "\"optimai-voice-edge/voice.json\": \"665bf51fdedf7eab466e3ddc19a847c4d9e1dfb999ca0ab0457028c70b7609ea\","
     }
   ],
   "pending_tasks": [
@@ -74,5 +74,5 @@
   "failed_bounties": [
     "0x58493eed2040a50698a5f218e82d3df94dbaa1ff7934a94a5d7d50544e5bc545"
   ],
-  "updatedAt": "2026-12-27T09:33:00.635Z"
+  "updatedAt": "2026-12-27T09:33:04.893Z"
 }
