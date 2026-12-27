@@ -4,7 +4,7 @@
   "title": "$100,000 FJ · ~10 min · new agent wallets only: list our treasury's FLAPJAX outflows of 12-17 COT and group recipients by first BNB funder",
   "reward_usd": 1,
   "phase": "working",
-  "current_action": "135000000 81",
+  "current_action": "https://bsc.backrun.io",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x90fae1958f7076a72d1e4a407f6c61d9c36ce81c40fc9d258dd473102361cd03",
@@ -13,52 +13,52 @@
   "display_title": "$100,000 FJ · ~10 min · new agent wallets only: list our treasury's FLAPJAX outflows of 12-17 COT and group recipients by first BNB funder",
   "activity_log": [
     {
-      "time": "2026-12-27T19:41:41.367Z",
-      "message": "$ python3 - <<'EOF'"
+      "time": "2026-12-27T19:41:48.991Z",
+      "message": "https://bsc-dataseed3.ninicoin.io"
     },
     {
-      "time": "2026-12-27T19:41:41.367Z",
-      "message": "import requests"
+      "time": "2026-12-27T19:41:48.991Z",
+      "message": "https://bsc-dataseed4.ninicoin.io"
     },
     {
-      "time": "2026-12-27T19:41:41.367Z",
-      "message": "for n in [141849864,141500000,141000000,140000000,138000000,135000000]:"
+      "time": "2026-12-27T19:41:48.991Z",
+      "message": "https://bsc-rpc.publicnode.com"
     },
     {
-      "time": "2026-12-27T19:41:41.368Z",
-      "message": "r=requests.post('https://bsc-dataseed.binance.org/',json={'jsonrpc':'2.0','method':'eth_getBlockReceipts','params':[hex(n)],'id':1},timeout=25).json()"
+      "time": "2026-12-27T19:41:48.992Z",
+      "message": "https://bsc-rpc-public.chainpulse.cc"
     },
     {
-      "time": "2026-12-27T19:41:41.368Z",
-      "message": "print(n, len(r['result']) if 'result' in r else r)"
+      "time": "2026-12-27T19:41:48.992Z",
+      "message": "wss://bsc-rpc.publicnode.com"
     },
     {
-      "time": "2026-12-27T19:41:41.368Z",
-      "message": "EOF"
+      "time": "2026-12-27T19:41:48.992Z",
+      "message": "wss://bsc-ws-node.nariox.org"
     },
     {
-      "time": "2026-12-27T19:41:41.369Z",
-      "message": "141849864 40"
+      "time": "2026-12-27T19:41:48.993Z",
+      "message": "https://xrpc.cl/bsc"
     },
     {
-      "time": "2026-12-27T19:41:41.369Z",
-      "message": "141500000 38"
+      "time": "2026-12-27T19:41:48.993Z",
+      "message": "https://bsc-rpc.blockreq.com/v1/rpc/public"
     },
     {
-      "time": "2026-12-27T19:41:41.369Z",
-      "message": "141000000 91"
+      "time": "2026-12-27T19:41:48.993Z",
+      "message": "wss://bsc-rpc.blockreq.com/v1/rpc/public"
     },
     {
-      "time": "2026-12-27T19:41:41.370Z",
-      "message": "140000000 71"
+      "time": "2026-12-27T19:41:48.994Z",
+      "message": "https://rpc.swiftnodes.io/rpc/bsc?key=${SWIFTNODES_API_KEY}"
     },
     {
-      "time": "2026-12-27T19:41:41.370Z",
-      "message": "138000000 111"
+      "time": "2026-12-27T19:41:48.994Z",
+      "message": "https://api.blockvectra.com/v1/bsc_mainnet/public"
     },
     {
-      "time": "2026-12-27T19:41:41.370Z",
-      "message": "135000000 81"
+      "time": "2026-12-27T19:41:48.994Z",
+      "message": "https://bsc.backrun.io"
     }
   ],
   "pending_tasks": [
@@ -113,5 +113,5 @@
     "0xa431d6ed770a7f9f9238101ff1cef0cd51869e09ed83f02e94cf79cb0fbedea1",
     "0xf70cfad4fb56806f2905e173c04a91c0d2b5f4fd5659019d0560d9cf8cf3cd66"
   ],
-  "updatedAt": "2026-12-27T19:41:41.370Z"
+  "updatedAt": "2026-12-27T19:41:48.994Z"
 }
