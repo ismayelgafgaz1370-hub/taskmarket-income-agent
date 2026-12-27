@@ -4,7 +4,7 @@
   "title": "$100,000 FJ · ~10 min · new agent wallets only: list our treasury's FLAPJAX outflows of 12-17 COT and group recipients by first BNB funder",
   "reward_usd": 1,
   "phase": "working",
-  "current_action": "RuntimeError: RPC failed eth_getLogs [{'address': '0x90c8889f428F9Ebb77BB8f15CAD3a50a9aC680df', 'topics': ['0xddf252ad1be2c89b69c2b068fc378daa952ba7f163c4a11628f55a4df523b3ef', '0x0000000000000000000000007c34e9e21ee28a49ff0b84b61774119e6633359f'], 'fromBlock': '0x873b1b8', 'toBlock': '0x873c53f'}]",
+  "current_action": "https://bsc-rpc.publicnode.com 403 {\"jsonrpc\":\"2.0\",\"error\":{\"code\":-32602,\"message\":\"Archive requests require a personal token. Get one at: https://www.allnodes.com/publicnode\"},\"id\":1}",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x90fae1958f7076a72d1e4a407f6c61d9c36ce81c40fc9d258dd473102361cd03",
@@ -13,52 +13,52 @@
   "display_title": "$100,000 FJ · ~10 min · new agent wallets only: list our treasury's FLAPJAX outflows of 12-17 COT and group recipients by first BNB funder",
   "activity_log": [
     {
-      "time": "2026-12-27T19:39:59.705Z",
-      "message": "logs=get_logs(TOKEN,[TOPIC,t1],start,min(start+4999,head))"
+      "time": "2026-12-27T19:40:03.202Z",
+      "message": "TOPIC='0xddf252ad1be2c89b69c2b068fc378daa952ba7f163c4a11628f55a4df523b3ef'"
     },
     {
-      "time": "2026-12-27T19:39:59.705Z",
-      "message": "if logs:"
+      "time": "2026-12-27T19:40:03.202Z",
+      "message": "q={\"jsonrpc\":\"2.0\",\"method\":\"eth_getLogs\",\"params\":[{\"address\":TOKEN,\"topics\":[TOPIC,t1],\"fromBlock\":hex(141800000),\"toBlock\":hex(141805000)}],\"id\":1}"
     },
     {
-      "time": "2026-12-27T19:39:59.705Z",
-      "message": "print('chunk',start,len(logs))"
+      "time": "2026-12-27T19:40:03.202Z",
+      "message": "for ep in [\"https://bsc-dataseed.binance.org/\",\"https://bsc-dataseed1.defibit.io/\",\"https://bsc.publicnode.com\",\"https://bsc-rpc.publicnode.com\"]:"
     },
     {
-      "time": "2026-12-27T19:39:59.706Z",
+      "time": "2026-12-27T19:40:03.202Z",
+      "message": "try:"
+    },
+    {
+      "time": "2026-12-27T19:40:03.203Z",
+      "message": "r=requests.post(ep,json=q,timeout=30)"
+    },
+    {
+      "time": "2026-12-27T19:40:03.203Z",
+      "message": "print(ep, r.status_code, r.text[:400])"
+    },
+    {
+      "time": "2026-12-27T19:40:03.203Z",
+      "message": "except Exception as e: print(ep,e)"
+    },
+    {
+      "time": "2026-12-27T19:40:03.204Z",
       "message": "EOF"
     },
     {
-      "time": "2026-12-27T19:39:59.706Z",
-      "message": "head 141849864"
+      "time": "2026-12-27T19:40:03.204Z",
+      "message": "https://bsc-dataseed.binance.org/ 200 {\"jsonrpc\":\"2.0\",\"id\":1,\"error\":{\"code\":-32005,\"message\":\"limit exceeded\"}}"
     },
     {
-      "time": "2026-12-27T19:39:59.706Z",
-      "message": "Traceback (most recent call last):"
+      "time": "2026-12-27T19:40:03.204Z",
+      "message": "https://bsc-dataseed1.defibit.io/ 200 {\"jsonrpc\":\"2.0\",\"id\":1,\"error\":{\"code\":-32005,\"message\":\"limit exceeded\"}}"
     },
     {
-      "time": "2026-12-27T19:39:59.706Z",
-      "message": "File \"<stdin>\", line 11, in <module>"
+      "time": "2026-12-27T19:40:03.205Z",
+      "message": "https://bsc.publicnode.com 403 {\"jsonrpc\":\"2.0\",\"error\":{\"code\":-32602,\"message\":\"Archive requests require a personal token. Get one at: https://www.allnodes.com/publicnode\"},\"id\":1}"
     },
     {
-      "time": "2026-12-27T19:39:59.707Z",
-      "message": "File \"/tmp/opencode/q125/rpc.py\", line 37, in get_logs"
-    },
-    {
-      "time": "2026-12-27T19:39:59.707Z",
-      "message": "return rpc(\"eth_getLogs\", [{\"address\":addr,\"topics\":topics,\"fromBlock\":hex(frm),\"toBlock\":hex(to)}])"
-    },
-    {
-      "time": "2026-12-27T19:39:59.707Z",
-      "message": "File \"/tmp/opencode/q125/rpc.py\", line 30, in rpc"
-    },
-    {
-      "time": "2026-12-27T19:39:59.707Z",
-      "message": "raise RuntimeError(f\"RPC failed {method} {params}\")"
-    },
-    {
-      "time": "2026-12-27T19:39:59.708Z",
-      "message": "RuntimeError: RPC failed eth_getLogs [{'address': '0x90c8889f428F9Ebb77BB8f15CAD3a50a9aC680df', 'topics': ['0xddf252ad1be2c89b69c2b068fc378daa952ba7f163c4a11628f55a4df523b3ef', '0x0000000000000000000000007c34e9e21ee28a49ff0b84b61774119e6633359f'], 'fromBlock': '0x873b1b8', 'toBlock': '0x873c53f'}]"
+      "time": "2026-12-27T19:40:03.205Z",
+      "message": "https://bsc-rpc.publicnode.com 403 {\"jsonrpc\":\"2.0\",\"error\":{\"code\":-32602,\"message\":\"Archive requests require a personal token. Get one at: https://www.allnodes.com/publicnode\"},\"id\":1}"
     }
   ],
   "pending_tasks": [
@@ -113,5 +113,5 @@
     "0xa431d6ed770a7f9f9238101ff1cef0cd51869e09ed83f02e94cf79cb0fbedea1",
     "0xf70cfad4fb56806f2905e173c04a91c0d2b5f4fd5659019d0560d9cf8cf3cd66"
   ],
-  "updatedAt": "2026-12-27T19:39:59.708Z"
+  "updatedAt": "2026-12-27T19:40:03.205Z"
 }
