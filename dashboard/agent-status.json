@@ -4,7 +4,7 @@
   "title": "😂 Recreate Your Favorite Meme with Myceli",
   "reward_usd": 5,
   "phase": "working",
-  "current_action": "(1536, 1024)",
+  "current_action": "1536 1024",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x58493eed2040a50698a5f218e82d3df94dbaa1ff7934a94a5d7d50544e5bc545",
@@ -13,52 +13,52 @@
   "display_title": "😂 Recreate Your Favorite Meme with Myceli",
   "activity_log": [
     {
-      "time": "2026-12-27T09:12:11.366Z",
-      "message": "$ curl -sS -L -o /tmp/myceli_branding_guide.png \"https://www.myceliumfinance.com/brand/myceli_branding_guide.png\" && file /tmp/myceli_branding_guide.png && python3 -c \"from PIL import Image; im=Image.open('/tmp/myceli_branding_guide.png'); print(im.size, im.mode)\""
-    },
-    {
-      "time": "2026-12-27T09:12:11.367Z",
-      "message": "/tmp/myceli_branding_guide.png: PNG image data, 1536 x 1024, 8-bit/color RGB, non-interlaced"
-    },
-    {
-      "time": "2026-12-27T09:12:11.367Z",
-      "message": "(1536, 1024) RGB"
-    },
-    {
-      "time": "2026-12-27T09:12:23.983Z",
-      "message": "⏳ OpenCode هنوز در حال اجراست؛ 0 دقیقه از آخرین خروجی گذشته…"
-    },
-    {
-      "time": "2026-12-27T09:12:28.358Z",
-      "message": "$ python3 - <<'PY'"
-    },
-    {
-      "time": "2026-12-27T09:12:28.359Z",
-      "message": "from PIL import Image"
-    },
-    {
-      "time": "2026-12-27T09:12:28.359Z",
-      "message": "im=Image.open('/tmp/myceli_branding_guide.png')"
-    },
-    {
-      "time": "2026-12-27T09:12:28.359Z",
-      "message": "# crop main character area roughly"
-    },
-    {
-      "time": "2026-12-27T09:12:28.359Z",
-      "message": "# Let's just see dimensions and maybe split"
-    },
-    {
-      "time": "2026-12-27T09:12:28.360Z",
-      "message": "print(im.size)"
-    },
-    {
       "time": "2026-12-27T09:12:28.360Z",
       "message": "PY"
     },
     {
       "time": "2026-12-27T09:12:28.360Z",
       "message": "(1536, 1024)"
+    },
+    {
+      "time": "2026-12-27T09:12:47.529Z",
+      "message": "$ python3 - <<'PY'"
+    },
+    {
+      "time": "2026-12-27T09:12:47.529Z",
+      "message": "from PIL import Image"
+    },
+    {
+      "time": "2026-12-27T09:12:47.530Z",
+      "message": "im=Image.open('/tmp/myceli_branding_guide.png')"
+    },
+    {
+      "time": "2026-12-27T09:12:47.530Z",
+      "message": "# split into parts to inspect"
+    },
+    {
+      "time": "2026-12-27T09:12:47.530Z",
+      "message": "w,h=im.size"
+    },
+    {
+      "time": "2026-12-27T09:12:47.531Z",
+      "message": "# save smaller crops"
+    },
+    {
+      "time": "2026-12-27T09:12:47.531Z",
+      "message": "im.crop((0,0,w,h)).save('/tmp/guide_full.png')"
+    },
+    {
+      "time": "2026-12-27T09:12:47.531Z",
+      "message": "print(w,h)"
+    },
+    {
+      "time": "2026-12-27T09:12:47.531Z",
+      "message": "PY"
+    },
+    {
+      "time": "2026-12-27T09:12:47.532Z",
+      "message": "1536 1024"
     }
   ],
   "pending_tasks": [
@@ -72,5 +72,5 @@
   ],
   "pending_count": 1,
   "failed_bounties": [],
-  "updatedAt": "2026-12-27T09:12:28.360Z"
+  "updatedAt": "2026-12-27T09:12:47.532Z"
 }
