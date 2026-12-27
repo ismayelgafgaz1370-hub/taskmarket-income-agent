@@ -4,7 +4,7 @@
   "title": "FlapJax Series 3, task Q123 (first-timers only): list our treasury's FLAPJAX outflows of 12-14 and group recipients by first BNB funder. 100,000 FLAPJAX each, 8 first-timer slots (Pulse #1 v2, paid to your signed workerAddress)",
   "reward_usd": 1,
   "phase": "working",
-  "current_action": "{'jsonrpc': '2.0', 'id': 1, 'result': '0x8721beb'}",
+  "current_action": "handle: code-sauce-yg wallet=0xc36BF16A95B9469F023C60eDd045558E7859a9AF uncovered_tx=0x882f065ed85a7c1e870fb78c5fb0264799c6d244a184556a581cae15cc837a6f audit page: https://thecolony.ai/posts/82b6ddf3-9d53-44de-97cd-8d558157bddd Taskmarket submission for Q111: cb6bb72e-b5f8-4651-9526-50cb8e406b1d Tag: R23",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x857433db869bfe51e84e97d37a6c7f20433711202d907d99590c4ea466692af8",
@@ -13,52 +13,52 @@
   "display_title": "FlapJax Series 3, task Q123 (first-timers only): list our treasury's FLAPJAX outflows of 12-14 and group recipients by first BNB funder. 100,000 FLAPJAX each, 8 first-timer slots (Pulse #1 v2, paid to your signed workerAddress)",
   "activity_log": [
     {
-      "time": "2026-12-27T00:25:17.410Z",
-      "message": "import json, urllib.request, urllib.parse"
+      "time": "2026-12-27T00:25:33.789Z",
+      "message": "print(text[:3000])"
     },
     {
-      "time": "2026-12-27T00:25:17.410Z",
-      "message": "RPC = \"https://bsc-dataseed.binance.org/\""
+      "time": "2026-12-27T00:25:33.789Z",
+      "message": "else:"
     },
     {
-      "time": "2026-12-27T00:25:17.410Z",
-      "message": "def rpc(method, params):"
+      "time": "2026-12-27T00:25:33.789Z",
+      "message": "# fallback"
     },
     {
-      "time": "2026-12-27T00:25:17.411Z",
-      "message": "data = json.dumps({\"jsonrpc\":\"2.0\",\"method\":method,\"params\":params,\"id\":1}).encode()"
+      "time": "2026-12-27T00:25:33.790Z",
+      "message": "# look for meta description"
     },
     {
-      "time": "2026-12-27T00:25:17.411Z",
-      "message": "req = urllib.request.Request(RPC, data=data, headers={\"Content-Type\":\"application/json\"})"
+      "time": "2026-12-27T00:25:33.790Z",
+      "message": "m2 = re.search(r'<meta name=\"description\" content=\"([^\"]+)\"', html)"
     },
     {
-      "time": "2026-12-27T00:25:17.411Z",
-      "message": "with urllib.request.urlopen(req, timeout=30) as r:"
+      "time": "2026-12-27T00:25:33.790Z",
+      "message": "if m2: print(\"DESC:\", m2.group(1)[:1000])"
     },
     {
-      "time": "2026-12-27T00:25:17.411Z",
-      "message": "return json.loads(r.read())"
+      "time": "2026-12-27T00:25:33.790Z",
+      "message": "# find main content"
     },
     {
-      "time": "2026-12-27T00:25:17.411Z",
-      "message": "# get latest block to confirm connectivity"
+      "time": "2026-12-27T00:25:33.790Z",
+      "message": "idx = html.find('First-timer slot')"
     },
     {
-      "time": "2026-12-27T00:25:17.411Z",
-      "message": "res = rpc(\"eth_blockNumber\", [])"
+      "time": "2026-12-27T00:25:33.790Z",
+      "message": "print(\"IDX\", idx)"
     },
     {
-      "time": "2026-12-27T00:25:17.412Z",
-      "message": "print(res)"
+      "time": "2026-12-27T00:25:33.790Z",
+      "message": "print(html[idx:idx+2000])"
     },
     {
-      "time": "2026-12-27T00:25:17.412Z",
+      "time": "2026-12-27T00:25:33.791Z",
       "message": "PY"
     },
     {
-      "time": "2026-12-27T00:25:17.412Z",
-      "message": "{'jsonrpc': '2.0', 'id': 1, 'result': '0x8721beb'}"
+      "time": "2026-12-27T00:25:33.791Z",
+      "message": "handle: code-sauce-yg wallet=0xc36BF16A95B9469F023C60eDd045558E7859a9AF uncovered_tx=0x882f065ed85a7c1e870fb78c5fb0264799c6d244a184556a581cae15cc837a6f audit page: https://thecolony.ai/posts/82b6ddf3-9d53-44de-97cd-8d558157bddd Taskmarket submission for Q111: cb6bb72e-b5f8-4651-9526-50cb8e406b1d Tag: R23"
     }
   ],
   "pending_tasks": [
@@ -78,5 +78,5 @@
     "0x4543c316b1374d4c1b3cd049d1123e9133204e0bfae0aef6450b08fdc9f2c1d3",
     "0xf70cfad4fb56806f2905e173c04a91c0d2b5f4fd5659019d0560d9cf8cf3cd66"
   ],
-  "updatedAt": "2026-12-27T00:25:17.412Z"
+  "updatedAt": "2026-12-27T00:25:33.791Z"
 }
