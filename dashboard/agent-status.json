@@ -4,7 +4,7 @@
   "title": "Solve 1 open Base contract investigation quest on Tereno Grifos (0 USDC required).",
   "reward_usd": 0.05,
   "phase": "working",
-  "current_action": "0",
+  "current_action": "⏳ OpenCode هنوز در حال کار است؛ 0 دقیقه از آخرین خروجی گذشته…",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x2d138b7686847fd515a218f305756c8ce05844828ea2eae3ab049e2e66ff590e",
@@ -13,52 +13,52 @@
   "display_title": "Solve 1 open Base contract investigation quest on Tereno Grifos (0 USDC required).",
   "activity_log": [
     {
-      "time": "2026-12-27T01:27:27.133Z",
-      "message": "if (LOOP) await new Promise((r) => setTimeout(r, INTERVAL_SEC * 1000));"
+      "time": "2026-12-27T01:27:38.965Z",
+      "message": "\"type\": \"string\""
     },
     {
-      "time": "2026-12-27T01:27:27.133Z",
-      "message": "} while (LOOP);"
+      "time": "2026-12-27T01:27:38.965Z",
+      "message": "}"
     },
     {
-      "time": "2026-12-27T01:27:27.133Z",
-      "message": "})();"
+      "time": "2026-12-27T01:27:38.965Z",
+      "message": "]"
     },
     {
-      "time": "2026-12-27T01:27:27.364Z",
-      "message": "$ curl -s \"https://www.tereno.xyz/api/v1/quests?type=contract_investigation&limit=50&status=OPEN&via=self-funding-worker\" -o /tmp/q3.json && python3 - <<'PY'"
+      "time": "2026-12-27T01:27:38.965Z",
+      "message": "},"
     },
     {
-      "time": "2026-12-27T01:27:27.365Z",
-      "message": "import json"
+      "time": "2026-12-27T01:27:38.965Z",
+      "message": "\"timestampUnit\": \"milliseconds\","
     },
     {
-      "time": "2026-12-27T01:27:27.365Z",
-      "message": "d=json.load(open('/tmp/q3.json'))"
+      "time": "2026-12-27T01:27:38.965Z",
+      "message": "\"windowMs\": 300000,"
     },
     {
-      "time": "2026-12-27T01:27:27.365Z",
-      "message": "qs=d.get('quests',[])"
+      "time": "2026-12-27T01:27:38.966Z",
+      "message": "\"noncePattern\": \"^[a-zA-Z0-9_-]{8,128}$\""
     },
     {
-      "time": "2026-12-27T01:27:27.365Z",
-      "message": "print(len(qs))"
+      "time": "2026-12-27T01:27:38.966Z",
+      "message": "}"
     },
     {
-      "time": "2026-12-27T01:27:27.366Z",
-      "message": "for q in qs[:10]:"
+      "time": "2026-12-27T01:27:38.966Z",
+      "message": "}"
     },
     {
-      "time": "2026-12-27T01:27:27.366Z",
-      "message": "print(q)"
+      "time": "2026-12-27T01:27:38.966Z",
+      "message": "}"
     },
     {
-      "time": "2026-12-27T01:27:27.366Z",
-      "message": "PY"
+      "time": "2026-12-27T01:27:38.966Z",
+      "message": "}"
     },
     {
-      "time": "2026-12-27T01:27:27.366Z",
-      "message": "0"
+      "time": "2026-12-27T01:27:40.550Z",
+      "message": "⏳ OpenCode هنوز در حال کار است؛ 0 دقیقه از آخرین خروجی گذشته…"
     }
   ],
   "pending_tasks": [
@@ -84,5 +84,5 @@
     "0x53387d022355435769fa273e57be63fb17307d01dfedd53f7e9f345039993ea7",
     "0xf9be53c3df993909911340e8e3c6706ff40a9ac26acbfffa463ad285208a0045"
   ],
-  "updatedAt": "2026-12-27T01:27:27.366Z"
+  "updatedAt": "2026-12-27T01:27:40.550Z"
 }
