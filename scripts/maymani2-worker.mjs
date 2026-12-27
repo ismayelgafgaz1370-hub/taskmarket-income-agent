@@ -168,7 +168,7 @@ function sleep(ms) {
 
 function taskReward(task) {
   if (task?.rewardFormatted != null) {
-    const match = String(task.rewardFormatted).replace(/,/g, "").match(/-?\d+(?:\\.\d+)?/);
+    const match = String(task.rewardFormatted).replace(/,/g, "").match(/-?\d+(?:\.\d+)?/);
     const n = match ? Number(match[0]) : NaN;
     return Number.isFinite(n) ? n : 0;
   }
