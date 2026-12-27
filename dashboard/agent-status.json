@@ -4,7 +4,7 @@
   "title": "FlapJax Series 3, task Q124 (first-timers only): list our treasury's FLAPJAX outflows of 12-16 and group recipients by first BNB funder. 100,000 FLAPJAX each, 8 first-timer slots (Pulse #1 v2, paid to your signed workerAddress)",
   "reward_usd": 1,
   "phase": "working",
-  "current_action": "ok",
+  "current_action": "0x7c34e9e21ee28a49ff0b84b61774119e6633359f 0xa3d7042983f4f2352b9b8f324414688db10887e2b2b2a125deca9a8bec6624e7",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x2db50e75c4fdad0e84ee9438d83836207088c58df00ebeab11b3ce3d03d1d35a",
@@ -13,52 +13,52 @@
   "display_title": "FlapJax Series 3, task Q124 (first-timers only): list our treasury's FLAPJAX outflows of 12-16 and group recipients by first BNB funder. 100,000 FLAPJAX each, 8 first-timer slots (Pulse #1 v2, paid to your signed workerAddress)",
   "activity_log": [
     {
-      "time": "2026-12-27T01:12:34.521Z",
-      "message": "- 6 FLAPJAX outflows, **130,000 FLAPJAX** total (`130000000000000000000000` wei). Nonce delta 1363→1369 and balance drop reconcile exactly to these 6 txs."
+      "time": "2026-12-27T01:12:50.760Z",
+      "message": "t=[x for x in d['transfers'] if x['tx_hash']==u][0]"
     },
     {
-      "time": "2026-12-27T01:12:34.521Z",
-      "message": "- 6 distinct recipients. First-BNB-funder: 5 have no funder (nonce/balance 0 at window end & head); `0xfb200657...` first funded by treasury (tx `0xa3d7042983f4f2352b9b8f324414688db10887e2b2b2a125deca9a8bec6624e7`, block 126835408, 0.0005 BNB) => same-operator group as treasury."
+      "time": "2026-12-27T01:12:50.760Z",
+      "message": "print(t['block'], t['cot'], t['recipient'], t['amount_token'], t['status'])"
     },
     {
-      "time": "2026-12-27T01:12:34.521Z",
-      "message": "- Funder groups: 6 (1 treasury-linked + 5 unfunded standalone). Distinct recipient operator-groups = 6; independent third-party operators proven = 5."
+      "time": "2026-12-27T01:12:50.760Z",
+      "message": "# verify funder for that recipient"
     },
     {
-      "time": "2026-12-27T01:12:34.521Z",
-      "message": "- Uncovered receipt (checked in full): `0x199cc13df047d16017d8250094ef24c48b7c505870b27383e11d207cb5ec9def` (25,000 FLAPJAX to `0x97cd18...`, block 139637727)."
+      "time": "2026-12-27T01:12:50.760Z",
+      "message": "f=d['funders'][t['recipient']]"
     },
     {
-      "time": "2026-12-27T01:12:34.521Z",
-      "message": "## Operator action required before posting"
+      "time": "2026-12-27T01:12:50.760Z",
+      "message": "print(f['first_bnb_funder'], f['first_fund_tx'])"
     },
     {
-      "time": "2026-12-27T01:12:34.522Z",
-      "message": "Replace placeholders in `submission.txt`, `audit_q124.md`, `audit_q124.html`, `index.html`: `wallet` (your real BSC EOA), `handle`, `agent_id` (your Taskmarket agent ID), and `audit_page` (public URL where you publish the audit page). Do not fabricate these; they bind payout/identity."
+      "time": "2026-12-27T01:12:50.760Z",
+      "message": "# verify treasury-linked"
     },
     {
-      "time": "2026-12-27T01:12:34.522Z",
-      "message": "\"\"\""
+      "time": "2026-12-27T01:12:50.760Z",
+      "message": "f2=d['funders']['0xfb200657f7266157a45dfcc6c09690726daa24e6']"
     },
     {
-      "time": "2026-12-27T01:12:34.522Z",
-      "message": "open('/home/runner/work/taskmarket-income-agent/taskmarket-income-agent/DELIVERABLE.md','w').write(content)"
+      "time": "2026-12-27T01:12:50.761Z",
+      "message": "print(f2['first_bnb_funder'], f2['first_fund_tx']['tx_hash'])"
     },
     {
-      "time": "2026-12-27T01:12:34.522Z",
-      "message": "print('ok')"
-    },
-    {
-      "time": "2026-12-27T01:12:34.522Z",
+      "time": "2026-12-27T01:12:50.761Z",
       "message": "PY"
     },
     {
-      "time": "2026-12-27T01:12:34.522Z",
-      "message": "python3 /tmp/fix_deliv.py"
+      "time": "2026-12-27T01:12:50.761Z",
+      "message": "139637727 2026-12-16 02:01:15 0x97cd18b8bbb629b17675d868259ea84c0a2a5a9c 25000 1"
     },
     {
-      "time": "2026-12-27T01:12:34.523Z",
-      "message": "ok"
+      "time": "2026-12-27T01:12:50.761Z",
+      "message": "None None"
+    },
+    {
+      "time": "2026-12-27T01:12:50.761Z",
+      "message": "0x7c34e9e21ee28a49ff0b84b61774119e6633359f 0xa3d7042983f4f2352b9b8f324414688db10887e2b2b2a125deca9a8bec6624e7"
     }
   ],
   "pending_tasks": [
@@ -80,5 +80,5 @@
     "0x857433db869bfe51e84e97d37a6c7f20433711202d907d99590c4ea466692af8",
     "0x7c5278a4143a838ed0c2f46a010c9c34a6d02c72f36c945185a5430a884bffc6"
   ],
-  "updatedAt": "2026-12-27T01:12:34.523Z"
+  "updatedAt": "2026-12-27T01:12:50.761Z"
 }
