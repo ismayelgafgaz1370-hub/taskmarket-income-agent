@@ -4,7 +4,7 @@
   "title": "FlapJax Series 3, task Q123 (first-timers only): list our treasury's FLAPJAX outflows of 12-14 and group recipients by first BNB funder. 100,000 FLAPJAX each, 8 first-timer slots (Pulse #1 v2, paid to your signed workerAddress)",
   "reward_usd": 1,
   "phase": "working",
-  "current_action": "75:<h2>Transfers that cannot be explained as independent paid operators</h2>",
+  "current_action": "</main></body></html>",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x857433db869bfe51e84e97d37a6c7f20433711202d907d99590c4ea466692af8",
@@ -13,52 +13,52 @@
   "display_title": "FlapJax Series 3, task Q123 (first-timers only): list our treasury's FLAPJAX outflows of 12-14 and group recipients by first BNB funder. 100,000 FLAPJAX each, 8 first-timer slots (Pulse #1 v2, paid to your signed workerAddress)",
   "activity_log": [
     {
-      "time": "2026-12-27T00:51:46.767Z",
-      "message": "response = self.parent.error("
+      "time": "2026-12-27T00:52:17.113Z",
+      "message": "<tr><td><strong>U (no funder)</strong></td><td>none on chain (nonce 0, 0 BNB)</td><td>n/a</td><td class=\"mono wrap\">0xe8797a6bb4693674d78e933e85cb159a0219d03b<br>300,000 FLAPJAX</td><td>standalone, no funder link derivable</td></tr>"
     },
     {
-      "time": "2026-12-27T00:51:46.767Z",
-      "message": "'http', request, response, code, msg, hdrs)"
+      "time": "2026-12-27T00:52:17.113Z",
+      "message": "</tbody></table>"
     },
     {
-      "time": "2026-12-27T00:51:46.767Z",
-      "message": "File \"/usr/lib/python3.14/urllib/request.py\", line 531, in error"
+      "time": "2026-12-27T00:52:17.113Z",
+      "message": "<p>The funder tx <code>0xa3d7042983f4f2352b9b8f324414688db10887e2b2b2a125deca9a8bec6624e7</code> is verified at block <code>126835408</code> (<code>0x597a2e652179653f79cc885ae25c949e3c3b2974807d5c0d985c5721b897a940</code>), <code>2026-10-10 08:25:31 COT</code>, <code>from</code>=treasury, <code>to</code>=<code>0xfb200657f7266157a45dfcc6c09690726daa24e6</code>, <code>value</code>=<code>500000000000000</code> wei (0.0005 BNB), treasury nonce 41, status <code>0x1</code>. The recipient has held exac"
     },
     {
-      "time": "2026-12-27T00:51:46.768Z",
-      "message": "return self._call_chain(*args)"
+      "time": "2026-12-27T00:52:17.114Z",
+      "message": "<p><strong>Result:</strong> the 2 recipients do not share a first funder with each other, but <code>0xfb200657f7266157a45dfcc6c09690726daa24e6</code> shares its first funder with the <strong>treasury</strong>, so it must be grouped with the treasury. The 2 funder groups imply <strong>2 distinct operators</strong> (treasury-operator + unfunded wallet) — at most <strong>1 independent third-party operator</strong> is proven by the funder graph.</p>"
     },
     {
-      "time": "2026-12-27T00:51:46.768Z",
-      "message": "~~~~~~~~~~~~~~~~^^^^^^^"
+      "time": "2026-12-27T00:52:17.114Z",
+      "message": "<h2>Transfers that cannot be explained as independent paid operators</h2>"
     },
     {
-      "time": "2026-12-27T00:51:46.768Z",
-      "message": "File \"/usr/lib/python3.14/urllib/request.py\", line 464, in _call_chain"
+      "time": "2026-12-27T00:52:17.114Z",
+      "message": "<div class=\"flag\"><strong>1.</strong> <code>0x0434268e7cf3a1201c4b888af25ef0c2b2cae7780e34834365774ad8630294b7</code> — 25,000 FLAPJAX to <code>0xfb200657f7266157a45dfcc6c09690726daa24e6</code> was gassed by the treasury itself (<code>0xa3d7042983f4f2352b9b8f324414688db10887e2b2b2a125deca9a8bec6624e7</code>); first funder = treasury, so this recipient is not a separate operator.</div>"
     },
     {
-      "time": "2026-12-27T00:51:46.768Z",
-      "message": "result = func(*args)"
+      "time": "2026-12-27T00:52:17.114Z",
+      "message": "<div class=\"flag\"><strong>2.</strong> <code>0x58ed52abb69f89ca08fbed8e6f8e13a1629fd736930ef6c96c5d81b9c0bb5432</code> — 300,000 FLAPJAX to <code>0xe8797a6bb4693674d78e933e85cb159a0219d03b</code> has no first BNB funder at all (nonce 0, 0 BNB at window end and head); no funder tx exists to link or explain it.</div>"
     },
     {
-      "time": "2026-12-27T00:51:46.768Z",
-      "message": "File \"/usr/lib/python3.14/urllib/request.py\", line 611, in http_error_default"
+      "time": "2026-12-27T00:52:17.114Z",
+      "message": "<h2>Uncovered receipt — full check</h2>"
     },
     {
-      "time": "2026-12-27T00:51:46.768Z",
-      "message": "raise HTTPError(req.full_url, code, msg, hdrs, fp)"
+      "time": "2026-12-27T00:52:17.114Z",
+      "message": "<p><code>uncovered_tx=</code><code>0x0434268e7cf3a1201c4b888af25ef0c2b2cae7780e34834365774ad8630294b7</code> — Transfer 1 above: block <code>139269336</code>, <code>2026-12-14 03:54:45 COT</code>, recipient <code>0xfb200657f7266157a45dfcc6c09690726daa24e6</code>, <code>25000000000000000000000</code> wei = 25,000 FLAPJAX, status <code>0x1</code>, 1 Transfer log, recipient first BNB funder = treasury (<code>0xa3d7042983f4f2352b9b8f324414688db10887e2b2b2a125deca9a8bec6624e7</code>). Re-check: <a hr"
     },
     {
-      "time": "2026-12-27T00:51:46.768Z",
-      "message": "urllib.error.HTTPError: HTTP Error 403: Forbidden"
+      "time": "2026-12-27T00:52:17.114Z",
+      "message": "<h2>Reproduction</h2>"
     },
     {
-      "time": "2026-12-27T00:52:06.326Z",
-      "message": "$ cd /home/runner/work/taskmarket-income-agent/taskmarket-income-agent && grep -n \"cannot be explained\\|Unexplained\\|independent paid operators\" audit.html | head"
+      "time": "2026-12-27T00:52:17.115Z",
+      "message": "<p class=\"fill\">Run <code>python3 q123_audit.py</code> (included in this workspace alongside <code>audit_data.json</code> and <code>audit_page.md</code>). All data comes from public BSC nodes <code>https://bsc-dataseed.binance.org/</code> and <code>https://bsc-mainnet.public.blastapi.io</code>; no API keys or private keys are used. Every hash above is re-checkable on BscScan or any public BSC node.</p>"
     },
     {
-      "time": "2026-12-27T00:52:06.327Z",
-      "message": "75:<h2>Transfers that cannot be explained as independent paid operators</h2>"
+      "time": "2026-12-27T00:52:17.115Z",
+      "message": "</main></body></html>"
     }
   ],
   "pending_tasks": [
@@ -78,5 +78,5 @@
     "0x4543c316b1374d4c1b3cd049d1123e9133204e0bfae0aef6450b08fdc9f2c1d3",
     "0xf70cfad4fb56806f2905e173c04a91c0d2b5f4fd5659019d0560d9cf8cf3cd66"
   ],
-  "updatedAt": "2026-12-27T00:52:06.327Z"
+  "updatedAt": "2026-12-27T00:52:17.115Z"
 }
