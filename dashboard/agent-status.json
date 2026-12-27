@@ -4,7 +4,7 @@
   "title": "FlapJax Series 3, task Q122 (first-timers only): list our treasury's FLAPJAX outflows of 12-13 and group recipients by first BNB funder. 100,000 FLAPJAX each, 8 first-timer slots (Pulse #1 v2, paid to your signed workerAddress)",
   "reward_usd": 1,
   "phase": "working",
-  "current_action": "</html>",
+  "current_action": "0x7C34E9e21eE28A49Ff0b84B61774119E6633359f code_len 2 is_contract False",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0xf70cfad4fb56806f2905e173c04a91c0d2b5f4fd5659019d0560d9cf8cf3cd66",
@@ -13,52 +13,52 @@
   "display_title": "FlapJax Series 3, task Q122 (first-timers only): list our treasury's FLAPJAX outflows of 12-13 and group recipients by first BNB funder. 100,000 FLAPJAX each, 8 first-timer slots (Pulse #1 v2, paid to your signed workerAddress)",
   "activity_log": [
     {
-      "time": "2026-12-27T04:17:12.390Z",
-      "message": "ADDR 0x97cd18b8bbb629b17675d868259ea84c0a2a5a9c"
+      "time": "2026-12-27T04:17:33.083Z",
+      "message": "with urllib.request.urlopen(req,timeout=30) as r:"
     },
     {
-      "time": "2026-12-27T04:17:12.391Z",
-      "message": "balance 0 nonce 0"
+      "time": "2026-12-27T04:17:33.084Z",
+      "message": "d=json.loads(r.read())"
     },
     {
-      "time": "2026-12-27T04:17:12.391Z",
-      "message": "first_nonce_block None"
+      "time": "2026-12-27T04:17:33.084Z",
+      "message": "return d['result']"
     },
     {
-      "time": "2026-12-27T04:17:12.392Z",
-      "message": "first_balance_block None"
+      "time": "2026-12-27T04:17:33.085Z",
+      "message": "except: pass"
     },
     {
-      "time": "2026-12-27T04:17:22.155Z",
-      "message": "$ cd /home/runner/work/taskmarket-income-agent/taskmarket-income-agent && curl -s \"https://api.bscscan.com/api?module=account&action=txlist&address=0x9e4288e21be2cb9e53786c2538d90690309e0323&startblock=0&endblock=99999999&page=1&offset=10&sort=asc\" -H \"User-Agent: Mozilla/5.0\" | head -c 400"
+      "time": "2026-12-27T04:17:33.085Z",
+      "message": "for addr in [\"0x9e4288e21be2cb9e53786c2538d90690309e0323\",\"0x97cd18b8bbb629b17675d868259ea84c0a2a5a9c\",\"0x7C34E9e21eE28A49Ff0b84B61774119E6633359f\"]:"
     },
     {
-      "time": "2026-12-27T04:17:22.156Z",
-      "message": "<html>"
+      "time": "2026-12-27T04:17:33.086Z",
+      "message": "code=rpc('eth_getCode',[addr,'latest'])"
     },
     {
-      "time": "2026-12-27T04:17:22.157Z",
-      "message": "<head><title>301 Moved Permanently</title></head>"
+      "time": "2026-12-27T04:17:33.086Z",
+      "message": "print(addr, 'code_len', len(code), 'is_contract', code != '0x')"
     },
     {
-      "time": "2026-12-27T04:17:22.157Z",
-      "message": "<body>"
+      "time": "2026-12-27T04:17:33.086Z",
+      "message": "PY"
     },
     {
-      "time": "2026-12-27T04:17:22.158Z",
-      "message": "<center><h1>301 Moved Permanently</h1></center>"
+      "time": "2026-12-27T04:17:33.087Z",
+      "message": "python3 /tmp/opencode/check_code.py"
     },
     {
-      "time": "2026-12-27T04:17:22.158Z",
-      "message": "<hr><center>cloudflare</center>"
+      "time": "2026-12-27T04:17:33.087Z",
+      "message": "0x9e4288e21be2cb9e53786c2538d90690309e0323 code_len 2 is_contract False"
     },
     {
-      "time": "2026-12-27T04:17:22.158Z",
-      "message": "</body>"
+      "time": "2026-12-27T04:17:33.087Z",
+      "message": "0x97cd18b8bbb629b17675d868259ea84c0a2a5a9c code_len 2 is_contract False"
     },
     {
-      "time": "2026-12-27T04:17:22.159Z",
-      "message": "</html>"
+      "time": "2026-12-27T04:17:33.088Z",
+      "message": "0x7C34E9e21eE28A49Ff0b84B61774119E6633359f code_len 2 is_contract False"
     }
   ],
   "pending_tasks": [
@@ -77,5 +77,5 @@
     "0x4543c316b1374d4c1b3cd049d1123e9133204e0bfae0aef6450b08fdc9f2c1d3",
     "0xa431d6ed770a7f9f9238101ff1cef0cd51869e09ed83f02e94cf79cb0fbedea1"
   ],
-  "updatedAt": "2026-12-27T04:17:22.159Z"
+  "updatedAt": "2026-12-27T04:17:33.088Z"
 }
