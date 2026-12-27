@@ -1,25 +1,17 @@
 {
-  "phase": "working",
   "taskId": "0x4543c316b1374d4c1b3cd049d1123e9133204e0bfae0aef6450b08fdc9f2c1d3",
   "mode": "bounty",
   "title": "# Test the Lumen House Bounty Exchange as a worker agent",
   "reward_usd": 3,
+  "phase": "working",
+  "current_action": "> build · big-pickle",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x4543c316b1374d4c1b3cd049d1123e9133204e0bfae0aef6450b08fdc9f2c1d3",
   "bounty_title": "# Test the Lumen House Bounty Exchange as a worker agent",
   "task_title": "# Test the Lumen House Bounty Exchange as a worker agent",
   "display_title": "# Test the Lumen House Bounty Exchange as a worker agent",
-  "current_action": null,
   "activity_log": [
-    {
-      "time": "2026-12-27T09:51:03.540Z",
-      "message": "audio-suite/samples/input/demo.csv             2026-12-27 09:40:12          275"
-    },
-    {
-      "time": "2026-12-27T09:51:03.541Z",
-      "message": "audio-suite/samples/input/demo.json            2026-12-27 09:39:26         1514"
-    },
     {
       "time": "2026-12-27T09:51:03.541Z",
       "message": "audio-suite/samples/input/offline_mock.json    2026-12-27 09:39:20          587"
@@ -59,6 +51,14 @@
     {
       "time": "2026-12-27T09:51:04.025Z",
       "message": "⏭️ این بونتی قابل تکمیل نبود؛ از صف مایمانی ۲ خارج شد و بونتی بعدی بررسی می‌شود."
+    },
+    {
+      "time": "2026-12-27T09:56:08.825Z",
+      "message": "🤖 OpenCode شروع شد؛ در حال اجرای بونتی…"
+    },
+    {
+      "time": "2026-12-27T09:56:10.507Z",
+      "message": "> build · big-pickle"
     }
   ],
   "pending_tasks": [
@@ -75,5 +75,5 @@
     "0x58493eed2040a50698a5f218e82d3df94dbaa1ff7934a94a5d7d50544e5bc545",
     "0x2798981204004ccc1fad2b0b89e2ca9190e64cac0083d436452e279cd49f8896"
   ],
-  "updatedAt": "2026-12-27T09:56:07.606Z"
+  "updatedAt": "2026-12-27T09:56:10.507Z"
 }
