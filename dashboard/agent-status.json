@@ -4,7 +4,7 @@
   "title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
   "reward_usd": 5,
   "phase": "working",
-  "current_action": "FileNotFoundError: Batch file not found: samples/inputs/tts_batch.json",
+  "current_action": "}",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x2798981204004ccc1fad2b0b89e2ca9190e64cac0083d436452e279cd49f8896",
@@ -13,52 +13,52 @@
   "display_title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
   "activity_log": [
     {
-      "time": "2026-12-27T03:53:04.332Z",
-      "message": "Traceback (most recent call last):"
+      "time": "2026-12-27T03:53:08.045Z",
+      "message": "\"wall_seconds\": 0.1621,"
     },
     {
-      "time": "2026-12-27T03:53:04.332Z",
-      "message": "File \"/home/runner/work/taskmarket-income-agent/taskmarket-income-agent/audio_suite/scripts/measure_runtime.py\", line 23, in <module>"
+      "time": "2026-12-27T03:53:08.046Z",
+      "message": "\"seconds_per_min_audio\": 0.4892"
     },
     {
-      "time": "2026-12-27T03:53:04.333Z",
-      "message": "print(json.dumps(measure(), indent=2))"
+      "time": "2026-12-27T03:53:08.046Z",
+      "message": "},"
     },
     {
-      "time": "2026-12-27T03:53:04.333Z",
-      "message": "~~~~~~~^^"
+      "time": "2026-12-27T03:53:08.047Z",
+      "message": "{"
     },
     {
-      "time": "2026-12-27T03:53:04.334Z",
-      "message": "File \"/home/runner/work/taskmarket-income-agent/taskmarket-income-agent/audio_suite/scripts/measure_runtime.py\", line 17, in measure"
+      "time": "2026-12-27T03:53:08.047Z",
+      "message": "\"pipeline\": \"sfx\","
     },
     {
-      "time": "2026-12-27T03:53:04.335Z",
-      "message": "t0=time.perf_counter(); r=fn(batch, td/name, model_name=model, seed=42); wall=time.perf_counter()-t0"
+      "time": "2026-12-27T03:53:08.048Z",
+      "message": "\"model\": \"mock-sfx\","
     },
     {
-      "time": "2026-12-27T03:53:04.335Z",
-      "message": "~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^"
+      "time": "2026-12-27T03:53:08.048Z",
+      "message": "\"audio_seconds\": 3.1,"
     },
     {
-      "time": "2026-12-27T03:53:04.336Z",
-      "message": "File \"/home/runner/work/taskmarket-income-agent/taskmarket-income-agent/audio_suite/src/audio_suite/pipeline.py\", line 34, in run_tts_batch"
+      "time": "2026-12-27T03:53:08.049Z",
+      "message": "\"wall_seconds\": 0.0279,"
     },
     {
-      "time": "2026-12-27T03:53:04.336Z",
-      "message": "items = load_batch(batch_path, \"tts\")"
+      "time": "2026-12-27T03:53:08.049Z",
+      "message": "\"seconds_per_min_audio\": 0.5405"
     },
     {
-      "time": "2026-12-27T03:53:04.337Z",
-      "message": "File \"/home/runner/work/taskmarket-income-agent/taskmarket-income-agent/audio_suite/src/audio_suite/batch.py\", line 29, in load_batch"
+      "time": "2026-12-27T03:53:08.049Z",
+      "message": "}"
     },
     {
-      "time": "2026-12-27T03:53:04.339Z",
-      "message": "raise FileNotFoundError(f\"Batch file not found: {p}\")"
+      "time": "2026-12-27T03:53:08.050Z",
+      "message": "]"
     },
     {
-      "time": "2026-12-27T03:53:04.342Z",
-      "message": "FileNotFoundError: Batch file not found: samples/inputs/tts_batch.json"
+      "time": "2026-12-27T03:53:08.050Z",
+      "message": "}"
     }
   ],
   "pending_tasks": [
@@ -74,5 +74,5 @@
   "failed_bounties": [
     "0x58493eed2040a50698a5f218e82d3df94dbaa1ff7934a94a5d7d50544e5bc545"
   ],
-  "updatedAt": "2026-12-27T03:53:04.342Z"
+  "updatedAt": "2026-12-27T03:53:08.050Z"
 }
