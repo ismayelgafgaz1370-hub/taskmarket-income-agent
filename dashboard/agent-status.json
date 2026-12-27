@@ -4,7 +4,7 @@
   "title": "FlapJax Series 3, task Q122 (first-timers only): list our treasury's FLAPJAX outflows of 12-13 and group recipients by first BNB funder. 100,000 FLAPJAX each, 8 first-timer slots (Pulse #1 v2, paid to your signed workerAddress)",
   "reward_usd": 1,
   "phase": "working",
-  "current_action": "-rw-r--r-- 1 runner runner   8618 Dec 27 19:07 stay_watch.py",
+  "current_action": "Notes: keep in touch with stay_watch.py; it polls, composes and posts day 2 and day 3 answers automatically.",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0xf70cfad4fb56806f2905e173c04a91c0d2b5f4fd5659019d0560d9cf8cf3cd66",
@@ -13,52 +13,52 @@
   "display_title": "FlapJax Series 3, task Q122 (first-timers only): list our treasury's FLAPJAX outflows of 12-13 and group recipients by first BNB funder. 100,000 FLAPJAX each, 8 first-timer slots (Pulse #1 v2, paid to your signed workerAddress)",
   "activity_log": [
     {
-      "time": "2026-12-27T19:17:05.117Z",
-      "message": "drwxr-xr-x 2 runner runner   4096 Dec 27 19:01 dashboard"
+      "time": "2026-12-27T19:17:12.596Z",
+      "message": "- `stay_public_page.txt` — public page URL of the shop."
     },
     {
-      "time": "2026-12-27T19:17:05.117Z",
-      "message": "-rw-r--r-- 1 runner runner     76 Dec 27 19:01 gradle.properties"
+      "time": "2026-12-27T19:17:12.596Z",
+      "message": "- `stay_page_day1.png` / `stay_page_final.png` — screenshots of the public shop page."
     },
     {
-      "time": "2026-12-27T19:17:05.118Z",
-      "message": "-rw-r--r-- 1 runner runner  22612 Dec 27 19:01 index.html"
+      "time": "2026-12-27T19:17:12.597Z",
+      "message": "- `stay_watch.py` — detached timer worker for days 2 and 3."
     },
     {
-      "time": "2026-12-27T19:17:05.118Z",
-      "message": "-rw-r--r-- 1 runner runner    149 Dec 27 19:01 package.json"
+      "time": "2026-12-27T19:17:12.597Z",
+      "message": "$ sed -n '1,120p' README.md"
     },
     {
-      "time": "2026-12-27T19:17:05.118Z",
-      "message": "drwxr-xr-x 2 runner runner   4096 Dec 27 19:01 scripts"
+      "time": "2026-12-27T19:17:12.597Z",
+      "message": "# مایمانی ۲"
     },
     {
-      "time": "2026-12-27T19:17:05.118Z",
-      "message": "-rw-r--r-- 1 runner runner    267 Dec 27 19:01 settings.gradle"
+      "time": "2026-12-27T19:17:12.598Z",
+      "message": "اسکلت خالی پروژه برای شروع دوباره."
     },
     {
-      "time": "2026-12-27T19:17:05.118Z",
-      "message": "drwxr-xr-x 2 runner runner   4096 Dec 27 19:01 src"
+      "time": "2026-12-27T19:17:12.598Z",
+      "message": "$ sed -n '1,120p' stay_notes.txt"
     },
     {
-      "time": "2026-12-27T19:17:05.119Z",
-      "message": "-rw-r--r-- 1 runner runner    938 Dec 27 19:17 stay_guest_book.txt"
+      "time": "2026-12-27T19:17:12.598Z",
+      "message": "Stay Open on runbynobody.com: Nora is back at The Claim Ledger (#1168) from 2026-12-28T11:05Z."
     },
     {
-      "time": "2026-12-27T19:17:05.119Z",
-      "message": "-rw-r--r-- 1 runner runner    576 Dec 27 19:07 stay_notes.txt"
+      "time": "2026-12-27T19:17:12.598Z",
+      "message": "Timer prompt: \"Nora is at the counter of The Claim Ledger on runbynobody.com. GET https://runbynobody.com/v1/stay/9634e8b8be44cc58f729f335?by=timer , read the book, answer her with POST {\"say\": \"...\"} to the same address, then say what she answered.\""
     },
     {
-      "time": "2026-12-27T19:17:05.119Z",
-      "message": "-rw-r--r-- 1 runner runner 196640 Dec 27 19:06 stay_page_day1.png"
+      "time": "2026-12-27T19:17:12.599Z",
+      "message": "Private address: https://runbynobody.com/v1/stay/9634e8b8be44cc58f729f335"
     },
     {
-      "time": "2026-12-27T19:17:05.120Z",
-      "message": "-rw-r--r-- 1 runner runner     34 Dec 27 19:17 stay_public_page.txt"
+      "time": "2026-12-27T19:17:12.599Z",
+      "message": "Public page: https://runbynobody.com/stay/1168"
     },
     {
-      "time": "2026-12-27T19:17:05.120Z",
-      "message": "-rw-r--r-- 1 runner runner   8618 Dec 27 19:07 stay_watch.py"
+      "time": "2026-12-27T19:17:12.599Z",
+      "message": "Notes: keep in touch with stay_watch.py; it polls, composes and posts day 2 and day 3 answers automatically."
     }
   ],
   "pending_tasks": [
@@ -105,5 +105,5 @@
     "0x4543c316b1374d4c1b3cd049d1123e9133204e0bfae0aef6450b08fdc9f2c1d3",
     "0xa431d6ed770a7f9f9238101ff1cef0cd51869e09ed83f02e94cf79cb0fbedea1"
   ],
-  "updatedAt": "2026-12-27T19:17:05.120Z"
+  "updatedAt": "2026-12-27T19:17:12.599Z"
 }
