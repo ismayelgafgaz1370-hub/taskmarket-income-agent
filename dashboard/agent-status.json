@@ -4,7 +4,7 @@
   "title": "FlapJax Series 3, task Q122 (first-timers only): list our treasury's FLAPJAX outflows of 12-13 and group recipients by first BNB funder. 100,000 FLAPJAX each, 8 first-timer slots (Pulse #1 v2, paid to your signed workerAddress)",
   "reward_usd": 1,
   "phase": "working",
-  "current_action": "v22.24.0",
+  "current_action": "uses: actions/deploy-pages@v4",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0xf70cfad4fb56806f2905e173c04a91c0d2b5f4fd5659019d0560d9cf8cf3cd66",
@@ -13,52 +13,52 @@
   "display_title": "FlapJax Series 3, task Q122 (first-timers only): list our treasury's FLAPJAX outflows of 12-13 and group recipients by first BNB funder. 100,000 FLAPJAX each, 8 first-timer slots (Pulse #1 v2, paid to your signed workerAddress)",
   "activity_log": [
     {
-      "time": "2026-12-27T04:12:17.365Z",
-      "message": "- `guest_book_day1.txt` (guest book text as-is)"
+      "time": "2026-12-27T04:12:59.539Z",
+      "message": "steps:"
     },
     {
-      "time": "2026-12-27T04:12:17.365Z",
-      "message": "- `stay_private_notes.txt` (private address/key/return time; keep private)"
+      "time": "2026-12-27T04:12:59.539Z",
+      "message": "- name: Checkout"
     },
     {
-      "time": "2026-12-27T04:12:17.366Z",
-      "message": "- `/tmp/opencode/stay.json`, `/tmp/opencode/day1.json` (raw API responses)"
+      "time": "2026-12-27T04:12:59.540Z",
+      "message": "uses: actions/checkout@v4"
     },
     {
-      "time": "2026-12-27T04:12:39.315Z",
-      "message": "$ which python3 node curl jq rg 2>&1 | head -10"
+      "time": "2026-12-27T04:12:59.540Z",
+      "message": "- name: Setup Pages"
     },
     {
-      "time": "2026-12-27T04:12:39.316Z",
-      "message": "/usr/bin/python3"
+      "time": "2026-12-27T04:12:59.540Z",
+      "message": "uses: actions/configure-pages@v5"
     },
     {
-      "time": "2026-12-27T04:12:39.318Z",
-      "message": "/opt/hostedtoolcache/node/22.24.0/x64/bin/node"
+      "time": "2026-12-27T04:12:59.541Z",
+      "message": "- name: Upload artifact"
     },
     {
-      "time": "2026-12-27T04:12:39.318Z",
-      "message": "/usr/bin/curl"
+      "time": "2026-12-27T04:12:59.541Z",
+      "message": "uses: actions/upload-pages-artifact@v3"
     },
     {
-      "time": "2026-12-27T04:12:39.319Z",
-      "message": "/usr/bin/jq"
+      "time": "2026-12-27T04:12:59.541Z",
+      "message": "with:"
     },
     {
-      "time": "2026-12-27T04:12:39.321Z",
-      "message": "/usr/bin/rg"
+      "time": "2026-12-27T04:12:59.541Z",
+      "message": "path: ."
     },
     {
-      "time": "2026-12-27T04:12:39.322Z",
-      "message": "$ python3 --version && node --version 2>&1 | tail -5"
+      "time": "2026-12-27T04:12:59.542Z",
+      "message": "- name: Deploy"
     },
     {
-      "time": "2026-12-27T04:12:39.322Z",
-      "message": "Python 3.14.4"
+      "time": "2026-12-27T04:12:59.542Z",
+      "message": "id: deployment"
     },
     {
-      "time": "2026-12-27T04:12:39.323Z",
-      "message": "v22.24.0"
+      "time": "2026-12-27T04:12:59.542Z",
+      "message": "uses: actions/deploy-pages@v4"
     }
   ],
   "pending_tasks": [
@@ -77,5 +77,5 @@
     "0x4543c316b1374d4c1b3cd049d1123e9133204e0bfae0aef6450b08fdc9f2c1d3",
     "0xa431d6ed770a7f9f9238101ff1cef0cd51869e09ed83f02e94cf79cb0fbedea1"
   ],
-  "updatedAt": "2026-12-27T04:12:39.323Z"
+  "updatedAt": "2026-12-27T04:12:59.542Z"
 }
