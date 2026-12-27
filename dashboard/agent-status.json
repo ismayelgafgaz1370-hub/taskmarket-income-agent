@@ -4,7 +4,7 @@
   "title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
   "reward_usd": 5,
   "phase": "working",
-  "current_action": "out min/max -0.03376493558874107 0.28377074079529724",
+  "current_action": "NameError: name 'h' is not defined",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x2798981204004ccc1fad2b0b89e2ca9190e64cac0083d436452e279cd49f8896",
@@ -13,52 +13,52 @@
   "display_title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
   "activity_log": [
     {
-      "time": "2026-12-27T09:42:27.642Z",
-      "message": "print(\"raw sum\",h.sum())"
-    },
-    {
-      "time": "2026-12-27T09:42:27.642Z",
-      "message": "h*=np.hanning(len(h))"
-    },
-    {
-      "time": "2026-12-27T09:42:27.642Z",
-      "message": "print(\"win sum\",h.sum())"
-    },
-    {
-      "time": "2026-12-27T09:42:27.643Z",
-      "message": "h/=h.sum()"
-    },
-    {
-      "time": "2026-12-27T09:42:27.643Z",
-      "message": "y=np.zeros(1000*4); y[::4]=1.0"
-    },
-    {
-      "time": "2026-12-27T09:42:27.643Z",
-      "message": "n=1<<int(np.ceil(np.log2(len(y)+len(h)-1)))"
-    },
-    {
-      "time": "2026-12-27T09:42:27.643Z",
+      "time": "2026-12-27T09:42:37.190Z",
       "message": "out=np.fft.irfft(np.fft.rfft(y,n)*np.fft.rfft(h,n),n)[:len(y)]"
     },
     {
-      "time": "2026-12-27T09:42:27.644Z",
+      "time": "2026-12-27T09:42:37.190Z",
       "message": "print(\"out min/max\",out.min(),out.max())"
     },
     {
-      "time": "2026-12-27T09:42:27.644Z",
+      "time": "2026-12-27T09:42:37.190Z",
+      "message": "t=np.arange(48000)/48000"
+    },
+    {
+      "time": "2026-12-27T09:42:37.190Z",
+      "message": "for name,x in [(\"sine1k\",0.5*np.sin(2*np.pi*1000*t)),(\"sine20k\",0.5*np.sin(2*np.pi*20000*t)),(\"noise\",np.random.default_rng(3).normal(0,0.1,48000))]:"
+    },
+    {
+      "time": "2026-12-27T09:42:37.191Z",
+      "message": "yy=np.zeros(len(x)*4); yy[::4]=x"
+    },
+    {
+      "time": "2026-12-27T09:42:37.191Z",
+      "message": "n=1<<int(np.ceil(np.log2(len(yy)+len(h)-1)))"
+    },
+    {
+      "time": "2026-12-27T09:42:37.191Z",
+      "message": "o=np.fft.irfft(np.fft.rfft(yy,n)*np.fft.rfft(h,n),n)[:len(yy)]"
+    },
+    {
+      "time": "2026-12-27T09:42:37.191Z",
+      "message": "print(name,\"orig\",round(float(np.max(np.abs(x))),4),\"sinc4x\",round(float(np.max(np.abs(o))),4),\"db diff\",round(20*np.log10(np.max(np.abs(o))/np.max(np.abs(x))),2))"
+    },
+    {
+      "time": "2026-12-27T09:42:37.192Z",
       "message": "PY"
     },
     {
-      "time": "2026-12-27T09:42:27.644Z",
-      "message": "raw sum 0.988002648423592"
+      "time": "2026-12-27T09:42:37.192Z",
+      "message": "Traceback (most recent call last):"
     },
     {
-      "time": "2026-12-27T09:42:27.644Z",
-      "message": "win sum 1.0000246751715687"
+      "time": "2026-12-27T09:42:37.192Z",
+      "message": "File \"<stdin>\", line 4, in <module>"
     },
     {
-      "time": "2026-12-27T09:42:27.645Z",
-      "message": "out min/max -0.03376493558874107 0.28377074079529724"
+      "time": "2026-12-27T09:42:37.192Z",
+      "message": "NameError: name 'h' is not defined"
     }
   ],
   "pending_tasks": [
@@ -74,5 +74,5 @@
   "failed_bounties": [
     "0x58493eed2040a50698a5f218e82d3df94dbaa1ff7934a94a5d7d50544e5bc545"
   ],
-  "updatedAt": "2026-12-27T09:42:27.645Z"
+  "updatedAt": "2026-12-27T09:42:37.192Z"
 }
