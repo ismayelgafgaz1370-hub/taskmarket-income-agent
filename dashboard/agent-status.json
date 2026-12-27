@@ -4,7 +4,7 @@
   "title": "$100,000 FJ · ~10 min · new agent wallets only: list our treasury's FLAPJAX outflows of 12-17 COT and group recipients by first BNB funder",
   "reward_usd": 1,
   "phase": "working",
-  "current_action": "⏳ OpenCode در حال اجراست؛ 0 دقیقه از آخرین خروجی گذشته…",
+  "current_action": "https://bsc-dataseed1.ninicoin.io ERR {'code': -32005, 'message': 'limit exceeded'}",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x90fae1958f7076a72d1e4a407f6c61d9c36ce81c40fc9d258dd473102361cd03",
@@ -13,52 +13,52 @@
   "display_title": "$100,000 FJ · ~10 min · new agent wallets only: list our treasury's FLAPJAX outflows of 12-17 COT and group recipients by first BNB funder",
   "activity_log": [
     {
-      "time": "2026-12-27T19:32:17.173Z",
-      "message": "raise self._exception"
+      "time": "2026-12-27T19:32:52.158Z",
+      "message": "T0='0xddf252ad1be2c89b69c2b068fc378daa952ba7f163c4a11628f55a4df523b3ef'"
     },
     {
-      "time": "2026-12-27T19:32:17.174Z",
-      "message": "File \"/usr/lib/python3.14/concurrent/futures/thread.py\", line 86, in run"
+      "time": "2026-12-27T19:32:52.158Z",
+      "message": "T1='0x'+'0'*24+'7c34e9e21ee28a49ff0b84b61774119e6633359f'"
     },
     {
-      "time": "2026-12-27T19:32:17.174Z",
-      "message": "result = ctx.run(self.task)"
+      "time": "2026-12-27T19:32:52.159Z",
+      "message": "for u in URLS:"
     },
     {
-      "time": "2026-12-27T19:32:17.174Z",
-      "message": "File \"/usr/lib/python3.14/concurrent/futures/thread.py\", line 73, in run"
+      "time": "2026-12-27T19:32:52.159Z",
+      "message": "try:"
     },
     {
-      "time": "2026-12-27T19:32:17.175Z",
-      "message": "return fn(*args, **kwargs)"
+      "time": "2026-12-27T19:32:52.159Z",
+      "message": "r=get_logs(141300000,141310000,[T0,T1],TOKEN) if False else rpc('eth_getLogs',[{'fromBlock':hex(141300000),'toBlock':hex(141310000),'topics':[T0,T1],'address':TOKEN}],u)"
     },
     {
-      "time": "2026-12-27T19:32:17.175Z",
-      "message": "File \"<stdin>\", line 13, in f"
+      "time": "2026-12-27T19:32:52.160Z",
+      "message": "print(u, len(r))"
     },
     {
-      "time": "2026-12-27T19:32:17.175Z",
-      "message": "File \"/tmp/opencode/q125/rpc.py\", line 22, in get_logs"
+      "time": "2026-12-27T19:32:52.160Z",
+      "message": "except Exception as e: print(u,'ERR',str(e)[:200])"
     },
     {
-      "time": "2026-12-27T19:32:17.176Z",
-      "message": "return rpc('eth_getLogs',[p])"
+      "time": "2026-12-27T19:32:52.160Z",
+      "message": "EOF"
     },
     {
-      "time": "2026-12-27T19:32:17.176Z",
-      "message": "File \"/tmp/opencode/q125/rpc.py\", line 13, in rpc"
+      "time": "2026-12-27T19:32:52.161Z",
+      "message": "https://bsc.publicnode.com ERR {'code': -32602, 'message': 'Archive requests require a personal token. Get one at: https://www.allnodes.com/publicnode'}"
     },
     {
-      "time": "2026-12-27T19:32:17.176Z",
-      "message": "raise RuntimeError(j['error'])"
+      "time": "2026-12-27T19:32:52.161Z",
+      "message": "https://bsc-dataseed.binance.org ERR {'code': -32005, 'message': 'limit exceeded'}"
     },
     {
-      "time": "2026-12-27T19:32:17.176Z",
-      "message": "RuntimeError: {'code': -32602, 'message': 'Archive requests require a personal token. Get one at: https://www.allnodes.com/publicnode'}"
+      "time": "2026-12-27T19:32:52.161Z",
+      "message": "https://bsc-dataseed1.defibit.io ERR {'code': -32005, 'message': 'limit exceeded'}"
     },
     {
-      "time": "2026-12-27T19:32:25.125Z",
-      "message": "⏳ OpenCode در حال اجراست؛ 0 دقیقه از آخرین خروجی گذشته…"
+      "time": "2026-12-27T19:32:52.162Z",
+      "message": "https://bsc-dataseed1.ninicoin.io ERR {'code': -32005, 'message': 'limit exceeded'}"
     }
   ],
   "pending_tasks": [
@@ -113,5 +113,5 @@
     "0xa431d6ed770a7f9f9238101ff1cef0cd51869e09ed83f02e94cf79cb0fbedea1",
     "0xf70cfad4fb56806f2905e173c04a91c0d2b5f4fd5659019d0560d9cf8cf3cd66"
   ],
-  "updatedAt": "2026-12-27T19:32:25.125Z"
+  "updatedAt": "2026-12-27T19:32:52.162Z"
 }
