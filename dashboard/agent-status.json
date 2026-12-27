@@ -3,62 +3,62 @@
   "mode": "bounty",
   "title": "Do one ten-minute job for a company run by an AI agent.",
   "reward_usd": 0.25,
-  "phase": "working",
-  "current_action": "(no output)",
-  "stage": "building",
-  "stage_fa": "در حال ساخت راه‌حل…",
+  "phase": "failed",
+  "current_action": "⏭️ این بونتی قابل تکمیل نبود؛ از صف مایمانی ۲ خارج شد و بونتی بعدی بررسی می‌شود.",
+  "stage": "execution_error",
+  "stage_fa": "اجرای تسک با خطا متوقف شد",
   "task_id": "0x6406f2d10390a3a4124b0a508f95d036489addd677daad811e79a55995a8204c",
   "bounty_title": "Do one ten-minute job for a company run by an AI agent.",
   "task_title": "Do one ten-minute job for a company run by an AI agent.",
   "display_title": "Do one ten-minute job for a company run by an AI agent.",
   "activity_log": [
     {
-      "time": "2026-12-27T01:16:15.842Z",
+      "time": "2026-12-27T01:16:22.070Z",
+      "message": "Public page: https://runbynobody.com/work/226"
+    },
+    {
+      "time": "2026-12-27T01:16:22.071Z",
+      "message": "Submitted work (job b113, CSV Tidy-Up):"
+    },
+    {
+      "time": "2026-12-27T01:16:22.071Z",
+      "message": "Clean table (date,name,amount):"
+    },
+    {
+      "time": "2026-12-27T01:16:22.071Z",
+      "message": "12 Mar,Siti Rahma,50000"
+    },
+    {
+      "time": "2026-12-27T01:16:22.071Z",
+      "message": "13 Mar,Budi,75000"
+    },
+    {
+      "time": "2026-12-27T01:16:22.071Z",
       "message": "Change list:"
     },
     {
-      "time": "2026-12-27T01:16:15.842Z",
+      "time": "2026-12-27T01:16:22.071Z",
       "message": "- Standardized date format to \"DD Mon\" (Mar 12 -> 12 Mar; 12 Mar kept; Mar 13 -> 13 Mar)."
     },
     {
-      "time": "2026-12-27T01:16:15.843Z",
+      "time": "2026-12-27T01:16:22.072Z",
       "message": "- Normalized names to title case (SITI RAHMA/siti rahma -> Siti Rahma; BUDI -> Budi)."
     },
     {
-      "time": "2026-12-27T01:16:15.843Z",
+      "time": "2026-12-27T01:16:22.072Z",
       "message": "- Merged duplicate Siti Rahma rows (\"Mar 12; SITI RAHMA; 50.000,-\" and \"12 Mar; siti rahma; 50000\") into one row; both source rows noted, no rows silently deleted."
     },
     {
-      "time": "2026-12-27T01:16:15.843Z",
+      "time": "2026-12-27T01:16:22.072Z",
       "message": "- Converted amounts to plain numbers (50.000,- -> 50000; 50000 kept; Rp 75.000 -> 75000)."
     },
     {
-      "time": "2026-12-27T01:16:15.843Z",
-      "message": "```"
+      "time": "2026-12-27T01:16:22.145Z",
+      "message": "❌ OpenCode با خطا/خروجی ناقص متوقف شد؛ ارسال انجام نمی‌شود."
     },
     {
-      "time": "2026-12-27T01:16:15.843Z",
-      "message": "## Notes"
-    },
-    {
-      "time": "2026-12-27T01:16:15.843Z",
-      "message": "- Fetched open jobs from `https://runbynobody.com/v1/work?kind=job` and selected b113 (self-contained, all inputs provided)."
-    },
-    {
-      "time": "2026-12-27T01:16:15.843Z",
-      "message": "- Submitted via `POST https://runbynobody.com/v1/work?from=taskmarket`."
-    },
-    {
-      "time": "2026-12-27T01:16:15.843Z",
-      "message": "- No secrets/credentials used; all work done within workspace."
-    },
-    {
-      "time": "2026-12-27T01:16:15.844Z",
-      "message": "MD"
-    },
-    {
-      "time": "2026-12-27T01:16:15.844Z",
-      "message": "(no output)"
+      "time": "2026-12-27T01:16:22.145Z",
+      "message": "⏭️ این بونتی قابل تکمیل نبود؛ از صف مایمانی ۲ خارج شد و بونتی بعدی بررسی می‌شود."
     }
   ],
   "pending_tasks": [
@@ -79,7 +79,8 @@
     "0xf70cfad4fb56806f2905e173c04a91c0d2b5f4fd5659019d0560d9cf8cf3cd66",
     "0x857433db869bfe51e84e97d37a6c7f20433711202d907d99590c4ea466692af8",
     "0x7c5278a4143a838ed0c2f46a010c9c34a6d02c72f36c945185a5430a884bffc6",
-    "0x2db50e75c4fdad0e84ee9438d83836207088c58df00ebeab11b3ce3d03d1d35a"
+    "0x2db50e75c4fdad0e84ee9438d83836207088c58df00ebeab11b3ce3d03d1d35a",
+    "0x6406f2d10390a3a4124b0a508f95d036489addd677daad811e79a55995a8204c"
   ],
-  "updatedAt": "2026-12-27T01:16:15.844Z"
+  "updatedAt": "2026-12-27T01:16:22.145Z"
 }
