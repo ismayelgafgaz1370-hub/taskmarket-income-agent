@@ -4,7 +4,7 @@
   "title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
   "reward_usd": 5,
   "phase": "working",
-  "current_action": "sfx_keyboard_typing    sfx   optimai-sound-edge       2.50s  -24.83 -> -14.08 LUFS  samples/output/sfx_keyboard_typing.wav",
+  "current_action": "\"peak_ceiling_dbfs\": ceiling_dbfs,",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x2798981204004ccc1fad2b0b89e2ca9190e64cac0083d436452e279cd49f8896",
@@ -13,52 +13,52 @@
   "display_title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
   "activity_log": [
     {
-      "time": "2026-12-27T09:41:39.797Z",
-      "message": "PY"
+      "time": "2026-12-27T09:41:47.355Z",
+      "message": "if true_peak_dbfs(working) > ceiling_dbfs:"
     },
     {
-      "time": "2026-12-27T09:41:39.797Z",
-      "message": "python3 -m local_audio_suite run --batch samples/input/demo.json --out samples/output --hardware-json samples/hardware.json"
+      "time": "2026-12-27T09:41:47.355Z",
+      "message": "working = true_peak_limit(working, ceiling_dbfs=ceiling_dbfs)"
     },
     {
-      "time": "2026-12-27T09:41:39.798Z",
-      "message": "sine before -14.15 after -14.0 tp -10.31 met True"
+      "time": "2026-12-27T09:41:47.355Z",
+      "message": "limited = True"
     },
     {
-      "time": "2026-12-27T09:41:39.798Z",
-      "message": "noise before -13.85 after -14.0 tp -6.0 met True"
+      "time": "2026-12-27T09:41:47.356Z",
+      "message": "+for _ in range(3):"
     },
     {
-      "time": "2026-12-27T09:41:39.798Z",
-      "message": "transient before -16.99 after -13.98 tp 5.45 met True"
+      "time": "2026-12-27T09:41:47.356Z",
+      "message": "+    if true_peak_dbfs(working) <= ceiling_dbfs:"
     },
     {
-      "time": "2026-12-27T09:41:39.798Z",
-      "message": "2026-12-27 09:41:26.034710965 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at \"/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171\" because filename \"5620e0c7-8062-4dce-aeb7-520c7ef76171\" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+"
+      "time": "2026-12-27T09:41:47.356Z",
+      "message": "+        break"
     },
     {
-      "time": "2026-12-27T09:41:39.799Z",
-      "message": "voiceover_ivy          tts   optimai-voice-edge       6.28s  -25.43 -> -14.00 LUFS  samples/output/voiceover_ivy.wav"
+      "time": "2026-12-27T09:41:47.356Z",
+      "message": "+    working = true_peak_limit(working, ceiling_dbfs=ceiling_dbfs)"
     },
     {
-      "time": "2026-12-27T09:41:39.799Z",
-      "message": "music_lofi_loop        music local-loop-v1           20.00s  -18.84 -> -14.00 LUFS  samples/output/music_lofi_loop.wav"
+      "time": "2026-12-27T09:41:47.356Z",
+      "message": "+    limited = True"
     },
     {
-      "time": "2026-12-27T09:41:39.799Z",
-      "message": "music_lofi_loop_mp3    music local-loop-v1           20.00s  -18.84 -> -14.00 LUFS  samples/output/music_lofi_loop_mp3.mp3"
+      "time": "2026-12-27T09:41:47.357Z",
+      "message": "after = measure_loudness(working, sr)"
     },
     {
-      "time": "2026-12-27T09:41:39.799Z",
-      "message": "sfx_wooden_door        sfx   optimai-sound-edge       3.50s  -24.26 -> -14.00 LUFS  samples/output/sfx_wooden_door.wav"
+      "time": "2026-12-27T09:41:47.357Z",
+      "message": "report: dict[str, object] = {"
     },
     {
-      "time": "2026-12-27T09:41:39.800Z",
-      "message": "sfx_gravel_footsteps   sfx   optimai-sound-edge       3.00s  -25.22 -> -14.00 LUFS  samples/output/sfx_gravel_footsteps.wav"
+      "time": "2026-12-27T09:41:47.357Z",
+      "message": "\"target_lufs\": target_lufs,"
     },
     {
-      "time": "2026-12-27T09:41:39.800Z",
-      "message": "sfx_keyboard_typing    sfx   optimai-sound-edge       2.50s  -24.83 -> -14.08 LUFS  samples/output/sfx_keyboard_typing.wav"
+      "time": "2026-12-27T09:41:47.357Z",
+      "message": "\"peak_ceiling_dbfs\": ceiling_dbfs,"
     }
   ],
   "pending_tasks": [
@@ -74,5 +74,5 @@
   "failed_bounties": [
     "0x58493eed2040a50698a5f218e82d3df94dbaa1ff7934a94a5d7d50544e5bc545"
   ],
-  "updatedAt": "2026-12-27T09:41:39.800Z"
+  "updatedAt": "2026-12-27T09:41:47.357Z"
 }
