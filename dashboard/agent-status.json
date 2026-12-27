@@ -4,7 +4,7 @@
   "title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
   "reward_usd": 5,
   "phase": "working",
-  "current_action": "assert \"Unknown model\" in r.stderr",
+  "current_action": "}",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x2798981204004ccc1fad2b0b89e2ca9190e64cac0083d436452e279cd49f8896",
@@ -13,52 +13,52 @@
   "display_title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
   "activity_log": [
     {
-      "time": "2026-12-27T03:55:16.968Z",
-      "message": "batch.write_text(json.dumps([{\"id\": \"s\", \"prompt\": \"ui click\", \"duration_s\": 0.3, \"seed\": 3}]), encoding=\"utf-8\")"
+      "time": "2026-12-27T03:55:28.995Z",
+      "message": "\"seed\": 42,"
     },
     {
-      "time": "2026-12-27T03:55:16.969Z",
-      "message": "out = tmp_path / \"out\""
+      "time": "2026-12-27T03:55:28.995Z",
+      "message": "\"duration_seconds\": 7.7096,"
     },
     {
-      "time": "2026-12-27T03:55:16.969Z",
-      "message": "r = run_cli(\"sfx\", \"--batch\", str(batch), \"--out\", str(out), \"--model\", \"mock-sfx\")"
+      "time": "2026-12-27T03:55:28.996Z",
+      "message": "\"sample_rate\": 22050,"
     },
     {
-      "time": "2026-12-27T03:55:16.969Z",
-      "message": "assert r.returncode == 0, r.stderr + r.stdout"
+      "time": "2026-12-27T03:55:28.996Z",
+      "message": "\"output_file\": \"hello.wav\","
     },
     {
-      "time": "2026-12-27T03:55:16.970Z",
-      "message": "assert (out / \"s.wav\").exists()"
+      "time": "2026-12-27T03:55:28.997Z",
+      "message": "\"lufs_before\": -11.009,"
     },
     {
-      "time": "2026-12-27T03:55:16.970Z",
-      "message": "def test_cli_bad_model_error(tmp_path: Path):"
+      "time": "2026-12-27T03:55:28.997Z",
+      "message": "\"lufs_after\": -14.0,"
     },
     {
-      "time": "2026-12-27T03:55:16.970Z",
-      "message": "batch = tmp_path / \"tts.json\""
+      "time": "2026-12-27T03:55:28.997Z",
+      "message": "\"target_lufs\": -14.0,"
     },
     {
-      "time": "2026-12-27T03:55:16.971Z",
-      "message": "batch.write_text(json.dumps([{\"id\": \"a\", \"text\": \"hi\"}]), encoding=\"utf-8\")"
+      "time": "2026-12-27T03:55:28.998Z",
+      "message": "\"format\": \"wav\","
     },
     {
-      "time": "2026-12-27T03:55:16.971Z",
-      "message": "out = tmp_path / \"out\""
+      "time": "2026-12-27T03:55:28.998Z",
+      "message": "\"status\": \"ok\""
     },
     {
-      "time": "2026-12-27T03:55:16.971Z",
-      "message": "r = run_cli(\"tts\", \"--batch\", str(batch), \"--out\", str(out), \"--model\", \"nope-model\")"
+      "time": "2026-12-27T03:55:28.998Z",
+      "message": "}"
     },
     {
-      "time": "2026-12-27T03:55:16.972Z",
-      "message": "assert r.returncode != 0"
+      "time": "2026-12-27T03:55:28.999Z",
+      "message": "]"
     },
     {
-      "time": "2026-12-27T03:55:16.972Z",
-      "message": "assert \"Unknown model\" in r.stderr"
+      "time": "2026-12-27T03:55:28.999Z",
+      "message": "}"
     }
   ],
   "pending_tasks": [
@@ -74,5 +74,5 @@
   "failed_bounties": [
     "0x58493eed2040a50698a5f218e82d3df94dbaa1ff7934a94a5d7d50544e5bc545"
   ],
-  "updatedAt": "2026-12-27T03:55:16.972Z"
+  "updatedAt": "2026-12-27T03:55:28.999Z"
 }
