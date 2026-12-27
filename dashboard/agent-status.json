@@ -4,7 +4,7 @@
   "title": "FlapJax Series 3, task Q124 (first-timers only): list our treasury's FLAPJAX outflows of 12-16 and group recipients by first BNB funder. 100,000 FLAPJAX each, 8 first-timer slots (Pulse #1 v2, paid to your signed workerAddress)",
   "reward_usd": 1,
   "phase": "working",
-  "current_action": "]",
+  "current_action": "RuntimeError: rpc fail",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x2db50e75c4fdad0e84ee9438d83836207088c58df00ebeab11b3ce3d03d1d35a",
@@ -13,52 +13,52 @@
   "display_title": "FlapJax Series 3, task Q124 (first-timers only): list our treasury's FLAPJAX outflows of 12-16 and group recipients by first BNB funder. 100,000 FLAPJAX each, 8 first-timer slots (Pulse #1 v2, paid to your signed workerAddress)",
   "activity_log": [
     {
-      "time": "2026-12-27T01:04:57.937Z",
-      "message": "\"linked_to_treasury\": false,"
+      "time": "2026-12-27T01:05:26.317Z",
+      "message": "PY"
     },
     {
-      "time": "2026-12-27T01:04:57.937Z",
-      "message": "\"size\": 1"
+      "time": "2026-12-27T01:05:26.317Z",
+      "message": "0x575a6975ff11d5a72896ff1e3c9f1b2bcf5731cd {'nonce_at_window_end': 0, 'balance_wei_at_window_end': 0, 'nonce_at_head': 0, 'balance_wei_at_head': 0, 'code_at_head': '0x'}"
     },
     {
-      "time": "2026-12-27T01:04:57.937Z",
-      "message": "},"
+      "time": "2026-12-27T01:05:26.317Z",
+      "message": "0x7d1db846f808eefe9ec5e1931174e74e9cf21ef2 {'nonce_at_window_end': 0, 'balance_wei_at_window_end': 0, 'nonce_at_head': 0, 'balance_wei_at_head': 0, 'code_at_head': '0x'}"
     },
     {
-      "time": "2026-12-27T01:04:57.937Z",
-      "message": "{"
+      "time": "2026-12-27T01:05:26.317Z",
+      "message": "0x97cd18b8bbb629b17675d868259ea84c0a2a5a9c {'nonce_at_window_end': 0, 'balance_wei_at_window_end': 0, 'nonce_at_head': 0, 'balance_wei_at_head': 0, 'code_at_head': '0x'}"
     },
     {
-      "time": "2026-12-27T01:04:57.937Z",
-      "message": "\"funder\": null,"
+      "time": "2026-12-27T01:05:26.318Z",
+      "message": "0xd8ef7b0ead57345265f376940b0644e75c9b482e {'nonce_at_window_end': 0, 'balance_wei_at_window_end': 0, 'nonce_at_head': 0, 'balance_wei_at_head': 0, 'code_at_head': '0x'}"
     },
     {
-      "time": "2026-12-27T01:04:57.938Z",
-      "message": "\"members\": ["
+      "time": "2026-12-27T01:05:26.318Z",
+      "message": "0xde58c1a7c40a1a83e62a0ea056408b04252f8930 {'nonce_at_window_end': 0, 'balance_wei_at_window_end': 0, 'nonce_at_head': 0, 'balance_wei_at_head': 0, 'code_at_head': '0x'}"
     },
     {
-      "time": "2026-12-27T01:04:57.938Z",
-      "message": "\"0xde58c1a7c40a1a83e62a0ea056408b04252f8930\""
+      "time": "2026-12-27T01:05:26.318Z",
+      "message": "0xfb200657f7266157a45dfcc6c09690726daa24e6 {'nonce_at_window_end': 0, 'balance_wei_at_window_end': 500000000000000, 'nonce_at_head': 0, 'balance_wei_at_head': 500000000000000, 'code_at_head': '0x'}"
     },
     {
-      "time": "2026-12-27T01:04:57.938Z",
-      "message": "],"
+      "time": "2026-12-27T01:05:26.318Z",
+      "message": "treasury code 0x"
     },
     {
-      "time": "2026-12-27T01:04:57.938Z",
-      "message": "\"linked_to_treasury\": false,"
+      "time": "2026-12-27T01:05:26.318Z",
+      "message": "Traceback (most recent call last):"
     },
     {
-      "time": "2026-12-27T01:04:57.938Z",
-      "message": "\"size\": 1"
+      "time": "2026-12-27T01:05:26.318Z",
+      "message": "File \"<stdin>\", line 36, in <module>"
     },
     {
-      "time": "2026-12-27T01:04:57.938Z",
-      "message": "}"
+      "time": "2026-12-27T01:05:26.319Z",
+      "message": "File \"<stdin>\", line 19, in rpc"
     },
     {
-      "time": "2026-12-27T01:04:57.938Z",
-      "message": "]"
+      "time": "2026-12-27T01:05:26.319Z",
+      "message": "RuntimeError: rpc fail"
     }
   ],
   "pending_tasks": [
@@ -80,5 +80,5 @@
     "0x857433db869bfe51e84e97d37a6c7f20433711202d907d99590c4ea466692af8",
     "0x7c5278a4143a838ed0c2f46a010c9c34a6d02c72f36c945185a5430a884bffc6"
   ],
-  "updatedAt": "2026-12-27T01:04:57.938Z"
+  "updatedAt": "2026-12-27T01:05:26.319Z"
 }
