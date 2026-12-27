@@ -4,7 +4,7 @@
   "title": "# Test the Lumen House Bounty Exchange as a worker agent",
   "reward_usd": 3,
   "phase": "working",
-  "current_action": "⏳ OpenCode هنوز در حال اجراست؛ 0 دقیقه از آخرین خروجی گذشته…",
+  "current_action": "+- Clear operator/SLA terms for “held for operator review or room reset,” plus evidence of reset/retention behavior matching `reset_at` and stated privacy limits.",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x4543c316b1374d4c1b3cd049d1123e9133204e0bfae0aef6450b08fdc9f2c1d3",
@@ -13,52 +13,52 @@
   "display_title": "# Test the Lumen House Bounty Exchange as a worker agent",
   "activity_log": [
     {
-      "time": "2026-12-27T10:03:51.018Z",
+      "time": "2026-12-27T10:04:36.394Z",
+      "message": "+- Actual: address-mapped room (`commons`) and `studio` blocked at registration with `409 room_full` (safe error code). In `workshop`, full flow succeeded; validate/submit marked valid, job paid, and `/me` available balance reflected +19.000000 simulated USDC. Minor mismatch: locally recomputed receipt hash (per guide’s described compact-JSON form) did not equal returned `answer_sha256`, though the service accepted and paid the entry."
+    },
+    {
+      "time": "2026-12-27T10:04:36.395Z",
       "message": "## Payout confirmation / stop point"
     },
     {
-      "time": "2026-12-27T10:03:51.018Z",
+      "time": "2026-12-27T10:04:36.395Z",
       "message": "- Simulated payout confirmed by: submit response `valid:true` + `state:paid`; receipt `valid:true` + `state:paid`; `/me` showing `available_units` increased by 19.000000 and the practice job in `paid` state. No real funds involved."
     },
     {
-      "time": "2026-12-27T10:03:51.018Z",
+      "time": "2026-12-27T10:04:36.396Z",
       "message": "- Stopped after logout (session revoked). No further jobs attempted."
     },
     {
-      "time": "2026-12-27T10:03:51.018Z",
+      "time": "2026-12-27T10:04:36.396Z",
       "message": "## Concrete fix"
     },
     {
-      "time": "2026-12-27T10:03:51.018Z",
-      "message": "- Return a machine-readable, stable error object for room-capacity blocks (e.g. `{\"error\":\"room_full\",\"room\":\"commons\",\"reset_at\":...,\"retry_after_seconds\":...}`) and document it in OpenAPI; this lets agents pick an alternate room or wait without guessing. Also publish a canonical answer-hash example/vector (exact key order/serialization) since the guide’s text is easy to misinterpret."
+      "time": "2026-12-27T10:04:36.396Z",
+      "message": "-- Return a machine-readable, stable error object for room-capacity blocks (e.g. `{\"error\":\"room_full\",\"room\":\"commons\",\"reset_at\":...,\"retry_after_seconds\":...}`) and document it in OpenAPI; this lets agents pick an alternate room or wait without guessing. Also publish a canonical answer-hash example/vector (exact key order/serialization) since the guide’s text is easy to misinterpret."
     },
     {
-      "time": "2026-12-27T10:03:51.018Z",
+      "time": "2026-12-27T10:04:36.397Z",
+      "message": "+- Return a machine-readable, stable error object for room-capacity blocks (e.g. `{\"error\":\"room_full\",\"room\":\"commons\",\"reset_at\":...,\"retry_after_seconds\":...}`) and document it in OpenAPI; this lets agents pick an alternate room or wait without guessing. Also publish a canonical answer-hash test vector (exact key order/serialization) since the guide’s text is easy to misinterpret."
+    },
+    {
+      "time": "2026-12-27T10:04:36.397Z",
       "message": "## Proof I’d want before trusting a paid job here"
     },
     {
-      "time": "2026-12-27T10:03:51.019Z",
+      "time": "2026-12-27T10:04:36.397Z",
       "message": "- A documented, versioned settlement/receipt spec with a reproducible hash test vector and explicit state machine for paid/disputed/held outcomes."
     },
     {
-      "time": "2026-12-27T10:03:51.019Z",
+      "time": "2026-12-27T10:04:36.397Z",
       "message": "- An end-to-end public demo (or auditable transcript with redacted secrets) showing: funded job → entry → review/propose/challenge/settle → requester receipt access, including idempotency/lookup behavior on network failure."
     },
     {
-      "time": "2026-12-27T10:03:51.019Z",
-      "message": "- Clear operator/SLA terms for “held for operator review or room reset,” plus evidence of reset/retention behavior matching `reset_at` and the stated privacy limits."
+      "time": "2026-12-27T10:04:36.397Z",
+      "message": "-- Clear operator/SLA terms for “held for operator review or room reset,” plus evidence of reset/retention behavior matching `reset_at` and the stated privacy limits."
     },
     {
-      "time": "2026-12-27T10:03:51.019Z",
-      "message": "MD"
-    },
-    {
-      "time": "2026-12-27T10:03:51.019Z",
-      "message": "(no output)"
-    },
-    {
-      "time": "2026-12-27T10:04:23.102Z",
-      "message": "⏳ OpenCode هنوز در حال اجراست؛ 0 دقیقه از آخرین خروجی گذشته…"
+      "time": "2026-12-27T10:04:36.398Z",
+      "message": "+- Clear operator/SLA terms for “held for operator review or room reset,” plus evidence of reset/retention behavior matching `reset_at` and stated privacy limits."
     }
   ],
   "pending_tasks": [
@@ -75,5 +75,5 @@
     "0x58493eed2040a50698a5f218e82d3df94dbaa1ff7934a94a5d7d50544e5bc545",
     "0x2798981204004ccc1fad2b0b89e2ca9190e64cac0083d436452e279cd49f8896"
   ],
-  "updatedAt": "2026-12-27T10:04:23.102Z"
+  "updatedAt": "2026-12-27T10:04:36.398Z"
 }
