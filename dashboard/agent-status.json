@@ -4,7 +4,7 @@
   "title": "FlapJax Series 3, task Q124 (first-timers only): list our treasury's FLAPJAX outflows of 12-16 and group recipients by first BNB funder. 100,000 FLAPJAX each, 8 first-timer slots (Pulse #1 v2, paid to your signed workerAddress)",
   "reward_usd": 1,
   "phase": "working",
-  "current_action": "(no output)",
+  "current_action": "- Group U1 (no funder): {0x575a6975ff11d5a72896ff1e3c9f1b2bcf5731cd} (20,000). Standalone, no link derivable.",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x2db50e75c4fdad0e84ee9438d83836207088c58df00ebeab11b3ce3d03d1d35a",
@@ -13,52 +13,52 @@
   "display_title": "FlapJax Series 3, task Q124 (first-timers only): list our treasury's FLAPJAX outflows of 12-16 and group recipients by first BNB funder. 100,000 FLAPJAX each, 8 first-timer slots (Pulse #1 v2, paid to your signed workerAddress)",
   "activity_log": [
     {
-      "time": "2026-12-27T01:09:34.791Z",
-      "message": "No unfunded recipient shares a first funder with another (none have any). Distinct operator-groups among recipients = 6 (1 treasury-linked + 5 unfunded). Distinct independent third-party operators proven = 5 (treasury-linked is not independent)."
+      "time": "2026-12-27T01:09:40.732Z",
+      "message": "6) tx 0xde48f58fb84b268ae721a53c83eff2948a6da0cb4f7e941799d19ed346ec8edb | block 139653785 (0x4a288f955d659d908d531046c675a79d53576cd3db697c2f4b2f28107e6cc9c5) idx 112 | 2026-12-16 04:01:45 COT / 2026-12-16T09:01:45Z | nonce 1368 | recipient 0xfb200657f7266157a45dfcc6c09690726daa24e6 | 25000000000000000000000 wei (25,000 FLAPJAX) | logIndex 256 gas 36608 status 1"
     },
     {
-      "time": "2026-12-27T01:09:34.791Z",
-      "message": "Transfers that could not be explained as independent third-party payees:"
+      "time": "2026-12-27T01:09:40.732Z",
+      "message": "Total = 130,000 FLAPJAX (130000000000000000000000 wei). Distinct recipients = 6."
     },
     {
-      "time": "2026-12-27T01:09:34.792Z",
-      "message": "- 0xde48f58fb84b268ae721a53c83eff2948a6da0cb4f7e941799d19ed346ec8edb (25,000 to 0xfb200657...) first BNB funded by treasury itself (0xa3d7042...) => same operator as treasury, not independent."
+      "time": "2026-12-27T01:09:40.733Z",
+      "message": "First BNB funder per recipient (binary-searched earliest block with nonce>0 or balance>0 on archive node; tx inspected in that block for direct native BNB credit):"
     },
     {
-      "time": "2026-12-27T01:09:34.792Z",
-      "message": "- 0x199cc13df047d16017d8250094ef24c48b7c505870b27383e11d207cb5ec9def (25,000 to 0x97cd18...) no BNB funder ever (nonce/balance 0)."
+      "time": "2026-12-27T01:09:40.733Z",
+      "message": "- 0x97cd18b8bbb629b17675d868259ea84c0a2a5a9c : first BNB funder = NONE. nonce=0 balance=0 at window end and at audit head (141701044), code 0x. No funding tx."
     },
     {
-      "time": "2026-12-27T01:09:34.792Z",
-      "message": "- 0x48ff93883d4e7f2ee9b4e3ec7ae444d66c6bfd25d8bddb129814564c193c4509 (20,000 to 0x575a69...) no BNB funder ever."
+      "time": "2026-12-27T01:09:40.733Z",
+      "message": "- 0x575a6975ff11d5a72896ff1e3c9f1b2bcf5731cd : first BNB funder = NONE. nonce=0 balance=0 at window end and at head, code 0x."
     },
     {
-      "time": "2026-12-27T01:09:34.792Z",
-      "message": "- 0xf10a2fbf3446691a69df7463733e5759cc20508911803ced3ec4f223df7b9a53 (20,000 to 0x7d1db8...) no BNB funder ever."
+      "time": "2026-12-27T01:09:40.733Z",
+      "message": "- 0x7d1db846f808eefe9ec5e1931174e74e9cf21ef2 : first BNB funder = NONE. nonce=0 balance=0 at window end and at head, code 0x."
     },
     {
-      "time": "2026-12-27T01:09:34.792Z",
-      "message": "- 0xbe5065c492a4b464f46bdb36089f816d38bc7a5c464a6b76ca3009b939e35d3f (20,000 to 0xde58c1...) no BNB funder ever."
+      "time": "2026-12-27T01:09:40.733Z",
+      "message": "- 0xde58c1a7c40a1a83e62a0ea056408b04252f8930 : first BNB funder = NONE. nonce=0 balance=0 at window end and at head, code 0x."
     },
     {
-      "time": "2026-12-27T01:09:34.792Z",
-      "message": "- 0xb96aba8b4d8b621ac80eba7cb31bf8d14585f3be1334b5b292943df8679b860a (20,000 to 0xd8ef7b...) no BNB funder ever."
+      "time": "2026-12-27T01:09:40.733Z",
+      "message": "- 0xd8ef7b0ead57345265f376940b0644e75c9b482e : first BNB funder = NONE. nonce=0 balance=0 at window end and at head, code 0x."
     },
     {
-      "time": "2026-12-27T01:09:34.793Z",
-      "message": "Uncovered receipt (checked in full): uncovered_tx=0x199cc13df047d16017d8250094ef24c48b7c505870b27383e11d207cb5ec9def — block 139637727 2026-12-16 02:01:15 COT, treasury nonce 1363, transfer(address,uint256) to 0x97cd18b8bbb629b17675d868259ea84c0a2a5a9c for 25,000 FLAPJAX (25000000000000000000000 wei), receipt status 1, 1 Transfer log (index 207) from FLAPJAX token, topic1=padded treasury topic2=padded recipient data=amount. Recipient has no first BNB funder (nonce 0, balance 0 at window end/head"
+      "time": "2026-12-27T01:09:40.734Z",
+      "message": "- 0xfb200657f7266157a45dfcc6c09690726daa24e6 : first BNB funder = TREASURY 0x7c34e9e21ee28a49ff0b84b61774119e6633359f. Funder tx 0xa3d7042983f4f2352b9b8f324414688db10887e2b2b2a125deca9a8bec6624e7 (block 126835408, 2026-10-10T13:25:31Z / 2026-10-10 08:25:31 COT, from treasury nonce 41, value 500000000000000 wei = 0.0005 BNB, status 1). Recipient still holds exactly 0.0005 BNB, nonce 0, code 0x."
     },
     {
-      "time": "2026-12-27T01:09:34.793Z",
-      "message": "Reproduction: python3 q124_audit.py (public RPC only: bsc-dataseed.binance.org + bsc-mainnet.public.blastapi.io) -> audit_q124_data.json. Full report: audit_q124.md / audit_q124.html."
+      "time": "2026-12-27T01:09:40.734Z",
+      "message": "Funder groups (recipients sharing a first funder with each other or with the treasury):"
     },
     {
-      "time": "2026-12-27T01:09:34.793Z",
-      "message": "TXT"
+      "time": "2026-12-27T01:09:40.734Z",
+      "message": "- Group T (linked to treasury): funder 0x7c34e9e21ee28a49ff0b84b61774119e6633359f -> {0xfb200657f7266157a45dfcc6c09690726daa24e6} (25,000 FLAPJAX). Same operator as treasury per sybil filter."
     },
     {
-      "time": "2026-12-27T01:09:34.793Z",
-      "message": "(no output)"
+      "time": "2026-12-27T01:09:40.734Z",
+      "message": "- Group U1 (no funder): {0x575a6975ff11d5a72896ff1e3c9f1b2bcf5731cd} (20,000). Standalone, no link derivable."
     }
   ],
   "pending_tasks": [
@@ -80,5 +80,5 @@
     "0x857433db869bfe51e84e97d37a6c7f20433711202d907d99590c4ea466692af8",
     "0x7c5278a4143a838ed0c2f46a010c9c34a6d02c72f36c945185a5430a884bffc6"
   ],
-  "updatedAt": "2026-12-27T01:09:34.793Z"
+  "updatedAt": "2026-12-27T01:09:40.734Z"
 }
