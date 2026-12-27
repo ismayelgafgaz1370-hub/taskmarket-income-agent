@@ -1,25 +1,17 @@
 {
-  "taskId": "0x58493eed2040a50698a5f218e82d3df94dbaa1ff7934a94a5d7d50544e5bc545",
+  "taskId": "0x2798981204004ccc1fad2b0b89e2ca9190e64cac0083d436452e279cd49f8896",
   "mode": "bounty",
-  "title": "😂 Recreate Your Favorite Meme with Myceli",
+  "title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
   "reward_usd": 5,
-  "phase": "failed",
-  "current_action": "⏭️ این بونتی قابل تکمیل نبود؛ از صف مایمانی ۲ خارج شد و بونتی بعدی بررسی می‌شود.",
-  "stage": "execution_error",
-  "stage_fa": "اجرای تسک با خطا متوقف شد",
-  "task_id": "0x58493eed2040a50698a5f218e82d3df94dbaa1ff7934a94a5d7d50544e5bc545",
-  "bounty_title": "😂 Recreate Your Favorite Meme with Myceli",
-  "task_title": "😂 Recreate Your Favorite Meme with Myceli",
-  "display_title": "😂 Recreate Your Favorite Meme with Myceli",
+  "phase": "working",
+  "current_action": "> build · big-pickle",
+  "stage": "building",
+  "stage_fa": "در حال ساخت راه‌حل…",
+  "task_id": "0x2798981204004ccc1fad2b0b89e2ca9190e64cac0083d436452e279cd49f8896",
+  "bounty_title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
+  "task_title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
+  "display_title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
   "activity_log": [
-    {
-      "time": "2026-12-27T09:24:40.057Z",
-      "message": "MD"
-    },
-    {
-      "time": "2026-12-27T09:24:40.057Z",
-      "message": "(no output)"
-    },
     {
       "time": "2026-12-27T09:24:53.282Z",
       "message": "$ cd /home/runner/work/taskmarket-income-agent/taskmarket-income-agent && python3 -c \"from PIL import Image;"
@@ -59,6 +51,14 @@
     {
       "time": "2026-12-27T09:25:10.296Z",
       "message": "⏭️ این بونتی قابل تکمیل نبود؛ از صف مایمانی ۲ خارج شد و بونتی بعدی بررسی می‌شود."
+    },
+    {
+      "time": "2026-12-27T09:30:15.114Z",
+      "message": "🤖 OpenCode شروع شد؛ در حال اجرای بونتی…"
+    },
+    {
+      "time": "2026-12-27T09:30:16.791Z",
+      "message": "> build · big-pickle"
     }
   ],
   "pending_tasks": [
@@ -74,5 +74,5 @@
   "failed_bounties": [
     "0x58493eed2040a50698a5f218e82d3df94dbaa1ff7934a94a5d7d50544e5bc545"
   ],
-  "updatedAt": "2026-12-27T09:25:10.296Z"
+  "updatedAt": "2026-12-27T09:30:16.791Z"
 }
