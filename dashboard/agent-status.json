@@ -4,7 +4,7 @@
   "title": "$100,000 FJ · ~10 min · new agent wallets only: list our treasury's FLAPJAX outflows of 12-17 COT and group recipients by first BNB funder",
   "reward_usd": 1,
   "phase": "working",
-  "current_action": "https://bsc.drpc.org 100000 {'id': 1, 'jsonrpc': '2.0', 'error': {'message': 'ranges over 100 blocks are not supported on free plan', 'code': 35}}",
+  "current_action": "80000 {'jsonrpc': '2.0', 'error': {'code': -32602, 'message': 'Archive requests require a personal token. Get one at: https://www.allnodes.com/publicnode'}, 'id': 1}",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x90fae1958f7076a72d1e4a407f6c61d9c36ce81c40fc9d258dd473102361cd03",
@@ -13,52 +13,52 @@
   "display_title": "$100,000 FJ · ~10 min · new agent wallets only: list our treasury's FLAPJAX outflows of 12-17 COT and group recipients by first BNB funder",
   "activity_log": [
     {
-      "time": "2026-12-27T19:40:36.362Z",
-      "message": "r=requests.post(ep,json=q,timeout=40).json()"
+      "time": "2026-12-27T19:40:42.226Z",
+      "message": "print(off, len(r['result']) if 'result' in r else r)"
     },
     {
-      "time": "2026-12-27T19:40:36.362Z",
-      "message": "print(ep, span, len(r['result']) if 'result' in r else r)"
+      "time": "2026-12-27T19:40:42.227Z",
+      "message": "time.sleep(0.2)"
     },
     {
-      "time": "2026-12-27T19:40:36.363Z",
-      "message": "time.sleep(0.3)"
-    },
-    {
-      "time": "2026-12-27T19:40:36.363Z",
+      "time": "2026-12-27T19:40:42.227Z",
       "message": "EOF"
     },
     {
-      "time": "2026-12-27T19:40:36.363Z",
-      "message": "https://bsc.publicnode.com 1000 0"
+      "time": "2026-12-27T19:40:42.227Z",
+      "message": "5000 0"
     },
     {
-      "time": "2026-12-27T19:40:36.364Z",
-      "message": "https://bsc.publicnode.com 5000 0"
+      "time": "2026-12-27T19:40:42.228Z",
+      "message": "10000 {'jsonrpc': '2.0', 'error': {'code': -32602, 'message': 'Archive requests require a personal token. Get one at: https://www.allnodes.com/publicnode'}, 'id': 1}"
     },
     {
-      "time": "2026-12-27T19:40:36.364Z",
-      "message": "https://bsc.publicnode.com 20000 {'jsonrpc': '2.0', 'error': {'code': -32602, 'message': 'Archive requests require a personal token. Get one at: https://www.allnodes.com/publicnode'}, 'id': 1}"
+      "time": "2026-12-27T19:40:42.228Z",
+      "message": "15000 {'jsonrpc': '2.0', 'error': {'code': -32602, 'message': 'Archive requests require a personal token. Get one at: https://www.allnodes.com/publicnode'}, 'id': 1}"
     },
     {
-      "time": "2026-12-27T19:40:36.364Z",
-      "message": "https://bsc.publicnode.com 100000 {'jsonrpc': '2.0', 'error': {'code': -32602, 'message': 'Archive requests require a personal token. Get one at: https://www.allnodes.com/publicnode'}, 'id': 1}"
+      "time": "2026-12-27T19:40:42.228Z",
+      "message": "20000 {'jsonrpc': '2.0', 'error': {'code': -32602, 'message': 'Archive requests require a personal token. Get one at: https://www.allnodes.com/publicnode'}, 'id': 1}"
     },
     {
-      "time": "2026-12-27T19:40:36.364Z",
-      "message": "https://bsc.drpc.org 1000 {'id': 1, 'jsonrpc': '2.0', 'error': {'message': 'ranges over 100 blocks are not supported on free plan', 'code': 35}}"
+      "time": "2026-12-27T19:40:42.229Z",
+      "message": "25000 {'jsonrpc': '2.0', 'error': {'code': -32602, 'message': 'Archive requests require a personal token. Get one at: https://www.allnodes.com/publicnode'}, 'id': 1}"
     },
     {
-      "time": "2026-12-27T19:40:36.365Z",
-      "message": "https://bsc.drpc.org 5000 {'id': 1, 'jsonrpc': '2.0', 'error': {'message': 'ranges over 100 blocks are not supported on free plan', 'code': 35}}"
+      "time": "2026-12-27T19:40:42.229Z",
+      "message": "30000 {'jsonrpc': '2.0', 'error': {'code': -32602, 'message': 'Archive requests require a personal token. Get one at: https://www.allnodes.com/publicnode'}, 'id': 1}"
     },
     {
-      "time": "2026-12-27T19:40:36.365Z",
-      "message": "https://bsc.drpc.org 20000 {'id': 1, 'jsonrpc': '2.0', 'error': {'message': 'ranges over 100 blocks are not supported on free plan', 'code': 35}}"
+      "time": "2026-12-27T19:40:42.229Z",
+      "message": "40000 {'jsonrpc': '2.0', 'error': {'code': -32602, 'message': 'Archive requests require a personal token. Get one at: https://www.allnodes.com/publicnode'}, 'id': 1}"
     },
     {
-      "time": "2026-12-27T19:40:36.365Z",
-      "message": "https://bsc.drpc.org 100000 {'id': 1, 'jsonrpc': '2.0', 'error': {'message': 'ranges over 100 blocks are not supported on free plan', 'code': 35}}"
+      "time": "2026-12-27T19:40:42.229Z",
+      "message": "50000 {'jsonrpc': '2.0', 'error': {'code': -32602, 'message': 'Archive requests require a personal token. Get one at: https://www.allnodes.com/publicnode'}, 'id': 1}"
+    },
+    {
+      "time": "2026-12-27T19:40:42.230Z",
+      "message": "80000 {'jsonrpc': '2.0', 'error': {'code': -32602, 'message': 'Archive requests require a personal token. Get one at: https://www.allnodes.com/publicnode'}, 'id': 1}"
     }
   ],
   "pending_tasks": [
@@ -113,5 +113,5 @@
     "0xa431d6ed770a7f9f9238101ff1cef0cd51869e09ed83f02e94cf79cb0fbedea1",
     "0xf70cfad4fb56806f2905e173c04a91c0d2b5f4fd5659019d0560d9cf8cf3cd66"
   ],
-  "updatedAt": "2026-12-27T19:40:36.365Z"
+  "updatedAt": "2026-12-27T19:40:42.230Z"
 }
