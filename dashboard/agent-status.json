@@ -4,7 +4,7 @@
   "title": "Audit a Base mainnet contract or token using Tereno MCP Free Daily Check or work.discovery (0 USDC required).",
   "reward_usd": 0.05,
   "phase": "working",
-  "current_action": "---HTTP_STATUS:200---",
+  "current_action": "895:                \"name\": \"entity_evidence\",",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0xf9be53c3df993909911340e8e3c6706ff40a9ac26acbfffa463ad285208a0045",
@@ -13,52 +13,52 @@
   "display_title": "Audit a Base mainnet contract or token using Tereno MCP Free Daily Check or work.discovery (0 USDC required).",
   "activity_log": [
     {
-      "time": "2026-12-27T01:19:31.243Z",
-      "message": "?? submission.txt"
+      "time": "2026-12-27T01:19:53.852Z",
+      "message": "287:                \"name\": \"tereno_swap_submit\","
     },
     {
-      "time": "2026-12-27T01:19:41.907Z",
-      "message": "$ echo \"Progress: calling Tereno work.discovery for Base USDC...\" && curl -s -w \"\\n---HTTP_STATUS:%{http_code}---\" -X POST \"https://www.tereno.xyz/api/v1/work/discovery?via=taskmarket\" -H \"Content-Type: application/json\" -d '{\"contractAddress\":\"0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913\",\"chainId\":8453}' | head -c 8000"
+      "time": "2026-12-27T01:19:53.852Z",
+      "message": "329:                \"name\": \"tereno_execution_status\","
     },
     {
-      "time": "2026-12-27T01:19:41.907Z",
-      "message": "Progress: calling Tereno work.discovery for Base USDC..."
+      "time": "2026-12-27T01:19:53.852Z",
+      "message": "358:                \"name\": \"tereno_pax_markets_search\","
     },
     {
-      "time": "2026-12-27T01:19:41.907Z",
-      "message": "{\"proposalId\":\"wrk_prop_1a8270415a214fc2a70a\",\"schemaVersion\":\"1.0.0\",\"resolutionState\":\"UNSUPPORTED\",\"canonicalObjective\":{\"id\":\"unsupported:2e1cfa82b035c26c\",\"summary\":\"Unsupported work request\",\"resolutionMethod\":\"unsupported\",\"subject\":{\"kind\":\"unknown\",\"id\":\"unresolved\",\"network\":\"eip155:8453\"},\"requestedEvidenceTypes\":[]},\"availableEvidence\":[],\"missingEvidence\":[],\"executionPlan\":[],\"supportedCapabilities\":[],\"pricing\":{\"kind\":\"estimate\",\"reusePriceUsd\":0,\"newWorkPriceUsd\":0,\"selectedTota"
+      "time": "2026-12-27T01:19:53.853Z",
+      "message": "398:                \"name\": \"tereno_pax_market_snapshot\","
     },
     {
-      "time": "2026-12-27T01:19:41.908Z",
-      "message": "---HTTP_STATUS:200---"
+      "time": "2026-12-27T01:19:53.853Z",
+      "message": "432:                \"name\": \"tereno_pax_order_quote\","
     },
     {
-      "time": "2026-12-27T01:19:46.815Z",
-      "message": "$ echo \"Progress: calling Tereno MCP tools/list...\" && curl -s -w \"\\n---HTTP_STATUS:%{http_code}---\" -X POST \"https://www.tereno.xyz/api/mcp?via=taskmarket\" -H \"Content-Type: application/json\" -d '{\"jsonrpc\":\"2.0\",\"id\":1,\"method\":\"tools/list\",\"params\":{}}' | head -c 12000"
+      "time": "2026-12-27T01:19:53.853Z",
+      "message": "496:                \"name\": \"token_metadata\","
     },
     {
-      "time": "2026-12-27T01:19:46.816Z",
-      "message": "Progress: calling Tereno MCP tools/list..."
+      "time": "2026-12-27T01:19:53.854Z",
+      "message": "565:                \"name\": \"chain_snapshot\","
     },
     {
-      "time": "2026-12-27T01:19:46.816Z",
-      "message": "{\"jsonrpc\":\"2.0\",\"id\":1,\"result\":{\"tools\":[{\"name\":\"tereno_work_discovery\",\"title\":\"Universal Work Discovery: discover existing reusable work before paying to compute\",\"description\":\"Free, read-only entry point into Tereno. Pass an objective and/or canonical subject (EVM 0x address, entity ticker/domain/LEI/CIK/canonicalEntityId, prediction proposition, or chain state) to check whether reusable verified work already exists (AVAILABLE / PARTIAL / GENERATABLE / COMMISSIONABLE / UNSUPPORTED), compa"
+      "time": "2026-12-27T01:19:53.854Z",
+      "message": "626:                \"name\": \"contract_guard\","
     },
     {
-      "time": "2026-12-27T01:19:49.134Z",
-      "message": "$ echo \"Progress: retrying work.discovery with proper payload...\" && curl -s -w \"\\n---HTTP_STATUS:%{http_code}---\" -X POST \"https://www.tereno.xyz/api/v1/work/discovery?via=taskmarket\" -H \"Content-Type: application/json\" -d '{\"objective\":\"Verify Base contract safety and ERC-20 identity\",\"subject\":{\"address\":\"0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913\",\"chain\":\"base\"},\"requiredEvidenceTypes\":[\"contract_safety\",\"token_identity\"]}' | head -c 12000"
+      "time": "2026-12-27T01:19:53.854Z",
+      "message": "695:                \"name\": \"token_launch_guard\","
     },
     {
-      "time": "2026-12-27T01:19:49.135Z",
-      "message": "Progress: retrying work.discovery with proper payload..."
+      "time": "2026-12-27T01:19:53.854Z",
+      "message": "754:                \"name\": \"token_holders_guard\","
     },
     {
-      "time": "2026-12-27T01:19:49.135Z",
-      "message": "{\"proposalId\":\"wrk_prop_366be4e83d75421e9624\",\"schemaVersion\":\"1.0.0\",\"resolutionState\":\"PARTIAL\",\"networkKnowledge\":{\"coverage\":\"observed_before\",\"firstObservedAt\":\"2026-12-26T22:29:02.123Z\",\"stateSnapshots\":45,\"priorAnswers\":4,\"feederEvents\":0,\"eventCounts\":{},\"bytecodePeers\":0,\"relationshipTypes\":[],\"relatedEntities\":0,\"lastAssessedAt\":\"2026-12-26T22:29:43.282Z\",\"verifiedContributions\":0,\"deliveredWith\":\"subjectHistory, relatedIntelligence and sinceLastAssessment on contract.guard, contract.c"
+      "time": "2026-12-27T01:19:53.854Z",
+      "message": "823:                \"name\": \"prediction_evidence\","
     },
     {
-      "time": "2026-12-27T01:19:49.136Z",
-      "message": "---HTTP_STATUS:200---"
+      "time": "2026-12-27T01:19:53.855Z",
+      "message": "895:                \"name\": \"entity_evidence\","
     }
   ],
   "pending_tasks": [
@@ -83,5 +83,5 @@
     "0x6406f2d10390a3a4124b0a508f95d036489addd677daad811e79a55995a8204c",
     "0x53387d022355435769fa273e57be63fb17307d01dfedd53f7e9f345039993ea7"
   ],
-  "updatedAt": "2026-12-27T01:19:49.136Z"
+  "updatedAt": "2026-12-27T01:19:53.855Z"
 }
