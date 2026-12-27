@@ -4,7 +4,7 @@
   "title": "FlapJax Series 3, task Q122 (first-timers only): list our treasury's FLAPJAX outflows of 12-13 and group recipients by first BNB funder. 100,000 FLAPJAX each, 8 first-timer slots (Pulse #1 v2, paid to your signed workerAddress)",
   "reward_usd": 1,
   "phase": "working",
-  "current_action": "⏳ OpenCode هنوز در حال کار است؛ 0 دقیقه از آخرین خروجی گذشته…",
+  "current_action": "ok",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0xf70cfad4fb56806f2905e173c04a91c0d2b5f4fd5659019d0560d9cf8cf3cd66",
@@ -13,52 +13,52 @@
   "display_title": "FlapJax Series 3, task Q122 (first-timers only): list our treasury's FLAPJAX outflows of 12-13 and group recipients by first BNB funder. 100,000 FLAPJAX each, 8 first-timer slots (Pulse #1 v2, paid to your signed workerAddress)",
   "activity_log": [
     {
-      "time": "2026-12-27T04:20:05.666Z",
-      "message": "\"reproduction\":{"
+      "time": "2026-12-27T04:21:28.945Z",
+      "message": "--data '{{\"jsonrpc\":\"2.0\",\"method\":\"eth_getBalance\",\"params\":[\"0x97cd18b8bbb629b17675d868259ea84c0a2a5a9c\",\"latest\"],\"id\":1}}'"
     },
     {
-      "time": "2026-12-27T04:20:05.666Z",
-      "message": "\"rpcs_used\":[\"https://bsc-dataseed.bnbchain.org\",\"https://bsc-rpc.publicnode.com\",\"https://bsc-dataseed1.defibit.io\",\"https://bsc-mainnet.public.blastapi.io\",\"https://bsc.meowrpc.com\"],"
+      "time": "2026-12-27T04:21:28.946Z",
+      "message": "curl -s https://bsc-dataseed.bnbchain.org -X POST -H 'content-type: application/json' \\\\"
     },
     {
-      "time": "2026-12-27T04:20:05.667Z",
-      "message": "\"methods\":[\"eth_getBlockByNumber\",\"eth_getTransactionCount\",\"eth_getTransactionByHash\",\"eth_getTransactionReceipt\",\"eth_getBalance\",\"eth_getCode\"],"
+      "time": "2026-12-27T04:21:28.946Z",
+      "message": "--data '{{\"jsonrpc\":\"2.0\",\"method\":\"eth_getTransactionCount\",\"params\":[\"0x97cd18b8bbb629b17675d868259ea84c0a2a5a9c\",\"latest\"],\"id\":1}}'"
     },
     {
-      "time": "2026-12-27T04:20:05.667Z",
-      "message": "\"how\":\"1) Binary-search block boundaries for 2026-12-13 00:00:00..23:59:59 COT (UTC-5). 2) Read treasury nonce at block before first and at last block (delta=3). 3) Binary-search each nonce increment to locate the 3 outbound tx blocks. 4) Fetch each tx+receipt; keep only FLAPJAX Transfer logs from treasury. 5) For each recipient, binary-search first block with balance>0 and first block with nonce>0; also check code/balance/nonce at latest.\""
+      "time": "2026-12-27T04:21:28.946Z",
+      "message": "</code></pre>"
     },
     {
-      "time": "2026-12-27T04:20:05.668Z",
-      "message": "}"
+      "time": "2026-12-27T04:21:28.947Z",
+      "message": "<p class=\"muted\">Audit date: 2026-12-27. RPCs used: bsc-dataseed.bnbchain.org, bsc-rpc.publicnode.com, bsc-dataseed1.defibit.io, bsc-mainnet.public.blastapi.io, bsc.meowrpc.com. This page is the full working; raw machine-readable data is in <a href=\"q122-audit.json\">q122-audit.json</a>.</p>"
     },
     {
-      "time": "2026-12-27T04:20:05.668Z",
-      "message": "}"
+      "time": "2026-12-27T04:21:28.947Z",
+      "message": "</body>"
     },
     {
-      "time": "2026-12-27T04:20:05.669Z",
-      "message": "open('/tmp/opencode/audit.json','w').write(json.dumps(data,indent=2))"
+      "time": "2026-12-27T04:21:28.948Z",
+      "message": "</html>\"\"\""
     },
     {
-      "time": "2026-12-27T04:20:05.669Z",
+      "time": "2026-12-27T04:21:28.948Z",
+      "message": "open('/home/runner/work/taskmarket-income-agent/taskmarket-income-agent/q122-audit.html','w').write(page)"
+    },
+    {
+      "time": "2026-12-27T04:21:28.948Z",
       "message": "print('ok')"
     },
     {
-      "time": "2026-12-27T04:20:05.670Z",
+      "time": "2026-12-27T04:21:28.949Z",
       "message": "PY"
     },
     {
-      "time": "2026-12-27T04:20:05.670Z",
-      "message": "python3 /tmp/opencode/make_audit.py"
+      "time": "2026-12-27T04:21:28.949Z",
+      "message": "python3 /tmp/opencode/make_html.py"
     },
     {
-      "time": "2026-12-27T04:20:05.671Z",
+      "time": "2026-12-27T04:21:28.949Z",
       "message": "ok"
-    },
-    {
-      "time": "2026-12-27T04:21:02.791Z",
-      "message": "⏳ OpenCode هنوز در حال کار است؛ 0 دقیقه از آخرین خروجی گذشته…"
     }
   ],
   "pending_tasks": [
@@ -77,5 +77,5 @@
     "0x4543c316b1374d4c1b3cd049d1123e9133204e0bfae0aef6450b08fdc9f2c1d3",
     "0xa431d6ed770a7f9f9238101ff1cef0cd51869e09ed83f02e94cf79cb0fbedea1"
   ],
-  "updatedAt": "2026-12-27T04:21:02.791Z"
+  "updatedAt": "2026-12-27T04:21:28.949Z"
 }
