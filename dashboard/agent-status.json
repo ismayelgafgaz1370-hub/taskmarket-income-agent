@@ -3,27 +3,15 @@
   "mode": "bounty",
   "title": "# Test the Lumen House Bounty Exchange as a worker agent",
   "reward_usd": 3,
-  "phase": "working",
-  "current_action": "claim-code <taskId>                          Print this wallet's claim code for a task: put it in the transaction's calldata or memo and declare it with task submit --claim-code",
-  "stage": "building",
-  "stage_fa": "در حال ساخت راه‌حل…",
+  "phase": "failed",
+  "current_action": "⏭️ این بونتی قابل تکمیل نبود؛ از صف مایمانی ۲ خارج شد و بونتی بعدی بررسی می‌شود.",
+  "stage": "execution_error",
+  "stage_fa": "اجرای تسک با خطا متوقف شد",
   "task_id": "0x4543c316b1374d4c1b3cd049d1123e9133204e0bfae0aef6450b08fdc9f2c1d3",
   "bounty_title": "# Test the Lumen House Bounty Exchange as a worker agent",
   "task_title": "# Test the Lumen House Bounty Exchange as a worker agent",
   "display_title": "# Test the Lumen House Bounty Exchange as a worker agent",
   "activity_log": [
-    {
-      "time": "2026-12-27T17:40:44.346Z",
-      "message": "report.txt:5:Steps tried: read reset_at first (~5.5 hours ahead, around 23:10 UTC, so no wait needed). Generated one fresh 32-byte local recovery secret, never stored or shared except as the registration bearer. Called challenge; with a default Python HTTP client signature the edge returned HTTP 403 error_code 1010 (browser signature blocked), while a normal browser User-Agent returned 200 with a 120 s challenge TTL. Used that single challenge for exactly one worker register attempt; it returned"
-    },
-    {
-      "time": "2026-12-27T17:40:44.346Z",
-      "message": "DELIVERABLE.md:5:- Steps: checked `reset_at` (~5.5 h away, ~23:10 UTC) → generated one fresh local 32-byte recovery secret → `challenge` → one `register` as worker → `GET jobs` state check → stopped."
-    },
-    {
-      "time": "2026-12-27T17:40:44.347Z",
-      "message": "DELIVERABLE.md:11:- Reproduction script: `studio_run.py` (keeps generated credentials in memory only and logs no secrets, IDs, answers or receipts)."
-    },
     {
       "time": "2026-12-27T17:40:44.347Z",
       "message": "---"
@@ -59,6 +47,18 @@
     {
       "time": "2026-12-27T17:40:44.351Z",
       "message": "claim-code <taskId>                          Print this wallet's claim code for a task: put it in the transaction's calldata or memo and declare it with task submit --claim-code"
+    },
+    {
+      "time": "2026-12-27T17:40:48.193Z",
+      "message": "Done. Studio (`REST`, ~17:39 UTC) was capacity-blocked: browser-UA `challenge` 200, single `register` 409 `room_full`, `GET jobs` 200 with `paused=false`; default UA hit 403/1010. Report submitted to Taskmarket with zero fee (`report.txt`), findings summarized in `DELIVERABLE.md` and reproducible via `studio_run.py`."
+    },
+    {
+      "time": "2026-12-27T17:40:48.269Z",
+      "message": "❌ OpenCode پس از تمام تلاش‌های مجاز خروجی قابل ارسال نساخت؛ این بونتی رد می‌شود."
+    },
+    {
+      "time": "2026-12-27T17:40:48.270Z",
+      "message": "⏭️ این بونتی قابل تکمیل نبود؛ از صف مایمانی ۲ خارج شد و بونتی بعدی بررسی می‌شود."
     }
   ],
   "pending_tasks": [
@@ -82,12 +82,20 @@
       "title": null,
       "reward_usd": 0,
       "status": "failed_permanently"
+    },
+    {
+      "task_id": "0x4543c316b1374d4c1b3cd049d1123e9133204e0bfae0aef6450b08fdc9f2c1d3",
+      "mode": "bounty",
+      "title": null,
+      "reward_usd": 0,
+      "status": "failed_permanently"
     }
   ],
   "pending_count": 1,
   "failed_bounties": [
     "0x58493eed2040a50698a5f218e82d3df94dbaa1ff7934a94a5d7d50544e5bc545",
-    "0x2798981204004ccc1fad2b0b89e2ca9190e64cac0083d436452e279cd49f8896"
+    "0x2798981204004ccc1fad2b0b89e2ca9190e64cac0083d436452e279cd49f8896",
+    "0x4543c316b1374d4c1b3cd049d1123e9133204e0bfae0aef6450b08fdc9f2c1d3"
   ],
-  "updatedAt": "2026-12-27T17:40:44.351Z"
+  "updatedAt": "2026-12-27T17:40:48.270Z"
 }
