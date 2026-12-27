@@ -4,7 +4,7 @@
   "title": "FlapJax Series 3, task Q122 (first-timers only): list our treasury's FLAPJAX outflows of 12-13 and group recipients by first BNB funder. 100,000 FLAPJAX each, 8 first-timer slots (Pulse #1 v2, paid to your signed workerAddress)",
   "reward_usd": 1,
   "phase": "working",
-  "current_action": "https://bsc.drpc.org 429 {\"id\":1,\"jsonrpc\":\"2.0\",\"error\":{\"message\":\"You reached Public endpoint rate limit, please upgrade to paid plan\",\"code\":15}}",
+  "current_action": "</html>",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0xf70cfad4fb56806f2905e173c04a91c0d2b5f4fd5659019d0560d9cf8cf3cd66",
@@ -13,52 +13,52 @@
   "display_title": "FlapJax Series 3, task Q122 (first-timers only): list our treasury's FLAPJAX outflows of 12-13 and group recipients by first BNB funder. 100,000 FLAPJAX each, 8 first-timer slots (Pulse #1 v2, paid to your signed workerAddress)",
   "activity_log": [
     {
-      "time": "2026-12-27T19:23:15.554Z",
-      "message": "t1=\"0x0000000000000000000000007c34e9e21ee28a49ff0b84b61774119e6633359f\""
-    },
-    {
-      "time": "2026-12-27T19:23:15.555Z",
-      "message": "q={\"address\":\"0x90c8889f428F9Ebb77BB8f15CAD3a50a9aC680df\",\"fromBlock\":hex(138854476),\"toBlock\":hex(138854500),\"topics\":[T0,t1]}"
-    },
-    {
-      "time": "2026-12-27T19:23:15.555Z",
-      "message": "for u in urls:"
-    },
-    {
-      "time": "2026-12-27T19:23:15.555Z",
-      "message": "try:"
-    },
-    {
-      "time": "2026-12-27T19:23:15.555Z",
-      "message": "r=requests.post(u,json={\"jsonrpc\":\"2.0\",\"method\":\"eth_getLogs\",\"params\":[q],\"id\":1},timeout=20)"
-    },
-    {
-      "time": "2026-12-27T19:23:15.556Z",
-      "message": "print(u,r.status_code,r.text[:200])"
-    },
-    {
-      "time": "2026-12-27T19:23:15.556Z",
+      "time": "2026-12-27T19:23:21.809Z",
       "message": "except Exception as e: print(u,\"ERR\",type(e).__name__)"
     },
     {
-      "time": "2026-12-27T19:23:15.556Z",
+      "time": "2026-12-27T19:23:21.819Z",
       "message": "EOF"
     },
     {
-      "time": "2026-12-27T19:23:15.556Z",
-      "message": "https://bsc-mainnet.public.blastapi.io 429 {\"jsonrpc\":\"2.0\",\"id\":1,\"error\":{\"code\":-32000,\"message\":\"Your request has been rate-limited due to unusually high traffic on the Alchemy public API. Consider creating a free Alchemy account or upgrad"
-    },
-    {
-      "time": "2026-12-27T19:23:15.557Z",
-      "message": "https://bsc.meowrpc.com 200 {\"jsonrpc\":\"2.0\",\"id\":1,\"error\":{\"code\":-32000,\"message\":\"The method eth_getLogs is not supported.\"}}"
-    },
-    {
-      "time": "2026-12-27T19:23:15.557Z",
+      "time": "2026-12-27T19:23:21.819Z",
       "message": "https://bsc-rpc.publicnode.com 403 {\"jsonrpc\":\"2.0\",\"error\":{\"code\":-32602,\"message\":\"Archive requests require a personal token. Get one at: https://www.allnodes.com/publicnode\"},\"id\":1}"
     },
     {
-      "time": "2026-12-27T19:23:15.557Z",
+      "time": "2026-12-27T19:23:21.820Z",
+      "message": "https://bsc-mainnet.public.blastapi.io 200 {\"jsonrpc\":\"2.0\",\"id\":1,\"result\":\"0x000000000000000000000000000000000000000002b903fb3f349a979e5bf2c3\"}"
+    },
+    {
+      "time": "2026-12-27T19:23:21.820Z",
+      "message": "https://bsc.meowrpc.com 200 {\"jsonrpc\":\"2.0\",\"id\":1,\"error\":{\"code\":-32000,\"message\":\"The method eth_call is not supported.\"}}"
+    },
+    {
+      "time": "2026-12-27T19:23:21.820Z",
       "message": "https://bsc.drpc.org 429 {\"id\":1,\"jsonrpc\":\"2.0\",\"error\":{\"message\":\"You reached Public endpoint rate limit, please upgrade to paid plan\",\"code\":15}}"
+    },
+    {
+      "time": "2026-12-27T19:23:21.821Z",
+      "message": "https://bsc-dataseed.binance.org/ 403 <html>"
+    },
+    {
+      "time": "2026-12-27T19:23:21.821Z",
+      "message": "<head><title>403 Forbidden</title></head>"
+    },
+    {
+      "time": "2026-12-27T19:23:21.822Z",
+      "message": "<body>"
+    },
+    {
+      "time": "2026-12-27T19:23:21.822Z",
+      "message": "<center><h1>403 Forbidden</h1></center>"
+    },
+    {
+      "time": "2026-12-27T19:23:21.822Z",
+      "message": "</body>"
+    },
+    {
+      "time": "2026-12-27T19:23:21.822Z",
+      "message": "</html>"
     }
   ],
   "pending_tasks": [
@@ -105,5 +105,5 @@
     "0x4543c316b1374d4c1b3cd049d1123e9133204e0bfae0aef6450b08fdc9f2c1d3",
     "0xa431d6ed770a7f9f9238101ff1cef0cd51869e09ed83f02e94cf79cb0fbedea1"
   ],
-  "updatedAt": "2026-12-27T19:23:15.557Z"
+  "updatedAt": "2026-12-27T19:23:21.822Z"
 }
