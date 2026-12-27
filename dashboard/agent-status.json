@@ -4,7 +4,7 @@
   "title": "😂 Recreate Your Favorite Meme with Myceli",
   "reward_usd": 5,
   "phase": "working",
-  "current_action": "uploads disabled because it’s been almost nothing but AI botnet spam for the past few months. will be back with a few changes at some point. no ETA.",
+  "current_action": "Invalid uploader",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x58493eed2040a50698a5f218e82d3df94dbaa1ff7934a94a5d7d50544e5bc545",
@@ -12,14 +12,6 @@
   "task_title": "😂 Recreate Your Favorite Meme with Myceli",
   "display_title": "😂 Recreate Your Favorite Meme with Myceli",
   "activity_log": [
-    {
-      "time": "2026-12-27T03:28:25.641Z",
-      "message": "702304d agent: live status update"
-    },
-    {
-      "time": "2026-12-27T03:28:25.642Z",
-      "message": "4b0f501 agent: live status update"
-    },
     {
       "time": "2026-12-27T03:28:25.642Z",
       "message": "aff35c4 agent: live status update"
@@ -59,6 +51,14 @@
     {
       "time": "2026-12-27T03:28:40.579Z",
       "message": "uploads disabled because it’s been almost nothing but AI botnet spam for the past few months. will be back with a few changes at some point. no ETA."
+    },
+    {
+      "time": "2026-12-27T03:28:45.530Z",
+      "message": "$ curl -s -F \"reqtype=fileupload\" -F \"fileToUpload=@meme-this-is-fine-captioned.png\" \"https://catbox.moe/user/api.php\" 2>&1 | tail -2"
+    },
+    {
+      "time": "2026-12-27T03:28:45.531Z",
+      "message": "Invalid uploader"
     }
   ],
   "pending_tasks": [
@@ -72,5 +72,5 @@
   ],
   "pending_count": 1,
   "failed_bounties": [],
-  "updatedAt": "2026-12-27T03:28:40.579Z"
+  "updatedAt": "2026-12-27T03:28:45.531Z"
 }
