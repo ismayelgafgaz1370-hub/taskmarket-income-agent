@@ -4,7 +4,7 @@
   "title": "FlapJax Series 3, task Q123 (first-timers only): list our treasury's FLAPJAX outflows of 12-14 and group recipients by first BNB funder. 100,000 FLAPJAX each, 8 first-timer slots (Pulse #1 v2, paid to your signed workerAddress)",
   "reward_usd": 1,
   "phase": "working",
-  "current_action": "⏳ OpenCode هنوز در حال کار است؛ 0 دقیقه از آخرین خروجی گذشته…",
+  "current_action": "first active block 141696577 ts 2026-12-26 19:29:45+00:00",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x857433db869bfe51e84e97d37a6c7f20433711202d907d99590c4ea466692af8",
@@ -13,52 +13,52 @@
   "display_title": "FlapJax Series 3, task Q123 (first-timers only): list our treasury's FLAPJAX outflows of 12-14 and group recipients by first BNB funder. 100,000 FLAPJAX each, 8 first-timer slots (Pulse #1 v2, paid to your signed workerAddress)",
   "activity_log": [
     {
-      "time": "2026-12-27T00:29:34.800Z",
-      "message": "0x90c8889f428f9ebb77bb8f15cad3a50a9ac680df ['0xddf252ad1be2c89b69c2b068fc378daa952ba7f163c4a11628f55a4df523b3ef', '0x0000000000000000000000007c34e9e21ee28a49ff0b84b61774119e6633359f', '0x000000000000000000000000e8797a6bb4693674d78e933e85cb159a0219d03b'] 300000.0"
+      "time": "2026-12-27T00:30:00.054Z",
+      "message": "lo,hi=0,head"
     },
     {
-      "time": "2026-12-27T00:29:39.671Z",
-      "message": "$ python3 - <<'PY'"
+      "time": "2026-12-27T00:30:00.054Z",
+      "message": "while lo<hi:"
     },
     {
-      "time": "2026-12-27T00:29:39.671Z",
-      "message": "a=int(\"054b40b1f852bda00000\",16)"
+      "time": "2026-12-27T00:30:00.054Z",
+      "message": "mid=(lo+hi)//2"
     },
     {
-      "time": "2026-12-27T00:29:39.672Z",
-      "message": "print(\"a\", a, \"25000e18\", 25000*10**18, \"diff\", 25000*10**18-a)"
+      "time": "2026-12-27T00:30:00.054Z",
+      "message": "if active(mid): hi=mid"
     },
     {
-      "time": "2026-12-27T00:29:39.672Z",
-      "message": "b=int(\"003f870857a3e0e3800000\",16)"
+      "time": "2026-12-27T00:30:00.054Z",
+      "message": "else: lo=mid+1"
     },
     {
-      "time": "2026-12-27T00:29:39.672Z",
-      "message": "print(\"b\", b, \"300000e18\", 300000*10**18, \"diff\", 300000*10**18-b)"
+      "time": "2026-12-27T00:30:00.054Z",
+      "message": "print(\"  first active block\",lo, \"ts\", datetime.datetime.fromtimestamp(int(rpc(\"eth_getBlockByNumber\",[hex(lo),False])['timestamp'],16)-5*3600,datetime.timezone.utc))"
     },
     {
-      "time": "2026-12-27T00:29:39.672Z",
-      "message": "print(\"total\", a+b, (a+b)/10**18)"
-    },
-    {
-      "time": "2026-12-27T00:29:39.673Z",
+      "time": "2026-12-27T00:30:00.054Z",
       "message": "PY"
     },
     {
-      "time": "2026-12-27T00:29:39.673Z",
-      "message": "a 25000000000000000000000 25000e18 25000000000000000000000 diff 0"
+      "time": "2026-12-27T00:30:00.055Z",
+      "message": "head 141696577"
     },
     {
-      "time": "2026-12-27T00:29:39.673Z",
-      "message": "b 300000000000000000000000 300000e18 300000000000000000000000 diff 0"
+      "time": "2026-12-27T00:30:00.055Z",
+      "message": "0xfb200657f7266157a45dfcc6c09690726daa24e6 nonce 0 bal 0.0005"
     },
     {
-      "time": "2026-12-27T00:29:39.673Z",
-      "message": "total 325000000000000000000000 325000.0"
+      "time": "2026-12-27T00:30:00.055Z",
+      "message": "first active block 126835408 ts 2026-10-10 08:25:31+00:00"
     },
     {
-      "time": "2026-12-27T00:29:52.150Z",
-      "message": "⏳ OpenCode هنوز در حال کار است؛ 0 دقیقه از آخرین خروجی گذشته…"
+      "time": "2026-12-27T00:30:00.055Z",
+      "message": "0xe8797a6bb4693674d78e933e85cb159a0219d03b nonce 0 bal 0.0"
+    },
+    {
+      "time": "2026-12-27T00:30:00.055Z",
+      "message": "first active block 141696577 ts 2026-12-26 19:29:45+00:00"
     }
   ],
   "pending_tasks": [
@@ -78,5 +78,5 @@
     "0x4543c316b1374d4c1b3cd049d1123e9133204e0bfae0aef6450b08fdc9f2c1d3",
     "0xf70cfad4fb56806f2905e173c04a91c0d2b5f4fd5659019d0560d9cf8cf3cd66"
   ],
-  "updatedAt": "2026-12-27T00:29:52.150Z"
+  "updatedAt": "2026-12-27T00:30:00.055Z"
 }
