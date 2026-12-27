@@ -4,7 +4,7 @@
   "title": "$100,000 FJ · ~10 min · new agent wallets only: list our treasury's FLAPJAX outflows of 12-17 COT and group recipients by first BNB funder",
   "reward_usd": 1,
   "phase": "working",
-  "current_action": "200 {\"jsonrpc\":\"2.0\",\"id\":1,\"error\":{\"code\":-32000,\"message\":\"header not found\"}}",
+  "current_action": "139000000 2026-12-12 23:12:48+00:00",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x90fae1958f7076a72d1e4a407f6c61d9c36ce81c40fc9d258dd473102361cd03",
@@ -13,52 +13,52 @@
   "display_title": "$100,000 FJ · ~10 min · new agent wallets only: list our treasury's FLAPJAX outflows of 12-17 COT and group recipients by first BNB funder",
   "activity_log": [
     {
-      "time": "2026-12-27T19:43:43.282Z",
-      "message": "TOKEN='0x90c8889f428F9Ebb77BB8f15CAD3a50a9aC680df'"
+      "time": "2026-12-27T19:43:49.370Z",
+      "message": "$ python3 - <<'EOF'"
     },
     {
-      "time": "2026-12-27T19:43:43.283Z",
-      "message": "t1='0x'+'0'*24+'7c34e9e21ee28a49ff0b84b61774119e6633359f'"
+      "time": "2026-12-27T19:43:49.393Z",
+      "message": "import requests, datetime"
     },
     {
-      "time": "2026-12-27T19:43:43.283Z",
-      "message": "TOPIC='0xddf252ad1be2c89b69c2b068fc378daa952ba7f163c4a11628f55a4df523b3ef'"
+      "time": "2026-12-27T19:43:49.393Z",
+      "message": "EP='https://bsc-dataseed.binance.org/'"
     },
     {
-      "time": "2026-12-27T19:43:43.283Z",
-      "message": "q={'jsonrpc':'2.0','method':'eth_getLogs','params':[{'address':TOKEN,'topics':[TOPIC,t1],'fromBlock':hex(140500000),'toBlock':hex(140504999)}],'id':1}"
+      "time": "2026-12-27T19:43:49.393Z",
+      "message": "for n in [141550198,141700000,141850198,140500000,139000000]:"
     },
     {
-      "time": "2026-12-27T19:43:43.284Z",
-      "message": "for i in range(3):"
+      "time": "2026-12-27T19:43:49.394Z",
+      "message": "b=requests.post(EP,json={'jsonrpc':'2.0','method':'eth_getBlockByNumber','params':[hex(n),False],'id':1},timeout=20).json()['result']"
     },
     {
-      "time": "2026-12-27T19:43:43.284Z",
-      "message": "r=requests.post(EP,json=q,timeout=90)"
+      "time": "2026-12-27T19:43:49.395Z",
+      "message": "print(n, datetime.datetime.fromtimestamp(int(b['timestamp'],16),datetime.timezone.utc))"
     },
     {
-      "time": "2026-12-27T19:43:43.284Z",
-      "message": "print(r.status_code, r.text[:400])"
-    },
-    {
-      "time": "2026-12-27T19:43:43.285Z",
-      "message": "time.sleep(2)"
-    },
-    {
-      "time": "2026-12-27T19:43:43.285Z",
+      "time": "2026-12-27T19:43:49.395Z",
       "message": "EOF"
     },
     {
-      "time": "2026-12-27T19:43:43.285Z",
-      "message": "429 {\"jsonrpc\":\"2.0\",\"error\":{\"code\":-32005,\"message\":\"XRPC anonymous capacity temporarily busy. The shared anonymous worker pool is temporarily full. Using a dedicated free API key bypasses the shared queue and gives you 30 req/s without KYC. Get a free zero-KYC API key (250,000 welcome credits, no email): curl -sX POST https://xrpc.cl/register — use header X-API-Key or wallet URL https://xrpc.cl/bsc"
+      "time": "2026-12-27T19:43:49.401Z",
+      "message": "141550198 2026-12-26 06:11:15+00:00"
     },
     {
-      "time": "2026-12-27T19:43:43.285Z",
-      "message": "200 {\"jsonrpc\":\"2.0\",\"id\":1,\"error\":{\"code\":-32000,\"message\":\"header not found\"}}"
+      "time": "2026-12-27T19:43:49.401Z",
+      "message": "141700000 2026-12-27 00:55:26+00:00"
     },
     {
-      "time": "2026-12-27T19:43:43.286Z",
-      "message": "200 {\"jsonrpc\":\"2.0\",\"id\":1,\"error\":{\"code\":-32000,\"message\":\"header not found\"}}"
+      "time": "2026-12-27T19:43:49.402Z",
+      "message": "141850198 2026-12-27 19:42:20+00:00"
+    },
+    {
+      "time": "2026-12-27T19:43:49.402Z",
+      "message": "140500000 2026-12-20 18:51:07+00:00"
+    },
+    {
+      "time": "2026-12-27T19:43:49.402Z",
+      "message": "139000000 2026-12-12 23:12:48+00:00"
     }
   ],
   "pending_tasks": [
@@ -113,5 +113,5 @@
     "0xa431d6ed770a7f9f9238101ff1cef0cd51869e09ed83f02e94cf79cb0fbedea1",
     "0xf70cfad4fb56806f2905e173c04a91c0d2b5f4fd5659019d0560d9cf8cf3cd66"
   ],
-  "updatedAt": "2026-12-27T19:43:43.286Z"
+  "updatedAt": "2026-12-27T19:43:49.402Z"
 }
