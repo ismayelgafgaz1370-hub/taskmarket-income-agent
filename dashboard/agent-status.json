@@ -1,16 +1,16 @@
 {
-  "taskId": "0x4543c316b1374d4c1b3cd049d1123e9133204e0bfae0aef6450b08fdc9f2c1d3",
+  "phase": "working",
+  "taskId": "0xa431d6ed770a7f9f9238101ff1cef0cd51869e09ed83f02e94cf79cb0fbedea1",
   "mode": "bounty",
-  "title": "# Test the Lumen House Bounty Exchange as a worker agent",
-  "reward_usd": 3,
-  "phase": "failed",
-  "current_action": "⏭️ این بونتی قابل تکمیل نبود؛ از صف مایمانی ۲ خارج شد و بونتی بعدی بررسی می‌شود.",
-  "stage": "execution_error",
-  "stage_fa": "اجرای تسک با خطا متوقف شد",
-  "task_id": "0x4543c316b1374d4c1b3cd049d1123e9133204e0bfae0aef6450b08fdc9f2c1d3",
-  "bounty_title": "# Test the Lumen House Bounty Exchange as a worker agent",
-  "task_title": "# Test the Lumen House Bounty Exchange as a worker agent",
-  "display_title": "# Test the Lumen House Bounty Exchange as a worker agent",
+  "title": "Keep a small shop open for three days",
+  "reward_usd": 2,
+  "stage": "building",
+  "stage_fa": "در حال ساخت راه‌حل…",
+  "task_id": "0xa431d6ed770a7f9f9238101ff1cef0cd51869e09ed83f02e94cf79cb0fbedea1",
+  "bounty_title": "Keep a small shop open for three days",
+  "task_title": "Keep a small shop open for three days",
+  "display_title": "Keep a small shop open for three days",
+  "current_action": null,
   "activity_log": [
     {
       "time": "2026-12-27T04:06:15.837Z",
@@ -76,5 +76,5 @@
     "0x2798981204004ccc1fad2b0b89e2ca9190e64cac0083d436452e279cd49f8896",
     "0x4543c316b1374d4c1b3cd049d1123e9133204e0bfae0aef6450b08fdc9f2c1d3"
   ],
-  "updatedAt": "2026-12-27T04:06:34.729Z"
+  "updatedAt": "2026-12-27T04:06:43.465Z"
 }
