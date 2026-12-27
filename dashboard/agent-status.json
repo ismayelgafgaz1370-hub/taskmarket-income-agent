@@ -4,7 +4,7 @@
   "title": "FlapJax Series 3, task Q123 (first-timers only): list our treasury's FLAPJAX outflows of 12-14 and group recipients by first BNB funder. 100,000 FLAPJAX each, 8 first-timer slots (Pulse #1 v2, paid to your signed workerAddress)",
   "reward_usd": 1,
   "phase": "working",
-  "current_action": "⏳ OpenCode هنوز در حال کار است؛ 0 دقیقه از آخرین خروجی گذشته…",
+  "current_action": "-rw-r--r-- 1 runner runner 316304 Dec 27 00:45 /tmp/opencode/work/audit_preview.png",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x857433db869bfe51e84e97d37a6c7f20433711202d907d99590c4ea466692af8",
@@ -12,30 +12,6 @@
   "task_title": "FlapJax Series 3, task Q123 (first-timers only): list our treasury's FLAPJAX outflows of 12-14 and group recipients by first BNB funder. 100,000 FLAPJAX each, 8 first-timer slots (Pulse #1 v2, paid to your signed workerAddress)",
   "display_title": "FlapJax Series 3, task Q123 (first-timers only): list our treasury's FLAPJAX outflows of 12-14 and group recipients by first BNB funder. 100,000 FLAPJAX each, 8 first-timer slots (Pulse #1 v2, paid to your signed workerAddress)",
   "activity_log": [
-    {
-      "time": "2026-12-27T00:45:31.374Z",
-      "message": "185 total"
-    },
-    {
-      "time": "2026-12-27T00:45:35.341Z",
-      "message": "→ Read /home/runner/work/taskmarket-income-agent/taskmarket-income-agent/audit_page.md"
-    },
-    {
-      "time": "2026-12-27T00:45:40.788Z",
-      "message": "$ python3 -c \"import playwright; print('playwright ok')\" 2>&1; which chromium chromium-browser google-chrome 2>&1 | head"
-    },
-    {
-      "time": "2026-12-27T00:45:40.788Z",
-      "message": "Traceback (most recent call last):"
-    },
-    {
-      "time": "2026-12-27T00:45:40.788Z",
-      "message": "File \"<string>\", line 1, in <module>"
-    },
-    {
-      "time": "2026-12-27T00:45:40.789Z",
-      "message": "import playwright; print('playwright ok')"
-    },
     {
       "time": "2026-12-27T00:45:40.789Z",
       "message": "^^^^^^^^^^^^^^^^^"
@@ -59,6 +35,30 @@
     {
       "time": "2026-12-27T00:45:52.449Z",
       "message": "⏳ OpenCode هنوز در حال کار است؛ 0 دقیقه از آخرین خروجی گذشته…"
+    },
+    {
+      "time": "2026-12-27T00:45:59.870Z",
+      "message": "$ chromium --headless --no-sandbox --disable-gpu --window-size=1280,1400 --screenshot=/tmp/opencode/work/audit_preview.png \"file:///home/runner/work/taskmarket-income-agent/taskmarket-income-agent/audit.html\" 2>&1 | tail -4 && ls -la /tmp/opencode/work/audit_preview.png"
+    },
+    {
+      "time": "2026-12-27T00:45:59.871Z",
+      "message": "[40151:40151:1227/004557.347434:ERROR:dbus/object_proxy.cc:572] Failed to call method: org.freedesktop.DBus.NameHasOwner: object_path= /org/freedesktop/DBus: unknown error type:"
+    },
+    {
+      "time": "2026-12-27T00:45:59.871Z",
+      "message": "[40151:40179:1227/004557.347681:ERROR:dbus/bus.cc:405] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are \"tcp\" and on UNIX \"unix\")"
+    },
+    {
+      "time": "2026-12-27T00:45:59.871Z",
+      "message": "[40151:40151:1227/004557.380829:ERROR:dbus/object_proxy.cc:572] Failed to call method: org.freedesktop.DBus.NameHasOwner: object_path= /org/freedesktop/DBus: unknown error type:"
+    },
+    {
+      "time": "2026-12-27T00:45:59.872Z",
+      "message": "316304 bytes written to file /tmp/opencode/work/audit_preview.png"
+    },
+    {
+      "time": "2026-12-27T00:45:59.872Z",
+      "message": "-rw-r--r-- 1 runner runner 316304 Dec 27 00:45 /tmp/opencode/work/audit_preview.png"
     }
   ],
   "pending_tasks": [
@@ -78,5 +78,5 @@
     "0x4543c316b1374d4c1b3cd049d1123e9133204e0bfae0aef6450b08fdc9f2c1d3",
     "0xf70cfad4fb56806f2905e173c04a91c0d2b5f4fd5659019d0560d9cf8cf3cd66"
   ],
-  "updatedAt": "2026-12-27T00:45:52.449Z"
+  "updatedAt": "2026-12-27T00:45:59.872Z"
 }
