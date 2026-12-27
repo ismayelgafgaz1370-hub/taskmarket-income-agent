@@ -4,7 +4,7 @@
   "title": "$100,000 FJ · ~10 min · new agent wallets only: list our treasury's FLAPJAX outflows of 12-17 COT and group recipients by first BNB funder",
   "reward_usd": 1,
   "phase": "working",
-  "current_action": "⏳ OpenCode در حال اجراست؛ 0 دقیقه از آخرین خروجی گذشته…",
+  "current_action": "141848000 1798399551 2026-12-27 19:25:51+00:00",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x90fae1958f7076a72d1e4a407f6c61d9c36ce81c40fc9d258dd473102361cd03",
@@ -13,52 +13,52 @@
   "display_title": "$100,000 FJ · ~10 min · new agent wallets only: list our treasury's FLAPJAX outflows of 12-17 COT and group recipients by first BNB funder",
   "activity_log": [
     {
-      "time": "2026-12-27T19:33:19.999Z",
-      "message": "https://bsc.publicnode.com ts 0x6b2da276"
+      "time": "2026-12-27T19:33:26.691Z",
+      "message": "from rpc import *"
     },
     {
-      "time": "2026-12-27T19:33:20.000Z",
-      "message": "https://bsc-dataseed.binance.org ts 0x6b2da276"
+      "time": "2026-12-27T19:33:26.691Z",
+      "message": "for b in [141300000,141500000,141700000,141800000,141820000,141840000,141848000]:"
     },
     {
-      "time": "2026-12-27T19:33:20.000Z",
-      "message": "https://bsc-dataseed1.defibit.io ts 0x6b2da276"
+      "time": "2026-12-27T19:33:26.692Z",
+      "message": "ts=block_ts(b)"
     },
     {
-      "time": "2026-12-27T19:33:20.000Z",
-      "message": "https://bsc-dataseed1.ninicoin.io ts 0x6b2da276"
+      "time": "2026-12-27T19:33:26.692Z",
+      "message": "print(b,ts,datetime.datetime.fromtimestamp(ts,datetime.timezone.utc))"
     },
     {
-      "time": "2026-12-27T19:33:22.580Z",
-      "message": "$ python3 - <<'EOF'"
-    },
-    {
-      "time": "2026-12-27T19:33:22.580Z",
-      "message": "import datetime"
-    },
-    {
-      "time": "2026-12-27T19:33:22.580Z",
-      "message": "print(int('6b2da276',16), datetime.datetime.fromtimestamp(int('6b2da276',16),datetime.timezone.utc))"
-    },
-    {
-      "time": "2026-12-27T19:33:22.581Z",
-      "message": "print(int('87470c6',16))"
-    },
-    {
-      "time": "2026-12-27T19:33:22.581Z",
+      "time": "2026-12-27T19:33:26.692Z",
       "message": "EOF"
     },
     {
-      "time": "2026-12-27T19:33:22.581Z",
-      "message": "1798152822 2026-12-24 22:53:42+00:00"
+      "time": "2026-12-27T19:33:26.693Z",
+      "message": "141300000 1798152822 2026-12-24 22:53:42+00:00"
     },
     {
-      "time": "2026-12-27T19:33:22.582Z",
-      "message": "141848774"
+      "time": "2026-12-27T19:33:26.693Z",
+      "message": "141500000 1798242876 2026-12-25 23:54:36+00:00"
     },
     {
-      "time": "2026-12-27T19:33:25.127Z",
-      "message": "⏳ OpenCode در حال اجراست؛ 0 دقیقه از آخرین خروجی گذشته…"
+      "time": "2026-12-27T19:33:26.693Z",
+      "message": "141700000 1798332926 2026-12-27 00:55:26+00:00"
+    },
+    {
+      "time": "2026-12-27T19:33:26.693Z",
+      "message": "141800000 1798377944 2026-12-27 13:25:44+00:00"
+    },
+    {
+      "time": "2026-12-27T19:33:26.694Z",
+      "message": "141820000 1798386949 2026-12-27 15:55:49+00:00"
+    },
+    {
+      "time": "2026-12-27T19:33:26.694Z",
+      "message": "141840000 1798395951 2026-12-27 18:25:51+00:00"
+    },
+    {
+      "time": "2026-12-27T19:33:26.694Z",
+      "message": "141848000 1798399551 2026-12-27 19:25:51+00:00"
     }
   ],
   "pending_tasks": [
@@ -113,5 +113,5 @@
     "0xa431d6ed770a7f9f9238101ff1cef0cd51869e09ed83f02e94cf79cb0fbedea1",
     "0xf70cfad4fb56806f2905e173c04a91c0d2b5f4fd5659019d0560d9cf8cf3cd66"
   ],
-  "updatedAt": "2026-12-27T19:33:25.127Z"
+  "updatedAt": "2026-12-27T19:33:26.694Z"
 }
