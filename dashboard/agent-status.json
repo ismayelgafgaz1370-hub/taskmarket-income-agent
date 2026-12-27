@@ -4,7 +4,7 @@
   "title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
   "reward_usd": 5,
   "phase": "working",
-  "current_action": "→ Read /home/runner/work/taskmarket-income-agent/taskmarket-income-agent/.gitignore",
+  "current_action": "audio-suite/weights/music_weights.json",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x2798981204004ccc1fad2b0b89e2ca9190e64cac0083d436452e279cd49f8896",
@@ -13,52 +13,52 @@
   "display_title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
   "activity_log": [
     {
-      "time": "2026-12-27T09:48:49.687Z",
-      "message": "+    description=\"43 MB CPU ONNX TTS with five invented English voices; no voice cloning.\","
+      "time": "2026-12-27T09:49:38.834Z",
+      "message": "audio-suite/samples/output/music_lofi_loop_mp3.mp3"
     },
     {
-      "time": "2026-12-27T09:48:49.687Z",
-      "message": "),"
+      "time": "2026-12-27T09:49:38.834Z",
+      "message": "audio-suite/samples/output/sfx_gravel_footsteps.wav"
     },
     {
-      "time": "2026-12-27T09:48:49.687Z",
-      "message": "\"mock-music\": ModelSpec("
+      "time": "2026-12-27T09:49:38.834Z",
+      "message": "audio-suite/samples/output/sfx_keyboard_typing.wav"
     },
     {
-      "time": "2026-12-27T09:48:49.687Z",
-      "message": "id=\"mock-music\","
+      "time": "2026-12-27T09:49:38.834Z",
+      "message": "audio-suite/samples/output/sfx_wooden_door.wav"
     },
     {
-      "time": "2026-12-27T09:48:49.688Z",
-      "message": "pipeline=\"music\","
+      "time": "2026-12-27T09:49:38.834Z",
+      "message": "audio-suite/samples/output/voiceover_ivy.wav"
     },
     {
-      "time": "2026-12-27T09:49:14.314Z",
-      "message": "← Write /home/runner/work/taskmarket-income-agent/taskmarket-income-agent/audio-suite/README.md"
+      "time": "2026-12-27T09:49:38.835Z",
+      "message": "audio-suite/scripts/fetch_models.py"
     },
     {
-      "time": "2026-12-27T09:49:14.314Z",
-      "message": "Wrote file successfully."
+      "time": "2026-12-27T09:49:38.835Z",
+      "message": "audio-suite/tests/test_audio.py"
     },
     {
-      "time": "2026-12-27T09:49:15.225Z",
-      "message": "⏳ OpenCode هنوز در حال اجراست؛ 0 دقیقه از آخرین خروجی گذشته…"
+      "time": "2026-12-27T09:49:38.835Z",
+      "message": "audio-suite/tests/test_batch.py"
     },
     {
-      "time": "2026-12-27T09:49:17.896Z",
-      "message": "→ Read /home/runner/work/taskmarket-income-agent/taskmarket-income-agent/DELIVERABLE.md"
+      "time": "2026-12-27T09:49:38.835Z",
+      "message": "audio-suite/tests/test_manifest.py"
     },
     {
-      "time": "2026-12-27T09:49:26.822Z",
-      "message": "← Write /home/runner/work/taskmarket-income-agent/taskmarket-income-agent/DELIVERABLE.md"
+      "time": "2026-12-27T09:49:38.836Z",
+      "message": "audio-suite/tests/test_models.py"
     },
     {
-      "time": "2026-12-27T09:49:26.823Z",
-      "message": "Wrote file successfully."
+      "time": "2026-12-27T09:49:38.836Z",
+      "message": "audio-suite/tests/test_offline_mock.py"
     },
     {
-      "time": "2026-12-27T09:49:31.355Z",
-      "message": "→ Read /home/runner/work/taskmarket-income-agent/taskmarket-income-agent/.gitignore"
+      "time": "2026-12-27T09:49:38.836Z",
+      "message": "audio-suite/weights/music_weights.json"
     }
   ],
   "pending_tasks": [
@@ -74,5 +74,5 @@
   "failed_bounties": [
     "0x58493eed2040a50698a5f218e82d3df94dbaa1ff7934a94a5d7d50544e5bc545"
   ],
-  "updatedAt": "2026-12-27T09:49:31.355Z"
+  "updatedAt": "2026-12-27T09:49:38.836Z"
 }
