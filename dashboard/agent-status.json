@@ -4,7 +4,7 @@
   "title": "FlapJax Series 3, task Q122 (first-timers only): list our treasury's FLAPJAX outflows of 12-13 and group recipients by first BNB funder. 100,000 FLAPJAX each, 8 first-timer slots (Pulse #1 v2, paid to your signed workerAddress)",
   "reward_usd": 1,
   "phase": "working",
-  "current_action": "count 0",
+  "current_action": "2000 {'code': -32005, 'message': 'limit exceeded'} 0",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0xf70cfad4fb56806f2905e173c04a91c0d2b5f4fd5659019d0560d9cf8cf3cd66",
@@ -13,52 +13,52 @@
   "display_title": "FlapJax Series 3, task Q122 (first-timers only): list our treasury's FLAPJAX outflows of 12-13 and group recipients by first BNB funder. 100,000 FLAPJAX each, 8 first-timer slots (Pulse #1 v2, paid to your signed workerAddress)",
   "activity_log": [
     {
-      "time": "2026-12-27T19:17:59.737Z",
+      "time": "2026-12-27T19:18:03.226Z",
       "message": "req=urllib.request.Request(url, data=json.dumps(body).encode(), headers={'Content-Type':'application/json'})"
     },
     {
-      "time": "2026-12-27T19:17:59.738Z",
+      "time": "2026-12-27T19:18:03.227Z",
       "message": "return json.loads(urllib.request.urlopen(req,timeout=60).read())"
     },
     {
-      "time": "2026-12-27T19:17:59.738Z",
+      "time": "2026-12-27T19:18:03.227Z",
       "message": "padded='0x'+'0'*24+TREASURY[2:].lower()"
     },
     {
-      "time": "2026-12-27T19:17:59.738Z",
-      "message": "res=rpc({\"jsonrpc\":\"2.0\",\"method\":\"eth_getLogs\",\"params\":[{\"address\":TOKEN,\"fromBlock\":hex(138600000),\"toBlock\":hex(141846912),\"topics\":[TOPIC,padded]},],\"id\":1})"
+      "time": "2026-12-27T19:18:03.228Z",
+      "message": "for step in [20000,10000,5000,2000]:"
     },
     {
-      "time": "2026-12-27T19:17:59.739Z",
-      "message": "print('error',res.get('error'))"
+      "time": "2026-12-27T19:18:03.228Z",
+      "message": "res=rpc({\"jsonrpc\":\"2.0\",\"method\":\"eth_getLogs\",\"params\":[{\"address\":TOKEN,\"fromBlock\":hex(138854476),\"toBlock\":hex(138854476+step),\"topics\":[TOPIC,padded]},],\"id\":1})"
     },
     {
-      "time": "2026-12-27T19:17:59.739Z",
-      "message": "logs=res.get('result',[])"
+      "time": "2026-12-27T19:18:03.228Z",
+      "message": "print(step, res.get('error'), len(res.get('result',[])))"
     },
     {
-      "time": "2026-12-27T19:17:59.739Z",
-      "message": "print('count',len(logs))"
+      "time": "2026-12-27T19:18:03.229Z",
+      "message": "if not res.get('error'): break"
     },
     {
-      "time": "2026-12-27T19:17:59.740Z",
-      "message": "for l in logs[:10]:"
-    },
-    {
-      "time": "2026-12-27T19:17:59.740Z",
-      "message": "print(l['blockNumber'], l['transactionHash'], l['topics'][2][-40:], int(l['data'],16)/1e18)"
-    },
-    {
-      "time": "2026-12-27T19:17:59.740Z",
+      "time": "2026-12-27T19:18:03.229Z",
       "message": "PY"
     },
     {
-      "time": "2026-12-27T19:17:59.741Z",
-      "message": "error {'code': -32005, 'message': 'limit exceeded'}"
+      "time": "2026-12-27T19:18:03.229Z",
+      "message": "20000 {'code': -32005, 'message': 'limit exceeded'} 0"
     },
     {
-      "time": "2026-12-27T19:17:59.741Z",
-      "message": "count 0"
+      "time": "2026-12-27T19:18:03.230Z",
+      "message": "10000 {'code': -32005, 'message': 'limit exceeded'} 0"
+    },
+    {
+      "time": "2026-12-27T19:18:03.230Z",
+      "message": "5000 {'code': -32005, 'message': 'limit exceeded'} 0"
+    },
+    {
+      "time": "2026-12-27T19:18:03.231Z",
+      "message": "2000 {'code': -32005, 'message': 'limit exceeded'} 0"
     }
   ],
   "pending_tasks": [
@@ -105,5 +105,5 @@
     "0x4543c316b1374d4c1b3cd049d1123e9133204e0bfae0aef6450b08fdc9f2c1d3",
     "0xa431d6ed770a7f9f9238101ff1cef0cd51869e09ed83f02e94cf79cb0fbedea1"
   ],
-  "updatedAt": "2026-12-27T19:17:59.741Z"
+  "updatedAt": "2026-12-27T19:18:03.231Z"
 }
