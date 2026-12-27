@@ -4,7 +4,7 @@
   "title": "FlapJax Series 3, task Q122 (first-timers only): list our treasury's FLAPJAX outflows of 12-13 and group recipients by first BNB funder. 100,000 FLAPJAX each, 8 first-timer slots (Pulse #1 v2, paid to your signed workerAddress)",
   "reward_usd": 1,
   "phase": "working",
-  "current_action": "⏳ OpenCode در حال اجراست؛ 0 دقیقه از آخرین خروجی گذشته…",
+  "current_action": "LISTEN 0      4096            [::]:22           [::]:*",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0xf70cfad4fb56806f2905e173c04a91c0d2b5f4fd5659019d0560d9cf8cf3cd66",
@@ -13,52 +13,52 @@
   "display_title": "FlapJax Series 3, task Q122 (first-timers only): list our treasury's FLAPJAX outflows of 12-13 and group recipients by first BNB funder. 100,000 FLAPJAX each, 8 first-timer slots (Pulse #1 v2, paid to your signed workerAddress)",
   "activity_log": [
     {
-      "time": "2026-12-27T19:24:12.210Z",
-      "message": "from rpc import rpc"
-    },
-    {
-      "time": "2026-12-27T19:24:12.210Z",
-      "message": "from concurrent.futures import ThreadPoolExecutor"
-    },
-    {
-      "time": "2026-12-27T19:24:12.210Z",
-      "message": "def h(b):"
-    },
-    {
-      "time": "2026-12-27T19:24:12.210Z",
-      "message": "try: return rpc(\"eth_getBlockByNumber\",[hex(b),False])"
-    },
-    {
-      "time": "2026-12-27T19:24:12.211Z",
-      "message": "except Exception as e: return \"ERR:\"+str(e)[:60]"
-    },
-    {
-      "time": "2026-12-27T19:24:12.211Z",
-      "message": "t=time.time()"
-    },
-    {
-      "time": "2026-12-27T19:24:12.211Z",
-      "message": "with ThreadPoolExecutor(max_workers=6) as ex:"
-    },
-    {
-      "time": "2026-12-27T19:24:12.212Z",
-      "message": "res=list(ex.map(h,range(138854476,138854676)))"
-    },
-    {
-      "time": "2026-12-27T19:24:12.212Z",
+      "time": "2026-12-27T19:24:31.751Z",
       "message": "print(\"ok\",sum(isinstance(x,dict) for x in res),\"errs\",[x for x in res if isinstance(x,str)][:3],\"elapsed\",round(time.time()-t,1))"
     },
     {
-      "time": "2026-12-27T19:24:12.212Z",
+      "time": "2026-12-27T19:24:31.752Z",
       "message": "EOF"
     },
     {
-      "time": "2026-12-27T19:24:12.213Z",
-      "message": "ok 0 errs [\"ERR:cannot access local variable '_idx' where it is not associat\", \"ERR:cannot access local variable '_idx' where it is not associat\", \"ERR:cannot access local variable '_idx' where it is not associat\"] elapsed 0.0"
+      "time": "2026-12-27T19:24:31.752Z",
+      "message": "ok 200 errs [] elapsed 15.3"
     },
     {
-      "time": "2026-12-27T19:24:20.139Z",
-      "message": "⏳ OpenCode در حال اجراست؛ 0 دقیقه از آخرین خروجی گذشته…"
+      "time": "2026-12-27T19:24:36.084Z",
+      "message": "$ (env | grep -iE 'rpc|bsc|scan|node|proxy|api' | sed -E 's/=.{0,20}.*/=<redacted>/' ) ; ss -ltnp 2>/dev/null | head -30"
+    },
+    {
+      "time": "2026-12-27T19:24:36.085Z",
+      "message": "GITHUB_API_URL=<redacted>"
+    },
+    {
+      "time": "2026-12-27T19:24:36.085Z",
+      "message": "GITHUB_GRAPHQL_URL=<redacted>"
+    },
+    {
+      "time": "2026-12-27T19:24:36.085Z",
+      "message": "PATH=<redacted>"
+    },
+    {
+      "time": "2026-12-27T19:24:36.086Z",
+      "message": "State  Recv-Q Send-Q Local Address:Port Peer Address:PortProcess"
+    },
+    {
+      "time": "2026-12-27T19:24:36.086Z",
+      "message": "LISTEN 0      4096         0.0.0.0:22        0.0.0.0:*"
+    },
+    {
+      "time": "2026-12-27T19:24:36.086Z",
+      "message": "LISTEN 0      4096      127.0.0.54:53        0.0.0.0:*"
+    },
+    {
+      "time": "2026-12-27T19:24:36.086Z",
+      "message": "LISTEN 0      4096   127.0.0.53%lo:53        0.0.0.0:*"
+    },
+    {
+      "time": "2026-12-27T19:24:36.087Z",
+      "message": "LISTEN 0      4096            [::]:22           [::]:*"
     }
   ],
   "pending_tasks": [
@@ -105,5 +105,5 @@
     "0x4543c316b1374d4c1b3cd049d1123e9133204e0bfae0aef6450b08fdc9f2c1d3",
     "0xa431d6ed770a7f9f9238101ff1cef0cd51869e09ed83f02e94cf79cb0fbedea1"
   ],
-  "updatedAt": "2026-12-27T19:24:20.139Z"
+  "updatedAt": "2026-12-27T19:24:36.087Z"
 }
