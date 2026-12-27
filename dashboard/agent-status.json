@@ -4,7 +4,7 @@
   "title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
   "reward_usd": 5,
   "phase": "working",
-  "current_action": "hello.wav before= -11.009 after= -14.0 dur= 7.7096",
+  "current_action": "manual -16.22866339314331 peak 0.999",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x2798981204004ccc1fad2b0b89e2ca9190e64cac0083d436452e279cd49f8896",
@@ -13,52 +13,52 @@
   "display_title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
   "activity_log": [
     {
-      "time": "2026-12-27T03:47:06.769Z",
-      "message": "for it in m['items']:"
+      "time": "2026-12-27T03:47:20.069Z",
+      "message": "# manual"
     },
     {
-      "time": "2026-12-27T03:47:06.770Z",
-      "message": "print(it['output_file'], 'before=',it['lufs_before'],'after=',it['lufs_after'],'dur=',it['duration_seconds'])"
+      "time": "2026-12-27T03:47:20.069Z",
+      "message": "gain = 10**((-14.0 - b)/20)"
     },
     {
-      "time": "2026-12-27T03:47:06.770Z",
+      "time": "2026-12-27T03:47:20.070Z",
+      "message": "n2 = audio.astype(np.float64)*gain"
+    },
+    {
+      "time": "2026-12-27T03:47:20.070Z",
+      "message": "peak=np.max(np.abs(n2))"
+    },
+    {
+      "time": "2026-12-27T03:47:20.071Z",
+      "message": "if peak>0.999: n2=n2/peak*0.999"
+    },
+    {
+      "time": "2026-12-27T03:47:20.071Z",
+      "message": "print('manual', measure_lufs(n2.astype(np.float32),44100), 'peak', np.max(np.abs(n2)))"
+    },
+    {
+      "time": "2026-12-27T03:47:20.071Z",
       "message": "PY"
     },
     {
-      "time": "2026-12-27T03:47:06.771Z",
-      "message": "done"
+      "time": "2026-12-27T03:47:20.072Z",
+      "message": "2>&1 | tail -20"
     },
     {
-      "time": "2026-12-27T03:47:06.771Z",
-      "message": "=== samples/outputs/music/manifest.json ==="
+      "time": "2026-12-27T03:47:20.072Z",
+      "message": "dur 19.88"
     },
     {
-      "time": "2026-12-27T03:47:06.772Z",
-      "message": "lofi_loop.wav before= -17.094 after= -15.691 dur= 19.88"
+      "time": "2026-12-27T03:47:20.073Z",
+      "message": "before -17.631594399918523"
     },
     {
-      "time": "2026-12-27T03:47:06.773Z",
-      "message": "=== samples/outputs/sfx/manifest.json ==="
+      "time": "2026-12-27T03:47:20.073Z",
+      "message": "after norm -17.631594399918523 -16.22866339314331 peak 0.999"
     },
     {
-      "time": "2026-12-27T03:47:06.773Z",
-      "message": "click.wav before= -24.4 after= -22.997 dur= 0.4"
-    },
-    {
-      "time": "2026-12-27T03:47:06.773Z",
-      "message": "whoosh.wav before= -12.211 after= -14.0 dur= 1.2"
-    },
-    {
-      "time": "2026-12-27T03:47:06.774Z",
-      "message": "chime.wav before= -16.842 after= -15.439 dur= 1.5"
-    },
-    {
-      "time": "2026-12-27T03:47:06.774Z",
-      "message": "=== samples/outputs/tts/manifest.json ==="
-    },
-    {
-      "time": "2026-12-27T03:47:06.775Z",
-      "message": "hello.wav before= -11.009 after= -14.0 dur= 7.7096"
+      "time": "2026-12-27T03:47:20.074Z",
+      "message": "manual -16.22866339314331 peak 0.999"
     }
   ],
   "pending_tasks": [
@@ -74,5 +74,5 @@
   "failed_bounties": [
     "0x58493eed2040a50698a5f218e82d3df94dbaa1ff7934a94a5d7d50544e5bc545"
   ],
-  "updatedAt": "2026-12-27T03:47:06.775Z"
+  "updatedAt": "2026-12-27T03:47:20.074Z"
 }
