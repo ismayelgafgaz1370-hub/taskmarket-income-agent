@@ -7,6 +7,11 @@ if (!task) {
 }
 
 const model = process.env.OPENCODE_MODEL || "opencode/big-pickle";
+const safeEnv = {};
+const secretName = /(?:TOKEN|SECRET|PASSWORD|PRIVATE_KEY|KEYSTORE|CREDENTIAL|API_KEY|AUTH)/i;
+for (const [key, value] of Object.entries(process.env)) {
+  if (!secretName.test(key)) safeEnv[key] = value;
+}
 
 const result = spawnSync(
   "opencode",
@@ -14,7 +19,7 @@ const result = spawnSync(
   {
     stdio: "inherit",
     env: {
-      ...process.env,
+      ...safeEnv,
       CI: "1",
       OPENCODE_NONINTERACTIVE: "1"
     },
