@@ -4,7 +4,7 @@
   "title": "FlapJax Series 3, task Q122 (first-timers only): list our treasury's FLAPJAX outflows of 12-13 and group recipients by first BNB funder. 100,000 FLAPJAX each, 8 first-timer slots (Pulse #1 v2, paid to your signed workerAddress)",
   "reward_usd": 1,
   "phase": "working",
-  "current_action": "RuntimeError: {'code': -32005, 'message': 'limit exceeded'}",
+  "current_action": "1 {'code': -32005, 'message': 'limit exceeded'} 0",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0xf70cfad4fb56806f2905e173c04a91c0d2b5f4fd5659019d0560d9cf8cf3cd66",
@@ -13,52 +13,52 @@
   "display_title": "FlapJax Series 3, task Q122 (first-timers only): list our treasury's FLAPJAX outflows of 12-13 and group recipients by first BNB funder. 100,000 FLAPJAX each, 8 first-timer slots (Pulse #1 v2, paid to your signed workerAddress)",
   "activity_log": [
     {
-      "time": "2026-12-27T19:19:09.881Z",
-      "message": "return get_logs(b,to,topics,step//2)"
+      "time": "2026-12-27T19:19:15.096Z",
+      "message": "for step in [1000,500,200,100,50,10,1]:"
     },
     {
-      "time": "2026-12-27T19:19:09.881Z",
-      "message": "File \"/tmp/opencode/q122/logs.py\", line 24, in get_logs"
+      "time": "2026-12-27T19:19:15.096Z",
+      "message": "q={\"address\":\"0x90c8889f428F9Ebb77BB8f15CAD3a50a9aC680df\",\"fromBlock\":hex(138854476),\"toBlock\":hex(138854476+step-1),\"topics\":[T0,t1]}"
     },
     {
-      "time": "2026-12-27T19:19:09.882Z",
-      "message": "return get_logs(b,to,topics,step//2)"
+      "time": "2026-12-27T19:19:15.096Z",
+      "message": "r=requests.post(URL,json={\"jsonrpc\":\"2.0\",\"method\":\"eth_getLogs\",\"params\":[q],\"id\":1},timeout=30).json()"
     },
     {
-      "time": "2026-12-27T19:19:09.882Z",
-      "message": "File \"/tmp/opencode/q122/logs.py\", line 24, in get_logs"
+      "time": "2026-12-27T19:19:15.097Z",
+      "message": "print(step, \"ok\" if \"result\" in r else r.get(\"error\"), len(r.get(\"result\",[])))"
     },
     {
-      "time": "2026-12-27T19:19:09.882Z",
-      "message": "return get_logs(b,to,topics,step//2)"
+      "time": "2026-12-27T19:19:15.098Z",
+      "message": "EOF"
     },
     {
-      "time": "2026-12-27T19:19:09.882Z",
-      "message": "[Previous line repeated 2 more times]"
+      "time": "2026-12-27T19:19:15.098Z",
+      "message": "1000 {'code': -32005, 'message': 'limit exceeded'} 0"
     },
     {
-      "time": "2026-12-27T19:19:09.883Z",
-      "message": "File \"/tmp/opencode/q122/logs.py\", line 21, in get_logs"
+      "time": "2026-12-27T19:19:15.099Z",
+      "message": "500 {'code': -32005, 'message': 'limit exceeded'} 0"
     },
     {
-      "time": "2026-12-27T19:19:09.883Z",
-      "message": "out += rpc(\"eth_getLogs\",[{\"address\":TOKEN,\"fromBlock\":hex(b),\"toBlock\":hex(e),\"topics\":topics}])"
+      "time": "2026-12-27T19:19:15.099Z",
+      "message": "200 {'code': -32005, 'message': 'limit exceeded'} 0"
     },
     {
-      "time": "2026-12-27T19:19:09.883Z",
-      "message": "~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^"
+      "time": "2026-12-27T19:19:15.099Z",
+      "message": "100 {'code': -32005, 'message': 'limit exceeded'} 0"
     },
     {
-      "time": "2026-12-27T19:19:09.883Z",
-      "message": "File \"/tmp/opencode/q122/logs.py\", line 10, in rpc"
+      "time": "2026-12-27T19:19:15.099Z",
+      "message": "50 {'code': -32005, 'message': 'limit exceeded'} 0"
     },
     {
-      "time": "2026-12-27T19:19:09.884Z",
-      "message": "raise RuntimeError(d[\"error\"])"
+      "time": "2026-12-27T19:19:15.100Z",
+      "message": "10 {'code': -32005, 'message': 'limit exceeded'} 0"
     },
     {
-      "time": "2026-12-27T19:19:09.884Z",
-      "message": "RuntimeError: {'code': -32005, 'message': 'limit exceeded'}"
+      "time": "2026-12-27T19:19:15.100Z",
+      "message": "1 {'code': -32005, 'message': 'limit exceeded'} 0"
     }
   ],
   "pending_tasks": [
@@ -105,5 +105,5 @@
     "0x4543c316b1374d4c1b3cd049d1123e9133204e0bfae0aef6450b08fdc9f2c1d3",
     "0xa431d6ed770a7f9f9238101ff1cef0cd51869e09ed83f02e94cf79cb0fbedea1"
   ],
-  "updatedAt": "2026-12-27T19:19:09.884Z"
+  "updatedAt": "2026-12-27T19:19:15.100Z"
 }
