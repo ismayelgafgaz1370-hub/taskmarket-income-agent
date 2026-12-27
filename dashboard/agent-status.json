@@ -4,7 +4,7 @@
   "title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
   "reward_usd": 5,
   "phase": "working",
-  "current_action": "⏳ OpenCode هنوز در حال کار است؛ 0 دقیقه از آخرین خروجی گذشته…",
+  "current_action": "assert \"Unknown model\" in r.stderr",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x2798981204004ccc1fad2b0b89e2ca9190e64cac0083d436452e279cd49f8896",
@@ -13,52 +13,52 @@
   "display_title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
   "activity_log": [
     {
-      "time": "2026-12-27T03:55:04.248Z",
-      "message": "copies of the Software, and to permit persons to whom the Software is"
+      "time": "2026-12-27T03:55:16.968Z",
+      "message": "batch.write_text(json.dumps([{\"id\": \"s\", \"prompt\": \"ui click\", \"duration_s\": 0.3, \"seed\": 3}]), encoding=\"utf-8\")"
     },
     {
-      "time": "2026-12-27T03:55:04.248Z",
-      "message": "furnished to do so, subject to the following conditions:"
+      "time": "2026-12-27T03:55:16.969Z",
+      "message": "out = tmp_path / \"out\""
     },
     {
-      "time": "2026-12-27T03:55:04.249Z",
-      "message": "The above copyright notice and this permission notice shall be included in all"
+      "time": "2026-12-27T03:55:16.969Z",
+      "message": "r = run_cli(\"sfx\", \"--batch\", str(batch), \"--out\", str(out), \"--model\", \"mock-sfx\")"
     },
     {
-      "time": "2026-12-27T03:55:04.249Z",
-      "message": "copies or substantial portions of the Software."
+      "time": "2026-12-27T03:55:16.969Z",
+      "message": "assert r.returncode == 0, r.stderr + r.stdout"
     },
     {
-      "time": "2026-12-27T03:55:04.249Z",
-      "message": "THE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR"
+      "time": "2026-12-27T03:55:16.970Z",
+      "message": "assert (out / \"s.wav\").exists()"
     },
     {
-      "time": "2026-12-27T03:55:04.250Z",
-      "message": "IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,"
+      "time": "2026-12-27T03:55:16.970Z",
+      "message": "def test_cli_bad_model_error(tmp_path: Path):"
     },
     {
-      "time": "2026-12-27T03:55:04.250Z",
-      "message": "FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE"
+      "time": "2026-12-27T03:55:16.970Z",
+      "message": "batch = tmp_path / \"tts.json\""
     },
     {
-      "time": "2026-12-27T03:55:04.250Z",
-      "message": "AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER"
+      "time": "2026-12-27T03:55:16.971Z",
+      "message": "batch.write_text(json.dumps([{\"id\": \"a\", \"text\": \"hi\"}]), encoding=\"utf-8\")"
     },
     {
-      "time": "2026-12-27T03:55:04.251Z",
-      "message": "LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,"
+      "time": "2026-12-27T03:55:16.971Z",
+      "message": "out = tmp_path / \"out\""
     },
     {
-      "time": "2026-12-27T03:55:04.251Z",
-      "message": "OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE"
+      "time": "2026-12-27T03:55:16.971Z",
+      "message": "r = run_cli(\"tts\", \"--batch\", str(batch), \"--out\", str(out), \"--model\", \"nope-model\")"
     },
     {
-      "time": "2026-12-27T03:55:04.252Z",
-      "message": "SOFTWARE."
+      "time": "2026-12-27T03:55:16.972Z",
+      "message": "assert r.returncode != 0"
     },
     {
-      "time": "2026-12-27T03:55:08.646Z",
-      "message": "⏳ OpenCode هنوز در حال کار است؛ 0 دقیقه از آخرین خروجی گذشته…"
+      "time": "2026-12-27T03:55:16.972Z",
+      "message": "assert \"Unknown model\" in r.stderr"
     }
   ],
   "pending_tasks": [
@@ -74,5 +74,5 @@
   "failed_bounties": [
     "0x58493eed2040a50698a5f218e82d3df94dbaa1ff7934a94a5d7d50544e5bc545"
   ],
-  "updatedAt": "2026-12-27T03:55:08.646Z"
+  "updatedAt": "2026-12-27T03:55:16.972Z"
 }
