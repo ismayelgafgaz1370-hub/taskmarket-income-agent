@@ -4,7 +4,7 @@
   "title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
   "reward_usd": 5,
   "phase": "working",
-  "current_action": "sfx_keyboard_typing    sfx   optimai-sound-edge       2.50s  -24.83 -> -14.21 LUFS  samples/output/sfx_keyboard_typing.wav",
+  "current_action": "final sample max 0.7361887305961019 tp 3.8075691419654376",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x2798981204004ccc1fad2b0b89e2ca9190e64cac0083d436452e279cd49f8896",
@@ -13,52 +13,52 @@
   "display_title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
   "activity_log": [
     {
-      "time": "2026-12-27T09:43:49.178Z",
+      "time": "2026-12-27T09:43:59.824Z",
+      "message": "print(\"final sample max\",float(np.max(np.abs(w))),\"tp\",true_peak_dbfs(w))"
+    },
+    {
+      "time": "2026-12-27T09:43:59.824Z",
       "message": "PY"
     },
     {
-      "time": "2026-12-27T09:43:49.178Z",
-      "message": "python3 -m local_audio_suite run --batch samples/input/demo.json --out samples/output --hardware-json samples/hardware.json"
+      "time": "2026-12-27T09:43:59.824Z",
+      "message": "iter 0 lufs -17.29 corr 3.29 sample max 2.991 tp 9.52"
     },
     {
-      "time": "2026-12-27T09:43:49.178Z",
-      "message": "sine after -14.0 tp -10.31 met True"
+      "time": "2026-12-27T09:43:59.825Z",
+      "message": "limited -> sample max 0.785 tp 3.86"
     },
     {
-      "time": "2026-12-27T09:43:49.179Z",
-      "message": "noise after -14.0 tp -5.95 met True"
+      "time": "2026-12-27T09:43:59.825Z",
+      "message": "iter 1 lufs -33.46 corr 19.46 sample max 0.785 tp 3.86"
     },
     {
-      "time": "2026-12-27T09:43:49.179Z",
-      "message": "transient after -14.02 tp 4.33 met True"
+      "time": "2026-12-27T09:43:59.825Z",
+      "message": "limited -> sample max 0.785 tp 4.31"
     },
     {
-      "time": "2026-12-27T09:43:49.179Z",
-      "message": "2026-12-27 09:43:30.255044544 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at \"/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171\" because filename \"5620e0c7-8062-4dce-aeb7-520c7ef76171\" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+"
+      "time": "2026-12-27T09:43:59.825Z",
+      "message": "iter 2 lufs -19.92 corr 5.92 sample max 0.785 tp 4.31"
     },
     {
-      "time": "2026-12-27T09:43:49.180Z",
-      "message": "voiceover_ivy          tts   optimai-voice-edge       6.28s  -25.43 -> -14.00 LUFS  samples/output/voiceover_ivy.wav"
+      "time": "2026-12-27T09:43:59.826Z",
+      "message": "limited -> sample max 0.785 tp 4.36"
     },
     {
-      "time": "2026-12-27T09:43:49.180Z",
-      "message": "music_lofi_loop        music local-loop-v1           20.00s  -18.84 -> -14.00 LUFS  samples/output/music_lofi_loop.wav"
+      "time": "2026-12-27T09:43:59.826Z",
+      "message": "iter 3 lufs -14.15 corr 0.15 sample max 0.785 tp 4.36"
     },
     {
-      "time": "2026-12-27T09:43:49.180Z",
-      "message": "music_lofi_loop_mp3    music local-loop-v1           20.00s  -18.84 -> -14.00 LUFS  samples/output/music_lofi_loop_mp3.mp3"
+      "time": "2026-12-27T09:43:59.826Z",
+      "message": "limited -> sample max 0.736 tp 3.81"
     },
     {
-      "time": "2026-12-27T09:43:49.180Z",
-      "message": "sfx_wooden_door        sfx   optimai-sound-edge       3.50s  -24.26 -> -14.00 LUFS  samples/output/sfx_wooden_door.wav"
+      "time": "2026-12-27T09:43:59.826Z",
+      "message": "iter 4 lufs -14.01 corr 0.01 sample max 0.736 tp 3.81"
     },
     {
-      "time": "2026-12-27T09:43:49.181Z",
-      "message": "sfx_gravel_footsteps   sfx   optimai-sound-edge       3.00s  -25.22 -> -14.00 LUFS  samples/output/sfx_gravel_footsteps.wav"
-    },
-    {
-      "time": "2026-12-27T09:43:49.181Z",
-      "message": "sfx_keyboard_typing    sfx   optimai-sound-edge       2.50s  -24.83 -> -14.21 LUFS  samples/output/sfx_keyboard_typing.wav"
+      "time": "2026-12-27T09:43:59.827Z",
+      "message": "final sample max 0.7361887305961019 tp 3.8075691419654376"
     }
   ],
   "pending_tasks": [
@@ -74,5 +74,5 @@
   "failed_bounties": [
     "0x58493eed2040a50698a5f218e82d3df94dbaa1ff7934a94a5d7d50544e5bc545"
   ],
-  "updatedAt": "2026-12-27T09:43:49.181Z"
+  "updatedAt": "2026-12-27T09:43:59.827Z"
 }
