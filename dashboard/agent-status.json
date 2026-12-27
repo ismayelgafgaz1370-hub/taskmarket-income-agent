@@ -4,7 +4,7 @@
   "title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
   "reward_usd": 5,
   "phase": "working",
-  "current_action": "-16.23645746030741 -14.596103238551938",
+  "current_action": "ok",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x2798981204004ccc1fad2b0b89e2ca9190e64cac0083d436452e279cd49f8896",
@@ -13,52 +13,52 @@
   "display_title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
   "activity_log": [
     {
-      "time": "2026-12-27T03:52:13.430Z",
+      "time": "2026-12-27T03:52:23.841Z",
+      "message": "tail = min(n, int(sr))"
+    },
+    {
+      "time": "2026-12-27T03:52:23.841Z",
+      "message": "tt = np.arange(tail, dtype=np.float32) / sr"
+    },
+    {
+      "time": "2026-12-27T03:52:23.842Z",
+      "message": "sig[:tail] += 0.05 * np.sin(2 * math.pi * 660 * tt).astype(np.float32) * (1.0 - tt / max(tt[-1], 1e-6))''',"
+    },
+    {
+      "time": "2026-12-27T03:52:23.842Z",
+      "message": "'''        # sustain bed so loudness is stable"
+    },
+    {
+      "time": "2026-12-27T03:52:23.842Z",
+      "message": "sig += 0.12 * np.sin(2 * math.pi * 440 * t).astype(np.float32) * np.exp(-t * 0.8).astype(np.float32)"
+    },
+    {
+      "time": "2026-12-27T03:52:23.843Z",
+      "message": "tail = min(n, int(sr))"
+    },
+    {
+      "time": "2026-12-27T03:52:23.843Z",
+      "message": "tt = np.arange(tail, dtype=np.float32) / sr"
+    },
+    {
+      "time": "2026-12-27T03:52:23.843Z",
+      "message": "sig[:tail] += 0.08 * np.sin(2 * math.pi * 660 * tt).astype(np.float32) * (1.0 - tt / max(tt[-1], 1e-6))''')"
+    },
+    {
+      "time": "2026-12-27T03:52:23.844Z",
+      "message": "open(path,'w').write(text)"
+    },
+    {
+      "time": "2026-12-27T03:52:23.844Z",
+      "message": "print('ok')"
+    },
+    {
+      "time": "2026-12-27T03:52:23.845Z",
       "message": "PY"
     },
     {
-      "time": "2026-12-27T03:52:13.430Z",
+      "time": "2026-12-27T03:52:23.845Z",
       "message": "ok"
-    },
-    {
-      "time": "2026-12-27T03:52:18.845Z",
-      "message": "$ cd /home/runner/work/taskmarket-income-agent/taskmarket-income-agent && PYTHONPATH=audio_suite/src python - <<'PY'"
-    },
-    {
-      "time": "2026-12-27T03:52:18.846Z",
-      "message": "from audio_suite.models.mock_sfx import MockSFX"
-    },
-    {
-      "time": "2026-12-27T03:52:18.847Z",
-      "message": "from audio_suite.audio_utils import normalize_lufs"
-    },
-    {
-      "time": "2026-12-27T03:52:18.847Z",
-      "message": "m=MockSFX()"
-    },
-    {
-      "time": "2026-12-27T03:52:18.848Z",
-      "message": "audio=m.synthesize('bright notification chime bell ding', sample_rate=44100, seed=3, duration_s=1.5)"
-    },
-    {
-      "time": "2026-12-27T03:52:18.848Z",
-      "message": "n,b,a=normalize_lufs(audio,44100,-14.0)"
-    },
-    {
-      "time": "2026-12-27T03:52:18.849Z",
-      "message": "print(b,a)"
-    },
-    {
-      "time": "2026-12-27T03:52:18.849Z",
-      "message": "PY"
-    },
-    {
-      "time": "2026-12-27T03:52:18.850Z",
-      "message": "2>&1 | tail -10"
-    },
-    {
-      "time": "2026-12-27T03:52:18.850Z",
-      "message": "-16.23645746030741 -14.596103238551938"
     }
   ],
   "pending_tasks": [
@@ -74,5 +74,5 @@
   "failed_bounties": [
     "0x58493eed2040a50698a5f218e82d3df94dbaa1ff7934a94a5d7d50544e5bc545"
   ],
-  "updatedAt": "2026-12-27T03:52:18.850Z"
+  "updatedAt": "2026-12-27T03:52:23.845Z"
 }
