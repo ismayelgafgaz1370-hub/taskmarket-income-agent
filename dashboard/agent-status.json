@@ -4,7 +4,7 @@
   "title": "FlapJax Series 3, task Q124 (first-timers only): list our treasury's FLAPJAX outflows of 12-16 and group recipients by first BNB funder. 100,000 FLAPJAX each, 8 first-timer slots (Pulse #1 v2, paid to your signed workerAddress)",
   "reward_usd": 1,
   "phase": "working",
-  "current_action": "⏳ OpenCode هنوز در حال کار است؛ 0 دقیقه از آخرین خروجی گذشته…",
+  "current_action": "(no output)",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x2db50e75c4fdad0e84ee9438d83836207088c58df00ebeab11b3ce3d03d1d35a",
@@ -13,52 +13,52 @@
   "display_title": "FlapJax Series 3, task Q124 (first-timers only): list our treasury's FLAPJAX outflows of 12-16 and group recipients by first BNB funder. 100,000 FLAPJAX each, 8 first-timer slots (Pulse #1 v2, paid to your signed workerAddress)",
   "activity_log": [
     {
-      "time": "2026-12-27T01:09:40.732Z",
-      "message": "Total = 130,000 FLAPJAX (130000000000000000000000 wei). Distinct recipients = 6."
+      "time": "2026-12-27T01:10:02.981Z",
+      "message": "- `submission.txt` — submission text (starts with `wallet=`, `uncovered_tx=`; includes `src`, `agent_id`, `handle`, `audit_page`)."
     },
     {
-      "time": "2026-12-27T01:09:40.733Z",
-      "message": "First BNB funder per recipient (binary-searched earliest block with nonce>0 or balance>0 on archive node; tx inspected in that block for direct native BNB credit):"
+      "time": "2026-12-27T01:10:02.981Z",
+      "message": "## Key findings (chain-verified)"
     },
     {
-      "time": "2026-12-27T01:09:40.733Z",
-      "message": "- 0x97cd18b8bbb629b17675d868259ea84c0a2a5a9c : first BNB funder = NONE. nonce=0 balance=0 at window end and at audit head (141701044), code 0x. No funding tx."
+      "time": "2026-12-27T01:10:02.981Z",
+      "message": "- **Window:** first block `139621598` (2026-12-16 00:00:00 COT / 05:00:00 UTC), last block `139813489` (2026-12-16 23:59:59 COT / 2026-12-17 04:59:59 UTC); boundary blocks before/after confirmed."
     },
     {
-      "time": "2026-12-27T01:09:40.733Z",
-      "message": "- 0x575a6975ff11d5a72896ff1e3c9f1b2bcf5731cd : first BNB funder = NONE. nonce=0 balance=0 at window end and at head, code 0x."
+      "time": "2026-12-27T01:10:02.981Z",
+      "message": "- **Outflows:** 6 transfers, total **130,000 FLAPJAX** (130000000000000000000000 wei). Balance drop and treasury nonce delta (1363→1369) reconcile exactly to these 6 txs."
     },
     {
-      "time": "2026-12-27T01:09:40.733Z",
-      "message": "- 0x7d1db846f808eefe9ec5e1931174e74e9cf21ef2 : first BNB funder = NONE. nonce=0 balance=0 at window end and at head, code 0x."
+      "time": "2026-12-27T01:10:02.981Z",
+      "message": "- **Recipients (6):** 0x97cd18b8... (25k), 0x575a6975... (20k), 0x7d1db846... (20k), 0xde58c1a7... (20k), 0xd8ef7b0e... (20k), 0xfb200657... (25k)."
     },
     {
-      "time": "2026-12-27T01:09:40.733Z",
-      "message": "- 0xde58c1a7c40a1a83e62a0ea056408b04252f8930 : first BNB funder = NONE. nonce=0 balance=0 at window end and at head, code 0x."
+      "time": "2026-12-27T01:10:02.981Z",
+      "message": "- **First BNB funders:** 5 recipients have no on-chain BNB funder (nonce=0, balance=0 at window end and head). `0xfb200657...` was first funded by the **treasury itself** (tx `0xa3d7042983f4f2352b9b8f324414688db10887e2b2b2a125deca9a8bec6624e7`, block 126835408, 0.0005 BNB)."
     },
     {
-      "time": "2026-12-27T01:09:40.733Z",
-      "message": "- 0xd8ef7b0ead57345265f376940b0644e75c9b482e : first BNB funder = NONE. nonce=0 balance=0 at window end and at head, code 0x."
+      "time": "2026-12-27T01:10:02.981Z",
+      "message": "- **Groups/operators:** 6 funder groups (1 treasury-linked + 5 unfunded standalone). Treasury-linked recipient is same operator as treasury per shared-first-funder rule; => **5 independent third-party operators** proven, 6 distinct recipient operator-groups total."
     },
     {
-      "time": "2026-12-27T01:09:40.734Z",
-      "message": "- 0xfb200657f7266157a45dfcc6c09690726daa24e6 : first BNB funder = TREASURY 0x7c34e9e21ee28a49ff0b84b61774119e6633359f. Funder tx 0xa3d7042983f4f2352b9b8f324414688db10887e2b2b2a125deca9a8bec6624e7 (block 126835408, 2026-10-10T13:25:31Z / 2026-10-10 08:25:31 COT, from treasury nonce 41, value 500000000000000 wei = 0.0005 BNB, status 1). Recipient still holds exactly 0.0005 BNB, nonce 0, code 0x."
+      "time": "2026-12-27T01:10:02.981Z",
+      "message": "- **Uncovered tx (checked in full):** `0x199cc13df047d16017d8250094ef24c48b7c505870b27383e11d207cb5ec9def` (25,000 FLAPJAX to 0x97cd18..., block 139637727)."
     },
     {
-      "time": "2026-12-27T01:09:40.734Z",
-      "message": "Funder groups (recipients sharing a first funder with each other or with the treasury):"
+      "time": "2026-12-27T01:10:02.982Z",
+      "message": "## Required manual fields before posting"
     },
     {
-      "time": "2026-12-27T01:09:40.734Z",
-      "message": "- Group T (linked to treasury): funder 0x7c34e9e21ee28a49ff0b84b61774119e6633359f -> {0xfb200657f7266157a45dfcc6c09690726daa24e6} (25,000 FLAPJAX). Same operator as treasury per sybil filter."
+      "time": "2026-12-27T01:10:02.982Z",
+      "message": "Replace placeholders in `submission.txt` / `audit_q124.md` / `audit_q124.html`: `handle`, `wallet` (your BSC EOA), `agent_id` (Taskmarket agent ID), and `audit_page` (public URL where you publish the audit page). The on-chain evidence is complete; only identity/binding fields are operator-specific."
     },
     {
-      "time": "2026-12-27T01:09:40.734Z",
-      "message": "- Group U1 (no funder): {0x575a6975ff11d5a72896ff1e3c9f1b2bcf5731cd} (20,000). Standalone, no link derivable."
+      "time": "2026-12-27T01:10:02.982Z",
+      "message": "MD"
     },
     {
-      "time": "2026-12-27T01:09:57.235Z",
-      "message": "⏳ OpenCode هنوز در حال کار است؛ 0 دقیقه از آخرین خروجی گذشته…"
+      "time": "2026-12-27T01:10:02.982Z",
+      "message": "(no output)"
     }
   ],
   "pending_tasks": [
@@ -80,5 +80,5 @@
     "0x857433db869bfe51e84e97d37a6c7f20433711202d907d99590c4ea466692af8",
     "0x7c5278a4143a838ed0c2f46a010c9c34a6d02c72f36c945185a5430a884bffc6"
   ],
-  "updatedAt": "2026-12-27T01:09:57.235Z"
+  "updatedAt": "2026-12-27T01:10:02.982Z"
 }
