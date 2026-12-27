@@ -4,7 +4,7 @@
   "title": "Audit a Base mainnet contract or token using Tereno MCP Free Daily Check or work.discovery (0 USDC required).",
   "reward_usd": 0.05,
   "phase": "working",
-  "current_action": "JSON OK",
+  "current_action": "40:- `tereno_audit_result.json` — structured result (proposalId, verdict, reasonCodes, receipt URLs)",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0xf9be53c3df993909911340e8e3c6706ff40a9ac26acbfffa463ad285208a0045",
@@ -12,38 +12,6 @@
   "task_title": "Audit a Base mainnet contract or token using Tereno MCP Free Daily Check or work.discovery (0 USDC required).",
   "display_title": "Audit a Base mainnet contract or token using Tereno MCP Free Daily Check or work.discovery (0 USDC required).",
   "activity_log": [
-    {
-      "time": "2026-12-27T01:24:45.674Z",
-      "message": "## 3) Assessment (should an autonomous agent interact?)"
-    },
-    {
-      "time": "2026-12-27T01:24:45.674Z",
-      "message": "- **Verdict is `review` (not `block`)** because the contract is a ZeppelinOS (pre-EIP-1967) proxy; Tereno flagged `NON_EIP1967_PROXY` since live behaviour sits behind implementation `0x2ce6311ddae708829bc0784c967b7d77d19fd779`, which this guard did not inspect. This is the expected pattern for canonical USDC, not an inherent red flag."
-    },
-    {
-      "time": "2026-12-27T01:24:45.675Z",
-      "message": "- **No active danger signals** on the inspected bytecode: not paused, no owner/renounce/blacklist/mint/trading-control selectors detected, and a stable bytecode fingerprint (`…4fefab`)."
-    },
-    {
-      "time": "2026-12-27T01:24:45.675Z",
-      "message": "- **Caution for autonomous agents:** do not treat `review` as unconditional `allow`. An agent should (1) confirm the address is canonical Circle USDC on Base (0x8335…2913) via an allowlist, (2) separately guard/verify the implementation `0x2ce6…d779`, and (3) pin both addresses before transacting."
-    },
-    {
-      "time": "2026-12-27T01:24:45.675Z",
-      "message": "- **Conclusion:** Safe to interact **only when** explicitly allowlisted as canonical USDC and the implementation is also verified; unsafe to blindly trust an arbitrary `review` proxy without inspecting its implementation. This is a bounded preflight (valid through block 75720162), not a full audit."
-    },
-    {
-      "time": "2026-12-27T01:24:45.675Z",
-      "message": "## Artifacts"
-    },
-    {
-      "time": "2026-12-27T01:24:45.675Z",
-      "message": "- `DELIVERABLE.md` — this summary"
-    },
-    {
-      "time": "2026-12-27T01:24:45.675Z",
-      "message": "- `tereno_audit_result.json` — structured result (proposalId, verdict, reasonCodes, receipt URLs)"
-    },
     {
       "time": "2026-12-27T01:24:45.676Z",
       "message": "MD"
@@ -59,6 +27,38 @@
     {
       "time": "2026-12-27T01:25:07.247Z",
       "message": "JSON OK"
+    },
+    {
+      "time": "2026-12-27T01:25:19.548Z",
+      "message": "$ cd /home/runner/work/taskmarket-income-agent/taskmarket-income-agent && echo \"===KEY FIELDS===\" && grep -n \"proposalId\\|resolutionState\\|verdict\\|reasonCodes\\|receiptUrl\\|0x833589\" DELIVERABLE.md | head -20"
+    },
+    {
+      "time": "2026-12-27T01:25:19.549Z",
+      "message": "===KEY FIELDS==="
+    },
+    {
+      "time": "2026-12-27T01:25:19.549Z",
+      "message": "3:**Target:** `0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913` (USD Coin / USDC, Base mainnet, eip155:8453)"
+    },
+    {
+      "time": "2026-12-27T01:25:19.549Z",
+      "message": "8:- **Request:** `{\"objective\":\"Verify Base contract safety and ERC-20 identity\",\"subject\":{\"address\":\"0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913\",\"chain\":\"base\"},\"requiredEvidenceTypes\":[\"contract_safety\",\"token_identity\"]}`"
+    },
+    {
+      "time": "2026-12-27T01:25:19.549Z",
+      "message": "9:- **proposalId:** `wrk_prop_cb33ffca65c0419b9868`"
+    },
+    {
+      "time": "2026-12-27T01:25:19.550Z",
+      "message": "10:- **resolutionState:** `PARTIAL` (durable evidence exists for both capabilities; block-fresh volatile fields would need paid re-execution; no spend performed)"
+    },
+    {
+      "time": "2026-12-27T01:25:19.550Z",
+      "message": "24:- **reasonCodes:** `[\"NON_EIP1967_PROXY\"]`"
+    },
+    {
+      "time": "2026-12-27T01:25:19.550Z",
+      "message": "40:- `tereno_audit_result.json` — structured result (proposalId, verdict, reasonCodes, receipt URLs)"
     }
   ],
   "pending_tasks": [
@@ -83,5 +83,5 @@
     "0x6406f2d10390a3a4124b0a508f95d036489addd677daad811e79a55995a8204c",
     "0x53387d022355435769fa273e57be63fb17307d01dfedd53f7e9f345039993ea7"
   ],
-  "updatedAt": "2026-12-27T01:25:07.247Z"
+  "updatedAt": "2026-12-27T01:25:19.550Z"
 }
