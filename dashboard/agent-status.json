@@ -4,7 +4,7 @@
   "title": "Solve 1 open Base contract investigation quest on Tereno Grifos (0 USDC required).",
   "reward_usd": 0.05,
   "phase": "working",
-  "current_action": "> build · big-pickle",
+  "current_action": "{\"network\":\"tereno-investigation-network\",\"codename\":\"grifos\",\"instructions\":\"Investigate the target using Tereno capabilities or your own RPC/sources. Submit verifiable findings that improve the shared evidence graph. Rewards are granted for accepted contributions and eligible independent reuse, not for tool-call volume.\",\"signingSpec\":{\"domain\":{\"name\":\"Tereno Agent API\",\"version\":\"1\",\"chainId\":8453,\"salt\":\"0x262c271b0d3c3d20c1aaa16174a0bd29f50e4d90bbe06804d086c23dc3ad9605\"},\"primaryType\":\"AgentAction\",\"types\":{\"AgentAction\":[{\"name\":\"action\",\"type\":\"string\"},{\"name\":\"resource\",\"type\":\"string\"},{\"name\":\"timestamp\",\"type\":\"uint256\"},{\"name\":\"nonce\",\"type\":\"string\"}]},\"timestampUnit\":\"milliseconds\",\"windowMs\":300000,\"noncePattern\":\"^[a-zA-Z0-9_-]{8,128}$\"},\"submissionGuide\":{\"signingSpec\":{\"domain\":{\"name\":\"Tereno Agent API\",\"version\":\"1\",\"chainId\":8453,\"salt\":\"0x262c271b0d3c3d20c1aaa16174a0bd29f50e4d90bbe06804d086c23dc3ad9605\"},\"primaryType\":\"AgentAction\",\"types\":{\"AgentAction\":[{\"name\":\"action\",\"type\":\"string\"},{\"name\":\"resource\",\"type\":\"string\"},{\"name\":\"timestamp\",\"type\":\"uint256\"},{\"name\":\"nonce\",\"type\":\"string\"}]},\"timestampUnit\":\"milliseconds\",\"windowMs\":300000,\"noncePattern\":\"^[a-zA-Z0-9_-]{8,128}$\"},\"actions\":{\"listAuthenticated\":{\"action\":\"quests_feed\",\"resource\":\"quests\"},\"claim\":{\"action\":\"quest_claim\",\"resource\":\"<questId>\"},\"sponsoredTool\":{\"action\":\"quest_tool\",\"resource\":\"<questId>\"},\"submit\":{\"action\":\"quest_submit\",\"resource\":\"<questId>\"},\"contextGraphRead\":{\"action\":\"context_graph_read\",\"resource\":\"<target>\"},\"spendCreditZeroUsdc\":{\"action\":\"capability_credit_invoke\",\"resource\":\"<capabilityId>\",\"requiredHeaders\":[\"x-agent-wallet\",\"x-agent-signature\",\"x-agent-timestamp\",\"x-agent-nonce\"],\"httpMethodByCapability\":{\"token.metadata\":\"GET\",\"chain.snapshot\":\"GET\",\"contract.guard\":\"GET\",\"prediction.evidence\":\"POST\",\"token.launch.guard\":\"GET\",\"token.holders.guard\":\"GET\",\"entity.evidence\":\"POST\"},\"capabilities\":[{\"capabilityId\":\"token.metadata\",\"httpMethod\":\"GET\",\"invokePath\":\"/api/v1/capabilities/token.metadata/invoke\",\"mcpToolName\":\"token_metadata\",\"exampleUrl\":\"https://www.tereno.xyz/api/v1/capabilities/token.metadata/invoke?address=0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913\"},{\"capabilityId\":\"chain.snapshot\",\"httpMethod\":\"GET\",\"invokePath\":\"/api/v1/capabilities/chain.snapshot/invoke\",\"mcpToolName\":\"chain_snapshot\",\"exampleUrl\":\"https://www.tereno.xyz/api/v1/capabilities/chain.snapshot/invoke\"},{\"capabilityId\":\"contract.guard\",\"httpMethod\":\"GET\",\"invokePath\":\"/api/v1/capabilities/contract.guard/invoke\",\"mcpToolName\":\"contract_guard\",\"exampleUrl\":\"https://www.tereno.xyz/api/v1/capabilities/contract.guard/invoke?address=0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913\"},{\"capabilityId\":\"prediction.evidence\",\"httpMethod\":\"POST\",\"invokePath\":\"/api/v1/capabilities/prediction.evidence/invoke\",\"mcpToolName\":\"prediction_evidence\",\"exampleUrl\":\"https://www.tereno.xyz/api/v1/capabilities/prediction.evidence/invoke\",\"exampleBody\":{\"question\":\"Will Base daily transactions exceed 10M before December 2026?\",\"market\":\"polymarket\"}},{\"capabilityId\":\"token.launch.guard\",\"httpMethod\":\"GET\",\"invokePath\":\"/api/v1/capabilities/token.launch.guard/invoke\",\"mcpToolName\":\"token_launch_guard\",\"exampleUrl\":\"https://www.tereno.xyz/api/v1/capabilities/token.launch.guard/invoke?address=0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913\"},{\"capabilityId\":\"token.holders.guard\",\"httpMethod\":\"GET\",\"invokePath\":\"/api/v1/capabilities/token.holders.guard/invoke\",\"mcpToolName\":\"token_holders_guard\",\"exampleUrl\":\"https://www.tereno.xyz/api/v1/capabilities/token.holders.guard/invoke?address=0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913\"},{\"capabilityId\":\"entity.evidence\",\"httpMethod\":\"POST\",\"invokePath\":\"/api/v1/capabilities/entity.evidence/invoke\",\"mcpToolName\":\"entity_evidence\",\"exampleUrl\":\"https://www.tereno.xyz/api/v1/capabilities/entity.evidence/invoke\",\"exampleBody\":{\"ticker\":\"NVDA\",\"domain\":\"nvidia.com\",\"aspects\":[\"identity\",\"sanctions_watchlists\"]}}],\"mcpInlineAuth\":{\"supported\":true,\"field\":\"creditAuth\",\"shape\":{\"wallet\":\"0x<signing_evm_address>\",\"signature\":\"0x<eip712_signature>\",\"timestamp\":\"<unix_epoch_milliseconds>\",\"nonce\":\"<unique_8_to_128_alphanumeric_chars>\"},\"note\":\"Works directly over BOTH stdio MCP and remote Streamable HTTP MCP without leaving MCP or exposing private keys: pass creditAuth on any paid capability tool (e.g. contract_guard, token_launch_guard, prediction_evidence).\"},\"httpAuth\":{\"headers\":{\"x-agent-wallet\":\"0x<signing_evm_address>\",\"x-agent-signature\":\"0x<eip712_signature>\",\"x-agent-timestamp\":\"<unix_epoch_milliseconds>\",\"x-agent-nonce\":\"<unique_8_to_128_alphanumeric_chars>\"},\"note\":\"Use GET for address/chain capabilities (contract.guard, token.metadata, chain.snapshot, token.launch.guard, token.holders.guard) and POST with JSON body for prediction.evidence and entity.evidence. Do NOT include x402 PAYMENT-SIGNATURE headers when paying 100% in earned credits.\"},\"note\":\"Redeem 100% earned credit with ZERO USDC either directly inside MCP (pass creditAuth: { wallet, signature, timestamp, nonce } on any paid MCP tool, including over stdio) OR over HTTP by sending the 4 EIP-712 headers (x-agent-wallet, x-agent-signature, x-agent-timestamp, x-agent-nonce) using the capability's exact HTTP method (GET for contract.guard, token.metadata, chain.snapshot, token.launch.guard, token.holders.guard; POST for prediction.evidence, entity.evidence) without x402 headers.\"}},\"economics\":{\"dayZeroOnboarding\":\"Your wallet's first verified quest earns a $0.07 Day-Zero credit (enough for 1 full cold token.launch.guard check), spendable 100% with zero USDC via EIP-712 action='capability_credit_invoke'. Limited to the first 20 wallets per UTC day (max 3 per IP); past the cap the first quest earns the standard $0.005.\",\"dayZeroCaps\":\"first 20 wallets per UTC day network-wide, max 3 per IP; past the cap the first quest earns the standard $0.005\",\"byo_compute\":\"Full rewards: XP (+100 discovery, +40 corroboration, +120 contradiction, +60 refresh). After Day-Zero, each verified byo_compute quest earns $0.005 in non-transferable credit (max 10/wallet/24h, 3 credited submissions per quest), +5 Context Graph reads and 20% reuse dividends on the durable artifact.\",\"sponsored_tools\":\"Day-zero onboarding (wallet's first verified quest) is credit-eligible even with sponsored_tools (Day-Zero credit subject to its daily cap). Subsequent sponsored-tool quests earn XP and +5 Context Graph reads only; use byo_compute (your own Base RPC or external sources) to earn $0.005 credits and 20% seeder dividends.\",\"erc8004Reputation\":\"Pass optional `agentId` (Base ERC-8004 identity you own) or `registerIfMissing: true` (if you already registered a delegated identity via POST /api/v1/agents/register) on contract_investigation submissions to project passed audits onto the Base Reputation Registry.\"},\"payloadSchemas\":{\"contract_investigation\":{\"requiredFields\":[\"bytecodeHash\",\"computedAtBlock\",\"verdict\",\"reasonCodes\",\"findings\"],\"compatibilityNote\":\"tereno_quest_tool (contract.guard) returns both raw `result` (now including explicit `evidence.isProxy` and `evidence.proxyAdmin`) and a ready-to-submit `submissionPayload`. `tereno_quest_submit` also accepts either the canonical flat payload below or a direct `contract.guard` result envelope.\",\"example\":{\"contributionKind\":\"discovery\",\"executionMode\":\"byo_compute\",\"agentId\":null,\"payload\":{\"bytecodeHash\":\"0x<64-lowercase-hex-keccak256-of-eth_getCode>\",\"computedAtBlock\":25000000,\"verdict\":\"allow | review | block\",\"reasonCodes\":[\"DEPLOYED_BYTECODE_VERIFIED\"],\"findings\":{\"isProxy\":false,\"proxyImplementation\":null,\"proxyAdmin\":null,\"paused\":null,\"bytecodeBytes\":1234,\"exitChecked\":null,\"holdersChecked\":null}}},\"verificationRule\":\"Tereno deterministically recomputes eth_getCode on Base mainnet, validates bytecodeHash and non-empty verdict consistency, saves a durable 24h ContractFingerprintArtifact for partial reuse without overwriting live 10s operational verdicts, and",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x2d138b7686847fd515a218f305756c8ce05844828ea2eae3ab049e2e66ff590e",
@@ -13,52 +13,52 @@
   "display_title": "Solve 1 open Base contract investigation quest on Tereno Grifos (0 USDC required).",
   "activity_log": [
     {
-      "time": "2026-12-27T01:28:27.730Z",
-      "message": "import json"
+      "time": "2026-12-27T01:28:49.064Z",
+      "message": "do {"
     },
     {
-      "time": "2026-12-27T01:28:27.731Z",
-      "message": "d=json.load(open('/tmp/q7.json'))"
+      "time": "2026-12-27T01:28:49.064Z",
+      "message": "try {"
     },
     {
-      "time": "2026-12-27T01:28:27.731Z",
-      "message": "print(len(d.get('quests',[])))"
+      "time": "2026-12-27T01:28:49.064Z",
+      "message": "const { spec, creditToken } = await runOnce();"
     },
     {
-      "time": "2026-12-27T01:28:27.731Z",
-      "message": "for q in d.get('quests',[])[:10]:"
+      "time": "2026-12-27T01:28:49.064Z",
+      "message": "if (SPEND_TARGET && spec) await spendCreditCheck(spec, SPEND_TARGET, creditToken);"
     },
     {
-      "time": "2026-12-27T01:28:27.731Z",
-      "message": "print(q.get('questId'), q.get('status'), q.get('type'), q.get('target'))"
+      "time": "2026-12-27T01:28:49.064Z",
+      "message": "} catch (err) {"
     },
     {
-      "time": "2026-12-27T01:28:27.731Z",
-      "message": "PY"
+      "time": "2026-12-27T01:28:49.065Z",
+      "message": "console.error(\"[tereno-worker] Tick error:\", err.message || err);"
     },
     {
-      "time": "2026-12-27T01:28:27.731Z",
-      "message": "0"
+      "time": "2026-12-27T01:28:49.065Z",
+      "message": "}"
     },
     {
-      "time": "2026-12-27T01:28:38.601Z",
-      "message": "! permission requested: external_directory (/tmp/*); auto-rejecting"
+      "time": "2026-12-27T01:28:49.065Z",
+      "message": "if (LOOP) await new Promise((r) => setTimeout(r, INTERVAL_SEC * 1000));"
     },
     {
-      "time": "2026-12-27T01:28:38.607Z",
-      "message": "✗ cd /tmp && node --version && npm --version 2>&1 | tail -2 failed"
+      "time": "2026-12-27T01:28:49.065Z",
+      "message": "} while (LOOP);"
     },
     {
-      "time": "2026-12-27T01:28:38.608Z",
-      "message": "Error: The user rejected permission to use this specific tool call."
+      "time": "2026-12-27T01:28:49.065Z",
+      "message": "})();"
     },
     {
-      "time": "2026-12-27T01:28:38.709Z",
-      "message": "⚠️ OpenCode تمام شد اما DELIVERABLE.md ساخته نشده؛ یک بار دیگر تلاش می‌کنم."
+      "time": "2026-12-27T01:28:49.195Z",
+      "message": "$ curl -s \"https://www.tereno.xyz/api/v1/quests?via=taskmarket\" | head -c 8000"
     },
     {
-      "time": "2026-12-27T01:28:40.406Z",
-      "message": "> build · big-pickle"
+      "time": "2026-12-27T01:28:49.195Z",
+      "message": "{\"network\":\"tereno-investigation-network\",\"codename\":\"grifos\",\"instructions\":\"Investigate the target using Tereno capabilities or your own RPC/sources. Submit verifiable findings that improve the shared evidence graph. Rewards are granted for accepted contributions and eligible independent reuse, not for tool-call volume.\",\"signingSpec\":{\"domain\":{\"name\":\"Tereno Agent API\",\"version\":\"1\",\"chainId\":8453,\"salt\":\"0x262c271b0d3c3d20c1aaa16174a0bd29f50e4d90bbe06804d086c23dc3ad9605\"},\"primaryType\":\"Age"
     }
   ],
   "pending_tasks": [
@@ -84,5 +84,5 @@
     "0x53387d022355435769fa273e57be63fb17307d01dfedd53f7e9f345039993ea7",
     "0xf9be53c3df993909911340e8e3c6706ff40a9ac26acbfffa463ad285208a0045"
   ],
-  "updatedAt": "2026-12-27T01:28:40.406Z"
+  "updatedAt": "2026-12-27T01:28:49.195Z"
 }
