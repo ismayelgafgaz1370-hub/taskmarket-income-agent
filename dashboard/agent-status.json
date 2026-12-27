@@ -4,7 +4,7 @@
   "title": "FlapJax Series 3, task Q124 (first-timers only): list our treasury's FLAPJAX outflows of 12-16 and group recipients by first BNB funder. 100,000 FLAPJAX each, 8 first-timer slots (Pulse #1 v2, paid to your signed workerAddress)",
   "reward_usd": 1,
   "phase": "working",
-  "current_action": "?? make_meme.py",
+  "current_action": "return rpc(\"eth_getTransactionReceipt\", [txhash], PUB)",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x2db50e75c4fdad0e84ee9438d83836207088c58df00ebeab11b3ce3d03d1d35a",
@@ -13,52 +13,52 @@
   "display_title": "FlapJax Series 3, task Q124 (first-timers only): list our treasury's FLAPJAX outflows of 12-16 and group recipients by first BNB funder. 100,000 FLAPJAX each, 8 first-timer slots (Pulse #1 v2, paid to your signed workerAddress)",
   "activity_log": [
     {
-      "time": "2026-12-27T00:58:16.226Z",
-      "message": "-rw-r--r--  1 runner runner     935 Dec 27 00:57 submission.txt"
+      "time": "2026-12-27T00:58:29.893Z",
+      "message": "lo = 0"
     },
     {
-      "time": "2026-12-27T00:58:16.226Z",
-      "message": "$ git status --short | head"
+      "time": "2026-12-27T00:58:29.894Z",
+      "message": "while lo < hi:"
     },
     {
-      "time": "2026-12-27T00:58:16.227Z",
-      "message": "M index.html"
+      "time": "2026-12-27T00:58:29.894Z",
+      "message": "mid = (lo + hi) // 2"
     },
     {
-      "time": "2026-12-27T00:58:16.227Z",
-      "message": "?? DELIVERABLE.md"
+      "time": "2026-12-27T00:58:29.894Z",
+      "message": "if active(mid):"
     },
     {
-      "time": "2026-12-27T00:58:16.227Z",
-      "message": "?? __pycache__/"
+      "time": "2026-12-27T00:58:29.894Z",
+      "message": "hi = mid"
     },
     {
-      "time": "2026-12-27T00:58:16.227Z",
-      "message": "?? audio_suite.zip"
+      "time": "2026-12-27T00:58:29.894Z",
+      "message": "else:"
     },
     {
-      "time": "2026-12-27T00:58:16.227Z",
-      "message": "?? audio_suite/"
+      "time": "2026-12-27T00:58:29.894Z",
+      "message": "lo = mid + 1"
     },
     {
-      "time": "2026-12-27T00:58:16.227Z",
-      "message": "?? audit.html"
+      "time": "2026-12-27T00:58:29.894Z",
+      "message": "return lo"
     },
     {
-      "time": "2026-12-27T00:58:16.228Z",
-      "message": "?? audit_data.json"
+      "time": "2026-12-27T00:58:29.894Z",
+      "message": "def pad(addr):"
     },
     {
-      "time": "2026-12-27T00:58:16.228Z",
-      "message": "?? audit_page.md"
+      "time": "2026-12-27T00:58:29.895Z",
+      "message": "return \"0x\" + \"0\" * 24 + addr[2:].lower()"
     },
     {
-      "time": "2026-12-27T00:58:16.228Z",
-      "message": "?? audit_screenshot.png"
+      "time": "2026-12-27T00:58:29.895Z",
+      "message": "def get_receipt(txhash):"
     },
     {
-      "time": "2026-12-27T00:58:16.228Z",
-      "message": "?? make_meme.py"
+      "time": "2026-12-27T00:58:29.895Z",
+      "message": "return rpc(\"eth_getTransactionReceipt\", [txhash], PUB)"
     }
   ],
   "pending_tasks": [
@@ -80,5 +80,5 @@
     "0x857433db869bfe51e84e97d37a6c7f20433711202d907d99590c4ea466692af8",
     "0x7c5278a4143a838ed0c2f46a010c9c34a6d02c72f36c945185a5430a884bffc6"
   ],
-  "updatedAt": "2026-12-27T00:58:16.228Z"
+  "updatedAt": "2026-12-27T00:58:29.895Z"
 }
