@@ -8,7 +8,7 @@ on:
 
 concurrency:
   group: maymani2-worker
-  cancel-in-progress: true
+  cancel-in-progress: false
 
 permissions:
   contents: write
@@ -16,7 +16,7 @@ permissions:
 jobs:
   worker:
     runs-on: ubuntu-latest
-    timeout-minutes: 350
+    timeout-minutes: 60
     env:
       TASKMARKET_NETWORK: ${{ vars.TASKMARKET_NETWORK || 'base' }}
       TASKMARKET_KEYSTORE_B64: ${{ secrets.TASKMARKET_KEYSTORE_B64 }}
@@ -30,7 +30,7 @@ jobs:
       - name: Setup Node
         uses: actions/setup-node@v4
         with:
-          node-version: "22"
+          node-version: "22.21.0"
 
       - name: Install Taskmarket CLI and OpenCode
         shell: bash
