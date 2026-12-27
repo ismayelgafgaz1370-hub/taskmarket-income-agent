@@ -4,7 +4,7 @@
   "title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
   "reward_usd": 5,
   "phase": "working",
-  "current_action": "Available versions: 1.32.0, 1.31.1, 1.31.0, 1.30.0, 1.29.0, 1.28.0, 1.27.0, 1.26.0, 1.25.1, 1.25.0, 1.24.4, 1.24.3, 1.24.2, 1.24.1",
+  "current_action": "voices/af_aoede.pt 0.52 MB",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x2798981204004ccc1fad2b0b89e2ca9190e64cac0083d436452e279cd49f8896",
@@ -13,52 +13,52 @@
   "display_title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
   "activity_log": [
     {
-      "time": "2026-12-27T09:31:27.472Z",
-      "message": "print(p, v, \"requires-python:\", d[\"info\"].get(\"requires_python\"), \"deps:\", req[:12])"
+      "time": "2026-12-27T09:31:39.006Z",
+      "message": "eval/TTS_Arena-2025-02-26.jpeg 0.56 MB"
     },
     {
-      "time": "2026-12-27T09:31:27.472Z",
-      "message": "except Exception as e: print(p,e)"
+      "time": "2026-12-27T09:31:39.006Z",
+      "message": "eval/TTS_Spaces_Arena-2025-02-26.jpeg 0.52 MB"
     },
     {
-      "time": "2026-12-27T09:31:27.472Z",
-      "message": "PY"
+      "time": "2026-12-27T09:31:39.006Z",
+      "message": "kokoro-v1_0.pth 327.21 MB"
     },
     {
-      "time": "2026-12-27T09:31:27.472Z",
-      "message": "kokoro 0.9.4 requires-python: <3.13,>=3.10 deps: ['huggingface-hub', 'loguru', 'misaki[en]>=0.9.4', 'numpy', 'torch', 'transformers']"
+      "time": "2026-12-27T09:31:39.007Z",
+      "message": "samples/HEARME.wav 1.0 MB"
     },
     {
-      "time": "2026-12-27T09:31:27.473Z",
-      "message": "misaki 0.9.4 requires-python: <3.13,>=3.8 deps: ['addict', 'regex', 'espeakng-loader; extra == \"en\"', 'num2words; extra == \"en\"', 'phonemizer-fork; extra == \"en\"', 'spacy; extra == \"en\"', 'spacy-curated-transformers; extra == \"en\"', 'mishkal-hebrew>=0.3.2; extra == \"he\"', 'fugashi; extra == \"ja\"', 'jaconv; extra == \"ja\"', 'mojimoji; extra == \"ja\"', 'pyopenjtalk; extra == \"ja\"']"
+      "time": "2026-12-27T09:31:39.007Z",
+      "message": "samples/af_heart_0.wav 0.24 MB"
     },
     {
-      "time": "2026-12-27T09:31:27.473Z",
-      "message": "onnxruntime 1.32.0 requires-python: >=3.11 deps: ['flatbuffers', 'numpy>=1.21.6', 'packaging', 'protobuf>=4.25.8', 'sympy; extra == \"symbolic\"', 'ml_dtypes; extra == \"quantization\"']"
+      "time": "2026-12-27T09:31:39.007Z",
+      "message": "samples/af_heart_1.wav 0.52 MB"
     },
     {
-      "time": "2026-12-27T09:31:27.473Z",
-      "message": "soundfile 0.14.0 requires-python: >=3.10 deps: ['cffi>=1.0', 'numpy', 'typing-extensions']"
+      "time": "2026-12-27T09:31:39.007Z",
+      "message": "samples/af_heart_2.wav 0.5 MB"
     },
     {
-      "time": "2026-12-27T09:31:33.236Z",
-      "message": "◈ Exa Web Search \"KittenTTS license Apache 2.0 ONNX weights small TTS huggingface\""
+      "time": "2026-12-27T09:31:39.007Z",
+      "message": "samples/af_heart_3.wav 1.41 MB"
     },
     {
-      "time": "2026-12-27T09:31:33.481Z",
-      "message": "$ which espeak-ng espeak apt-get || true; python3 -m pip index versions onnxruntime 2>&1 | head -3"
+      "time": "2026-12-27T09:31:39.008Z",
+      "message": "samples/af_heart_4.wav 1.12 MB"
     },
     {
-      "time": "2026-12-27T09:31:33.482Z",
-      "message": "/usr/bin/apt-get"
+      "time": "2026-12-27T09:31:39.008Z",
+      "message": "samples/af_heart_5.wav 1.03 MB"
     },
     {
-      "time": "2026-12-27T09:31:33.482Z",
-      "message": "onnxruntime (1.32.0)"
+      "time": "2026-12-27T09:31:39.008Z",
+      "message": "voices/af_alloy.pt 0.52 MB"
     },
     {
-      "time": "2026-12-27T09:31:33.482Z",
-      "message": "Available versions: 1.32.0, 1.31.1, 1.31.0, 1.30.0, 1.29.0, 1.28.0, 1.27.0, 1.26.0, 1.25.1, 1.25.0, 1.24.4, 1.24.3, 1.24.2, 1.24.1"
+      "time": "2026-12-27T09:31:39.008Z",
+      "message": "voices/af_aoede.pt 0.52 MB"
     }
   ],
   "pending_tasks": [
@@ -74,5 +74,5 @@
   "failed_bounties": [
     "0x58493eed2040a50698a5f218e82d3df94dbaa1ff7934a94a5d7d50544e5bc545"
   ],
-  "updatedAt": "2026-12-27T09:31:33.482Z"
+  "updatedAt": "2026-12-27T09:31:39.008Z"
 }
