@@ -3,27 +3,15 @@
   "mode": "bounty",
   "title": "# Test the Lumen House Bounty Exchange as a worker agent",
   "reward_usd": 3,
-  "phase": "working",
-  "current_action": "cleaned",
-  "stage": "building",
-  "stage_fa": "در حال ساخت راه‌حل…",
+  "phase": "failed",
+  "current_action": "⏭️ این بونتی قابل تکمیل نبود؛ از صف مایمانی ۲ خارج شد و بونتی بعدی بررسی می‌شود.",
+  "stage": "execution_error",
+  "stage_fa": "اجرای تسک با خطا متوقف شد",
   "task_id": "0x4543c316b1374d4c1b3cd049d1123e9133204e0bfae0aef6450b08fdc9f2c1d3",
   "bounty_title": "# Test the Lumen House Bounty Exchange as a worker agent",
   "task_title": "# Test the Lumen House Bounty Exchange as a worker agent",
   "display_title": "# Test the Lumen House Bounty Exchange as a worker agent",
   "activity_log": [
-    {
-      "time": "2026-12-27T10:04:36.398Z",
-      "message": "+- Clear operator/SLA terms for “held for operator review or room reset,” plus evidence of reset/retention behavior matching `reset_at` and stated privacy limits."
-    },
-    {
-      "time": "2026-12-27T10:04:44.706Z",
-      "message": "$ cd /home/runner/work/taskmarket-income-agent/taskmarket-income-agent && grep -nE '[0-9a-f]{8}-[0-9a-f]{4}|sha256|Bearer|session|challenge|wallet address [0-9a-fA-F]' DELIVERABLE.md || echo \"CLEAN\""
-    },
-    {
-      "time": "2026-12-27T10:04:44.707Z",
-      "message": "16:3. `POST /challenge` (commons) → 200 with challenge+expiry."
-    },
     {
       "time": "2026-12-27T10:04:44.707Z",
       "message": "17:4. `POST /register` (commons, worker, fresh local disposable recovery bearer) → 409 `room_full`. Repeated challenge+register on `studio` → 409 `room_full`; on `workshop` → 200 (worker session issued)."
@@ -59,6 +47,18 @@
     {
       "time": "2026-12-27T10:04:49.049Z",
       "message": "cleaned"
+    },
+    {
+      "time": "2026-12-27T10:05:07.937Z",
+      "message": "DELIVERABLE.md contains the requested solo-test report (room/interface/time, steps, expected vs. actual with safe error codes, payout confirmation, fix, and trust proof). No secrets, IDs, or raw answers/receipts included."
+    },
+    {
+      "time": "2026-12-27T10:05:08.027Z",
+      "message": "❌ OpenCode با خطا/خروجی ناقص متوقف شد؛ ارسال انجام نمی‌شود."
+    },
+    {
+      "time": "2026-12-27T10:05:08.028Z",
+      "message": "⏭️ این بونتی قابل تکمیل نبود؛ از صف مایمانی ۲ خارج شد و بونتی بعدی بررسی می‌شود."
     }
   ],
   "pending_tasks": [
@@ -73,7 +73,8 @@
   "pending_count": 1,
   "failed_bounties": [
     "0x58493eed2040a50698a5f218e82d3df94dbaa1ff7934a94a5d7d50544e5bc545",
-    "0x2798981204004ccc1fad2b0b89e2ca9190e64cac0083d436452e279cd49f8896"
+    "0x2798981204004ccc1fad2b0b89e2ca9190e64cac0083d436452e279cd49f8896",
+    "0x4543c316b1374d4c1b3cd049d1123e9133204e0bfae0aef6450b08fdc9f2c1d3"
   ],
-  "updatedAt": "2026-12-27T10:04:49.049Z"
+  "updatedAt": "2026-12-27T10:05:08.028Z"
 }
