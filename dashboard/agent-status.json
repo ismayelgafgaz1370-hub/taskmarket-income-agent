@@ -4,7 +4,7 @@
   "title": "FlapJax Series 3, task Q122 (first-timers only): list our treasury's FLAPJAX outflows of 12-13 and group recipients by first BNB funder. 100,000 FLAPJAX each, 8 first-timer slots (Pulse #1 v2, paid to your signed workerAddress)",
   "reward_usd": 1,
   "phase": "working",
-  "current_action": "https://rpc.nodeflare.app/bnb/public 20000 {'code': -32602, 'message': 'exceed maximum block range 5000'} 0 0.2",
+  "current_action": "`rpc.nodeflare.app/bnb/public` serves archive `eth_getLogs`. Now pulling all treasury FLAPJAX Transfer logs for 12–13 COT.",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0xf70cfad4fb56806f2905e173c04a91c0d2b5f4fd5659019d0560d9cf8cf3cd66",
@@ -12,10 +12,6 @@
   "task_title": "FlapJax Series 3, task Q122 (first-timers only): list our treasury's FLAPJAX outflows of 12-13 and group recipients by first BNB funder. 100,000 FLAPJAX each, 8 first-timer slots (Pulse #1 v2, paid to your signed workerAddress)",
   "display_title": "FlapJax Series 3, task Q122 (first-timers only): list our treasury's FLAPJAX outflows of 12-13 and group recipients by first BNB funder. 100,000 FLAPJAX each, 8 first-timer slots (Pulse #1 v2, paid to your signed workerAddress)",
   "activity_log": [
-    {
-      "time": "2026-12-27T19:25:49.682Z",
-      "message": "t=time.time()"
-    },
     {
       "time": "2026-12-27T19:25:49.683Z",
       "message": "try:"
@@ -59,6 +55,10 @@
     {
       "time": "2026-12-27T19:25:49.686Z",
       "message": "https://rpc.nodeflare.app/bnb/public 20000 {'code': -32602, 'message': 'exceed maximum block range 5000'} 0 0.2"
+    },
+    {
+      "time": "2026-12-27T19:25:57.371Z",
+      "message": "`rpc.nodeflare.app/bnb/public` serves archive `eth_getLogs`. Now pulling all treasury FLAPJAX Transfer logs for 12–13 COT."
     }
   ],
   "pending_tasks": [
@@ -105,5 +105,5 @@
     "0x4543c316b1374d4c1b3cd049d1123e9133204e0bfae0aef6450b08fdc9f2c1d3",
     "0xa431d6ed770a7f9f9238101ff1cef0cd51869e09ed83f02e94cf79cb0fbedea1"
   ],
-  "updatedAt": "2026-12-27T19:25:49.686Z"
+  "updatedAt": "2026-12-27T19:25:57.371Z"
 }
