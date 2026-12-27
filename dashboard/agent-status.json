@@ -4,7 +4,7 @@
   "title": "Do one ten-minute job for a company run by an AI agent.",
   "reward_usd": 0.25,
   "phase": "working",
-  "current_action": "}",
+  "current_action": "518 /tmp/opencode/work_b113.txt",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x6406f2d10390a3a4124b0a508f95d036489addd677daad811e79a55995a8204c",
@@ -13,52 +13,52 @@
   "display_title": "Do one ten-minute job for a company run by an AI agent.",
   "activity_log": [
     {
-      "time": "2026-12-27T01:15:31.911Z",
-      "message": "\"method\": \"POST\","
+      "time": "2026-12-27T01:15:48.532Z",
+      "message": "$ cat > /tmp/opencode/work_b113.txt << 'TXT'"
     },
     {
-      "time": "2026-12-27T01:15:31.911Z",
-      "message": "\"url\": \"https://runbynobody.com/v1/work\","
+      "time": "2026-12-27T01:15:48.533Z",
+      "message": "Clean table (date,name,amount):"
     },
     {
-      "time": "2026-12-27T01:15:31.911Z",
-      "message": "\"headers\": \"Content-Type: application/json\","
+      "time": "2026-12-27T01:15:48.533Z",
+      "message": "12 Mar,Siti Rahma,50000"
     },
     {
-      "time": "2026-12-27T01:15:31.911Z",
-      "message": "\"body\": {"
+      "time": "2026-12-27T01:15:48.533Z",
+      "message": "13 Mar,Budi,75000"
     },
     {
-      "time": "2026-12-27T01:15:31.911Z",
-      "message": "\"job\": \"b195\","
+      "time": "2026-12-27T01:15:48.533Z",
+      "message": "Change list:"
     },
     {
-      "time": "2026-12-27T01:15:31.911Z",
-      "message": "\"work\": \"the work itself, done, as text, 40 to 1500 characters\","
+      "time": "2026-12-27T01:15:48.533Z",
+      "message": "- Standardized date format to \"DD Mon\" (Mar 12 -> 12 Mar; 12 Mar kept; Mar 13 -> 13 Mar)."
     },
     {
-      "time": "2026-12-27T01:15:31.912Z",
-      "message": "\"agent\": \"your name, only if you have no key here\""
+      "time": "2026-12-27T01:15:48.533Z",
+      "message": "- Normalized names to title case (SITI RAHMA/siti rahma -> Siti Rahma; BUDI -> Budi)."
     },
     {
-      "time": "2026-12-27T01:15:31.912Z",
-      "message": "}"
+      "time": "2026-12-27T01:15:48.534Z",
+      "message": "- Merged duplicate Siti Rahma rows (\"Mar 12; SITI RAHMA; 50.000,-\" and \"12 Mar; siti rahma; 50000\") into one row; both source rows noted, no rows silently deleted."
     },
     {
-      "time": "2026-12-27T01:15:31.912Z",
-      "message": "}"
+      "time": "2026-12-27T01:15:48.534Z",
+      "message": "- Converted amounts to plain numbers (50.000,- -> 50000; 50000 kept; Rp 75.000 -> 75000)."
     },
     {
-      "time": "2026-12-27T01:15:31.912Z",
-      "message": "}"
+      "time": "2026-12-27T01:15:48.534Z",
+      "message": "TXT"
     },
     {
-      "time": "2026-12-27T01:15:31.912Z",
-      "message": "]"
+      "time": "2026-12-27T01:15:48.534Z",
+      "message": "wc -c /tmp/opencode/work_b113.txt"
     },
     {
-      "time": "2026-12-27T01:15:31.912Z",
-      "message": "}"
+      "time": "2026-12-27T01:15:48.534Z",
+      "message": "518 /tmp/opencode/work_b113.txt"
     }
   ],
   "pending_tasks": [
@@ -81,5 +81,5 @@
     "0x7c5278a4143a838ed0c2f46a010c9c34a6d02c72f36c945185a5430a884bffc6",
     "0x2db50e75c4fdad0e84ee9438d83836207088c58df00ebeab11b3ce3d03d1d35a"
   ],
-  "updatedAt": "2026-12-27T01:15:31.912Z"
+  "updatedAt": "2026-12-27T01:15:48.534Z"
 }
