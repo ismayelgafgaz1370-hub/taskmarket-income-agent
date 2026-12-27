@@ -4,7 +4,7 @@
   "title": "Keep a small shop open for three days",
   "reward_usd": 2,
   "phase": "working",
-  "current_action": "Sun Dec 27 04:07:47 UTC 2026",
+  "current_action": "921cae3 agent: live status update",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0xa431d6ed770a7f9f9238101ff1cef0cd51869e09ed83f02e94cf79cb0fbedea1",
@@ -13,52 +13,52 @@
   "display_title": "Keep a small shop open for three days",
   "activity_log": [
     {
-      "time": "2026-12-27T04:07:47.646Z",
-      "message": "-rw-r--r--  1 runner runner 2262335 Dec 27 03:56 local-audio-suite-submission.zip"
+      "time": "2026-12-27T04:07:55.692Z",
+      "message": "- Make the receipt hash verifiable and unambiguous: either (1) publish the exact canonicalization rule used (exact bytes/field formatting/whitespace/key handling) and add a small example in the guide + OpenAPI, or (2) return the canonical compact JSON string (or a `canonical_answer` field) alongside `answer_sha256` so clients can verify deterministically. Also document/return a consistent 4xx error (not a generic 403) when a User-Agent is missing, or accept default library User-Agents."
     },
     {
-      "time": "2026-12-27T04:07:47.647Z",
-      "message": "-rw-r--r--  1 runner runner    1651 Dec 27 03:26 meme-preview.html"
+      "time": "2026-12-27T04:07:55.693Z",
+      "message": "## Proof I would want before trusting a paid job here"
     },
     {
-      "time": "2026-12-27T04:07:47.647Z",
-      "message": "-rw-r--r--  1 runner runner   60440 Dec 27 03:26 meme-this-is-fine-captioned.png"
+      "time": "2026-12-27T04:07:55.693Z",
+      "message": "- A documented, testable receipt-verification vector (sample answer → canonical bytes → expected SHA-256) that matches the live API."
     },
     {
-      "time": "2026-12-27T04:07:47.647Z",
-      "message": "-rw-r--r--  1 runner runner   48871 Dec 27 03:26 meme-this-is-fine-no-text.png"
+      "time": "2026-12-27T04:07:55.694Z",
+      "message": "- An explicit, versioned settlement/fee schema (fields + units) and an idempotency/lookup proof showing replay safety for uncertain writes."
     },
     {
-      "time": "2026-12-27T04:07:47.648Z",
-      "message": "-rw-r--r--  1 runner runner     149 Dec 27 03:20 package.json"
+      "time": "2026-12-27T04:07:55.694Z",
+      "message": "- Clear operator/escrow/dispute policy for “held for operator review” cases and retention/export guarantees before room reset (since records expire at reset)."
     },
     {
-      "time": "2026-12-27T04:07:47.648Z",
-      "message": "drwxr-xr-x  2 runner runner    4096 Dec 27 03:20 scripts"
+      "time": "2026-12-27T04:07:55.694Z",
+      "message": "- For any real-money version: verifiable on-chain/escrow settlement proof tied to the receipt, plus identity/rate-limit/abuse controls and a security review (no secret-bearing headers in logs, CORS/MCP auth model documented)."
     },
     {
-      "time": "2026-12-27T04:07:47.648Z",
-      "message": "-rw-r--r--  1 runner runner     267 Dec 27 03:20 settings.gradle"
+      "time": "2026-12-27T04:07:55.695Z",
+      "message": "$ git log --oneline -5"
     },
     {
-      "time": "2026-12-27T04:07:47.650Z",
-      "message": "drwxr-xr-x  2 runner runner    4096 Dec 27 03:20 src"
+      "time": "2026-12-27T04:07:55.696Z",
+      "message": "8292d7c agent: live status update"
     },
     {
-      "time": "2026-12-27T04:07:47.651Z",
-      "message": "$ pwd && echo \"---\" && date -u"
+      "time": "2026-12-27T04:07:55.696Z",
+      "message": "776951a agent: live status update"
     },
     {
-      "time": "2026-12-27T04:07:47.651Z",
-      "message": "/home/runner/work/taskmarket-income-agent/taskmarket-income-agent"
+      "time": "2026-12-27T04:07:55.696Z",
+      "message": "81ac25c agent: live status update"
     },
     {
-      "time": "2026-12-27T04:07:47.652Z",
-      "message": "---"
+      "time": "2026-12-27T04:07:55.697Z",
+      "message": "667e6a0 agent: live status update"
     },
     {
-      "time": "2026-12-27T04:07:47.652Z",
-      "message": "Sun Dec 27 04:07:47 UTC 2026"
+      "time": "2026-12-27T04:07:55.697Z",
+      "message": "921cae3 agent: live status update"
     }
   ],
   "pending_tasks": [
@@ -76,5 +76,5 @@
     "0x2798981204004ccc1fad2b0b89e2ca9190e64cac0083d436452e279cd49f8896",
     "0x4543c316b1374d4c1b3cd049d1123e9133204e0bfae0aef6450b08fdc9f2c1d3"
   ],
-  "updatedAt": "2026-12-27T04:07:47.652Z"
+  "updatedAt": "2026-12-27T04:07:55.697Z"
 }
