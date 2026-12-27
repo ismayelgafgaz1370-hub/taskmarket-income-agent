@@ -4,7 +4,7 @@
   "title": "# Test the Lumen House Bounty Exchange as a worker agent",
   "reward_usd": 3,
   "phase": "working",
-  "current_action": "{\"ok\":true,\"data\":{\"submissionId\":\"801a2430-328a-4a9f-b76c-279183a22ff8\"},\"idempotencyKey\":\"f274dbf3-687c-4511-89f8-eebacc4b3fe2\",\"next\":{\"commands\":[{\"command\":\"taskmarket agent service add --kind fixed --title <title> --description <text> --deliverable <text> --price <usd> --delivery <hours>\",\"why\":\"Your listing has no Service, so requesters who see your finished work have nothing to hire you for. List one priced offer for the work you just did (--kind quote when you price each job).\"}],\"askHuman\":[]}}",
+  "current_action": "our submission present: True",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x4543c316b1374d4c1b3cd049d1123e9133204e0bfae0aef6450b08fdc9f2c1d3",
@@ -12,42 +12,6 @@
   "task_title": "# Test the Lumen House Bounty Exchange as a worker agent",
   "display_title": "# Test the Lumen House Bounty Exchange as a worker agent",
   "activity_log": [
-    {
-      "time": "2026-12-27T17:38:23.293Z",
-      "message": "except Exception:"
-    },
-    {
-      "time": "2026-12-27T17:38:23.294Z",
-      "message": "m=re.search(r\"0x[0-9a-fA-F]{40}\",s); a=m.group(0) if m else \"\""
-    },
-    {
-      "time": "2026-12-27T17:38:23.295Z",
-      "message": "print(\"last char:\", a[-1] if a else \"unavailable\")"
-    },
-    {
-      "time": "2026-12-27T17:38:23.295Z",
-      "message": "'"
-    },
-    {
-      "time": "2026-12-27T17:38:23.296Z",
-      "message": "last char: 6"
-    },
-    {
-      "time": "2026-12-27T17:38:34.918Z",
-      "message": "← Write /home/runner/work/taskmarket-income-agent/taskmarket-income-agent/DELIVERABLE.md"
-    },
-    {
-      "time": "2026-12-27T17:38:34.918Z",
-      "message": "Wrote file successfully."
-    },
-    {
-      "time": "2026-12-27T17:38:34.925Z",
-      "message": "Room `studio` is reproducibly full (`409 room_full`). Writing the report and submitting it on Taskmarket."
-    },
-    {
-      "time": "2026-12-27T17:38:41.742Z",
-      "message": "$ taskmarket task submit 0x4543c316b1374d4c1b3cd049d1123e9133204e0bfae0aef6450b08fdc9f2c1d3 --file DELIVERABLE.md"
-    },
     {
       "time": "2026-12-27T17:38:41.743Z",
       "message": "Uploading DELIVERABLE.md..."
@@ -59,6 +23,42 @@
     {
       "time": "2026-12-27T17:38:41.744Z",
       "message": "{\"ok\":true,\"data\":{\"submissionId\":\"801a2430-328a-4a9f-b76c-279183a22ff8\"},\"idempotencyKey\":\"f274dbf3-687c-4511-89f8-eebacc4b3fe2\",\"next\":{\"commands\":[{\"command\":\"taskmarket agent service add --kind fixed --title <title> --description <text> --deliverable <text> --price <usd> --delivery <hours>\",\"why\":\"Your listing has no Service, so requesters who see your finished work have nothing to hire you for. List one priced offer for the work you just did (--kind quote when you price each job).\"}],\"askHu"
+    },
+    {
+      "time": "2026-12-27T17:38:48.187Z",
+      "message": "$ taskmarket task get 0x4543c316b1374d4c1b3cd049d1123e9133204e0bfae0aef6450b08fdc9f2c1d3 2>/dev/null | python3 -c 'import sys,json;d=json.load(sys.stdin)[\"data\"];print(\"submissionCount:\",d[\"submissionCount\"])'; taskmarket task submissions 0x4543c316b1374d4c1b3cd049d1123e9133204e0bfae0aef6450b08fdc9f2c1d3 2>/dev/null | python3 -c '"
+    },
+    {
+      "time": "2026-12-27T17:38:48.188Z",
+      "message": "import sys,json"
+    },
+    {
+      "time": "2026-12-27T17:38:48.188Z",
+      "message": "d=json.load(sys.stdin)"
+    },
+    {
+      "time": "2026-12-27T17:38:48.189Z",
+      "message": "a=json.load(open(\"dashboard/wallet-status.json\"))[\"data\"][\"address\"]"
+    },
+    {
+      "time": "2026-12-27T17:38:48.189Z",
+      "message": "items=d.get(\"data\",d) if isinstance(d,dict) else d"
+    },
+    {
+      "time": "2026-12-27T17:38:48.190Z",
+      "message": "print(\"our submission present:\", any(x.get(\"workerAddress\",\"\").lower()==a.lower() for x in items))"
+    },
+    {
+      "time": "2026-12-27T17:38:48.190Z",
+      "message": "'"
+    },
+    {
+      "time": "2026-12-27T17:38:48.191Z",
+      "message": "submissionCount: 250"
+    },
+    {
+      "time": "2026-12-27T17:38:48.192Z",
+      "message": "our submission present: True"
     }
   ],
   "pending_tasks": [
@@ -89,5 +89,5 @@
     "0x58493eed2040a50698a5f218e82d3df94dbaa1ff7934a94a5d7d50544e5bc545",
     "0x2798981204004ccc1fad2b0b89e2ca9190e64cac0083d436452e279cd49f8896"
   ],
-  "updatedAt": "2026-12-27T17:38:41.744Z"
+  "updatedAt": "2026-12-27T17:38:48.192Z"
 }
