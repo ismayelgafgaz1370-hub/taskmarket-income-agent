@@ -4,7 +4,7 @@
   "title": "Keep a small shop open for three days",
   "reward_usd": 2,
   "phase": "working",
-  "current_action": "657:      // scanning while a submitted task waits for judging/payment.",
+  "current_action": "→ Read /home/runner/work/taskmarket-income-agent/taskmarket-income-agent/scripts/maymani2-worker.mjs [offset=535, limit=40]",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0xa431d6ed770a7f9f9238101ff1cef0cd51869e09ed83f02e94cf79cb0fbedea1",
@@ -12,14 +12,6 @@
   "task_title": "Keep a small shop open for three days",
   "display_title": "Keep a small shop open for three days",
   "activity_log": [
-    {
-      "time": "2026-12-27T19:04:28.721Z",
-      "message": "576:    reportActivity(\"📤 در حال ارسال نتیجه Claim…\", { taskId: task.id, mode: \"claim\", title: taskTitle(task), reward_usd: taskReward(task), phase: \"submitting\" });"
-    },
-    {
-      "time": "2026-12-27T19:04:28.722Z",
-      "message": "577:    reportActivity(\"📤 در حال ارسال نتیجه Bounty…\", { taskId: task.id, mode: \"bounty\", title: taskTitle(task), reward_usd: taskReward(task), phase: \"submitting\" });"
-    },
     {
       "time": "2026-12-27T19:04:28.722Z",
       "message": "578:    const submitted = submitDeliverable({ ...current, ...task }, dir);"
@@ -59,6 +51,14 @@
     {
       "time": "2026-12-27T19:04:28.725Z",
       "message": "657:      // scanning while a submitted task waits for judging/payment."
+    },
+    {
+      "time": "2026-12-27T19:04:32.005Z",
+      "message": "→ Read /home/runner/work/taskmarket-income-agent/taskmarket-income-agent/scripts/maymani2-worker.mjs [offset=425, limit=110]"
+    },
+    {
+      "time": "2026-12-27T19:04:34.883Z",
+      "message": "→ Read /home/runner/work/taskmarket-income-agent/taskmarket-income-agent/scripts/maymani2-worker.mjs [offset=535, limit=40]"
     }
   ],
   "pending_tasks": [
@@ -97,5 +97,5 @@
     "0x2798981204004ccc1fad2b0b89e2ca9190e64cac0083d436452e279cd49f8896",
     "0x4543c316b1374d4c1b3cd049d1123e9133204e0bfae0aef6450b08fdc9f2c1d3"
   ],
-  "updatedAt": "2026-12-27T19:04:28.725Z"
+  "updatedAt": "2026-12-27T19:04:34.883Z"
 }
