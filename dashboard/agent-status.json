@@ -4,7 +4,7 @@
   "title": "FlapJax Series 3, task Q122 (first-timers only): list our treasury's FLAPJAX outflows of 12-13 and group recipients by first BNB funder. 100,000 FLAPJAX each, 8 first-timer slots (Pulse #1 v2, paid to your signed workerAddress)",
   "reward_usd": 1,
   "phase": "working",
-  "current_action": "8 https://bsc.drpc.org 429 {\"id\":1,\"jsonrpc\":\"2.0\",\"error\":{\"message\":\"You reached Public endpoint rate limit, please upgrade t",
+  "current_action": "ok 0 errs [\"ERR:cannot access local variable '_idx' where it is not associat\", \"ERR:cannot access local variable '_idx' where it is not associat\", \"ERR:cannot access local variable '_idx' where it is not associat\"] elapsed 0.0",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0xf70cfad4fb56806f2905e173c04a91c0d2b5f4fd5659019d0560d9cf8cf3cd66",
@@ -13,52 +13,52 @@
   "display_title": "FlapJax Series 3, task Q122 (first-timers only): list our treasury's FLAPJAX outflows of 12-13 and group recipients by first BNB funder. 100,000 FLAPJAX each, 8 first-timer slots (Pulse #1 v2, paid to your signed workerAddress)",
   "activity_log": [
     {
-      "time": "2026-12-27T19:24:04.610Z",
-      "message": "print(i,u,r.status_code,r.text[:100].replace(\"\\n\",\" \"))"
+      "time": "2026-12-27T19:24:12.209Z",
+      "message": "import sys,time; sys.path.insert(0,'/tmp/opencode/q122')"
     },
     {
-      "time": "2026-12-27T19:24:04.610Z",
-      "message": "except Exception as e: print(i,u,\"ERR\",type(e).__name__)"
+      "time": "2026-12-27T19:24:12.210Z",
+      "message": "from rpc import rpc"
     },
     {
-      "time": "2026-12-27T19:24:04.611Z",
+      "time": "2026-12-27T19:24:12.210Z",
+      "message": "from concurrent.futures import ThreadPoolExecutor"
+    },
+    {
+      "time": "2026-12-27T19:24:12.210Z",
+      "message": "def h(b):"
+    },
+    {
+      "time": "2026-12-27T19:24:12.210Z",
+      "message": "try: return rpc(\"eth_getBlockByNumber\",[hex(b),False])"
+    },
+    {
+      "time": "2026-12-27T19:24:12.211Z",
+      "message": "except Exception as e: return \"ERR:\"+str(e)[:60]"
+    },
+    {
+      "time": "2026-12-27T19:24:12.211Z",
+      "message": "t=time.time()"
+    },
+    {
+      "time": "2026-12-27T19:24:12.211Z",
+      "message": "with ThreadPoolExecutor(max_workers=6) as ex:"
+    },
+    {
+      "time": "2026-12-27T19:24:12.212Z",
+      "message": "res=list(ex.map(h,range(138854476,138854676)))"
+    },
+    {
+      "time": "2026-12-27T19:24:12.212Z",
+      "message": "print(\"ok\",sum(isinstance(x,dict) for x in res),\"errs\",[x for x in res if isinstance(x,str)][:3],\"elapsed\",round(time.time()-t,1))"
+    },
+    {
+      "time": "2026-12-27T19:24:12.212Z",
       "message": "EOF"
     },
     {
-      "time": "2026-12-27T19:24:04.611Z",
-      "message": "0 https://bsc-dataseed.binance.org/ 403 <html>\r <head><title>403 Forbidden</title></head>\r <body>\r <center><h1>403 Forbidden</h1></center>"
-    },
-    {
-      "time": "2026-12-27T19:24:04.611Z",
-      "message": "1 https://bsc-dataseed1.binance.org/ 403 <html>\r <head><title>403 Forbidden</title></head>\r <body>\r <center><h1>403 Forbidden</h1></center>"
-    },
-    {
-      "time": "2026-12-27T19:24:04.612Z",
-      "message": "2 https://bsc-dataseed2.binance.org/ 403 <html>\r <head><title>403 Forbidden</title></head>\r <body>\r <center><h1>403 Forbidden</h1></center>"
-    },
-    {
-      "time": "2026-12-27T19:24:04.612Z",
-      "message": "3 https://bsc-dataseed1.defibit.io/ 403 <html>\r <head><title>403 Forbidden</title></head>\r <body>\r <center><h1>403 Forbidden</h1></center>"
-    },
-    {
-      "time": "2026-12-27T19:24:04.612Z",
-      "message": "4 https://bsc-dataseed1.ninicoin.io/ 403 <html>\r <head><title>403 Forbidden</title></head>\r <body>\r <center><h1>403 Forbidden</h1></center>"
-    },
-    {
-      "time": "2026-12-27T19:24:04.612Z",
-      "message": "5 https://bsc-mainnet.public.blastapi.io 200 {\"jsonrpc\":\"2.0\",\"id\":1,\"result\":{\"hash\":\"0xca77c8eb8199bd1bde3c702587a39a2ea9551a949957f20fa98f4b1d"
-    },
-    {
-      "time": "2026-12-27T19:24:04.613Z",
-      "message": "6 https://bsc-rpc.publicnode.com 200 {\"jsonrpc\":\"2.0\",\"id\":1,\"result\":{\"hash\":\"0xca77c8eb8199bd1bde3c702587a39a2ea9551a949957f20fa98f4b1d"
-    },
-    {
-      "time": "2026-12-27T19:24:04.613Z",
-      "message": "7 https://bsc.meowrpc.com 200 {\"jsonrpc\":\"2.0\",\"id\":1,\"result\":null}"
-    },
-    {
-      "time": "2026-12-27T19:24:04.613Z",
-      "message": "8 https://bsc.drpc.org 429 {\"id\":1,\"jsonrpc\":\"2.0\",\"error\":{\"message\":\"You reached Public endpoint rate limit, please upgrade t"
+      "time": "2026-12-27T19:24:12.213Z",
+      "message": "ok 0 errs [\"ERR:cannot access local variable '_idx' where it is not associat\", \"ERR:cannot access local variable '_idx' where it is not associat\", \"ERR:cannot access local variable '_idx' where it is not associat\"] elapsed 0.0"
     }
   ],
   "pending_tasks": [
@@ -105,5 +105,5 @@
     "0x4543c316b1374d4c1b3cd049d1123e9133204e0bfae0aef6450b08fdc9f2c1d3",
     "0xa431d6ed770a7f9f9238101ff1cef0cd51869e09ed83f02e94cf79cb0fbedea1"
   ],
-  "updatedAt": "2026-12-27T19:24:04.613Z"
+  "updatedAt": "2026-12-27T19:24:12.213Z"
 }
