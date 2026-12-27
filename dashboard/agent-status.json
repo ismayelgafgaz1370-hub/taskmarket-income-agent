@@ -4,7 +4,7 @@
   "title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
   "reward_usd": 5,
   "phase": "working",
-  "current_action": "ModuleNotFoundError: No module named 'phonemizer'",
+  "current_action": "voices/zm_yunyang.pt None",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x2798981204004ccc1fad2b0b89e2ca9190e64cac0083d436452e279cd49f8896",
@@ -13,52 +13,52 @@
   "display_title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
   "activity_log": [
     {
-      "time": "2026-12-27T17:25:27.251Z",
-      "message": "print(inspect.signature(Kokoro.__init__))"
+      "time": "2026-12-27T17:25:32.594Z",
+      "message": "voices/jm_kumo.pt None"
     },
     {
-      "time": "2026-12-27T17:25:27.251Z",
-      "message": "print(inspect.signature(Kokoro.create))"
+      "time": "2026-12-27T17:25:32.595Z",
+      "message": "voices/pf_dora.pt None"
     },
     {
-      "time": "2026-12-27T17:25:27.252Z",
-      "message": "print(inspect.getsource(Kokoro.create)[:3000])"
+      "time": "2026-12-27T17:25:32.595Z",
+      "message": "voices/pm_alex.pt None"
     },
     {
-      "time": "2026-12-27T17:25:27.252Z",
-      "message": "PY"
+      "time": "2026-12-27T17:25:32.595Z",
+      "message": "voices/pm_santa.pt None"
     },
     {
-      "time": "2026-12-27T17:25:27.253Z",
-      "message": "2026-12-27 17:25:27.153106905 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at \"/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171\" because filename \"5620e0c7-8062-4dce-aeb7-520c7ef76171\" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+"
+      "time": "2026-12-27T17:25:32.596Z",
+      "message": "voices/zf_xiaobei.pt None"
     },
     {
-      "time": "2026-12-27T17:25:27.253Z",
-      "message": "Traceback (most recent call last):"
+      "time": "2026-12-27T17:25:32.596Z",
+      "message": "voices/zf_xiaoni.pt None"
     },
     {
-      "time": "2026-12-27T17:25:27.254Z",
-      "message": "File \"<stdin>\", line 1, in <module>"
+      "time": "2026-12-27T17:25:32.597Z",
+      "message": "voices/zf_xiaoxiao.pt None"
     },
     {
-      "time": "2026-12-27T17:25:27.254Z",
-      "message": "File \"/home/runner/.local/lib/python3.14/site-packages/kokoro_onnx/__init__.py\", line 20, in <module>"
+      "time": "2026-12-27T17:25:32.597Z",
+      "message": "voices/zf_xiaoyi.pt None"
     },
     {
-      "time": "2026-12-27T17:25:27.255Z",
-      "message": "from .tokenizer import Tokenizer"
+      "time": "2026-12-27T17:25:32.597Z",
+      "message": "voices/zm_yunjian.pt None"
     },
     {
-      "time": "2026-12-27T17:25:27.255Z",
-      "message": "File \"/home/runner/.local/lib/python3.14/site-packages/kokoro_onnx/tokenizer.py\", line 8, in <module>"
+      "time": "2026-12-27T17:25:32.598Z",
+      "message": "voices/zm_yunxi.pt None"
     },
     {
-      "time": "2026-12-27T17:25:27.255Z",
-      "message": "import phonemizer"
+      "time": "2026-12-27T17:25:32.598Z",
+      "message": "voices/zm_yunxia.pt None"
     },
     {
-      "time": "2026-12-27T17:25:27.256Z",
-      "message": "ModuleNotFoundError: No module named 'phonemizer'"
+      "time": "2026-12-27T17:25:32.599Z",
+      "message": "voices/zm_yunyang.pt None"
     }
   ],
   "pending_tasks": [
@@ -81,5 +81,5 @@
   "failed_bounties": [
     "0x58493eed2040a50698a5f218e82d3df94dbaa1ff7934a94a5d7d50544e5bc545"
   ],
-  "updatedAt": "2026-12-27T17:25:27.256Z"
+  "updatedAt": "2026-12-27T17:25:32.599Z"
 }
