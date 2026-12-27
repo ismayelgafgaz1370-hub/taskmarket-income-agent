@@ -4,7 +4,7 @@
   "title": "FlapJax Series 3, task Q123 (first-timers only): list our treasury's FLAPJAX outflows of 12-14 and group recipients by first BNB funder. 100,000 FLAPJAX each, 8 first-timer slots (Pulse #1 v2, paid to your signed workerAddress)",
   "reward_usd": 1,
   "phase": "working",
-  "current_action": "status 0x1 logs 1 gasUsed 36608",
+  "current_action": "24999.999999999996 18750.0 43750.0",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x857433db869bfe51e84e97d37a6c7f20433711202d907d99590c4ea466692af8",
@@ -12,30 +12,6 @@
   "task_title": "FlapJax Series 3, task Q123 (first-timers only): list our treasury's FLAPJAX outflows of 12-14 and group recipients by first BNB funder. 100,000 FLAPJAX each, 8 first-timer slots (Pulse #1 v2, paid to your signed workerAddress)",
   "display_title": "FlapJax Series 3, task Q123 (first-timers only): list our treasury's FLAPJAX outflows of 12-14 and group recipients by first BNB funder. 100,000 FLAPJAX each, 8 first-timer slots (Pulse #1 v2, paid to your signed workerAddress)",
   "activity_log": [
-    {
-      "time": "2026-12-27T00:27:54.137Z",
-      "message": "blk=rpc(\"eth_getBlockByNumber\",[hex(b),True])"
-    },
-    {
-      "time": "2026-12-27T00:27:54.137Z",
-      "message": "t=blk['transactions'][0]"
-    },
-    {
-      "time": "2026-12-27T00:27:54.138Z",
-      "message": "for x in blk['transactions']:"
-    },
-    {
-      "time": "2026-12-27T00:27:54.138Z",
-      "message": "if x['from'].lower()==TREAS.lower(): t=x"
-    },
-    {
-      "time": "2026-12-27T00:27:54.138Z",
-      "message": "print(\"block\",b, datetime.datetime.fromtimestamp(ts(b)-5*3600,datetime.timezone.utc), t['hash'], t['from'], t['to'], t['nonce'], t['input'][:300])"
-    },
-    {
-      "time": "2026-12-27T00:27:54.138Z",
-      "message": "r=rpc(\"eth_getTransactionReceipt\",[t['hash']])"
-    },
     {
       "time": "2026-12-27T00:27:54.138Z",
       "message": "print(\"  status\",r['status'],\"logs\",len(r['logs']), \"gasUsed\", int(r['gasUsed'],16))"
@@ -59,6 +35,30 @@
     {
       "time": "2026-12-27T00:27:54.139Z",
       "message": "status 0x1 logs 1 gasUsed 36608"
+    },
+    {
+      "time": "2026-12-27T00:27:57.258Z",
+      "message": "$ python3 - <<'PY'"
+    },
+    {
+      "time": "2026-12-27T00:27:57.258Z",
+      "message": "a=0x054b40b1f852bda00000"
+    },
+    {
+      "time": "2026-12-27T00:27:57.258Z",
+      "message": "b=0x003f870857a3e0e380000"
+    },
+    {
+      "time": "2026-12-27T00:27:57.259Z",
+      "message": "print(a/1e18, b/1e18, (a+b)/1e18)"
+    },
+    {
+      "time": "2026-12-27T00:27:57.259Z",
+      "message": "PY"
+    },
+    {
+      "time": "2026-12-27T00:27:57.259Z",
+      "message": "24999.999999999996 18750.0 43750.0"
     }
   ],
   "pending_tasks": [
@@ -78,5 +78,5 @@
     "0x4543c316b1374d4c1b3cd049d1123e9133204e0bfae0aef6450b08fdc9f2c1d3",
     "0xf70cfad4fb56806f2905e173c04a91c0d2b5f4fd5659019d0560d9cf8cf3cd66"
   ],
-  "updatedAt": "2026-12-27T00:27:54.139Z"
+  "updatedAt": "2026-12-27T00:27:57.259Z"
 }
