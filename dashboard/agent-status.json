@@ -4,7 +4,7 @@
   "title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
   "reward_usd": 5,
   "phase": "working",
-  "current_action": "ok",
+  "current_action": "....                                                                     [100%]",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x2798981204004ccc1fad2b0b89e2ca9190e64cac0083d436452e279cd49f8896",
@@ -12,14 +12,6 @@
   "task_title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
   "display_title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
   "activity_log": [
-    {
-      "time": "2026-12-27T03:44:05.061Z",
-      "message": "from pathlib import Path"
-    },
-    {
-      "time": "2026-12-27T03:44:05.062Z",
-      "message": "td = Path(tempfile.mkdtemp())"
-    },
     {
       "time": "2026-12-27T03:44:05.062Z",
       "message": "(Path(td)/'music.json').write_text('[{\"id\":\"m\",\"prompt\":\"lofi loop\",\"duration_s\":1.0,\"seed\":2}]')"
@@ -59,6 +51,14 @@
     {
       "time": "2026-12-27T03:44:05.067Z",
       "message": "ok"
+    },
+    {
+      "time": "2026-12-27T03:44:12.477Z",
+      "message": "$ cd /home/runner/work/taskmarket-income-agent/taskmarket-income-agent && PYTHONPATH=audio_suite/src python -m pytest audio_suite/tests/test_cli_offline.py -q 2>&1 | tail -30"
+    },
+    {
+      "time": "2026-12-27T03:44:12.477Z",
+      "message": "....                                                                     [100%]"
     }
   ],
   "pending_tasks": [
@@ -74,5 +74,5 @@
   "failed_bounties": [
     "0x58493eed2040a50698a5f218e82d3df94dbaa1ff7934a94a5d7d50544e5bc545"
   ],
-  "updatedAt": "2026-12-27T03:44:05.067Z"
+  "updatedAt": "2026-12-27T03:44:12.477Z"
 }
