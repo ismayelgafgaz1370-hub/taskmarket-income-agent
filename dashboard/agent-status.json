@@ -4,7 +4,7 @@
   "title": "😂 Recreate Your Favorite Meme with Myceli",
   "reward_usd": 5,
   "phase": "working",
-  "current_action": "#596952 164",
+  "current_action": "E: Unable to acquire the dpkg frontend lock (/var/lib/dpkg/lock-frontend), are you root?",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x58493eed2040a50698a5f218e82d3df94dbaa1ff7934a94a5d7d50544e5bc545",
@@ -12,18 +12,6 @@
   "task_title": "😂 Recreate Your Favorite Meme with Myceli",
   "display_title": "😂 Recreate Your Favorite Meme with Myceli",
   "activity_log": [
-    {
-      "time": "2026-12-27T17:11:04.684Z",
-      "message": "EOF"
-    },
-    {
-      "time": "2026-12-27T17:11:04.685Z",
-      "message": "greenish fraction 0.03616650899251302 count 56885"
-    },
-    {
-      "time": "2026-12-27T17:11:04.685Z",
-      "message": "#53624C 506"
-    },
     {
       "time": "2026-12-27T17:11:04.686Z",
       "message": "#52614B 310"
@@ -59,6 +47,18 @@
     {
       "time": "2026-12-27T17:11:04.689Z",
       "message": "#596952 164"
+    },
+    {
+      "time": "2026-12-27T17:11:10.815Z",
+      "message": "$ apt-get install -y --no-install-recommends tesseract-ocr >/tmp/opencode/apt.log 2>&1; tail -3 /tmp/opencode/apt.log; which tesseract"
+    },
+    {
+      "time": "2026-12-27T17:11:10.815Z",
+      "message": "E: Could not open lock file /var/lib/dpkg/lock-frontend - open (13: Permission denied)"
+    },
+    {
+      "time": "2026-12-27T17:11:10.816Z",
+      "message": "E: Unable to acquire the dpkg frontend lock (/var/lib/dpkg/lock-frontend), are you root?"
     }
   ],
   "pending_tasks": [
@@ -72,5 +72,5 @@
   ],
   "pending_count": 1,
   "failed_bounties": [],
-  "updatedAt": "2026-12-27T17:11:04.689Z"
+  "updatedAt": "2026-12-27T17:11:10.816Z"
 }
