@@ -3,62 +3,62 @@
   "mode": "bounty",
   "title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
   "reward_usd": 5,
-  "phase": "working",
-  "current_action": "local_audio_suite/models.py:92:        commercial_ok=True,",
-  "stage": "building",
-  "stage_fa": "در حال ساخت راه‌حل…",
+  "phase": "failed",
+  "current_action": "⏭️ این بونتی قابل تکمیل نبود؛ از صف مایمانی ۲ خارج شد و بونتی بعدی بررسی می‌شود.",
+  "stage": "execution_error",
+  "stage_fa": "اجرای تسک با خطا متوقف شد",
   "task_id": "0x2798981204004ccc1fad2b0b89e2ca9190e64cac0083d436452e279cd49f8896",
   "bounty_title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
   "task_title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
   "display_title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
   "activity_log": [
     {
-      "time": "2026-12-27T09:50:53.188Z",
-      "message": "README.md:115:| `stabilityai/stable-audio-open-1.0` | Stability AI Community License | Non-commercial above revenue threshold; attribution/reporting obligations |"
+      "time": "2026-12-27T09:51:03.540Z",
+      "message": "audio-suite/samples/input/demo.csv             2026-12-27 09:40:12          275"
     },
     {
-      "time": "2026-12-27T09:50:53.188Z",
-      "message": "README.md:118:Only MIT / Apache-2.0 weights are registered; `resolve_model()` raises `ModelError` for anything with `commercial_ok=False`."
+      "time": "2026-12-27T09:51:03.541Z",
+      "message": "audio-suite/samples/input/demo.json            2026-12-27 09:39:26         1514"
     },
     {
-      "time": "2026-12-27T09:50:53.188Z",
-      "message": "README.md:122:**Voice cloning is not offered.** `optimai-voice-edge` exposes only five fixed, invented English voices (`ava`, `leo`, `nora`, `max`, `ivy`) selected by name; there is no reference-audio or speaker-embedding input. Do not use this suite to imitate a real person without their documented consent, and never clone a third party's voice. If own-voice cloning is ever added, it must be opt-in, require explicit confirmation that the speaker is the user or has documented consent, and displa"
+      "time": "2026-12-27T09:51:03.541Z",
+      "message": "audio-suite/samples/input/offline_mock.json    2026-12-27 09:39:20          587"
     },
     {
-      "time": "2026-12-27T09:50:53.188Z",
-      "message": "local_audio_suite/models.py:3:Only models whose weights are licensed for commercial use appear here. Code"
+      "time": "2026-12-27T09:51:03.541Z",
+      "message": "audio-suite/samples/output/manifest.json       2026-12-27 09:44:52         9434"
     },
     {
-      "time": "2026-12-27T09:50:53.189Z",
-      "message": "local_audio_suite/models.py:5:license never makes non-commercial weights safe to use."
+      "time": "2026-12-27T09:51:03.541Z",
+      "message": "audio-suite/samples/output/music_lofi_loop.wav 2026-12-27 09:44:44      3840044"
     },
     {
-      "time": "2026-12-27T09:50:53.189Z",
-      "message": "local_audio_suite/models.py:36:    commercial_ok: bool"
+      "time": "2026-12-27T09:51:03.541Z",
+      "message": "audio-suite/samples/output/music_lofi_loop_mp3.mp3 2026-12-27 09:44:48       480960"
     },
     {
-      "time": "2026-12-27T09:50:53.189Z",
-      "message": "local_audio_suite/models.py:42:    voice_cloning: bool = False"
+      "time": "2026-12-27T09:51:03.541Z",
+      "message": "audio-suite/samples/output/sfx_gravel_footsteps.wav 2026-12-27 09:44:52       576044"
     },
     {
-      "time": "2026-12-27T09:50:53.189Z",
-      "message": "local_audio_suite/models.py:50:            \"commercial_use\": self.commercial_ok,"
+      "time": "2026-12-27T09:51:03.900Z",
+      "message": "! permission requested: external_directory (/tmp/*); auto-rejecting"
     },
     {
-      "time": "2026-12-27T09:50:53.189Z",
-      "message": "local_audio_suite/models.py:51:            \"voice_cloning\": self.voice_cloning,"
+      "time": "2026-12-27T09:51:03.905Z",
+      "message": "✗ cd /home/runner/work/taskmarket-income-agent/taskmarket-income-agent && rm -rf /tmp/mock_out && cd audio-suite && python3 -m local_audio_suite run --batch samples/input/offline_mock.json --out /tmp/mock_out 2>&1 | tail -10 failed"
     },
     {
-      "time": "2026-12-27T09:50:53.190Z",
-      "message": "local_audio_suite/models.py:67:        commercial_ok=True,"
+      "time": "2026-12-27T09:51:03.905Z",
+      "message": "Error: The user rejected permission to use this specific tool call."
     },
     {
-      "time": "2026-12-27T09:50:53.190Z",
-      "message": "local_audio_suite/models.py:79:        commercial_ok=True,"
+      "time": "2026-12-27T09:51:04.025Z",
+      "message": "❌ OpenCode با خطا/خروجی ناقص متوقف شد؛ ارسال انجام نمی‌شود."
     },
     {
-      "time": "2026-12-27T09:50:53.190Z",
-      "message": "local_audio_suite/models.py:92:        commercial_ok=True,"
+      "time": "2026-12-27T09:51:04.025Z",
+      "message": "⏭️ این بونتی قابل تکمیل نبود؛ از صف مایمانی ۲ خارج شد و بونتی بعدی بررسی می‌شود."
     }
   ],
   "pending_tasks": [
@@ -72,7 +72,8 @@
   ],
   "pending_count": 1,
   "failed_bounties": [
-    "0x58493eed2040a50698a5f218e82d3df94dbaa1ff7934a94a5d7d50544e5bc545"
+    "0x58493eed2040a50698a5f218e82d3df94dbaa1ff7934a94a5d7d50544e5bc545",
+    "0x2798981204004ccc1fad2b0b89e2ca9190e64cac0083d436452e279cd49f8896"
   ],
-  "updatedAt": "2026-12-27T09:50:53.190Z"
+  "updatedAt": "2026-12-27T09:51:04.025Z"
 }
