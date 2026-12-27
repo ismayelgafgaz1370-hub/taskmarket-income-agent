@@ -4,7 +4,7 @@
   "title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
   "reward_usd": 5,
   "phase": "working",
-  "current_action": "cvssp/audioldm2 | license: cc-by-nc-sa-4.0 | tags: ['license:cc-by-nc-sa-4.0'] | gated: False",
+  "current_action": "Available versions: 2.16.0, 2.15.0, 2.14.1, 2.14.0, 2.13.0, 2.12.1, 2.12.0, 2.11.0, 2.10.0, 2.9.1, 2.9.0",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x2798981204004ccc1fad2b0b89e2ca9190e64cac0083d436452e279cd49f8896",
@@ -12,30 +12,6 @@
   "task_title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
   "display_title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
   "activity_log": [
-    {
-      "time": "2026-12-27T09:31:01.108Z",
-      "message": "print(r, \"| license:\", card.get(\"license\"), \"| tags:\", [t for t in d.get(\"tags\",[]) if \"license\" in t], \"| gated:\", d.get(\"gated\"))"
-    },
-    {
-      "time": "2026-12-27T09:31:01.109Z",
-      "message": "except Exception as e:"
-    },
-    {
-      "time": "2026-12-27T09:31:01.109Z",
-      "message": "print(r, \"ERR\", e)"
-    },
-    {
-      "time": "2026-12-27T09:31:01.109Z",
-      "message": "PY"
-    },
-    {
-      "time": "2026-12-27T09:31:01.110Z",
-      "message": "hexgrad/Kokoro-82M | license: apache-2.0 | tags: ['license:apache-2.0'] | gated: False"
-    },
-    {
-      "time": "2026-12-27T09:31:01.110Z",
-      "message": "aretaic/SFX-Forge-78M-DiT | license: mit | tags: ['license:mit'] | gated: False"
-    },
     {
       "time": "2026-12-27T09:31:01.110Z",
       "message": "optimainetwork/OptimAI-Sound-Edge | license: apache-2.0 | tags: ['license:apache-2.0'] | gated: False"
@@ -59,6 +35,30 @@
     {
       "time": "2026-12-27T09:31:01.111Z",
       "message": "cvssp/audioldm2 | license: cc-by-nc-sa-4.0 | tags: ['license:cc-by-nc-sa-4.0'] | gated: False"
+    },
+    {
+      "time": "2026-12-27T09:31:10.421Z",
+      "message": "$ df -h /home/runner/work/taskmarket-income-agent /tmp && python3 -m pip index versions torch 2>&1 | head -5"
+    },
+    {
+      "time": "2026-12-27T09:31:10.421Z",
+      "message": "Filesystem      Size  Used Avail Use% Mounted on"
+    },
+    {
+      "time": "2026-12-27T09:31:10.422Z",
+      "message": "/dev/root       145G   62G   83G  43% /"
+    },
+    {
+      "time": "2026-12-27T09:31:10.422Z",
+      "message": "/dev/root       145G   62G   83G  43% /"
+    },
+    {
+      "time": "2026-12-27T09:31:10.422Z",
+      "message": "torch (2.16.0)"
+    },
+    {
+      "time": "2026-12-27T09:31:10.422Z",
+      "message": "Available versions: 2.16.0, 2.15.0, 2.14.1, 2.14.0, 2.13.0, 2.12.1, 2.12.0, 2.11.0, 2.10.0, 2.9.1, 2.9.0"
     }
   ],
   "pending_tasks": [
@@ -74,5 +74,5 @@
   "failed_bounties": [
     "0x58493eed2040a50698a5f218e82d3df94dbaa1ff7934a94a5d7d50544e5bc545"
   ],
-  "updatedAt": "2026-12-27T09:31:01.111Z"
+  "updatedAt": "2026-12-27T09:31:10.422Z"
 }
