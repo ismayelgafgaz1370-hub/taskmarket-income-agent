@@ -4,7 +4,7 @@
   "title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
   "reward_usd": 5,
   "phase": "working",
-  "current_action": "]",
+  "current_action": "print(json.dumps(measure(), indent=2))",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x2798981204004ccc1fad2b0b89e2ca9190e64cac0083d436452e279cd49f8896",
@@ -13,52 +13,52 @@
   "display_title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
   "activity_log": [
     {
-      "time": "2026-12-27T03:55:30.490Z",
-      "message": "\"source\": \"Built-in (this repository)\","
+      "time": "2026-12-27T03:55:50.669Z",
+      "message": "td=Path(td)"
     },
     {
-      "time": "2026-12-27T03:55:30.491Z",
-      "message": "\"notes\": \"Procedural formant-like synthesizer; no model weights; fully offline.\""
+      "time": "2026-12-27T03:55:50.669Z",
+      "message": "for name, fn, batch, model in ["
     },
     {
-      "time": "2026-12-27T03:55:30.491Z",
-      "message": "},"
+      "time": "2026-12-27T03:55:50.669Z",
+      "message": "(\"tts\", run_tts_batch, \"samples/inputs/tts_batch.json\", \"mock-tts\"),"
     },
     {
-      "time": "2026-12-27T03:55:30.491Z",
-      "message": "{"
+      "time": "2026-12-27T03:55:50.669Z",
+      "message": "(\"music\", run_music_batch, \"samples/inputs/music_batch.json\", \"mock-music\"),"
     },
     {
-      "time": "2026-12-27T03:55:30.492Z",
-      "message": "\"name\": \"silero-tts\","
+      "time": "2026-12-27T03:55:50.670Z",
+      "message": "(\"sfx\", run_sfx_batch, \"samples/inputs/sfx_batch.json\", \"mock-sfx\"),"
     },
     {
-      "time": "2026-12-27T03:55:30.492Z",
-      "message": "\"model\": \"silero-tts/v3_en\","
+      "time": "2026-12-27T03:55:50.670Z",
+      "message": "]:"
     },
     {
-      "time": "2026-12-27T03:55:30.493Z",
-      "message": "\"license\": \"MIT\","
+      "time": "2026-12-27T03:55:50.670Z",
+      "message": "t0=time.perf_counter(); r=fn(batch, td/name, model_name=model, seed=42); wall=time.perf_counter()-t0"
     },
     {
-      "time": "2026-12-27T03:55:30.493Z",
-      "message": "\"commercial_ok\": true,"
+      "time": "2026-12-27T03:55:50.671Z",
+      "message": "dur=sum(x.duration_seconds for x in r)"
     },
     {
-      "time": "2026-12-27T03:55:30.494Z",
-      "message": "\"source\": \"https://github.com/snakers4/silero-models (official Silero Models repo, torch.hub)\","
+      "time": "2026-12-27T03:55:50.671Z",
+      "message": "rows.append({\"pipeline\":name,\"model\":model,\"audio_seconds\":round(dur,3),\"wall_seconds\":round(wall,4),\"seconds_per_min_audio\":round(wall/dur*60,4)})"
     },
     {
-      "time": "2026-12-27T03:55:30.494Z",
-      "message": "\"notes\": \"Small single-speaker English model; runs on CPU; weights downloaded on first use via official torch.hub.\""
+      "time": "2026-12-27T03:55:50.671Z",
+      "message": "return {\"platform\":platform.platform(),\"python\":sys.version.split()[0],\"rows\":rows}"
     },
     {
-      "time": "2026-12-27T03:55:30.494Z",
-      "message": "}"
+      "time": "2026-12-27T03:55:50.672Z",
+      "message": "if __name__=='__main__':"
     },
     {
-      "time": "2026-12-27T03:55:30.495Z",
-      "message": "]"
+      "time": "2026-12-27T03:55:50.672Z",
+      "message": "print(json.dumps(measure(), indent=2))"
     }
   ],
   "pending_tasks": [
@@ -74,5 +74,5 @@
   "failed_bounties": [
     "0x58493eed2040a50698a5f218e82d3df94dbaa1ff7934a94a5d7d50544e5bc545"
   ],
-  "updatedAt": "2026-12-27T03:55:30.495Z"
+  "updatedAt": "2026-12-27T03:55:50.672Z"
 }
