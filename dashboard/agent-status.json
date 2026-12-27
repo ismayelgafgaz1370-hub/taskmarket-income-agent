@@ -4,7 +4,7 @@
   "title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
   "reward_usd": 5,
   "phase": "working",
-  "current_action": "Wrote file successfully.",
+  "current_action": "csv_sfx_hit            sfx   mock-sfx                 1.50s  -13.23 -> -14.01 LUFS  /tmp/opencode/csv_out/csv_sfx_hit.wav",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x2798981204004ccc1fad2b0b89e2ca9190e64cac0083d436452e279cd49f8896",
@@ -12,26 +12,6 @@
   "task_title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
   "display_title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
   "activity_log": [
-    {
-      "time": "2026-12-27T09:40:01.578Z",
-      "message": "-    unknown = set(row) - KNOWN_FIELDS"
-    },
-    {
-      "time": "2026-12-27T09:40:01.578Z",
-      "message": "+    if None in row:"
-    },
-    {
-      "time": "2026-12-27T09:40:01.578Z",
-      "message": "+        raise BatchError(f\"{context}: more values than CSV header columns: {row[None]!r}\")"
-    },
-    {
-      "time": "2026-12-27T09:40:01.579Z",
-      "message": "+    unknown = {str(k) for k in row} - KNOWN_FIELDS"
-    },
-    {
-      "time": "2026-12-27T09:40:01.579Z",
-      "message": "if unknown:"
-    },
     {
       "time": "2026-12-27T09:40:01.579Z",
       "message": "raise BatchError(f\"{context}: unknown column(s) {', '.join(sorted(unknown))}\")"
@@ -59,6 +39,26 @@
     {
       "time": "2026-12-27T09:40:13.547Z",
       "message": "Wrote file successfully."
+    },
+    {
+      "time": "2026-12-27T09:40:15.172Z",
+      "message": "⏳ OpenCode هنوز در حال اجراست؛ 0 دقیقه از آخرین خروجی گذشته…"
+    },
+    {
+      "time": "2026-12-27T09:40:19.138Z",
+      "message": "$ python3 -m local_audio_suite run --batch samples/input/demo.csv --out /tmp/opencode/csv_out"
+    },
+    {
+      "time": "2026-12-27T09:40:19.138Z",
+      "message": "csv_tts_line           tts   mock-tts                 1.38s  -24.24 -> -14.00 LUFS  /tmp/opencode/csv_out/csv_tts_line.wav"
+    },
+    {
+      "time": "2026-12-27T09:40:19.138Z",
+      "message": "csv_music_loop         music mock-music               5.33s  -26.63 -> -14.00 LUFS  /tmp/opencode/csv_out/csv_music_loop.wav"
+    },
+    {
+      "time": "2026-12-27T09:40:19.138Z",
+      "message": "csv_sfx_hit            sfx   mock-sfx                 1.50s  -13.23 -> -14.01 LUFS  /tmp/opencode/csv_out/csv_sfx_hit.wav"
     }
   ],
   "pending_tasks": [
@@ -74,5 +74,5 @@
   "failed_bounties": [
     "0x58493eed2040a50698a5f218e82d3df94dbaa1ff7934a94a5d7d50544e5bc545"
   ],
-  "updatedAt": "2026-12-27T09:40:13.547Z"
+  "updatedAt": "2026-12-27T09:40:19.138Z"
 }
