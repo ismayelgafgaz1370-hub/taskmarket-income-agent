@@ -4,7 +4,7 @@
   "title": "😂 Recreate Your Favorite Meme with Myceli",
   "reward_usd": 5,
   "phase": "working",
-  "current_action": "(1600, 2000) (1600, 2000)",
+  "current_action": "bottom diff (205, 163, 1399, 278)",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x58493eed2040a50698a5f218e82d3df94dbaa1ff7934a94a5d7d50544e5bc545",
@@ -13,52 +13,52 @@
   "display_title": "😂 Recreate Your Favorite Meme with Myceli",
   "activity_log": [
     {
-      "time": "2026-12-27T09:22:55.305Z",
-      "message": "alpha = i/30"
+      "time": "2026-12-27T09:22:58.901Z",
+      "message": "diff = ImageChops.difference(nt, cap)"
     },
     {
-      "time": "2026-12-27T09:22:55.305Z",
-      "message": "for x in range(0,W,2):"
+      "time": "2026-12-27T09:22:58.902Z",
+      "message": "print('bbox', diff.getbbox())"
     },
     {
-      "time": "2026-12-27T09:22:55.305Z",
-      "message": "# just let scene overwrite; seam is minor"
+      "time": "2026-12-27T09:22:58.902Z",
+      "message": "# ensure top extension area is identical"
     },
     {
-      "time": "2026-12-27T09:22:55.306Z",
-      "message": "pass"
+      "time": "2026-12-27T09:22:58.902Z",
+      "message": "top = diff.crop((0,0,1600,419))"
     },
     {
-      "time": "2026-12-27T09:22:55.306Z",
-      "message": "return new"
+      "time": "2026-12-27T09:22:58.902Z",
+      "message": "print('top diff', top.getbbox())"
     },
     {
-      "time": "2026-12-27T09:22:55.306Z",
-      "message": "nt2 = extend(nt)"
+      "time": "2026-12-27T09:22:58.903Z",
+      "message": "# ensure bottom is same except text"
     },
     {
-      "time": "2026-12-27T09:22:55.306Z",
-      "message": "cap2 = extend(cap)"
+      "time": "2026-12-27T09:22:58.903Z",
+      "message": "bot = diff.crop((0,1700,1600,2000))"
     },
     {
-      "time": "2026-12-27T09:22:55.306Z",
-      "message": "nt2.save('meme_no_text.png')"
+      "time": "2026-12-27T09:22:58.903Z",
+      "message": "print('bottom diff', bot.getbbox())"
     },
     {
-      "time": "2026-12-27T09:22:55.306Z",
-      "message": "cap2.save('meme_with_caption.png')"
-    },
-    {
-      "time": "2026-12-27T09:22:55.307Z",
-      "message": "print(nt2.size, cap2.size)"
-    },
-    {
-      "time": "2026-12-27T09:22:55.307Z",
+      "time": "2026-12-27T09:22:58.904Z",
       "message": "PY"
     },
     {
-      "time": "2026-12-27T09:22:55.307Z",
-      "message": "(1600, 2000) (1600, 2000)"
+      "time": "2026-12-27T09:22:58.904Z",
+      "message": "bbox (205, 1863, 1399, 1978)"
+    },
+    {
+      "time": "2026-12-27T09:22:58.904Z",
+      "message": "top diff None"
+    },
+    {
+      "time": "2026-12-27T09:22:58.906Z",
+      "message": "bottom diff (205, 163, 1399, 278)"
     }
   ],
   "pending_tasks": [
@@ -72,5 +72,5 @@
   ],
   "pending_count": 1,
   "failed_bounties": [],
-  "updatedAt": "2026-12-27T09:22:55.307Z"
+  "updatedAt": "2026-12-27T09:22:58.906Z"
 }
