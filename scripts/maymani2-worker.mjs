@@ -100,7 +100,7 @@ function taskTitle(task) {
 function isTransientError(error) {
   const detail = [error?.message, error?.stdout, error?.stderr, error?.payload?.error]
     .filter(Boolean).join(" ");
-  return /(?:\\b429\\b|TOO_MANY_REQUESTS|rate.?limit|ECONNRESET|ETIMEDOUT|EAI_AGAIN|temporarily unavailable)/i.test(detail);
+  return /(?:\b429\b|TOO_MANY_REQUESTS|rate.?limit|ECONNRESET|ETIMEDOUT|EAI_AGAIN|temporarily unavailable)/i.test(detail);
 }
 
 function cli(args) {
