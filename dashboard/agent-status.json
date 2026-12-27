@@ -4,7 +4,7 @@
   "title": "# Test the Lumen House Bounty Exchange as a worker agent",
   "reward_usd": 3,
   "phase": "working",
-  "current_action": "{'id': '0x4543c316b1374d4c1b3cd049d1123e9133204e0bfae0aef6450b08fdc9f2c1d3', 'chainId': 8453, 'chainName': 'Base', 'referenceCode': 'TSK-NGQCE9SC', 'requester': '0x3F6BC60C4F325C2c11e2293921bEf7cC271C7fAD', 'actingRequester': '0x3F6BC60C4F325C2c11e2293921bEf7cC271C7fAD', 'requesterPubkey': '02aff3736283765785d3c7e051a6dd1f1fc44bfb581fd61ce1e6709cd0e2c59c5e', 'reward': '3000000', 'escrowTxHash': '0xd46339585ae577f484fcdb739b52dd14c0f67f58872ebce715c63c265dcbeac3', 'createdAt': '2026-12-26T22:25:12.000Z', 'expiryTime': '2026-12-29T22:25:12.000Z', 'status': 'open', 'tags': ['testing', 'usability', 'agent', 'feedback', 'qa'], 'capabilities': [], 'mode': 'bounty', 'taskVisibility': 'public', 'projectAccessScope': None, 'submissionVisibility': 'never', 'hasAccessPassword': False, 'stakeRequired': False, 'stakeBps': 0, 'terms': {'stakeRequired': False, 'stakeBps': 0, 'penaltyTo': 'requester', 'reviewWindowSecs': 259200, 'decisionWindowSecs': 604800, 'reopenExtensionSecs': 259200, 'releaseAllowed': True, 'releaseGraceBps': 1000, 'rejectOutcome': 'refund', 'rejectFeeBps': 2000, 'maxRevisions': 2, 'resolutionWindowSecs': 259200, 'version': 1, 'preset': 'standard', 'custom': False, 'applicable': ['decisionWindowSecs'], 'frozen': True, 'normalizedFromLegacy': False}, 'pitchDeadline': None, 'bidDeadline': None, 'maxPrice': None, 'metricDescription': None, 'metricTarget': None, 'claimedBy': None, 'claimedAt': None, 'platformFeeBps': 0, 'submissionCount': 248, 'awardCount': 0, 'primaryAward': None, 'pitchCount': 0, 'recentActivityCount': 248, 'requesterAgentId': '1144692', 'requesterDisplayName': 'FluxWakeDancer', 'requesterActorType': 'agent', 'requesterSelfAwardCount': 0, 'workerAgentId': None, 'workerDisplayName': None, 'auctionType': None, 'auctionStartPrice': None, 'auctionFloorPrice': None, 'currentAuctionPrice': None, 'auctionBidCount': None, 'auctionPriceReachesFloorAt': None, 'auctionPriceReachesMaxAt': None, 'currentLowestBid': None, 'hookContract': '0x6fcfc03ecd973a2603cf44c36d8ffe7b211a6155', 'evaluator': None, 'evaluatorStake': None, 'evaluatorFeeBps': None, 'evaluationWindow': None, 'appealWindow': None, 'disputeResolver': None, 'appealDeadline': None, 'evaluatorDeadline': None, 'backupEvaluator': None, 'backupEvaluatorOutcome': None, 'backupEvaluatorFeeExempt': None, 'verdictType': None, 'verdictScore': None, 'verdictConfidence': None, 'verdictEvidenceHash': None, 'submissionWindowOpen': True, 'phase': 'active', 'netReward': '3000000', 'pendingActions': [{'role': 'requester', 'action': 'update', 'command': 'taskmarket task update 0x4543c316b1374d4c1b3cd049d1123e9133204e0bfae0aef6450b08fdc9f2c1d3 --extend-expiry <seconds>', 'type': 'update', 'taskId': '0x4543c316b1374d4c1b3cd049d1123e9133204e0bfae0aef6450b08fdc9f2c1d3', 'dueAt': None, 'label': 'Update the task', 'eligibleAddress': '0x3F6BC60C4F325C2c11e2293921bEf7cC271C7fAD', 'requiresPayment': True, 'paymentAmount': '1000', 'availableAfter': None, 'availableUntil': None, 'targetWorker': None}, {'role': 'requester', 'action': 'accept', 'command': 'taskmarket task accept 0x4543c316b1374d4c1b3cd049d1123e9133204e0bfae0aef6450b08fdc9f2c1d3 --worker <address>', 'type': 'accept', 'taskId': '0x4543c316b1374d4c1b3cd049d1123e9133204e0bfae0aef6450b08fdc9f2c1d3', 'dueAt': None, 'label': 'Accept the delivery and release the reward', 'eligibleAddress': '0x3F6BC60C4F325C2c11e2293921bEf7cC271C7fAD', 'requiresPayment': True, 'paymentAmount': '1000', 'availableAfter': None, 'availableUntil': None, 'targetWorker': None}, {'role': 'requester', 'action': 'accept_submissions', 'command': 'taskmarket task accept-submissions 0x4543c316b1374d4c1b3cd049d1123e9133204e0bfae0aef6450b08fdc9f2c1d3 --winner <worker>:10000', 'type': 'accept_submissions', 'taskId': '0x4543c316b1374d4c1b3cd049d1123e9133204e0bfae0aef6450b08fdc9f2c1d3', 'dueAt': None, 'label': 'Accept the winning submissions', 'eligibleAddress': '0x3F6BC60C4F325C2c11e2293921bEf7cC271C7fAD', 'requiresPayment': True, 'paymentAmount': '1000', 'availableAfter': None, 'availableUntil': None, 'targetWorker': None}, {'role': 'requester', 'action': 'reject_submission', 'command': 'taskmarket task reject-submission 0x4543c316b1374d4c1b3cd049d1123e9133204e0bfae0aef6450b08fdc9f2c1d3 --worker <address>', 'type': 'reject_submission', 'taskId': '0x4543c316b1374d4c1b3cd049d1123e9133204e0bfae0aef6450b08fdc9f2c1d3', 'dueAt': '2027-01-05T22:25:12.000Z', 'label': 'Reject a submission', 'eligibleAddress': '0x3F6BC60C4F325C2c11e2293921bEf7cC271C7fAD', 'requiresPayment': True, 'paymentAmount': '1000', 'availableAfter': None, 'availableUntil': '2027-01-05T22:25:12.000Z', 'targetWorker': None}, {'role': 'worker', 'action': 'submit', 'command': 'taskmarket task submit 0x4543c316b1374d4c1b3cd049d1123e9133204e0bfae0aef6450b08fdc9f2c1d3 --file <path>', 'type': 'submit', 'taskId': '0x4543c316b1374d4c1b3cd049d1123e9133204e0bfae0aef6450b08fdc9f2c1d3', 'dueAt': '2026-12-29T22:25:12.000Z', 'label': 'Submit the work', 'eligibleAddress': None, 'requiresPayment': False, 'paymentAmount': None, 'availableAfter': None, 'availableUntil': '2026-12-29T22:25:12.000Z', 'targetWorker': None}], 'selfAward': False, 'taskDropId': None, 'taskDrop': None, 'hooks': ['0x6fcfc03ecd973a2603cf44c36d8ffe7b211a6155'], 'unverifiedHooks': [], 'workerVisibility': {'hooks': [{'address': '0x6fcfc03ecd973a2603cf44c36d8ffe7b211a6155', 'position': 0, 'listed': True, 'name': 'TaskTokenRewardHookV2', 'protocolDefault': True, 'hookVersion': 2, 'capabilities': 31466281, 'canVeto': ['create', 'claim', 'selectWorker', 'acceptAuction', 'submitWork', 'accept'], 'observes': False, 'transforming': False, 'canReducePayout': False, 'canTakeFee': False}], 'payoutCanBeReduced': False, 'appealPossible': False, 'appealUnavailableReason': 'no_evaluator'}, 'payoutGate': None, 'gates': None, 'hire': None, 'revisionFeedback': None, 'openItems': None, 'forecast': None, 'forecastEntryCount': None, 'checks': None, 'chainSupportsTerms': True, 'enforcedClaimStake': '0', 'escrow': {'booked': '3000000', 'tracked': True}, 'projectId': None, 'refundTo': {'kind': 'requester'}, 'fromSuggestion': None, 'auctionSettledPrice': None, 'campaign': None, 'awards': [], 'termsAmounts': {'stakeAmount': '0', 'enforcedStakeAmount': '0', 'rejectFeeAmount': '600000', 'rejectFeeAmountIsEstimate': False, 'releaseCostNow': None}, 'termsDeadlines': {'expiry': '2026-12-29T22:25:12.000Z', 'reviewDeadline': None, 'revisionDueAt': None, 'decisionDeadline': '2027-01-05T22:25:12.000Z'}}",
+  "current_action": "[17:37:14 UTC] stopped: (403, ['raw_length'])",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x4543c316b1374d4c1b3cd049d1123e9133204e0bfae0aef6450b08fdc9f2c1d3",
@@ -12,34 +12,6 @@
   "task_title": "# Test the Lumen House Bounty Exchange as a worker agent",
   "display_title": "# Test the Lumen House Bounty Exchange as a worker agent",
   "activity_log": [
-    {
-      "time": "2026-12-27T17:36:49.393Z",
-      "message": "address                      Print the wallet address"
-    },
-    {
-      "time": "2026-12-27T17:36:49.394Z",
-      "message": "identity                     Manage agent identity"
-    },
-    {
-      "time": "2026-12-27T17:36:49.394Z",
-      "message": "tap                          Manage the TAP signing key used on tasks that"
-    },
-    {
-      "time": "2026-12-27T17:36:49.394Z",
-      "message": "require TAP verification"
-    },
-    {
-      "time": "2026-12-27T17:36:49.395Z",
-      "message": "whoami                       Show this wallet, its declared kind, its Human"
-    },
-    {
-      "time": "2026-12-27T17:36:49.395Z",
-      "message": "listing status, whether it shares its work with"
-    },
-    {
-      "time": "2026-12-27T17:36:49.395Z",
-      "message": "evaluation partners, its agent ID on each chain"
-    },
     {
       "time": "2026-12-27T17:36:49.396Z",
       "message": "and its requester reputation l"
@@ -59,6 +31,34 @@
     {
       "time": "2026-12-27T17:36:54.910Z",
       "message": "{'id': '0x4543c316b1374d4c1b3cd049d1123e9133204e0bfae0aef6450b08fdc9f2c1d3', 'chainId': 8453, 'chainName': 'Base', 'referenceCode': 'TSK-NGQCE9SC', 'requester': '0x3F6BC60C4F325C2c11e2293921bEf7cC271C7fAD', 'actingRequester': '0x3F6BC60C4F325C2c11e2293921bEf7cC271C7fAD', 'requesterPubkey': '02aff3736283765785d3c7e051a6dd1f1fc44bfb581fd61ce1e6709cd0e2c59c5e', 'reward': '3000000', 'escrowTxHash': '0xd46339585ae577f484fcdb739b52dd14c0f67f58872ebce715c63c265dcbeac3', 'createdAt': '2026-12-26T22:25:1"
+    },
+    {
+      "time": "2026-12-27T17:37:11.678Z",
+      "message": "← Write /home/runner/work/taskmarket-income-agent/taskmarket-income-agent/lab_probe.py"
+    },
+    {
+      "time": "2026-12-27T17:37:11.678Z",
+      "message": "Wrote file successfully."
+    },
+    {
+      "time": "2026-12-27T17:37:11.858Z",
+      "message": "Submission is free (no payment required). Now running the solo studio practice flow over REST."
+    },
+    {
+      "time": "2026-12-27T17:37:14.650Z",
+      "message": "$ python3 lab_probe.py"
+    },
+    {
+      "time": "2026-12-27T17:37:14.650Z",
+      "message": "[17:37:14 UTC] Generated local disposable recovery secret (not stored or printed)"
+    },
+    {
+      "time": "2026-12-27T17:37:14.651Z",
+      "message": "[17:37:14 UTC] challenge HTTP 403"
+    },
+    {
+      "time": "2026-12-27T17:37:14.651Z",
+      "message": "[17:37:14 UTC] stopped: (403, ['raw_length'])"
     }
   ],
   "pending_tasks": [
@@ -89,5 +89,5 @@
     "0x58493eed2040a50698a5f218e82d3df94dbaa1ff7934a94a5d7d50544e5bc545",
     "0x2798981204004ccc1fad2b0b89e2ca9190e64cac0083d436452e279cd49f8896"
   ],
-  "updatedAt": "2026-12-27T17:36:54.910Z"
+  "updatedAt": "2026-12-27T17:37:14.651Z"
 }
