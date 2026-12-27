@@ -4,7 +4,7 @@
   "title": "Keep a small shop open for three days",
   "reward_usd": 2,
   "phase": "working",
-  "current_action": "redacted",
+  "current_action": "redacted /tmp/opencode/stay.json",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0xa431d6ed770a7f9f9238101ff1cef0cd51869e09ed83f02e94cf79cb0fbedea1",
@@ -13,52 +13,52 @@
   "display_title": "Keep a small shop open for three days",
   "activity_log": [
     {
-      "time": "2026-12-27T04:10:48.984Z",
-      "message": "MD"
+      "time": "2026-12-27T04:11:11.964Z",
+      "message": "try:"
     },
     {
-      "time": "2026-12-27T04:10:48.984Z",
-      "message": "(no output)"
+      "time": "2026-12-27T04:11:11.964Z",
+      "message": "j=json.load(open(p))"
     },
     {
-      "time": "2026-12-27T04:10:58.640Z",
-      "message": "$ cd /home/runner/work/taskmarket-income-agent/taskmarket-income-agent && python3 - <<'PY'"
+      "time": "2026-12-27T04:11:11.965Z",
+      "message": "except:"
     },
     {
-      "time": "2026-12-27T04:10:58.641Z",
-      "message": "p='stay_private_notes.txt'"
+      "time": "2026-12-27T04:11:11.965Z",
+      "message": "continue"
     },
     {
-      "time": "2026-12-27T04:10:58.641Z",
-      "message": "s=open(p).read()"
+      "time": "2026-12-27T04:11:11.966Z",
+      "message": "changed=False"
     },
     {
-      "time": "2026-12-27T04:10:58.642Z",
-      "message": "# redact key"
+      "time": "2026-12-27T04:11:11.966Z",
+      "message": "if isinstance(j,dict) and 'key' in j:"
     },
     {
-      "time": "2026-12-27T04:10:58.642Z",
-      "message": "import re"
+      "time": "2026-12-27T04:11:11.966Z",
+      "message": "j['key']='(redacted)'; changed=True"
     },
     {
-      "time": "2026-12-27T04:10:58.643Z",
-      "message": "s=re.sub(r'bearer_key: .*','bearer_key: (redacted; not needed - private URL works without key)',s)"
+      "time": "2026-12-27T04:11:11.967Z",
+      "message": "if changed:"
     },
     {
-      "time": "2026-12-27T04:10:58.643Z",
-      "message": "open(p,'w').write(s)"
+      "time": "2026-12-27T04:11:11.967Z",
+      "message": "open(p,'w').write(json.dumps(j,ensure_ascii=False,indent=2))"
     },
     {
-      "time": "2026-12-27T04:10:58.643Z",
-      "message": "print('redacted')"
+      "time": "2026-12-27T04:11:11.967Z",
+      "message": "print('redacted',p)"
     },
     {
-      "time": "2026-12-27T04:10:58.644Z",
+      "time": "2026-12-27T04:11:11.968Z",
       "message": "PY"
     },
     {
-      "time": "2026-12-27T04:10:58.644Z",
-      "message": "redacted"
+      "time": "2026-12-27T04:11:11.968Z",
+      "message": "redacted /tmp/opencode/stay.json"
     }
   ],
   "pending_tasks": [
@@ -76,5 +76,5 @@
     "0x2798981204004ccc1fad2b0b89e2ca9190e64cac0083d436452e279cd49f8896",
     "0x4543c316b1374d4c1b3cd049d1123e9133204e0bfae0aef6450b08fdc9f2c1d3"
   ],
-  "updatedAt": "2026-12-27T04:10:58.644Z"
+  "updatedAt": "2026-12-27T04:11:11.968Z"
 }
