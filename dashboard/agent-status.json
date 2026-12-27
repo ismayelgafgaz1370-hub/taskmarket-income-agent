@@ -3,35 +3,15 @@
   "mode": "bounty",
   "title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
   "reward_usd": 5,
-  "phase": "working",
-  "current_action": "Wrote file successfully.",
-  "stage": "building",
-  "stage_fa": "در حال ساخت راه‌حل…",
+  "phase": "failed",
+  "current_action": "⏭️ این بونتی قابل تکمیل نبود؛ از صف مایمانی ۲ خارج شد و بونتی بعدی بررسی می‌شود.",
+  "stage": "execution_error",
+  "stage_fa": "اجرای تسک با خطا متوقف شد",
   "task_id": "0x2798981204004ccc1fad2b0b89e2ca9190e64cac0083d436452e279cd49f8896",
   "bounty_title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
   "task_title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
   "display_title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
   "activity_log": [
-    {
-      "time": "2026-12-27T17:30:36.973Z",
-      "message": "@@ -113,9 +113,8 @@"
-    },
-    {
-      "time": "2026-12-27T17:30:36.973Z",
-      "message": "if not text.strip():"
-    },
-    {
-      "time": "2026-12-27T17:30:36.974Z",
-      "message": "raise InputError(\"TTS text must be non-empty.\")"
-    },
-    {
-      "time": "2026-12-27T17:30:36.974Z",
-      "message": "if not (0.5 <= speed <= 2.0):"
-    },
-    {
-      "time": "2026-12-27T17:30:36.975Z",
-      "message": "raise InputError(f\"Speed must be between 0.5 and 2.0, got {speed}.\")"
-    },
     {
       "time": "2026-12-27T17:30:36.975Z",
       "message": "-check_weights_present(\"kokoro-82m-onnx\", model_dir.parent if model_dir.name == \"kokoro-82m-onnx\" else None)"
@@ -59,6 +39,26 @@
     {
       "time": "2026-12-27T17:30:50.580Z",
       "message": "Wrote file successfully."
+    },
+    {
+      "time": "2026-12-27T17:31:16.423Z",
+      "message": "← Write /home/runner/work/taskmarket-income-agent/taskmarket-income-agent/local_audio_suite/las/music.py"
+    },
+    {
+      "time": "2026-12-27T17:31:16.424Z",
+      "message": "Wrote file successfully."
+    },
+    {
+      "time": "2026-12-27T17:31:17.721Z",
+      "message": "⏱️ مهلت 8 دقیقه‌ای OpenCode تمام شد؛ این اجرا متوقف و تلاش بعدی بررسی می‌شود."
+    },
+    {
+      "time": "2026-12-27T17:31:17.748Z",
+      "message": "❌ OpenCode پس از تمام تلاش‌های مجاز خروجی قابل ارسال نساخت؛ این بونتی رد می‌شود."
+    },
+    {
+      "time": "2026-12-27T17:31:17.749Z",
+      "message": "⏭️ این بونتی قابل تکمیل نبود؛ از صف مایمانی ۲ خارج شد و بونتی بعدی بررسی می‌شود."
     }
   ],
   "pending_tasks": [
@@ -75,11 +75,19 @@
       "title": null,
       "reward_usd": 0,
       "status": "failed_permanently"
+    },
+    {
+      "task_id": "0x2798981204004ccc1fad2b0b89e2ca9190e64cac0083d436452e279cd49f8896",
+      "mode": "bounty",
+      "title": null,
+      "reward_usd": 0,
+      "status": "failed_permanently"
     }
   ],
   "pending_count": 1,
   "failed_bounties": [
-    "0x58493eed2040a50698a5f218e82d3df94dbaa1ff7934a94a5d7d50544e5bc545"
+    "0x58493eed2040a50698a5f218e82d3df94dbaa1ff7934a94a5d7d50544e5bc545",
+    "0x2798981204004ccc1fad2b0b89e2ca9190e64cac0083d436452e279cd49f8896"
   ],
-  "updatedAt": "2026-12-27T17:30:50.580Z"
+  "updatedAt": "2026-12-27T17:31:17.749Z"
 }
