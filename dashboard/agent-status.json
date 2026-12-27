@@ -4,7 +4,7 @@
   "title": "😂 Recreate Your Favorite Meme with Myceli",
   "reward_usd": 5,
   "phase": "working",
-  "current_action": "⏳ OpenCode در حال اجراست؛ 0 دقیقه از آخرین خروجی گذشته…",
+  "current_action": "ok",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x58493eed2040a50698a5f218e82d3df94dbaa1ff7934a94a5d7d50544e5bc545",
@@ -13,52 +13,52 @@
   "display_title": "😂 Recreate Your Favorite Meme with Myceli",
   "activity_log": [
     {
-      "time": "2026-12-27T17:02:18.106Z",
-      "message": "last-modified: Fri, 25 Dec 2026 17:08:20 GMT"
-    },
-    {
-      "time": "2026-12-27T17:02:34.115Z",
-      "message": "$ curl -sL \"https://www.myceliumfinance.com/brand/myceli_branding_guide.png\" -o /tmp/opencode/myceli_branding_guide.png && file /tmp/opencode/myceli_branding_guide.png && python3 -c \"from PIL import Image; im=Image.open('/tmp/opencode/myceli_branding_guide.png'); print(im.size, im.mode)\""
-    },
-    {
-      "time": "2026-12-27T17:02:34.121Z",
-      "message": "/tmp/opencode/myceli_branding_guide.png: PNG image data, 1536 x 1024, 8-bit/color RGB, non-interlaced"
-    },
-    {
-      "time": "2026-12-27T17:02:34.131Z",
-      "message": "(1536, 1024) RGB"
-    },
-    {
-      "time": "2026-12-27T17:02:48.867Z",
+      "time": "2026-12-27T17:03:03.829Z",
       "message": "$ python3 - <<'PY'"
     },
     {
-      "time": "2026-12-27T17:02:48.868Z",
+      "time": "2026-12-27T17:03:03.830Z",
       "message": "from PIL import Image"
     },
     {
-      "time": "2026-12-27T17:02:48.869Z",
+      "time": "2026-12-27T17:03:03.830Z",
       "message": "im = Image.open('/tmp/opencode/myceli_branding_guide.png')"
     },
     {
-      "time": "2026-12-27T17:02:48.869Z",
-      "message": "# crop some regions to understand"
+      "time": "2026-12-27T17:03:03.831Z",
+      "message": "w,h = im.size"
     },
     {
-      "time": "2026-12-27T17:02:48.870Z",
-      "message": "print(im.size)"
+      "time": "2026-12-27T17:03:03.831Z",
+      "message": "# crop a few areas to inspect"
     },
     {
-      "time": "2026-12-27T17:02:48.870Z",
+      "time": "2026-12-27T17:03:03.832Z",
+      "message": "# left side character"
+    },
+    {
+      "time": "2026-12-27T17:03:03.832Z",
+      "message": "im.crop((0,0,700,1024)).save('/tmp/opencode/guide_left.png')"
+    },
+    {
+      "time": "2026-12-27T17:03:03.833Z",
+      "message": "# right side"
+    },
+    {
+      "time": "2026-12-27T17:03:03.833Z",
+      "message": "im.crop((700,0,w,1024)).save('/tmp/opencode/guide_right.png')"
+    },
+    {
+      "time": "2026-12-27T17:03:03.834Z",
+      "message": "print('ok')"
+    },
+    {
+      "time": "2026-12-27T17:03:03.834Z",
       "message": "PY"
     },
     {
-      "time": "2026-12-27T17:02:48.871Z",
-      "message": "(1536, 1024)"
-    },
-    {
-      "time": "2026-12-27T17:02:50.883Z",
-      "message": "⏳ OpenCode در حال اجراست؛ 0 دقیقه از آخرین خروجی گذشته…"
+      "time": "2026-12-27T17:03:03.835Z",
+      "message": "ok"
     }
   ],
   "pending_tasks": [
@@ -72,5 +72,5 @@
   ],
   "pending_count": 1,
   "failed_bounties": [],
-  "updatedAt": "2026-12-27T17:02:50.883Z"
+  "updatedAt": "2026-12-27T17:03:03.835Z"
 }
