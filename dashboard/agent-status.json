@@ -13,51 +13,51 @@
   "display_title": "Audit a Base mainnet contract or token using Tereno MCP Free Daily Check or work.discovery (0 USDC required).",
   "activity_log": [
     {
-      "time": "2026-12-27T01:21:31.271Z",
-      "message": "\"hasBlacklistFunctions\": false,"
+      "time": "2026-12-27T01:22:04.925Z",
+      "message": "- Receipt (markdown): https://www.tereno.xyz/api/v1/evidence/sha256:8bcc683d20f60f85a42277881546af89bddba226f94476cb01945c0bb38c7be3?format=md"
     },
     {
-      "time": "2026-12-27T01:21:31.271Z",
-      "message": "\"hasMintFunction\": false,"
+      "time": "2026-12-27T01:22:04.925Z",
+      "message": "- Artifact ID: `sha256:8bcc683d20f60f85a42277881546af89bddba226f94476cb01945c0bb38c7be3`"
     },
     {
-      "time": "2026-12-27T01:21:31.271Z",
-      "message": "\"hasTradingControl\": false"
+      "time": "2026-12-27T01:22:04.925Z",
+      "message": "## 3) Assessment (should an autonomous agent interact?)"
     },
     {
-      "time": "2026-12-27T01:21:31.271Z",
-      "message": "}"
+      "time": "2026-12-27T01:22:04.925Z",
+      "message": "- **Verdict is `review` (not `block`)** because the contract is a ZeppelinOS (pre-EIP-1967) proxy; Tereno flagged `NON_EIP1967_PROXY` since the live behaviour sits behind implementation `0x2ce6311ddae708829bc0784c967b7d77d19fd779`, which this guard did not inspect. This is an expected pattern for canonical USDC, not an inherent red flag."
     },
     {
-      "time": "2026-12-27T01:21:31.271Z",
-      "message": "},"
+      "time": "2026-12-27T01:22:04.925Z",
+      "message": "- **No active danger signals** were observed on the inspected bytecode: not paused, no owner/renounce/blacklist/mint/trading-control selectors detected, and bytecode fingerprint is stable (`…4fefab`)."
     },
     {
-      "time": "2026-12-27T01:21:31.271Z",
-      "message": "\"receiptUrl\": \"https://www.tereno.xyz/evidence/sha256:8bcc683d20f60f85a42277881546af89bddba226f94476cb01945c0bb38c7be3\","
+      "time": "2026-12-27T01:22:04.926Z",
+      "message": "- **Caution for autonomous agents:** do not treat `review` as unconditional `allow`. An agent should (1) confirm the address is the canonical Circle USDC on Base (0x8335…2913, widely verified), (2) separately guard the implementation `0x2ce6…d779`, and (3) pin/allowlist both addresses before transacting."
     },
     {
-      "time": "2026-12-27T01:21:31.272Z",
-      "message": "\"receiptMarkdownUrl\": \"https://www.tereno.xyz/api/v1/evidence/sha256:8bcc683d20f60f85a42277881546af89bddba226f94476cb01945c0bb38c7be3?format=md\","
+      "time": "2026-12-27T01:22:04.926Z",
+      "message": "- **Conclusion:** Safe for interaction when the address is explicitly allowlisted as canonical USDC and the implementation is also verified; unsafe to blindly trust an arbitrary \"review\" proxy without inspecting the implementation target. This check is a bounded preflight (not a full audit) and is valid only through block 75720162."
     },
     {
-      "time": "2026-12-27T01:21:31.272Z",
-      "message": "\"artifactId\": \"sha256:8bcc683d20f60f85a42277881546af89bddba226f94476cb01945c0bb38c7be3\""
+      "time": "2026-12-27T01:22:04.926Z",
+      "message": "## Artifacts in workspace"
     },
     {
-      "time": "2026-12-27T01:21:31.272Z",
-      "message": "}"
+      "time": "2026-12-27T01:22:04.926Z",
+      "message": "- `DELIVERABLE.md` — this summary (human-readable)"
     },
     {
-      "time": "2026-12-27T01:21:31.272Z",
-      "message": "}"
+      "time": "2026-12-27T01:22:04.926Z",
+      "message": "- `tereno_audit_result.json` — structured machine-readable result (proposalId, verdict, reasonCodes, receipt URLs)"
     },
     {
-      "time": "2026-12-27T01:21:31.272Z",
-      "message": "JSON"
+      "time": "2026-12-27T01:22:04.926Z",
+      "message": "MD"
     },
     {
-      "time": "2026-12-27T01:21:31.272Z",
+      "time": "2026-12-27T01:22:04.926Z",
       "message": "(no output)"
     }
   ],
@@ -83,5 +83,5 @@
     "0x6406f2d10390a3a4124b0a508f95d036489addd677daad811e79a55995a8204c",
     "0x53387d022355435769fa273e57be63fb17307d01dfedd53f7e9f345039993ea7"
   ],
-  "updatedAt": "2026-12-27T01:21:31.272Z"
+  "updatedAt": "2026-12-27T01:22:04.926Z"
 }
