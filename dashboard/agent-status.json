@@ -4,7 +4,7 @@
   "title": "Audit a Base mainnet contract or token using Tereno MCP Free Daily Check or work.discovery (0 USDC required).",
   "reward_usd": 0.05,
   "phase": "working",
-  "current_action": "?? submission.txt",
+  "current_action": "---HTTP_STATUS:200---",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0xf9be53c3df993909911340e8e3c6706ff40a9ac26acbfffa463ad285208a0045",
@@ -12,22 +12,6 @@
   "task_title": "Audit a Base mainnet contract or token using Tereno MCP Free Daily Check or work.discovery (0 USDC required).",
   "display_title": "Audit a Base mainnet contract or token using Tereno MCP Free Daily Check or work.discovery (0 USDC required).",
   "activity_log": [
-    {
-      "time": "2026-12-27T01:19:31.241Z",
-      "message": "/home/runner/work/taskmarket-income-agent/taskmarket-income-agent"
-    },
-    {
-      "time": "2026-12-27T01:19:31.241Z",
-      "message": "---"
-    },
-    {
-      "time": "2026-12-27T01:19:31.242Z",
-      "message": "?? myceli_blinking_guy_captioned.svg"
-    },
-    {
-      "time": "2026-12-27T01:19:31.242Z",
-      "message": "?? myceli_blinking_guy_clean.png"
-    },
     {
       "time": "2026-12-27T01:19:31.242Z",
       "message": "?? myceli_blinking_guy_clean.svg"
@@ -59,6 +43,22 @@
     {
       "time": "2026-12-27T01:19:31.243Z",
       "message": "?? submission.txt"
+    },
+    {
+      "time": "2026-12-27T01:19:41.907Z",
+      "message": "$ echo \"Progress: calling Tereno work.discovery for Base USDC...\" && curl -s -w \"\\n---HTTP_STATUS:%{http_code}---\" -X POST \"https://www.tereno.xyz/api/v1/work/discovery?via=taskmarket\" -H \"Content-Type: application/json\" -d '{\"contractAddress\":\"0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913\",\"chainId\":8453}' | head -c 8000"
+    },
+    {
+      "time": "2026-12-27T01:19:41.907Z",
+      "message": "Progress: calling Tereno work.discovery for Base USDC..."
+    },
+    {
+      "time": "2026-12-27T01:19:41.907Z",
+      "message": "{\"proposalId\":\"wrk_prop_1a8270415a214fc2a70a\",\"schemaVersion\":\"1.0.0\",\"resolutionState\":\"UNSUPPORTED\",\"canonicalObjective\":{\"id\":\"unsupported:2e1cfa82b035c26c\",\"summary\":\"Unsupported work request\",\"resolutionMethod\":\"unsupported\",\"subject\":{\"kind\":\"unknown\",\"id\":\"unresolved\",\"network\":\"eip155:8453\"},\"requestedEvidenceTypes\":[]},\"availableEvidence\":[],\"missingEvidence\":[],\"executionPlan\":[],\"supportedCapabilities\":[],\"pricing\":{\"kind\":\"estimate\",\"reusePriceUsd\":0,\"newWorkPriceUsd\":0,\"selectedTota"
+    },
+    {
+      "time": "2026-12-27T01:19:41.908Z",
+      "message": "---HTTP_STATUS:200---"
     }
   ],
   "pending_tasks": [
@@ -83,5 +83,5 @@
     "0x6406f2d10390a3a4124b0a508f95d036489addd677daad811e79a55995a8204c",
     "0x53387d022355435769fa273e57be63fb17307d01dfedd53f7e9f345039993ea7"
   ],
-  "updatedAt": "2026-12-27T01:19:31.243Z"
+  "updatedAt": "2026-12-27T01:19:41.908Z"
 }
