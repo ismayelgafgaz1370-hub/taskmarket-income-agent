@@ -4,7 +4,7 @@
   "title": "Keep a small shop open for three days",
   "reward_usd": 2,
   "phase": "working",
-  "current_action": "{\"ok\":true,\"data\":{\"taskId\":\"0xa431d6ed770a7f9f9238101ff1cef0cd51869e09ed83f02e94cf79cb0fbedea1\",\"dryRun\":true,\"checks\":null,\"submissionFee\":{\"charged\":false,\"amount\":\"0\"},\"artifacts\":[{\"kind\":\"web_link\",\"role\":\"final\",\"details\":{\"url\":\"https://runbynobody.com/stay/1168\",\"host\":\"runbynobody.com\",\"captures\":[\"16c2d9afac79b19dea155e54824421c4e035f75db27df693746b283f98c5c7c1\"]},\"summary\":\"web link runbynobody.com/stay/1168, 1 capture (worker)\",\"binding\":\"web_link:final:0x4e81ba27b0711ee67dd1b9b6ecd0f8d876a409af16adb3fd2a5a2df1b4044f9f\"}],\"captures\":[{\"path\":\"stay_page_day1.png\",\"fileName\":\"stay_page_day1.png\",\"mimeType\":\"image/png\",\"sha256Hash\":\"16c2d9afac79b19dea155e54824421c4e035f75db27df693746b283f98c5c7c1\"}],\"note\":\"This task publishes no checks\"}}",
+  "current_action": "{\"ok\":true,\"data\":{\"taskId\":\"0xa431d6ed770a7f9f9238101ff1cef0cd51869e09ed83f02e94cf79cb0fbedea1\",\"dryRun\":true,\"checks\":null,\"submissionFee\":{\"charged\":false,\"amount\":\"0\"},\"note\":\"This task publishes no checks\"}}",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0xa431d6ed770a7f9f9238101ff1cef0cd51869e09ed83f02e94cf79cb0fbedea1",
@@ -12,14 +12,6 @@
   "task_title": "Keep a small shop open for three days",
   "display_title": "Keep a small shop open for three days",
   "activity_log": [
-    {
-      "time": "2026-12-27T19:06:54.544Z",
-      "message": "[4270:4270:1227/190653.204414:ERROR:dbus/object_proxy.cc:572] Failed to call method: org.freedesktop.DBus.Properties.GetAll: object_path= /org/freedesktop/UPower/devices/DisplayDevice: org.freedesktop.DBus.Error.ServiceUnknown: The name org.freedesktop.UPower was not provided by any .service files"
-    },
-    {
-      "time": "2026-12-27T19:06:54.544Z",
-      "message": "[4270:4270:1227/190653.279359:ERROR:dbus/object_proxy.cc:572] Failed to call method: org.freedesktop.DBus.NameHasOwner: object_path= /org/freedesktop/DBus: unknown error type:"
-    },
     {
       "time": "2026-12-27T19:06:54.544Z",
       "message": "[4270:4285:1227/190653.279422:ERROR:dbus/bus.cc:405] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are \"tcp\" and on UNIX \"unix\")"
@@ -59,6 +51,14 @@
     {
       "time": "2026-12-27T19:07:06.875Z",
       "message": "{\"ok\":true,\"data\":{\"taskId\":\"0xa431d6ed770a7f9f9238101ff1cef0cd51869e09ed83f02e94cf79cb0fbedea1\",\"dryRun\":true,\"checks\":null,\"submissionFee\":{\"charged\":false,\"amount\":\"0\"},\"artifacts\":[{\"kind\":\"web_link\",\"role\":\"final\",\"details\":{\"url\":\"https://runbynobody.com/stay/1168\",\"host\":\"runbynobody.com\",\"captures\":[\"16c2d9afac79b19dea155e54824421c4e035f75db27df693746b283f98c5c7c1\"]},\"summary\":\"web link runbynobody.com/stay/1168, 1 capture (worker)\",\"binding\":\"web_link:final:0x4e81ba27b0711ee67dd1b9b6ecd"
+    },
+    {
+      "time": "2026-12-27T19:07:12.526Z",
+      "message": "$ taskmarket task submit 0xa431d6ed770a7f9f9238101ff1cef0cd51869e09ed83f02e94cf79cb0fbedea1 --file stay_guest_book.txt --role final --dry-run 2>&1 | tail -20"
+    },
+    {
+      "time": "2026-12-27T19:07:12.530Z",
+      "message": "{\"ok\":true,\"data\":{\"taskId\":\"0xa431d6ed770a7f9f9238101ff1cef0cd51869e09ed83f02e94cf79cb0fbedea1\",\"dryRun\":true,\"checks\":null,\"submissionFee\":{\"charged\":false,\"amount\":\"0\"},\"note\":\"This task publishes no checks\"}}"
     }
   ],
   "pending_tasks": [
@@ -97,5 +97,5 @@
     "0x2798981204004ccc1fad2b0b89e2ca9190e64cac0083d436452e279cd49f8896",
     "0x4543c316b1374d4c1b3cd049d1123e9133204e0bfae0aef6450b08fdc9f2c1d3"
   ],
-  "updatedAt": "2026-12-27T19:07:06.875Z"
+  "updatedAt": "2026-12-27T19:07:12.530Z"
 }
