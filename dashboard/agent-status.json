@@ -13,14 +13,6 @@
   "display_title": "Keep a small shop open for three days",
   "activity_log": [
     {
-      "time": "2026-12-27T19:06:49.397Z",
-      "message": "/usr/bin/chromium-browser"
-    },
-    {
-      "time": "2026-12-27T19:06:49.397Z",
-      "message": "/usr/bin/google-chrome"
-    },
-    {
       "time": "2026-12-27T19:06:51.721Z",
       "message": "⏳ OpenCode در حال اجراست؛ 0 دقیقه از آخرین خروجی گذشته…"
     },
@@ -58,6 +50,14 @@
     },
     {
       "time": "2026-12-27T19:06:58.718Z",
+      "message": "Wrote file successfully."
+    },
+    {
+      "time": "2026-12-27T19:07:01.980Z",
+      "message": "← Write /home/runner/work/taskmarket-income-agent/taskmarket-income-agent/stay_notes.txt"
+    },
+    {
+      "time": "2026-12-27T19:07:01.980Z",
       "message": "Wrote file successfully."
     }
   ],
@@ -97,5 +97,5 @@
     "0x2798981204004ccc1fad2b0b89e2ca9190e64cac0083d436452e279cd49f8896",
     "0x4543c316b1374d4c1b3cd049d1123e9133204e0bfae0aef6450b08fdc9f2c1d3"
   ],
-  "updatedAt": "2026-12-27T19:06:58.718Z"
+  "updatedAt": "2026-12-27T19:07:01.980Z"
 }
