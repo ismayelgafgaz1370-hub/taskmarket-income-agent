@@ -4,7 +4,7 @@
   "title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
   "reward_usd": 5,
   "phase": "working",
-  "current_action": "['ava', 'leo', 'nora', 'max', 'ivy']",
+  "current_action": "pipeline=\"music\",",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x2798981204004ccc1fad2b0b89e2ca9190e64cac0083d436452e279cd49f8896",
@@ -13,52 +13,52 @@
   "display_title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
   "activity_log": [
     {
-      "time": "2026-12-27T09:48:39.615Z",
-      "message": "m=json.load(open(\"samples/output/manifest.json\"))"
+      "time": "2026-12-27T09:48:49.686Z",
+      "message": "+++ /home/runner/work/taskmarket-income-agent/taskmarket-income-agent/audio-suite/local_audio_suite/models.py"
     },
     {
-      "time": "2026-12-27T09:48:39.616Z",
-      "message": "for i in m[\"items\"]:"
+      "time": "2026-12-27T09:48:49.686Z",
+      "message": "@@ -80,9 +80,9 @@"
     },
     {
-      "time": "2026-12-27T09:48:39.616Z",
-      "message": "print(f\"{i['id']:24s} {i['pipeline']:5s} {i['model']['model']:20s} dur={i['duration_seconds']:.3f}s gen={i['generation_seconds']:.3f}s rtf={i['realtime_factor']:.3f} sec_per_min={i['generation_seconds']/i['duration_seconds']*60:.1f}\")"
+      "time": "2026-12-27T09:48:49.686Z",
+      "message": "size_mb=43.0,"
     },
     {
-      "time": "2026-12-27T09:48:39.616Z",
-      "message": "PY"
+      "time": "2026-12-27T09:48:49.686Z",
+      "message": "bundled=False,"
     },
     {
-      "time": "2026-12-27T09:48:39.616Z",
-      "message": "voiceover_ivy            tts   optimai-voice-edge   dur=6.281s gen=1.312s rtf=0.209 sec_per_min=12.5"
+      "time": "2026-12-27T09:48:49.686Z",
+      "message": "requires=(\"numpy\", \"onnxruntime\"),"
     },
     {
-      "time": "2026-12-27T09:48:39.616Z",
-      "message": "music_lofi_loop          music local-loop-v1        dur=20.000s gen=1.316s rtf=0.066 sec_per_min=3.9"
+      "time": "2026-12-27T09:48:49.687Z",
+      "message": "files=(\"text.onnx\", \"flow.onnx\", \"sound.onnx\", \"voice.json\", \"cmudict.dict\"),"
     },
     {
-      "time": "2026-12-27T09:48:39.617Z",
-      "message": "music_lofi_loop_mp3      music local-loop-v1        dur=20.000s gen=1.306s rtf=0.065 sec_per_min=3.9"
+      "time": "2026-12-27T09:48:49.687Z",
+      "message": "-    description=\"43 MB CPU ONNX TTS with four invented English voices; no voice cloning.\","
     },
     {
-      "time": "2026-12-27T09:48:39.617Z",
-      "message": "sfx_wooden_door          sfx   optimai-sound-edge   dur=3.500s gen=1.882s rtf=0.538 sec_per_min=32.3"
+      "time": "2026-12-27T09:48:49.687Z",
+      "message": "+    description=\"43 MB CPU ONNX TTS with five invented English voices; no voice cloning.\","
     },
     {
-      "time": "2026-12-27T09:48:39.617Z",
-      "message": "sfx_gravel_footsteps     sfx   optimai-sound-edge   dur=3.000s gen=0.939s rtf=0.313 sec_per_min=18.8"
+      "time": "2026-12-27T09:48:49.687Z",
+      "message": "),"
     },
     {
-      "time": "2026-12-27T09:48:39.617Z",
-      "message": "sfx_keyboard_typing      sfx   optimai-sound-edge   dur=2.500s gen=0.864s rtf=0.346 sec_per_min=20.7"
+      "time": "2026-12-27T09:48:49.687Z",
+      "message": "\"mock-music\": ModelSpec("
     },
     {
-      "time": "2026-12-27T09:48:45.359Z",
-      "message": "$ python3 -c \"import json;print(json.load(open('audio-suite/.cache/models/optimai-voice-edge/voice.json'))['voices'])\""
+      "time": "2026-12-27T09:48:49.687Z",
+      "message": "id=\"mock-music\","
     },
     {
-      "time": "2026-12-27T09:48:45.359Z",
-      "message": "['ava', 'leo', 'nora', 'max', 'ivy']"
+      "time": "2026-12-27T09:48:49.688Z",
+      "message": "pipeline=\"music\","
     }
   ],
   "pending_tasks": [
@@ -74,5 +74,5 @@
   "failed_bounties": [
     "0x58493eed2040a50698a5f218e82d3df94dbaa1ff7934a94a5d7d50544e5bc545"
   ],
-  "updatedAt": "2026-12-27T09:48:45.359Z"
+  "updatedAt": "2026-12-27T09:48:49.688Z"
 }
