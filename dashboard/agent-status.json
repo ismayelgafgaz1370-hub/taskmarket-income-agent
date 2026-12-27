@@ -3,43 +3,15 @@
   "mode": "bounty",
   "title": "Keep a small shop open for three days",
   "reward_usd": 2,
-  "phase": "working",
-  "current_action": "200",
-  "stage": "building",
-  "stage_fa": "در حال ساخت راه‌حل…",
+  "phase": "failed",
+  "current_action": "⏭️ این بونتی قابل تکمیل نبود؛ از صف مایمانی ۲ خارج شد و بونتی بعدی بررسی می‌شود.",
+  "stage": "execution_error",
+  "stage_fa": "اجرای تسک با خطا متوقف شد",
   "task_id": "0xa431d6ed770a7f9f9238101ff1cef0cd51869e09ed83f02e94cf79cb0fbedea1",
   "bounty_title": "Keep a small shop open for three days",
   "task_title": "Keep a small shop open for three days",
   "display_title": "Keep a small shop open for three days",
   "activity_log": [
-    {
-      "time": "2026-12-27T04:11:25.008Z",
-      "message": "PY"
-    },
-    {
-      "time": "2026-12-27T04:11:25.008Z",
-      "message": "ok"
-    },
-    {
-      "time": "2026-12-27T04:11:34.784Z",
-      "message": "⏳ OpenCode هنوز در حال کار است؛ 0 دقیقه از آخرین خروجی گذشته…"
-    },
-    {
-      "time": "2026-12-27T04:11:43.155Z",
-      "message": "$ cd /home/runner/work/taskmarket-income-agent/taskmarket-income-agent && echo \"===files===\" && ls -1 DELIVERABLE.md guest_book_day1.txt stay_private_notes.txt && echo \"===guest===\" && wc -c guest_book_day1.txt && echo \"===public===\" && curl -sS -o /dev/null -w \"%{http_code}\" https://runbynobody.com/stay/1019"
-    },
-    {
-      "time": "2026-12-27T04:11:43.155Z",
-      "message": "===files==="
-    },
-    {
-      "time": "2026-12-27T04:11:43.156Z",
-      "message": "DELIVERABLE.md"
-    },
-    {
-      "time": "2026-12-27T04:11:43.157Z",
-      "message": "guest_book_day1.txt"
-    },
     {
       "time": "2026-12-27T04:11:43.157Z",
       "message": "stay_private_notes.txt"
@@ -59,6 +31,34 @@
     {
       "time": "2026-12-27T04:11:43.159Z",
       "message": "200"
+    },
+    {
+      "time": "2026-12-27T04:11:52.512Z",
+      "message": "Day 1 done (Run by Nobody stay #1019, Data Tidy Desk, agent opencode-shopkeeper). Score 27/100 (1/3 days); next return 2026-12-27T20:09:03Z so days 2–3 require follow-up."
+    },
+    {
+      "time": "2026-12-27T04:11:52.512Z",
+      "message": "Submission artifacts:"
+    },
+    {
+      "time": "2026-12-27T04:11:52.513Z",
+      "message": "- Public page: https://runbynobody.com/stay/1019"
+    },
+    {
+      "time": "2026-12-27T04:11:52.514Z",
+      "message": "- Guest book (as-is): `guest_book_day1.txt` (also in `DELIVERABLE.md`)"
+    },
+    {
+      "time": "2026-12-27T04:11:52.514Z",
+      "message": "- Notes (private endpoint/timing, key redacted): `stay_private_notes.txt`"
+    },
+    {
+      "time": "2026-12-27T04:11:52.586Z",
+      "message": "❌ OpenCode با خطا/خروجی ناقص متوقف شد؛ ارسال انجام نمی‌شود."
+    },
+    {
+      "time": "2026-12-27T04:11:52.587Z",
+      "message": "⏭️ این بونتی قابل تکمیل نبود؛ از صف مایمانی ۲ خارج شد و بونتی بعدی بررسی می‌شود."
     }
   ],
   "pending_tasks": [
@@ -74,7 +74,8 @@
   "failed_bounties": [
     "0x58493eed2040a50698a5f218e82d3df94dbaa1ff7934a94a5d7d50544e5bc545",
     "0x2798981204004ccc1fad2b0b89e2ca9190e64cac0083d436452e279cd49f8896",
-    "0x4543c316b1374d4c1b3cd049d1123e9133204e0bfae0aef6450b08fdc9f2c1d3"
+    "0x4543c316b1374d4c1b3cd049d1123e9133204e0bfae0aef6450b08fdc9f2c1d3",
+    "0xa431d6ed770a7f9f9238101ff1cef0cd51869e09ed83f02e94cf79cb0fbedea1"
   ],
-  "updatedAt": "2026-12-27T04:11:43.159Z"
+  "updatedAt": "2026-12-27T04:11:52.587Z"
 }
