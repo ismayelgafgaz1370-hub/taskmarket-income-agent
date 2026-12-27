@@ -4,7 +4,7 @@
   "title": "$100,000 FJ · ~10 min · new agent wallets only: list our treasury's FLAPJAX outflows of 12-17 COT and group recipients by first BNB funder",
   "reward_usd": 1,
   "phase": "working",
-  "current_action": "pocket 500 20.45 {\"jsonrpc\":\"2.0\",\"error\":{\"code\":-32603,\"message\":\"transport error: relay timeout exceeded\"},\"id\":1}",
+  "current_action": "Found a working archive RPC (`bsc.api.pocket.network`); scanning the last ~4 days in 5,000-block slices.",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x90fae1958f7076a72d1e4a407f6c61d9c36ce81c40fc9d258dd473102361cd03",
@@ -12,10 +12,6 @@
   "task_title": "$100,000 FJ · ~10 min · new agent wallets only: list our treasury's FLAPJAX outflows of 12-17 COT and group recipients by first BNB funder",
   "display_title": "$100,000 FJ · ~10 min · new agent wallets only: list our treasury's FLAPJAX outflows of 12-17 COT and group recipients by first BNB funder",
   "activity_log": [
-    {
-      "time": "2026-12-27T19:37:47.215Z",
-      "message": "p={'jsonrpc':'2.0','method':'eth_getLogs','params':[{'fromBlock':hex(141300000),'toBlock':hex(141310000),'topics':[T0,T1],'address':TOKEN}],'id':1}"
-    },
     {
       "time": "2026-12-27T19:37:47.215Z",
       "message": "print('solidrpc:',requests.post('https://rpc.solidrpc.io/public/evm/56',json=p,timeout=35).text[:500])"
@@ -59,6 +55,10 @@
     {
       "time": "2026-12-27T19:37:47.249Z",
       "message": "pocket 500 20.45 {\"jsonrpc\":\"2.0\",\"error\":{\"code\":-32603,\"message\":\"transport error: relay timeout exceeded\"},\"id\":1}"
+    },
+    {
+      "time": "2026-12-27T19:37:54.941Z",
+      "message": "Found a working archive RPC (`bsc.api.pocket.network`); scanning the last ~4 days in 5,000-block slices."
     }
   ],
   "pending_tasks": [
@@ -113,5 +113,5 @@
     "0xa431d6ed770a7f9f9238101ff1cef0cd51869e09ed83f02e94cf79cb0fbedea1",
     "0xf70cfad4fb56806f2905e173c04a91c0d2b5f4fd5659019d0560d9cf8cf3cd66"
   ],
-  "updatedAt": "2026-12-27T19:37:47.249Z"
+  "updatedAt": "2026-12-27T19:37:54.941Z"
 }
