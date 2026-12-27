@@ -97,6 +97,12 @@ function taskTitle(task) {
   return title || null;
 }
 
+function isTransientError(error) {
+  const detail = [error?.message, error?.stdout, error?.stderr, error?.payload?.error]
+    .filter(Boolean).join(" ");
+  return /(?:\\b429\\b|TOO_MANY_REQUESTS|rate.?limit|ECONNRESET|ETIMEDOUT|EAI_AGAIN|temporarily unavailable)/i.test(detail);
+}
+
 function cli(args) {
   let out = "";
   for (let attempt = 0; attempt < 3; attempt++) {
@@ -571,6 +577,10 @@ async function workClaim(task, pending) {
     if (claimed) {
       try { cli(["task", "release", task.id]); } catch {}
     }
+    if (isTransientError(e)) {
+      reportActivity("⚠️ خطای موقت شبکه/Taskmarket هنگام Claim؛ این تسک در چرخه بعد دوباره بررسی می‌شود.", { taskId: task.id, mode: "claim", title: taskTitle(task), reward_usd: taskReward(task), phase: "scanning" });
+      return false;
+    }
     persistFailedBounty(task.id);
     saveState({ phase: "failed", taskId: task.id, mode: "claim", title: taskTitle(task), reward_usd: taskReward(task), note: "Claim به‌علت خطای اجرایی ناموفق شد؛ تسک کنار گذاشته شد." });
     return false;
@@ -607,6 +617,11 @@ async function workBounty(task, pending) {
     return true;
   } catch (e) {
     console.error("Bounty worker error:", e?.message || e);
+    if (isTransientError(e)) {
+      saveState({ phase: "scanning", taskId: task.id, mode: "bounty", title: taskTitle(task), reward_usd: taskReward(task), note: "خطای موقت شبکه/Taskmarket؛ این بونتی حذف نشده و در چرخه بعد دوباره بررسی می‌شود." });
+      reportActivity("⚠️ خطای موقت شبکه/Taskmarket؛ بونتی برای تلاش دوباره حفظ شد.", { taskId: task.id, mode: "bounty", title: taskTitle(task), reward_usd: taskReward(task), phase: "scanning" });
+      return false;
+    }
     persistFailedBounty(task.id);
     saveState({ phase: "failed", taskId: task.id, mode: "bounty", title: taskTitle(task), reward_usd: taskReward(task), note: "بونتی به‌علت خطای اجرایی/timeout متوقف شد؛ از این بونتی رد شد و بونتی بعدی بررسی می‌شود." });
     reportActivity("⏭️ خطای اجرایی یا timeout؛ این بونتی علامت‌گذاری شد و بونتی بعدی بررسی می‌شود.", { taskId: task.id, mode: "bounty", title: taskTitle(task), reward_usd: taskReward(task), phase: "failed" });
