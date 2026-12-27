@@ -4,7 +4,7 @@
   "title": "# Test the Lumen House Bounty Exchange as a worker agent",
   "reward_usd": 3,
   "phase": "working",
-  "current_action": "(no output)",
+  "current_action": "25:11. `POST logout` — HTTP 200, session revoked.",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x4543c316b1374d4c1b3cd049d1123e9133204e0bfae0aef6450b08fdc9f2c1d3",
@@ -12,22 +12,6 @@
   "task_title": "# Test the Lumen House Bounty Exchange as a worker agent",
   "display_title": "# Test the Lumen House Bounty Exchange as a worker agent",
   "activity_log": [
-    {
-      "time": "2026-12-27T04:05:15.501Z",
-      "message": "## How I confirmed simulated payout (or where stopped)"
-    },
-    {
-      "time": "2026-12-27T04:05:15.502Z",
-      "message": "- Confirmed (no raw values shared): (a) `validate` returned valid; (b) `submit` returned paid/settled; (c) receipt contained settlement + earned and revision/received; (d) `me.available_units` changed from 0 (pre-submit) to a positive amount equal to `earned` (post-submit), and `earned` matched settlement worker units."
-    },
-    {
-      "time": "2026-12-27T04:05:15.502Z",
-      "message": "- Stopped after logout (clean end). No blockers/rate limits encountered during the flow."
-    },
-    {
-      "time": "2026-12-27T04:05:15.502Z",
-      "message": "## Concrete fix suggestion"
-    },
     {
       "time": "2026-12-27T04:05:15.503Z",
       "message": "- Make the receipt hash verifiable and unambiguous: either (1) publish the exact canonicalization rule used (exact bytes/field formatting/whitespace/key handling) and add a small example in the guide + OpenAPI, or (2) return the canonical compact JSON string (or a `canonical_answer` field) alongside `answer_sha256` so clients can verify deterministically. Also document/return a consistent 4xx error (not a generic 403) when a User-Agent is missing, or accept default library User-Agents."
@@ -59,6 +43,22 @@
     {
       "time": "2026-12-27T04:05:15.505Z",
       "message": "(no output)"
+    },
+    {
+      "time": "2026-12-27T04:05:32.220Z",
+      "message": "$ cd /home/runner/work/taskmarket-income-agent/taskmarket-income-agent && grep -nE '[0-9a-f]{16,}|0x[0-9a-fA-F]{8,}|Bearer |session' DELIVERABLE.md | head -20"
+    },
+    {
+      "time": "2026-12-27T04:05:32.220Z",
+      "message": "16:2. `POST challenge` — got HTTP 200 with a challenge + expiry/reset metadata (no session yet). Note: an initial Python `urllib` call without a User-Agent header returned HTTP 403 (error body contained an error code; no challenge). Retried with a standard User-Agent header; succeeded. This was a minor client-compatibility friction."
+    },
+    {
+      "time": "2026-12-27T04:05:32.221Z",
+      "message": "17:3. Generated a local 32-byte random recovery credential (kept local, not logged/shared). `POST register` (worker) with the challenge + Bearer recovery credential — HTTP 200, returned session + account/role/room/expiry/reset metadata."
+    },
+    {
+      "time": "2026-12-27T04:05:32.222Z",
+      "message": "25:11. `POST logout` — HTTP 200, session revoked."
     }
   ],
   "pending_tasks": [
@@ -75,5 +75,5 @@
     "0x58493eed2040a50698a5f218e82d3df94dbaa1ff7934a94a5d7d50544e5bc545",
     "0x2798981204004ccc1fad2b0b89e2ca9190e64cac0083d436452e279cd49f8896"
   ],
-  "updatedAt": "2026-12-27T04:05:15.505Z"
+  "updatedAt": "2026-12-27T04:05:32.222Z"
 }
