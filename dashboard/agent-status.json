@@ -13,51 +13,51 @@
   "display_title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
   "activity_log": [
     {
-      "time": "2026-12-27T03:39:01.489Z",
-      "message": "\"mock-sfx\": MockSFX,"
+      "time": "2026-12-27T03:39:25.412Z",
+      "message": "return audio.astype(np.float32)"
     },
     {
-      "time": "2026-12-27T03:39:01.490Z",
-      "message": "}"
+      "time": "2026-12-27T03:39:25.413Z",
+      "message": "def _resample(audio: np.ndarray, orig_sr: int, target_sr: int) -> np.ndarray:"
     },
     {
-      "time": "2026-12-27T03:39:01.490Z",
-      "message": "def get_model(name: str):"
+      "time": "2026-12-27T03:39:25.413Z",
+      "message": "if orig_sr == target_sr:"
     },
     {
-      "time": "2026-12-27T03:39:01.490Z",
-      "message": "try:"
+      "time": "2026-12-27T03:39:25.413Z",
+      "message": "return audio"
     },
     {
-      "time": "2026-12-27T03:39:01.491Z",
-      "message": "cls = MODEL_REGISTRY[name]"
+      "time": "2026-12-27T03:39:25.414Z",
+      "message": "# simple linear resample to avoid extra deps"
     },
     {
-      "time": "2026-12-27T03:39:01.491Z",
-      "message": "except KeyError as e:"
+      "time": "2026-12-27T03:39:25.414Z",
+      "message": "duration = len(audio) / orig_sr"
     },
     {
-      "time": "2026-12-27T03:39:01.491Z",
-      "message": "available = \", \".join(sorted(MODEL_REGISTRY))"
+      "time": "2026-12-27T03:39:25.415Z",
+      "message": "n = int(duration * target_sr)"
     },
     {
-      "time": "2026-12-27T03:39:01.492Z",
-      "message": "raise ValueError(f\"Unknown model '{name}'. Available: {available}\") from e"
+      "time": "2026-12-27T03:39:25.415Z",
+      "message": "x_old = np.linspace(0, duration, len(audio), endpoint=False)"
     },
     {
-      "time": "2026-12-27T03:39:01.492Z",
-      "message": "return cls()"
+      "time": "2026-12-27T03:39:25.415Z",
+      "message": "x_new = np.linspace(0, duration, n, endpoint=False)"
     },
     {
-      "time": "2026-12-27T03:39:01.493Z",
-      "message": "__all__ = [\"MockTTS\", \"SileroTTS\", \"MockMusic\", \"MockSFX\", \"MODEL_REGISTRY\", \"get_model\"]"
+      "time": "2026-12-27T03:39:25.416Z",
+      "message": "return np.interp(x_new, x_old, audio).astype(np.float32)"
     },
     {
-      "time": "2026-12-27T03:39:01.493Z",
+      "time": "2026-12-27T03:39:25.416Z",
       "message": "PY"
     },
     {
-      "time": "2026-12-27T03:39:01.493Z",
+      "time": "2026-12-27T03:39:25.417Z",
       "message": "(no output)"
     }
   ],
@@ -74,5 +74,5 @@
   "failed_bounties": [
     "0x58493eed2040a50698a5f218e82d3df94dbaa1ff7934a94a5d7d50544e5bc545"
   ],
-  "updatedAt": "2026-12-27T03:39:01.493Z"
+  "updatedAt": "2026-12-27T03:39:25.417Z"
 }
