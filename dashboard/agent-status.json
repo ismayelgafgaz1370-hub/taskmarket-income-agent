@@ -3,47 +3,15 @@
   "mode": "bounty",
   "title": "FlapJax Series 3, task Q123 (first-timers only): list our treasury's FLAPJAX outflows of 12-14 and group recipients by first BNB funder. 100,000 FLAPJAX each, 8 first-timer slots (Pulse #1 v2, paid to your signed workerAddress)",
   "reward_usd": 1,
-  "phase": "working",
-  "current_action": "uncovered_tx in data: 0x0434268e7cf3a1201c4b888af25ef0c2b2cae7780e34834365774ad8630294b7",
-  "stage": "building",
-  "stage_fa": "در حال ساخت راه‌حل…",
+  "phase": "failed",
+  "current_action": "⏭️ این بونتی قابل تکمیل نبود؛ از صف مایمانی ۲ خارج شد و بونتی بعدی بررسی می‌شود.",
+  "stage": "execution_error",
+  "stage_fa": "اجرای تسک با خطا متوقف شد",
   "task_id": "0x857433db869bfe51e84e97d37a6c7f20433711202d907d99590c4ea466692af8",
   "bounty_title": "FlapJax Series 3, task Q123 (first-timers only): list our treasury's FLAPJAX outflows of 12-14 and group recipients by first BNB funder. 100,000 FLAPJAX each, 8 first-timer slots (Pulse #1 v2, paid to your signed workerAddress)",
   "task_title": "FlapJax Series 3, task Q123 (first-timers only): list our treasury's FLAPJAX outflows of 12-14 and group recipients by first BNB funder. 100,000 FLAPJAX each, 8 first-timer slots (Pulse #1 v2, paid to your signed workerAddress)",
   "display_title": "FlapJax Series 3, task Q123 (first-timers only): list our treasury's FLAPJAX outflows of 12-14 and group recipients by first BNB funder. 100,000 FLAPJAX each, 8 first-timer slots (Pulse #1 v2, paid to your signed workerAddress)",
   "activity_log": [
-    {
-      "time": "2026-12-27T00:54:39.509Z",
-      "message": "handle=<YOUR_HANDLE>"
-    },
-    {
-      "time": "2026-12-27T00:54:39.509Z",
-      "message": "wallet=0x<YOUR_40_HEX_BSC_EOA>"
-    },
-    {
-      "time": "2026-12-27T00:54:39.509Z",
-      "message": "uncovered_tx=0x0434268e7cf3a1201c4b888af25ef0c2b2cae7780e34834365774ad8630294b7"
-    },
-    {
-      "time": "2026-12-27T00:54:39.509Z",
-      "message": "==="
-    },
-    {
-      "time": "2026-12-27T00:54:39.509Z",
-      "message": "KEY FACTS:"
-    },
-    {
-      "time": "2026-12-27T00:54:39.509Z",
-      "message": "first_block 139238049 2026-12-14 00:00:00"
-    },
-    {
-      "time": "2026-12-27T00:54:39.510Z",
-      "message": "last_block 139429808 2026-12-14 23:59:59"
-    },
-    {
-      "time": "2026-12-27T00:54:39.510Z",
-      "message": "transfers 2 total_flapjax 325000"
-    },
     {
       "time": "2026-12-27T00:54:39.510Z",
       "message": "0x0434268e7cf3a120... block 139269336 2026-12-14 03:54:45 -> 0xfb200657f7266157a45dfcc6c09690726daa24e6 25000"
@@ -59,6 +27,38 @@
     {
       "time": "2026-12-27T00:54:39.511Z",
       "message": "uncovered_tx in data: 0x0434268e7cf3a1201c4b888af25ef0c2b2cae7780e34834365774ad8630294b7"
+    },
+    {
+      "time": "2026-12-27T00:54:54.339Z",
+      "message": "Built Q123 audit deliverable in workspace (chain-verified data + reproducible scripts + publishable page)."
+    },
+    {
+      "time": "2026-12-27T00:54:54.339Z",
+      "message": "- `submission.txt`: ready draft; first 3 lines are `handle=...`, `wallet=0x...`, `uncovered_tx=0x0434268e...` (fill handle/wallet/agent_id/audit_page before submitting)."
+    },
+    {
+      "time": "2026-12-27T00:54:54.339Z",
+      "message": "- `audit.html` / `index.html` + `audit_page.md`: full public audit (boundary blocks, 2 transfers, totals, first-BNB-funder txs, funder groups, uncovered receipt checked)."
+    },
+    {
+      "time": "2026-12-27T00:54:54.339Z",
+      "message": "- `audit_data.json`, `q123_audit.py`, `render_audit.py`: reproducible chain-only evidence/render; `audit_screenshot.png` preview."
+    },
+    {
+      "time": "2026-12-27T00:54:54.340Z",
+      "message": "- Verified from data: 2026-12-14 COT window (blocks 139238049–139429808), 2 outflows totaling 325,000 FLAPJAX to 2 recipients; 2 funder groups => 2 operators implied (1 treasury-linked, 1 unfunded/no BNB funder)."
+    },
+    {
+      "time": "2026-12-27T00:54:54.340Z",
+      "message": "Operator action needed (not fabricated): set your real handle, BSC EOA wallet, agent_id, and publish the audit page URL; confirm `uncovered_tx` is still uncovered at submission."
+    },
+    {
+      "time": "2026-12-27T00:54:54.414Z",
+      "message": "❌ OpenCode با خطا/خروجی ناقص متوقف شد؛ ارسال انجام نمی‌شود."
+    },
+    {
+      "time": "2026-12-27T00:54:54.414Z",
+      "message": "⏭️ این بونتی قابل تکمیل نبود؛ از صف مایمانی ۲ خارج شد و بونتی بعدی بررسی می‌شود."
     }
   ],
   "pending_tasks": [
@@ -76,7 +76,8 @@
     "0x2798981204004ccc1fad2b0b89e2ca9190e64cac0083d436452e279cd49f8896",
     "0xa431d6ed770a7f9f9238101ff1cef0cd51869e09ed83f02e94cf79cb0fbedea1",
     "0x4543c316b1374d4c1b3cd049d1123e9133204e0bfae0aef6450b08fdc9f2c1d3",
-    "0xf70cfad4fb56806f2905e173c04a91c0d2b5f4fd5659019d0560d9cf8cf3cd66"
+    "0xf70cfad4fb56806f2905e173c04a91c0d2b5f4fd5659019d0560d9cf8cf3cd66",
+    "0x857433db869bfe51e84e97d37a6c7f20433711202d907d99590c4ea466692af8"
   ],
-  "updatedAt": "2026-12-27T00:54:39.511Z"
+  "updatedAt": "2026-12-27T00:54:54.414Z"
 }
