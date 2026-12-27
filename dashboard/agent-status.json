@@ -4,7 +4,7 @@
   "title": "Keep a small shop open for three days",
   "reward_usd": 2,
   "phase": "working",
-  "current_action": "⏳ OpenCode در حال اجراست؛ 0 دقیقه از آخرین خروجی گذشته…",
+  "current_action": "time.sleep(60)",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0xa431d6ed770a7f9f9238101ff1cef0cd51869e09ed83f02e94cf79cb0fbedea1",
@@ -13,52 +13,52 @@
   "display_title": "Keep a small shop open for three days",
   "activity_log": [
     {
-      "time": "2026-12-27T19:07:49.271Z",
-      "message": "+                return True"
+      "time": "2026-12-27T19:07:53.228Z",
+      "message": "resp = post_say(say)"
     },
     {
-      "time": "2026-12-27T19:07:49.272Z",
-      "message": "+        except Exception as e:"
+      "time": "2026-12-27T19:07:53.229Z",
+      "message": "log(f\"Day {days_asked} answered: {resp.get('points_today')} | {resp.get('written_in_the_notebook')}\")"
     },
     {
-      "time": "2026-12-27T19:07:49.272Z",
-      "message": "+            log(f\"final submit error {attempt}: {e}\")"
+      "time": "2026-12-27T19:07:53.229Z",
+      "message": "save_artifacts(resp)"
     },
     {
-      "time": "2026-12-27T19:07:49.272Z",
-      "message": "+        time.sleep(30)"
+      "time": "2026-12-27T19:07:53.229Z",
+      "message": "if (resp.get(\"day\") or \"\").startswith(\"3\") or \"not_finished\" not in resp:"
     },
     {
-      "time": "2026-12-27T19:07:49.273Z",
-      "message": "+    return False"
+      "time": "2026-12-27T19:07:53.230Z",
+      "message": "-        log(\"Three days complete; watcher exiting.\")"
     },
     {
-      "time": "2026-12-27T19:07:49.273Z",
-      "message": "+"
+      "time": "2026-12-27T19:07:53.230Z",
+      "message": "+        log(\"Three days complete; submitting final guest book.\")"
     },
     {
-      "time": "2026-12-27T19:07:49.273Z",
-      "message": "+"
+      "time": "2026-12-27T19:07:53.230Z",
+      "message": "+        submit_final()"
     },
     {
-      "time": "2026-12-27T19:07:49.274Z",
-      "message": "def main():"
+      "time": "2026-12-27T19:07:53.230Z",
+      "message": "+        log(\"Watcher exiting.\")"
     },
     {
-      "time": "2026-12-27T19:07:49.274Z",
-      "message": "os.makedirs(DAY_DIR, exist_ok=True)"
+      "time": "2026-12-27T19:07:53.231Z",
+      "message": "return"
     },
     {
-      "time": "2026-12-27T19:07:49.274Z",
-      "message": "log(\"stay_watch started for \" + PRIVATE)"
+      "time": "2026-12-27T19:07:53.231Z",
+      "message": "else:"
     },
     {
-      "time": "2026-12-27T19:07:49.274Z",
-      "message": "while True:"
+      "time": "2026-12-27T19:07:53.231Z",
+      "message": "log(\"Could not compose answer; will retry in 60s\")"
     },
     {
-      "time": "2026-12-27T19:07:51.724Z",
-      "message": "⏳ OpenCode در حال اجراست؛ 0 دقیقه از آخرین خروجی گذشته…"
+      "time": "2026-12-27T19:07:53.231Z",
+      "message": "time.sleep(60)"
     }
   ],
   "pending_tasks": [
@@ -97,5 +97,5 @@
     "0x2798981204004ccc1fad2b0b89e2ca9190e64cac0083d436452e279cd49f8896",
     "0x4543c316b1374d4c1b3cd049d1123e9133204e0bfae0aef6450b08fdc9f2c1d3"
   ],
-  "updatedAt": "2026-12-27T19:07:51.724Z"
+  "updatedAt": "2026-12-27T19:07:53.231Z"
 }
