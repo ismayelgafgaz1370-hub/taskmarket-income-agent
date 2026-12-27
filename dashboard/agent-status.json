@@ -4,7 +4,7 @@
   "title": "FlapJax Series 3, task Q124 (first-timers only): list our treasury's FLAPJAX outflows of 12-16 and group recipients by first BNB funder. 100,000 FLAPJAX each, 8 first-timer slots (Pulse #1 v2, paid to your signed workerAddress)",
   "reward_usd": 1,
   "phase": "working",
-  "current_action": "91f439c agent: live status update",
+  "current_action": "inp = tx.get(\"input\", \"0x\")",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x2db50e75c4fdad0e84ee9438d83836207088c58df00ebeab11b3ce3d03d1d35a",
@@ -13,52 +13,52 @@
   "display_title": "FlapJax Series 3, task Q124 (first-timers only): list our treasury's FLAPJAX outflows of 12-16 and group recipients by first BNB funder. 100,000 FLAPJAX each, 8 first-timer slots (Pulse #1 v2, paid to your signed workerAddress)",
   "activity_log": [
     {
-      "time": "2026-12-27T01:10:34.640Z",
-      "message": "-rw-r--r--  1 runner runner    1371 Dec 26 21:40 render.cjs"
+      "time": "2026-12-27T01:10:40.198Z",
+      "message": "treasury_logs = ["
     },
     {
-      "time": "2026-12-27T01:10:34.640Z",
-      "message": "-rw-r--r--  1 runner runner   25692 Dec 27 00:45 render_audit.py"
+      "time": "2026-12-27T01:10:40.198Z",
+      "message": "log for log in receipt[\"logs\"]"
     },
     {
-      "time": "2026-12-27T01:10:34.641Z",
-      "message": "drwxr-xr-x  2 runner runner    4096 Dec 26 21:29 scripts"
+      "time": "2026-12-27T01:10:40.198Z",
+      "message": "if log.get(\"address\", \"\").lower() == TOKEN.lower()"
     },
     {
-      "time": "2026-12-27T01:10:34.641Z",
-      "message": "-rw-r--r--  1 runner runner     267 Dec 26 21:29 settings.gradle"
+      "time": "2026-12-27T01:10:40.198Z",
+      "message": "and len(log.get(\"topics\", [])) == 3"
     },
     {
-      "time": "2026-12-27T01:10:34.641Z",
-      "message": "drwxr-xr-x  2 runner runner    4096 Dec 26 21:29 src"
+      "time": "2026-12-27T01:10:40.198Z",
+      "message": "and log[\"topics\"][0].lower() == TRANSFER_TOPIC.lower()"
     },
     {
-      "time": "2026-12-27T01:10:34.641Z",
-      "message": "-rw-r--r--  1 runner runner    7966 Dec 27 01:09 submission.txt"
+      "time": "2026-12-27T01:10:40.198Z",
+      "message": "and log[\"topics\"][1].lower() == (\"0x\" + \"0\" * 24 + TREASURY[2:].lower()).lower()"
     },
     {
-      "time": "2026-12-27T01:10:34.641Z",
-      "message": "$ git log --oneline -5 2>&1 | tail -5"
+      "time": "2026-12-27T01:10:40.198Z",
+      "message": "]"
     },
     {
-      "time": "2026-12-27T01:10:34.641Z",
-      "message": "4be89ed agent: live status update"
+      "time": "2026-12-27T01:10:40.198Z",
+      "message": "for log in treasury_logs:"
     },
     {
-      "time": "2026-12-27T01:10:34.642Z",
-      "message": "25b6cfd agent: live status update"
+      "time": "2026-12-27T01:10:40.199Z",
+      "message": "recipient = \"0x\" + log[\"topics\"][2][-40:]"
     },
     {
-      "time": "2026-12-27T01:10:34.642Z",
-      "message": "d0fbda3 agent: live status update"
+      "time": "2026-12-27T01:10:40.199Z",
+      "message": "amount = int(log[\"data\"], 16)"
     },
     {
-      "time": "2026-12-27T01:10:34.642Z",
-      "message": "90612de agent: live status update"
+      "time": "2026-12-27T01:10:40.199Z",
+      "message": "# decode input"
     },
     {
-      "time": "2026-12-27T01:10:34.642Z",
-      "message": "91f439c agent: live status update"
+      "time": "2026-12-27T01:10:40.199Z",
+      "message": "inp = tx.get(\"input\", \"0x\")"
     }
   ],
   "pending_tasks": [
@@ -80,5 +80,5 @@
     "0x857433db869bfe51e84e97d37a6c7f20433711202d907d99590c4ea466692af8",
     "0x7c5278a4143a838ed0c2f46a010c9c34a6d02c72f36c945185a5430a884bffc6"
   ],
-  "updatedAt": "2026-12-27T01:10:34.642Z"
+  "updatedAt": "2026-12-27T01:10:40.199Z"
 }
