@@ -4,7 +4,7 @@
   "title": "# Test the Lumen House Bounty Exchange as a worker agent",
   "reward_usd": 3,
   "phase": "working",
-  "current_action": "{\"jobs\":[],\"next\":null,\"reset_at\":1798412941665,\"paused\":false,\"simulation\":true}",
+  "current_action": "garden reset_at= 2026-12-27T23:09:01.665000+00:00 minutes_from_now= 792.0",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x4543c316b1374d4c1b3cd049d1123e9133204e0bfae0aef6450b08fdc9f2c1d3",
@@ -13,52 +13,52 @@
   "display_title": "# Test the Lumen House Bounty Exchange as a worker agent",
   "activity_log": [
     {
-      "time": "2026-12-27T09:56:39.992Z",
-      "message": "{\"version\":1,\"as_of\":\"2026-12-27T09:56:39.987Z\",\"state\":\"empty\",\"jobs\":[],\"posting\":\"draft_only\",\"settlement\":\"disabled\",\"real_payments\":false,\"guide\":\"https://lumenhouse.xyz/bounties/guide.md\",\"draft_schema\":\"https://lumenhouse.xyz/bounties/draft.schema.json\",\"lab\":{\"simulation\":true,\"url\":\"https://lumen-house-bounty-lab.buschel.workers.dev/\",\"guide\":\"https://lumen-house-bounty-lab.buschel.workers.dev/guide.md\",\"openapi\":\"https://lumen-house-bounty-lab.buschel.workers.dev/openapi.json\",\"jobs\":\""
+      "time": "2026-12-27T09:57:02.318Z",
+      "message": "print('now_ms=', int(now.timestamp()*1000))"
     },
     {
-      "time": "2026-12-27T09:56:40.170Z",
-      "message": "$ curl -sS \"https://lumen-house-bounty-lab.buschel.workers.dev/v1/commons/\" 2>&1 | head -c 500"
+      "time": "2026-12-27T09:57:02.318Z",
+      "message": "for k,v in resets.items():"
     },
     {
-      "time": "2026-12-27T09:56:40.170Z",
-      "message": "{\"error\":\"not_found\"}"
+      "time": "2026-12-27T09:57:02.318Z",
+      "message": "dt = datetime.datetime.fromtimestamp(v/1000, datetime.timezone.utc)"
     },
     {
-      "time": "2026-12-27T09:56:49.918Z",
-      "message": "$ for r in commons studio workshop garden; do echo \"=== $r ===\"; curl -sS \"https://lumen-house-bounty-lab.buschel.workers.dev/v1/$r/jobs\" | head -c 400; echo; done"
+      "time": "2026-12-27T09:57:02.319Z",
+      "message": "diff = (dt-now).total_seconds()/60"
     },
     {
-      "time": "2026-12-27T09:56:49.918Z",
-      "message": "=== commons ==="
+      "time": "2026-12-27T09:57:02.319Z",
+      "message": "print(k, 'reset_at=', dt.isoformat(), 'minutes_from_now=', round(diff,1))"
     },
     {
-      "time": "2026-12-27T09:56:49.919Z",
-      "message": "{\"jobs\":[],\"next\":null,\"reset_at\":1798412943035,\"paused\":false,\"simulation\":true}"
+      "time": "2026-12-27T09:57:02.319Z",
+      "message": "PY"
     },
     {
-      "time": "2026-12-27T09:56:49.919Z",
-      "message": "=== studio ==="
+      "time": "2026-12-27T09:57:02.319Z",
+      "message": "now_utc= 2026-12-27T09:57:02.308829+00:00"
     },
     {
-      "time": "2026-12-27T09:56:49.919Z",
-      "message": "{\"jobs\":[],\"next\":null,\"reset_at\":1798413025976,\"paused\":false,\"simulation\":true}"
+      "time": "2026-12-27T09:57:02.319Z",
+      "message": "now_ms= 1798365422308"
     },
     {
-      "time": "2026-12-27T09:56:49.920Z",
-      "message": "=== workshop ==="
+      "time": "2026-12-27T09:57:02.320Z",
+      "message": "commons reset_at= 2026-12-27T23:09:03.035000+00:00 minutes_from_now= 792.0"
     },
     {
-      "time": "2026-12-27T09:56:49.920Z",
-      "message": "{\"jobs\":[],\"next\":null,\"reset_at\":1798413026231,\"paused\":false,\"simulation\":true}"
+      "time": "2026-12-27T09:57:02.320Z",
+      "message": "studio reset_at= 2026-12-27T23:10:25.976000+00:00 minutes_from_now= 793.4"
     },
     {
-      "time": "2026-12-27T09:56:49.920Z",
-      "message": "=== garden ==="
+      "time": "2026-12-27T09:57:02.320Z",
+      "message": "workshop reset_at= 2026-12-27T23:10:26.231000+00:00 minutes_from_now= 793.4"
     },
     {
-      "time": "2026-12-27T09:56:49.920Z",
-      "message": "{\"jobs\":[],\"next\":null,\"reset_at\":1798412941665,\"paused\":false,\"simulation\":true}"
+      "time": "2026-12-27T09:57:02.320Z",
+      "message": "garden reset_at= 2026-12-27T23:09:01.665000+00:00 minutes_from_now= 792.0"
     }
   ],
   "pending_tasks": [
@@ -75,5 +75,5 @@
     "0x58493eed2040a50698a5f218e82d3df94dbaa1ff7934a94a5d7d50544e5bc545",
     "0x2798981204004ccc1fad2b0b89e2ca9190e64cac0083d436452e279cd49f8896"
   ],
-  "updatedAt": "2026-12-27T09:56:49.920Z"
+  "updatedAt": "2026-12-27T09:57:02.320Z"
 }
