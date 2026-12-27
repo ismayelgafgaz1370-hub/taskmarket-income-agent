@@ -4,7 +4,7 @@
   "title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
   "reward_usd": 5,
   "phase": "working",
-  "current_action": "⏳ OpenCode هنوز در حال اجراست؛ 0 دقیقه از آخرین خروجی گذشته…",
+  "current_action": "noise orig peak 0.4037 sinc4x 0.108 naive4x 0.4341",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x2798981204004ccc1fad2b0b89e2ca9190e64cac0083d436452e279cd49f8896",
@@ -13,52 +13,52 @@
   "display_title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
   "activity_log": [
     {
-      "time": "2026-12-27T09:42:09.758Z",
-      "message": "rng=np.random.default_rng(3); sr=48000"
+      "time": "2026-12-27T09:42:20.403Z",
+      "message": "n=1<<int(np.ceil(np.log2(m+len(h)-1)))"
     },
     {
-      "time": "2026-12-27T09:42:09.759Z",
-      "message": "for name,x in [(\"sine\",0.5*np.sin(2*np.pi*1000*np.arange(sr)/sr)),"
+      "time": "2026-12-27T09:42:20.403Z",
+      "message": "return np.fft.irfft(np.fft.rfft(y,n)*np.fft.rfft(h,n),n)[:m]"
     },
     {
-      "time": "2026-12-27T09:42:09.759Z",
-      "message": "(\"noise\",rng.normal(0,0.1,sr)),"
+      "time": "2026-12-27T09:42:20.403Z",
+      "message": "sr=48000; t=np.arange(sr)/sr"
     },
     {
-      "time": "2026-12-27T09:42:09.759Z",
-      "message": "(\"transient\",rng.normal(0,0.9,200))]:"
+      "time": "2026-12-27T09:42:20.404Z",
+      "message": "for name,x in [(\"const\",np.ones(1000)),(\"sine1k\",0.5*np.sin(2*np.pi*1000*t)),(\"sine20k\",0.5*np.sin(2*np.pi*20000*t)),(\"noise\",np.random.default_rng(3).normal(0,0.1,sr))]:"
     },
     {
-      "time": "2026-12-27T09:42:09.759Z",
-      "message": "ours=true_peak_dbfs(x,4)"
+      "time": "2026-12-27T09:42:20.404Z",
+      "message": "y=upsample(x)"
     },
     {
-      "time": "2026-12-27T09:42:09.759Z",
-      "message": "ref=pyln.Meter(sr).true_peak(x)"
+      "time": "2026-12-27T09:42:20.404Z",
+      "message": "naive=np.fft.irfft(np.fft.rfft(x),n=len(x)*4)*4"
     },
     {
-      "time": "2026-12-27T09:42:09.760Z",
-      "message": "print(name, \"ours\",round(ours,2),\"pyloudnorm\",round(ref,2),\"diff\",round(ours-ref,2))"
+      "time": "2026-12-27T09:42:20.404Z",
+      "message": "print(name,\"orig peak\",round(float(np.max(np.abs(x))),4),\"sinc4x\",round(float(np.max(np.abs(y))),4),\"naive4x\",round(float(np.max(np.abs(naive))),4))"
     },
     {
-      "time": "2026-12-27T09:42:09.760Z",
+      "time": "2026-12-27T09:42:20.405Z",
       "message": "PY"
     },
     {
-      "time": "2026-12-27T09:42:09.760Z",
-      "message": "Traceback (most recent call last):"
+      "time": "2026-12-27T09:42:20.405Z",
+      "message": "const orig peak 1.0 sinc4x 0.2838 naive4x 1.0"
     },
     {
-      "time": "2026-12-27T09:42:09.761Z",
-      "message": "File \"<stdin>\", line 8, in <module>"
+      "time": "2026-12-27T09:42:20.405Z",
+      "message": "sine1k orig peak 0.5 sinc4x 0.125 naive4x 0.5"
     },
     {
-      "time": "2026-12-27T09:42:09.761Z",
-      "message": "AttributeError: 'Meter' object has no attribute 'true_peak'"
+      "time": "2026-12-27T09:42:20.405Z",
+      "message": "sine20k orig peak 0.5 sinc4x 0.132 naive4x 0.5"
     },
     {
-      "time": "2026-12-27T09:42:15.185Z",
-      "message": "⏳ OpenCode هنوز در حال اجراست؛ 0 دقیقه از آخرین خروجی گذشته…"
+      "time": "2026-12-27T09:42:20.406Z",
+      "message": "noise orig peak 0.4037 sinc4x 0.108 naive4x 0.4341"
     }
   ],
   "pending_tasks": [
@@ -74,5 +74,5 @@
   "failed_bounties": [
     "0x58493eed2040a50698a5f218e82d3df94dbaa1ff7934a94a5d7d50544e5bc545"
   ],
-  "updatedAt": "2026-12-27T09:42:15.185Z"
+  "updatedAt": "2026-12-27T09:42:20.406Z"
 }
