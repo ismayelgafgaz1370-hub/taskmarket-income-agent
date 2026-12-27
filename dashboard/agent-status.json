@@ -4,7 +4,7 @@
   "title": "FlapJax Series 3, task Q122 (first-timers only): list our treasury's FLAPJAX outflows of 12-13 and group recipients by first BNB funder. 100,000 FLAPJAX each, 8 first-timer slots (Pulse #1 v2, paid to your signed workerAddress)",
   "reward_usd": 1,
   "phase": "working",
-  "current_action": "</html>",
+  "current_action": "141847000 839710098.0580426",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0xf70cfad4fb56806f2905e173c04a91c0d2b5f4fd5659019d0560d9cf8cf3cd66",
@@ -13,52 +13,52 @@
   "display_title": "FlapJax Series 3, task Q122 (first-timers only): list our treasury's FLAPJAX outflows of 12-13 and group recipients by first BNB funder. 100,000 FLAPJAX each, 8 first-timer slots (Pulse #1 v2, paid to your signed workerAddress)",
   "activity_log": [
     {
-      "time": "2026-12-27T19:23:21.809Z",
-      "message": "except Exception as e: print(u,\"ERR\",type(e).__name__)"
+      "time": "2026-12-27T19:23:29.380Z",
+      "message": "q={\"jsonrpc\":\"2.0\",\"method\":\"eth_call\",\"params\":[{\"to\":\"0x90c8889f428F9Ebb77BB8f15CAD3a50a9aC680df\",\"data\":data},hex(b)],\"id\":1}"
     },
     {
-      "time": "2026-12-27T19:23:21.819Z",
+      "time": "2026-12-27T19:23:29.380Z",
+      "message": "r=requests.post(u,json=q,timeout=20)"
+    },
+    {
+      "time": "2026-12-27T19:23:29.381Z",
+      "message": "res=r.json().get(\"result\")"
+    },
+    {
+      "time": "2026-12-27T19:23:29.381Z",
+      "message": "print(b, int(res,16)/1e18 if res else r.text[:150])"
+    },
+    {
+      "time": "2026-12-27T19:23:29.381Z",
+      "message": "time.sleep(0.5)"
+    },
+    {
+      "time": "2026-12-27T19:23:29.382Z",
       "message": "EOF"
     },
     {
-      "time": "2026-12-27T19:23:21.819Z",
-      "message": "https://bsc-rpc.publicnode.com 403 {\"jsonrpc\":\"2.0\",\"error\":{\"code\":-32602,\"message\":\"Archive requests require a personal token. Get one at: https://www.allnodes.com/publicnode\"},\"id\":1}"
+      "time": "2026-12-27T19:23:29.382Z",
+      "message": "138430780 842980098.0580428"
     },
     {
-      "time": "2026-12-27T19:23:21.820Z",
-      "message": "https://bsc-mainnet.public.blastapi.io 200 {\"jsonrpc\":\"2.0\",\"id\":1,\"result\":\"0x000000000000000000000000000000000000000002b903fb3f349a979e5bf2c3\"}"
+      "time": "2026-12-27T19:23:29.382Z",
+      "message": "138854476 842640098.0580428"
     },
     {
-      "time": "2026-12-27T19:23:21.820Z",
-      "message": "https://bsc.meowrpc.com 200 {\"jsonrpc\":\"2.0\",\"id\":1,\"error\":{\"code\":-32000,\"message\":\"The method eth_call is not supported.\"}}"
+      "time": "2026-12-27T19:23:29.383Z",
+      "message": "139046226 842255098.0580428"
     },
     {
-      "time": "2026-12-27T19:23:21.820Z",
-      "message": "https://bsc.drpc.org 429 {\"id\":1,\"jsonrpc\":\"2.0\",\"error\":{\"message\":\"You reached Public endpoint rate limit, please upgrade to paid plan\",\"code\":15}}"
+      "time": "2026-12-27T19:23:29.384Z",
+      "message": "139238049 842210098.0580428"
     },
     {
-      "time": "2026-12-27T19:23:21.821Z",
-      "message": "https://bsc-dataseed.binance.org/ 403 <html>"
+      "time": "2026-12-27T19:23:29.384Z",
+      "message": "139389889 842185098.0580428"
     },
     {
-      "time": "2026-12-27T19:23:21.821Z",
-      "message": "<head><title>403 Forbidden</title></head>"
-    },
-    {
-      "time": "2026-12-27T19:23:21.822Z",
-      "message": "<body>"
-    },
-    {
-      "time": "2026-12-27T19:23:21.822Z",
-      "message": "<center><h1>403 Forbidden</h1></center>"
-    },
-    {
-      "time": "2026-12-27T19:23:21.822Z",
-      "message": "</body>"
-    },
-    {
-      "time": "2026-12-27T19:23:21.822Z",
-      "message": "</html>"
+      "time": "2026-12-27T19:23:29.384Z",
+      "message": "141847000 839710098.0580426"
     }
   ],
   "pending_tasks": [
@@ -105,5 +105,5 @@
     "0x4543c316b1374d4c1b3cd049d1123e9133204e0bfae0aef6450b08fdc9f2c1d3",
     "0xa431d6ed770a7f9f9238101ff1cef0cd51869e09ed83f02e94cf79cb0fbedea1"
   ],
-  "updatedAt": "2026-12-27T19:23:21.822Z"
+  "updatedAt": "2026-12-27T19:23:29.384Z"
 }
