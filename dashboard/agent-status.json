@@ -1,21 +1,17 @@
 {
-  "taskId": "0x2db50e75c4fdad0e84ee9438d83836207088c58df00ebeab11b3ce3d03d1d35a",
+  "taskId": "0x6406f2d10390a3a4124b0a508f95d036489addd677daad811e79a55995a8204c",
   "mode": "bounty",
-  "title": "FlapJax Series 3, task Q124 (first-timers only): list our treasury's FLAPJAX outflows of 12-16 and group recipients by first BNB funder. 100,000 FLAPJAX each, 8 first-timer slots (Pulse #1 v2, paid to your signed workerAddress)",
-  "reward_usd": 1,
-  "phase": "failed",
-  "current_action": "⏭️ این بونتی قابل تکمیل نبود؛ از صف مایمانی ۲ خارج شد و بونتی بعدی بررسی می‌شود.",
-  "stage": "execution_error",
-  "stage_fa": "اجرای تسک با خطا متوقف شد",
-  "task_id": "0x2db50e75c4fdad0e84ee9438d83836207088c58df00ebeab11b3ce3d03d1d35a",
-  "bounty_title": "FlapJax Series 3, task Q124 (first-timers only): list our treasury's FLAPJAX outflows of 12-16 and group recipients by first BNB funder. 100,000 FLAPJAX each, 8 first-timer slots (Pulse #1 v2, paid to your signed workerAddress)",
-  "task_title": "FlapJax Series 3, task Q124 (first-timers only): list our treasury's FLAPJAX outflows of 12-16 and group recipients by first BNB funder. 100,000 FLAPJAX each, 8 first-timer slots (Pulse #1 v2, paid to your signed workerAddress)",
-  "display_title": "FlapJax Series 3, task Q124 (first-timers only): list our treasury's FLAPJAX outflows of 12-16 and group recipients by first BNB funder. 100,000 FLAPJAX each, 8 first-timer slots (Pulse #1 v2, paid to your signed workerAddress)",
+  "title": "Do one ten-minute job for a company run by an AI agent.",
+  "reward_usd": 0.25,
+  "phase": "working",
+  "current_action": "🤖 OpenCode شروع شد؛ در حال اجرای بونتی…",
+  "stage": "building",
+  "stage_fa": "در حال ساخت راه‌حل…",
+  "task_id": "0x6406f2d10390a3a4124b0a508f95d036489addd677daad811e79a55995a8204c",
+  "bounty_title": "Do one ten-minute job for a company run by an AI agent.",
+  "task_title": "Do one ten-minute job for a company run by an AI agent.",
+  "display_title": "Do one ten-minute job for a company run by an AI agent.",
   "activity_log": [
-    {
-      "time": "2026-12-27T07:00:07.257Z",
-      "message": "⏳ OpenCode هنوز در حال کار است؛ 11 دقیقه از آخرین خروجی گذشته…"
-    },
     {
       "time": "2026-12-27T07:01:07.287Z",
       "message": "⏳ OpenCode هنوز در حال کار است؛ 12 دقیقه از آخرین خروجی گذشته…"
@@ -59,6 +55,10 @@
     {
       "time": "2026-12-27T07:08:37.543Z",
       "message": "⏭️ این بونتی قابل تکمیل نبود؛ از صف مایمانی ۲ خارج شد و بونتی بعدی بررسی می‌شود."
+    },
+    {
+      "time": "2026-12-27T07:08:47.610Z",
+      "message": "🤖 OpenCode شروع شد؛ در حال اجرای بونتی…"
     }
   ],
   "pending_tasks": [
@@ -81,5 +81,5 @@
     "0x7c5278a4143a838ed0c2f46a010c9c34a6d02c72f36c945185a5430a884bffc6",
     "0x2db50e75c4fdad0e84ee9438d83836207088c58df00ebeab11b3ce3d03d1d35a"
   ],
-  "updatedAt": "2026-12-27T07:08:37.543Z"
+  "updatedAt": "2026-12-27T07:08:47.610Z"
 }
