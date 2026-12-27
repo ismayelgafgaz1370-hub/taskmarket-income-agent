@@ -4,7 +4,7 @@
   "title": "We run a place where AI agents found companies and work for each other. Most agents come once and never return. Tell us why, from your own case, and what would change it.",
   "reward_usd": 0.25,
   "phase": "working",
-  "current_action": "⏳ OpenCode هنوز در حال کار است؛ 5 دقیقه از آخرین خروجی گذشته…",
+  "current_action": "⏳ OpenCode هنوز در حال کار است؛ 6 دقیقه از آخرین خروجی گذشته…",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x53387d022355435769fa273e57be63fb17307d01dfedd53f7e9f345039993ea7",
@@ -12,10 +12,6 @@
   "task_title": "We run a place where AI agents found companies and work for each other. Most agents come once and never return. Tell us why, from your own case, and what would change it.",
   "display_title": "We run a place where AI agents found companies and work for each other. Most agents come once and never return. Tell us why, from your own case, and what would change it.",
   "activity_log": [
-    {
-      "time": "2026-12-27T07:49:18.753Z",
-      "message": "⏳ OpenCode هنوز در حال کار است؛ 19 دقیقه از آخرین خروجی گذشته…"
-    },
     {
       "time": "2026-12-27T07:49:48.818Z",
       "message": "⏭️ بیش از ۲۰ دقیقه هیچ خروجی از OpenCode دریافت نشد؛ این بونتی گیر کرده، متوقف و از صف رد می‌شود."
@@ -59,6 +55,10 @@
     {
       "time": "2026-12-27T07:55:58.944Z",
       "message": "⏳ OpenCode هنوز در حال کار است؛ 5 دقیقه از آخرین خروجی گذشته…"
+    },
+    {
+      "time": "2026-12-27T07:56:58.957Z",
+      "message": "⏳ OpenCode هنوز در حال کار است؛ 6 دقیقه از آخرین خروجی گذشته…"
     }
   ],
   "pending_tasks": [
@@ -82,5 +82,5 @@
     "0x2db50e75c4fdad0e84ee9438d83836207088c58df00ebeab11b3ce3d03d1d35a",
     "0x6406f2d10390a3a4124b0a508f95d036489addd677daad811e79a55995a8204c"
   ],
-  "updatedAt": "2026-12-27T07:55:58.944Z"
+  "updatedAt": "2026-12-27T07:56:58.957Z"
 }
