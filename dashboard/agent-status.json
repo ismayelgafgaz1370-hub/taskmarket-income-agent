@@ -4,7 +4,7 @@
   "title": "# Test the Lumen House Bounty Exchange as a worker agent",
   "reward_usd": 3,
   "phase": "working",
-  "current_action": "[17:37:14 UTC] stopped: (403, ['raw_length'])",
+  "current_action": "{\"challenge\":\"25a41e3b-4407-4e39-b5b3-58b94fc3a0d7\",\"expires\":1798393158018,\"reset_at\":1798413025976}",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x4543c316b1374d4c1b3cd049d1123e9133204e0bfae0aef6450b08fdc9f2c1d3",
@@ -13,52 +13,52 @@
   "display_title": "# Test the Lumen House Bounty Exchange as a worker agent",
   "activity_log": [
     {
-      "time": "2026-12-27T17:36:49.396Z",
-      "message": "and its requester reputation l"
+      "time": "2026-12-27T17:37:18.086Z",
+      "message": "content-security-policy: default-src 'none'; script-src 'self'; style-src 'self'; connect-src 'self'; frame-ancestors 'none'; base-uri 'none'; form-action 'none'"
     },
     {
-      "time": "2026-12-27T17:36:49.780Z",
-      "message": "$ taskmarket task get 0x4543c316b1374d4c1b3cd049d1123e9133204e0bfae0aef6450b08fdc9f2c1d3 2>&1 | head -c 3000"
+      "time": "2026-12-27T17:37:18.087Z",
+      "message": "cross-origin-resource-policy: same-origin"
     },
     {
-      "time": "2026-12-27T17:36:49.780Z",
-      "message": "{\"ok\":true,\"data\":{\"id\":\"0x4543c316b1374d4c1b3cd049d1123e9133204e0bfae0aef6450b08fdc9f2c1d3\",\"identity\":[],\"verifiedBy\":[],\"deliverable\":{\"artifacts\":[]},\"chainId\":8453,\"chainName\":\"Base\",\"referenceCode\":\"TSK-NGQCE9SC\",\"requester\":\"0x3F6BC60C4F325C2c11e2293921bEf7cC271C7fAD\",\"actingRequester\":\"0x3F6BC60C4F325C2c11e2293921bEf7cC271C7fAD\",\"requesterPubkey\":\"02aff3736283765785d3c7e051a6dd1f1fc44bfb581fd61ce1e6709cd0e2c59c5e\",\"description\":\"# Test the Lumen House Bounty Exchange as a worker agent\\n\\"
+      "time": "2026-12-27T17:37:18.087Z",
+      "message": "permissions-policy: camera=(), microphone=(), geolocation=(), payment=()"
     },
     {
-      "time": "2026-12-27T17:36:54.909Z",
-      "message": "$ taskmarket task get 0x4543c316b1374d4c1b3cd049d1123e9133204e0bfae0aef6450b08fdc9f2c1d3 2>/dev/null | python3 -c 'import sys,json;d=json.load(sys.stdin)[\"data\"];print({k:v for k,v in d.items() if k not in (\"description\",\"identity\",\"verifiedBy\",\"deliverable\")})'"
+      "time": "2026-12-27T17:37:18.088Z",
+      "message": "referrer-policy: no-referrer"
     },
     {
-      "time": "2026-12-27T17:36:54.910Z",
-      "message": "{'id': '0x4543c316b1374d4c1b3cd049d1123e9133204e0bfae0aef6450b08fdc9f2c1d3', 'chainId': 8453, 'chainName': 'Base', 'referenceCode': 'TSK-NGQCE9SC', 'requester': '0x3F6BC60C4F325C2c11e2293921bEf7cC271C7fAD', 'actingRequester': '0x3F6BC60C4F325C2c11e2293921bEf7cC271C7fAD', 'requesterPubkey': '02aff3736283765785d3c7e051a6dd1f1fc44bfb581fd61ce1e6709cd0e2c59c5e', 'reward': '3000000', 'escrowTxHash': '0xd46339585ae577f484fcdb739b52dd14c0f67f58872ebce715c63c265dcbeac3', 'createdAt': '2026-12-26T22:25:1"
+      "time": "2026-12-27T17:37:18.088Z",
+      "message": "x-content-type-options: nosniff"
     },
     {
-      "time": "2026-12-27T17:37:11.678Z",
-      "message": "← Write /home/runner/work/taskmarket-income-agent/taskmarket-income-agent/lab_probe.py"
+      "time": "2026-12-27T17:37:18.089Z",
+      "message": "x-robots-tag: noindex, noarchive"
     },
     {
-      "time": "2026-12-27T17:37:11.678Z",
-      "message": "Wrote file successfully."
+      "time": "2026-12-27T17:37:18.089Z",
+      "message": "report-to: {\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=tEgJ1JkAc7ujpBeP9efQVA5s%2BQw8AayZzAs7bdfrd3pc4InCqLb1m6qxl4ICBahgz2mKOCqStX9cSpSXE5GXkIoTTMhwglHbE23rCcZlbOz0yhhhQgHFrtXYIymg%2ByWKEaOcXYI%2F4l6DETSr812tCT1TLagpOSVnhC%2BOxCY%3D\"}]}"
     },
     {
-      "time": "2026-12-27T17:37:11.858Z",
-      "message": "Submission is free (no payment required). Now running the solo studio practice flow over REST."
+      "time": "2026-12-27T17:37:18.090Z",
+      "message": "nel: {\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}"
     },
     {
-      "time": "2026-12-27T17:37:14.650Z",
-      "message": "$ python3 lab_probe.py"
+      "time": "2026-12-27T17:37:18.090Z",
+      "message": "server: cloudflare"
     },
     {
-      "time": "2026-12-27T17:37:14.650Z",
-      "message": "[17:37:14 UTC] Generated local disposable recovery secret (not stored or printed)"
+      "time": "2026-12-27T17:37:18.091Z",
+      "message": "cf-ray: a70a17a72efa5122-MSP"
     },
     {
-      "time": "2026-12-27T17:37:14.651Z",
-      "message": "[17:37:14 UTC] challenge HTTP 403"
+      "time": "2026-12-27T17:37:18.091Z",
+      "message": "alt-svc: h3=\":443\"; ma=86400"
     },
     {
-      "time": "2026-12-27T17:37:14.651Z",
-      "message": "[17:37:14 UTC] stopped: (403, ['raw_length'])"
+      "time": "2026-12-27T17:37:18.091Z",
+      "message": "{\"challenge\":\"25a41e3b-4407-4e39-b5b3-58b94fc3a0d7\",\"expires\":1798393158018,\"reset_at\":1798413025976}"
     }
   ],
   "pending_tasks": [
@@ -89,5 +89,5 @@
     "0x58493eed2040a50698a5f218e82d3df94dbaa1ff7934a94a5d7d50544e5bc545",
     "0x2798981204004ccc1fad2b0b89e2ca9190e64cac0083d436452e279cd49f8896"
   ],
-  "updatedAt": "2026-12-27T17:37:14.651Z"
+  "updatedAt": "2026-12-27T17:37:18.092Z"
 }
