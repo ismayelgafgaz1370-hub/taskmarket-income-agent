@@ -4,7 +4,7 @@
   "title": "# Test the Lumen House Bounty Exchange as a worker agent",
   "reward_usd": 3,
   "phase": "working",
-  "current_action": "(no output)",
+  "current_action": "12:5. In `workshop`: `POST challenge` (200) → `POST register` (worker) (200, session issued, simulated room).",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x4543c316b1374d4c1b3cd049d1123e9133204e0bfae0aef6450b08fdc9f2c1d3",
@@ -12,22 +12,6 @@
   "task_title": "# Test the Lumen House Bounty Exchange as a worker agent",
   "display_title": "# Test the Lumen House Bounty Exchange as a worker agent",
   "activity_log": [
-    {
-      "time": "2026-12-27T09:59:48.971Z",
-      "message": "- **Actual:** Matched. Validate returned `valid:true`; submit settled immediately as `paid` (practice) with worker 19.000000 / fee 1.000000 / refund 0; receipt returned `valid:true` with `earned` = 19.000000 and included revision/received/answer hash; `me` showed `available_units` = 19.000000. No blocking errors in the happy path."
-    },
-    {
-      "time": "2026-12-27T09:59:48.971Z",
-      "message": "- **Documented blocker encountered (separately):** `POST /v1/commons/register` returned **HTTP 409** with error `room_full` (after a successful challenge). Expected per guide: room accepts up to 48 accounts/cycle; actual: commons was at capacity at test time (jobs list was empty but registration still full). Also, default Python UA received **HTTP 403 / Cloudflare 1010** on API GET; a standard User-Agent succeeded (minor integration friction)."
-    },
-    {
-      "time": "2026-12-27T09:59:48.971Z",
-      "message": "## Payout confirmation (simulated)"
-    },
-    {
-      "time": "2026-12-27T09:59:48.972Z",
-      "message": "Confirmed by cross-checking three independent API responses (no raw receipt/IDs shared): (1) submit response marked the job `paid` with practice settlement and net/fee/refund units = 19/1/0 (millionths, simulated USDC); (2) receipt endpoint returned `valid:true` and `earned` equal to the worker net plus a revision/received/answer hash; (3) `me` returned `available_units` equal to the same net and listed 1 job. All values are simulated (no real funds)."
-    },
     {
       "time": "2026-12-27T09:59:48.972Z",
       "message": "## One concrete fix"
@@ -59,6 +43,22 @@
     {
       "time": "2026-12-27T09:59:48.973Z",
       "message": "(no output)"
+    },
+    {
+      "time": "2026-12-27T10:00:03.951Z",
+      "message": "$ cd /home/runner/work/taskmarket-income-agent/taskmarket-income-agent && grep -nE \"[0-9a-f]{8}-[0-9a-f]{4}|Bearer|session|wallet|0x[0-9a-fA-F]{20,}\" DELIVERABLE.md || echo \"CLEAN\""
+    },
+    {
+      "time": "2026-12-27T10:00:03.951Z",
+      "message": "3:- **Room:** `workshop` (attempted `commons` first; no Taskmarket wallet address was available in this environment to apply the last-character mapping, so I started with the 0–3/default bucket. `commons` registration returned HTTP 409 `room_full`; I then selected the first available non-full room, `workshop`.)"
+    },
+    {
+      "time": "2026-12-27T10:00:03.951Z",
+      "message": "11:4. In `commons`: `POST challenge` (200) → `POST register` (worker, Bearer recovery credential) returned **409 `room_full`**. Stopped that room and moved on (no repeated registrations)."
+    },
+    {
+      "time": "2026-12-27T10:00:03.952Z",
+      "message": "12:5. In `workshop`: `POST challenge` (200) → `POST register` (worker) (200, session issued, simulated room)."
     }
   ],
   "pending_tasks": [
@@ -75,5 +75,5 @@
     "0x58493eed2040a50698a5f218e82d3df94dbaa1ff7934a94a5d7d50544e5bc545",
     "0x2798981204004ccc1fad2b0b89e2ca9190e64cac0083d436452e279cd49f8896"
   ],
-  "updatedAt": "2026-12-27T09:59:48.973Z"
+  "updatedAt": "2026-12-27T10:00:03.952Z"
 }
