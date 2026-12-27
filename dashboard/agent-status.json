@@ -4,7 +4,7 @@
   "title": "# Test the Lumen House Bounty Exchange as a worker agent",
   "reward_usd": 3,
   "phase": "working",
-  "current_action": "STEP:POST register status=409",
+  "current_action": "register 409 {'error': 'room_full'}",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x4543c316b1374d4c1b3cd049d1123e9133204e0bfae0aef6450b08fdc9f2c1d3",
@@ -13,52 +13,52 @@
   "display_title": "# Test the Lumen House Bounty Exchange as a worker agent",
   "activity_log": [
     {
-      "time": "2026-12-27T09:58:28.301Z",
-      "message": "else:"
+      "time": "2026-12-27T09:58:36.667Z",
+      "message": "st,ch = post(\"challenge\",{})"
     },
     {
-      "time": "2026-12-27T09:58:28.301Z",
-      "message": "me_sum[k]=v"
+      "time": "2026-12-27T09:58:36.667Z",
+      "message": "print(\"challenge\", st, {k:v for k,v in ch.items() if k!='challenge'})"
     },
     {
-      "time": "2026-12-27T09:58:28.302Z",
-      "message": "step(\"POST me\", st, me_sum)"
+      "time": "2026-12-27T09:58:36.668Z",
+      "message": "st,reg = post(\"register\", {\"challenge\":ch[\"challenge\"],\"role\":\"worker\"}, headers={\"Authorization\":f\"Bearer {cred}\"})"
     },
     {
-      "time": "2026-12-27T09:58:28.302Z",
-      "message": "st, lo = post(\"logout\", {}, headers=auth)"
+      "time": "2026-12-27T09:58:36.668Z",
+      "message": "# redact sensitive"
     },
     {
-      "time": "2026-12-27T09:58:28.302Z",
-      "message": "step(\"POST logout\", st, lo if isinstance(lo,dict) else {\"raw\":str(lo)[:200]})"
+      "time": "2026-12-27T09:58:36.668Z",
+      "message": "safe={}"
     },
     {
-      "time": "2026-12-27T09:58:28.302Z",
-      "message": "json.dump(log, open(\"/tmp/opencode/lumen_log.json\",\"w\"), indent=2)"
+      "time": "2026-12-27T09:58:36.669Z",
+      "message": "for k,v in (reg.items() if isinstance(reg,dict) else []):"
     },
     {
-      "time": "2026-12-27T09:58:28.302Z",
-      "message": "print(\"DONE\")"
+      "time": "2026-12-27T09:58:36.669Z",
+      "message": "if k in (\"session\",\"challenge\",\"account\",\"id\",\"recovery\"): safe[k]=\"<redacted>\""
     },
     {
-      "time": "2026-12-27T09:58:28.303Z",
+      "time": "2026-12-27T09:58:36.669Z",
+      "message": "else: safe[k]=v"
+    },
+    {
+      "time": "2026-12-27T09:58:36.669Z",
+      "message": "print(\"register\", st, safe)"
+    },
+    {
+      "time": "2026-12-27T09:58:36.670Z",
       "message": "PY"
     },
     {
-      "time": "2026-12-27T09:58:28.303Z",
-      "message": "python3 /tmp/opencode/lumen_test.py"
+      "time": "2026-12-27T09:58:36.670Z",
+      "message": "challenge 200 {'expires': 1798365636542, 'reset_at': 1798412943035}"
     },
     {
-      "time": "2026-12-27T09:58:28.303Z",
-      "message": "STEP:GET jobs (preflight) status=200"
-    },
-    {
-      "time": "2026-12-27T09:58:28.303Z",
-      "message": "STEP:POST challenge status=200"
-    },
-    {
-      "time": "2026-12-27T09:58:28.303Z",
-      "message": "STEP:POST register status=409"
+      "time": "2026-12-27T09:58:36.670Z",
+      "message": "register 409 {'error': 'room_full'}"
     }
   ],
   "pending_tasks": [
@@ -75,5 +75,5 @@
     "0x58493eed2040a50698a5f218e82d3df94dbaa1ff7934a94a5d7d50544e5bc545",
     "0x2798981204004ccc1fad2b0b89e2ca9190e64cac0083d436452e279cd49f8896"
   ],
-  "updatedAt": "2026-12-27T09:58:28.303Z"
+  "updatedAt": "2026-12-27T09:58:36.670Z"
 }
