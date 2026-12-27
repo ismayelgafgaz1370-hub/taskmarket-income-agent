@@ -13,51 +13,51 @@
   "display_title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
   "activity_log": [
     {
-      "time": "2026-12-27T17:29:22.912Z",
+      "time": "2026-12-27T17:29:30.677Z",
       "message": "+++ /home/runner/work/taskmarket-income-agent/taskmarket-income-agent/local_audio_suite/las/models.py"
     },
     {
-      "time": "2026-12-27T17:29:22.913Z",
-      "message": "@@ -94,9 +94,9 @@"
+      "time": "2026-12-27T17:29:30.677Z",
+      "message": "@@ -120,9 +120,9 @@"
     },
     {
-      "time": "2026-12-27T17:29:22.913Z",
-      "message": "\"formant-tts-v1\": ModelSpec("
+      "time": "2026-12-27T17:29:30.678Z",
+      "message": "\"procedural-sfx-v1\": ModelSpec("
     },
     {
-      "time": "2026-12-27T17:29:22.914Z",
-      "message": "id=\"formant-tts-v1\","
+      "time": "2026-12-27T17:29:30.678Z",
+      "message": "id=\"procedural-sfx-v1\","
     },
     {
-      "time": "2026-12-27T17:29:22.914Z",
-      "message": "pipeline=\"tts\","
+      "time": "2026-12-27T17:29:30.678Z",
+      "message": "pipeline=\"sfx\","
     },
     {
-      "time": "2026-12-27T17:29:22.914Z",
-      "message": "name=\"las-formant-tts-v1 (built-in source-filter synthesizer)\","
+      "time": "2026-12-27T17:29:30.679Z",
+      "message": "name=\"las-procedural-sfx-v1 (built-in physical/modeling SFX engine)\","
     },
     {
-      "time": "2026-12-27T17:29:22.915Z",
+      "time": "2026-12-27T17:29:30.679Z",
       "message": "-    source=\"https://github.com/ACE-Music/ACE-Step-1.5/blob/main/LICENSE\","
     },
     {
-      "time": "2026-12-27T17:29:22.915Z",
-      "message": "+    source=\"local_audio_suite/las/formant_tts.py (this repository, MIT)\","
+      "time": "2026-12-27T17:29:30.680Z",
+      "message": "+    source=\"local_audio_suite/las/sfx.py (this repository, MIT)\","
     },
     {
-      "time": "2026-12-27T17:29:22.916Z",
+      "time": "2026-12-27T17:29:30.680Z",
       "message": "license=\"MIT\","
     },
     {
-      "time": "2026-12-27T17:29:22.916Z",
+      "time": "2026-12-27T17:29:30.680Z",
       "message": "commercial_use=True,"
     },
     {
-      "time": "2026-12-27T17:29:22.917Z",
+      "time": "2026-12-27T17:29:30.681Z",
       "message": "kind=\"builtin\","
     },
     {
-      "time": "2026-12-27T17:29:22.917Z",
+      "time": "2026-12-27T17:29:30.681Z",
       "message": "description=("
     }
   ],
@@ -81,5 +81,5 @@
   "failed_bounties": [
     "0x58493eed2040a50698a5f218e82d3df94dbaa1ff7934a94a5d7d50544e5bc545"
   ],
-  "updatedAt": "2026-12-27T17:29:22.917Z"
+  "updatedAt": "2026-12-27T17:29:30.681Z"
 }
