@@ -4,7 +4,7 @@
   "title": "FlapJax Series 3, task Q123 (first-timers only): list our treasury's FLAPJAX outflows of 12-14 and group recipients by first BNB funder. 100,000 FLAPJAX each, 8 first-timer slots (Pulse #1 v2, paid to your signed workerAddress)",
   "reward_usd": 1,
   "phase": "working",
-  "current_action": "token : 0x90c8889f428F9Ebb77BB8f15CAD3a50a9aC680df",
+  "current_action": "treasury_funder_proof = dict keys ['tx_hash', 'block', 'block_hash', 'timestamp', 'cot', 'utc', 'from', 'to']",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x857433db869bfe51e84e97d37a6c7f20433711202d907d99590c4ea466692af8",
@@ -13,52 +13,52 @@
   "display_title": "FlapJax Series 3, task Q123 (first-timers only): list our treasury's FLAPJAX outflows of 12-14 and group recipients by first BNB funder. 100,000 FLAPJAX each, 8 first-timer slots (Pulse #1 v2, paid to your signed workerAddress)",
   "activity_log": [
     {
-      "time": "2026-12-27T00:47:15.922Z",
-      "message": "PY"
+      "time": "2026-12-27T00:47:19.910Z",
+      "message": "balance_after_wei = 841885098058042743969280707"
     },
     {
-      "time": "2026-12-27T00:47:15.922Z",
-      "message": "transfers True"
+      "time": "2026-12-27T00:47:19.910Z",
+      "message": "balance_drop_wei = 325000000000000000000000"
     },
     {
-      "time": "2026-12-27T00:47:15.922Z",
-      "message": "recipients False"
+      "time": "2026-12-27T00:47:19.910Z",
+      "message": "nonce_before = 1361"
     },
     {
-      "time": "2026-12-27T00:47:15.923Z",
-      "message": "boundary True"
+      "time": "2026-12-27T00:47:19.910Z",
+      "message": "nonce_after = 1363"
     },
     {
-      "time": "2026-12-27T00:47:15.923Z",
-      "message": "summary False"
+      "time": "2026-12-27T00:47:19.911Z",
+      "message": "balance_change_blocks = list len 2"
     },
     {
-      "time": "2026-12-27T00:47:15.923Z",
-      "message": "reconciliation False"
+      "time": "2026-12-27T00:47:19.911Z",
+      "message": "nonce_change_blocks = list len 2"
     },
     {
-      "time": "2026-12-27T00:47:15.923Z",
-      "message": "treasury True"
+      "time": "2026-12-27T00:47:19.911Z",
+      "message": "head_block_at_audit = 141698519"
     },
     {
-      "time": "2026-12-27T00:47:15.924Z",
-      "message": "token True"
+      "time": "2026-12-27T00:47:19.911Z",
+      "message": "transfers = list len 2"
     },
     {
-      "time": "2026-12-27T00:47:15.924Z",
-      "message": "day_window False"
+      "time": "2026-12-27T00:47:19.911Z",
+      "message": "total_wei = 325000000000000000000000"
     },
     {
-      "time": "2026-12-27T00:47:15.924Z",
-      "message": "day : 2026-12-14 COT (UTC-5)"
+      "time": "2026-12-27T00:47:19.911Z",
+      "message": "distinct_recipients = 2"
     },
     {
-      "time": "2026-12-27T00:47:15.924Z",
-      "message": "treasury : 0x7C34E9e21eE28A49Ff0b84B61774119E6633359f"
+      "time": "2026-12-27T00:47:19.912Z",
+      "message": "recipient_state = dict keys ['0xe8797a6bb4693674d78e933e85cb159a0219d03b', '0xfb200657f7266157a45dfcc6c09690726daa24e6']"
     },
     {
-      "time": "2026-12-27T00:47:15.924Z",
-      "message": "token : 0x90c8889f428F9Ebb77BB8f15CAD3a50a9aC680df"
+      "time": "2026-12-27T00:47:19.912Z",
+      "message": "treasury_funder_proof = dict keys ['tx_hash', 'block', 'block_hash', 'timestamp', 'cot', 'utc', 'from', 'to']"
     }
   ],
   "pending_tasks": [
@@ -78,5 +78,5 @@
     "0x4543c316b1374d4c1b3cd049d1123e9133204e0bfae0aef6450b08fdc9f2c1d3",
     "0xf70cfad4fb56806f2905e173c04a91c0d2b5f4fd5659019d0560d9cf8cf3cd66"
   ],
-  "updatedAt": "2026-12-27T00:47:15.924Z"
+  "updatedAt": "2026-12-27T00:47:19.912Z"
 }
