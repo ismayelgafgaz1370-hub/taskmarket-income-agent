@@ -4,7 +4,7 @@
   "title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
   "reward_usd": 5,
   "phase": "working",
-  "current_action": "482             ps, rating = self.get_number(word, t.currency, t.is_head, t.num_flags)",
+  "current_action": "ModuleNotFoundError: No module named 'spacy'",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x2798981204004ccc1fad2b0b89e2ca9190e64cac0083d436452e279cd49f8896",
@@ -13,52 +13,52 @@
   "display_title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
   "activity_log": [
     {
-      "time": "2026-12-27T17:26:36.892Z",
-      "message": "471                 break"
+      "time": "2026-12-27T17:26:43.637Z",
+      "message": "return ''.join(out)"
     },
     {
-      "time": "2026-12-27T17:26:36.893Z",
-      "message": "472         return all(c.isdigit() or c in ',.' or (is_head and i == 0 and c == '-') for i, c in enumerate(word))"
+      "time": "2026-12-27T17:26:43.638Z",
+      "message": "v=json.load(open('/tmp/opencode/kokoro/tokenizer.json'))['model']['vocab']"
     },
     {
-      "time": "2026-12-27T17:26:36.893Z",
-      "message": "473"
+      "time": "2026-12-27T17:26:43.638Z",
+      "message": "for s in ['Hello, welcome to the local audio suite.','It takes about 30 seconds on a normal CPU.','Whoa! That was a crisp sound effect.']:"
     },
     {
-      "time": "2026-12-27T17:26:36.894Z",
-      "message": "474     def __call__(self, t, ctx):"
+      "time": "2026-12-27T17:26:43.638Z",
+      "message": "p=phonemize(s)"
     },
     {
-      "time": "2026-12-27T17:26:36.894Z",
-      "message": "475         word = (t.text if t.alias is None else t.alias).replace(chr(8216), \"'\").replace(chr(8217), \"'\")"
+      "time": "2026-12-27T17:26:43.639Z",
+      "message": "print(s,'\\n ->',p)"
     },
     {
-      "time": "2026-12-27T17:26:36.894Z",
-      "message": "476         word = unicodedata.normalize('NFKC', word)"
+      "time": "2026-12-27T17:26:43.639Z",
+      "message": "print(' missing:', sorted(set(c for c in p if c not in v)))"
     },
     {
-      "time": "2026-12-27T17:26:36.895Z",
-      "message": "477         stress = None if word == word.lower() else self.cap_stresses[int(word == word.upper())]"
+      "time": "2026-12-27T17:26:43.640Z",
+      "message": "PY"
     },
     {
-      "time": "2026-12-27T17:26:36.895Z",
-      "message": "478         ps, rating = self.get_word(word, t.tag, stress, ctx)"
+      "time": "2026-12-27T17:26:43.640Z",
+      "message": "Traceback (most recent call last):"
     },
     {
-      "time": "2026-12-27T17:26:36.895Z",
-      "message": "479         if ps is not None:"
+      "time": "2026-12-27T17:26:43.641Z",
+      "message": "File \"<stdin>\", line 2, in <module>"
     },
     {
-      "time": "2026-12-27T17:26:36.896Z",
-      "message": "480             return apply_stress(self.append_currency(ps, t.currency), t.stress), rating"
+      "time": "2026-12-27T17:26:43.641Z",
+      "message": "File \"/home/runner/.local/lib/python3.14/site-packages/misaki/en.py\", line 9, in <module>"
     },
     {
-      "time": "2026-12-27T17:26:36.896Z",
-      "message": "481         elif Lexicon.is_number(word, t.is_head):"
+      "time": "2026-12-27T17:26:43.642Z",
+      "message": "import spacy"
     },
     {
-      "time": "2026-12-27T17:26:36.896Z",
-      "message": "482             ps, rating = self.get_number(word, t.currency, t.is_head, t.num_flags)"
+      "time": "2026-12-27T17:26:43.642Z",
+      "message": "ModuleNotFoundError: No module named 'spacy'"
     }
   ],
   "pending_tasks": [
@@ -81,5 +81,5 @@
   "failed_bounties": [
     "0x58493eed2040a50698a5f218e82d3df94dbaa1ff7934a94a5d7d50544e5bc545"
   ],
-  "updatedAt": "2026-12-27T17:26:36.896Z"
+  "updatedAt": "2026-12-27T17:26:43.642Z"
 }
