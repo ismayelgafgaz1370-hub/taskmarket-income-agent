@@ -4,7 +4,7 @@
   "title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
   "reward_usd": 5,
   "phase": "working",
-  "current_action": "Wrote file successfully.",
+  "current_action": "10 failed, 28 passed in 8.37s",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x2798981204004ccc1fad2b0b89e2ca9190e64cac0083d436452e279cd49f8896",
@@ -13,52 +13,52 @@
   "display_title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
   "activity_log": [
     {
-      "time": "2026-12-27T09:45:49.785Z",
-      "message": "+    for name in banned:"
+      "time": "2026-12-27T09:46:08.310Z",
+      "message": "FAILED tests/test_audio.py::test_loudness_target_on_synthetic_audio[shape0--20.0] - assert np.True_ is True"
     },
     {
-      "time": "2026-12-27T09:45:49.785Z",
-      "message": "+        assert not any(spec.id == name for spec in list_models())"
+      "time": "2026-12-27T09:46:08.310Z",
+      "message": "FAILED tests/test_audio.py::test_loudness_target_on_synthetic_audio[shape0--14.0] - assert np.True_ is True"
     },
     {
-      "time": "2026-12-27T09:45:49.785Z",
-      "message": "+    fake = ModelSpec("
+      "time": "2026-12-27T09:46:08.310Z",
+      "message": "FAILED tests/test_audio.py::test_loudness_target_on_synthetic_audio[shape0--10.0] - assert np.True_ is True"
     },
     {
-      "time": "2026-12-27T09:45:49.785Z",
-      "message": "+        id=\"fake-nc\", pipeline=\"tts\", source=\"https://example.invalid\","
+      "time": "2026-12-27T09:46:08.310Z",
+      "message": "FAILED tests/test_audio.py::test_loudness_target_on_synthetic_audio[shape1--20.0] - assert np.True_ is True"
     },
     {
-      "time": "2026-12-27T09:45:49.786Z",
-      "message": "+        weight_license=\"CC-BY-NC-4.0\", code_license=\"MIT\", commercial_ok=False,"
+      "time": "2026-12-27T09:46:08.311Z",
+      "message": "FAILED tests/test_audio.py::test_loudness_target_on_synthetic_audio[shape1--14.0] - assert np.True_ is True"
     },
     {
-      "time": "2026-12-27T09:45:49.786Z",
-      "message": "+        size_mb=1.0, bundled=False, requires=(\"numpy\",),"
+      "time": "2026-12-27T09:46:08.311Z",
+      "message": "FAILED tests/test_audio.py::test_loudness_target_on_synthetic_audio[shape1--10.0] - assert np.True_ is True"
     },
     {
-      "time": "2026-12-27T09:45:49.786Z",
-      "message": "+    )"
+      "time": "2026-12-27T09:46:08.311Z",
+      "message": "FAILED tests/test_audio.py::test_silent_audio_is_rejected - Failed: DID NOT RAISE ValueError"
     },
     {
-      "time": "2026-12-27T09:45:49.786Z",
-      "message": "+    monkeypatch.setitem(models.MODELS, fake.id, fake)"
+      "time": "2026-12-27T09:46:08.311Z",
+      "message": "FAILED tests/test_batch.py::test_cli_bad_pipeline_returns_exit_code_2 - SystemExit: 2"
     },
     {
-      "time": "2026-12-27T09:45:49.786Z",
-      "message": "+    with pytest.raises(ModelError, match=\"non-commercial weights\"):"
+      "time": "2026-12-27T09:46:08.311Z",
+      "message": "FAILED tests/test_manifest.py::test_offline_mock_batch_manifest_and_audio - KeyError: 'source'"
     },
     {
-      "time": "2026-12-27T09:45:49.787Z",
-      "message": "+        resolve_model(\"tts\", fake.id, check_files=False)"
+      "time": "2026-12-27T09:46:08.312Z",
+      "message": "FAILED tests/test_manifest.py::test_custom_lufs_and_csv_batch - assert np.float64(2.0) <= 0.5"
     },
     {
-      "time": "2026-12-27T09:45:55.650Z",
-      "message": "← Write /home/runner/work/taskmarket-income-agent/taskmarket-income-agent/audio-suite/tests/test_offline_mock.py"
+      "time": "2026-12-27T09:46:08.312Z",
+      "message": "+  where np.float64(2.0) = abs((np.float64(-14.0) + 16.0))"
     },
     {
-      "time": "2026-12-27T09:45:55.650Z",
-      "message": "Wrote file successfully."
+      "time": "2026-12-27T09:46:08.312Z",
+      "message": "10 failed, 28 passed in 8.37s"
     }
   ],
   "pending_tasks": [
@@ -74,5 +74,5 @@
   "failed_bounties": [
     "0x58493eed2040a50698a5f218e82d3df94dbaa1ff7934a94a5d7d50544e5bc545"
   ],
-  "updatedAt": "2026-12-27T09:45:55.650Z"
+  "updatedAt": "2026-12-27T09:46:08.312Z"
 }
