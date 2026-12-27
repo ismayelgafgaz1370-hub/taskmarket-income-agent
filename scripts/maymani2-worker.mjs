@@ -71,7 +71,7 @@ function pendingSnapshot() {
 function loadPending() {
   try {
     const raw = JSON.parse(readFileSync(DASHBOARD_STATE_FILE, "utf8"));
-    let items = Array.isArray(raw?.pending_tasks) ? raw.pending_tasks : [];
+    let items = Array.isArray(raw?.pending_tasks) ? raw.pending_tasks.filter(x => x?.status !== "failed_permanently") : [];
     if (!items.length) {
       try {
         const submitted = JSON.parse(readFileSync(join(process.cwd(), "dashboard", "submitted-tasks.json"), "utf8"));
