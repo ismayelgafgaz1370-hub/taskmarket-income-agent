@@ -4,7 +4,7 @@
   "title": "FlapJax Series 3, task Q124 (first-timers only): list our treasury's FLAPJAX outflows of 12-16 and group recipients by first BNB funder. 100,000 FLAPJAX each, 8 first-timer slots (Pulse #1 v2, paid to your signed workerAddress)",
   "reward_usd": 1,
   "phase": "working",
-  "current_action": "recipients: 0",
+  "current_action": "(no output)",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x2db50e75c4fdad0e84ee9438d83836207088c58df00ebeab11b3ce3d03d1d35a",
@@ -13,52 +13,52 @@
   "display_title": "FlapJax Series 3, task Q124 (first-timers only): list our treasury's FLAPJAX outflows of 12-16 and group recipients by first BNB funder. 100,000 FLAPJAX each, 8 first-timer slots (Pulse #1 v2, paid to your signed workerAddress)",
   "activity_log": [
     {
-      "time": "2026-12-27T00:58:37.183Z",
-      "message": "\"nonce_at_window_end\": 0,"
-    },
-    {
-      "time": "2026-12-27T00:58:37.183Z",
-      "message": "\"balance_wei_at_window_end\": 0,"
-    },
-    {
-      "time": "2026-12-27T00:58:37.183Z",
-      "message": "\"nonce_at_head\": 0,"
-    },
-    {
-      "time": "2026-12-27T00:58:37.183Z",
-      "message": "\"balance_wei_at_head\": 0,"
-    },
-    {
-      "time": "2026-12-27T00:58:37.183Z",
-      "message": "\"code_at_head\": \"0x\","
-    },
-    {
-      "time": "2026-12-27T00:58:37.183Z",
-      "message": "\"first_active_block\": null,"
-    },
-    {
-      "time": "2026-12-27T00:58:37.183Z",
-      "message": "\"first_bnb_funder\": null"
-    },
-    {
-      "time": "2026-12-27T00:58:37.183Z",
-      "message": "},"
-    },
-    {
-      "time": "2026-12-27T00:58:37.184Z",
-      "message": "\"0xfb200657f7266157a45dfcc6c09690726daa"
-    },
-    {
-      "time": "2026-12-27T00:58:37.500Z",
-      "message": "$ python3 -c \"import json; d=json.load(open('audit_data.json')); print('transfers:', len(d.get('transfers',[]))); print('recipients:', len(d.get('recipients',[])))\""
-    },
-    {
-      "time": "2026-12-27T00:58:37.501Z",
-      "message": "transfers: 2"
-    },
-    {
       "time": "2026-12-27T00:58:37.501Z",
       "message": "recipients: 0"
+    },
+    {
+      "time": "2026-12-27T00:58:54.295Z",
+      "message": "$ python3 - <<'PY'"
+    },
+    {
+      "time": "2026-12-27T00:58:54.295Z",
+      "message": "import json"
+    },
+    {
+      "time": "2026-12-27T00:58:54.296Z",
+      "message": "d=json.load(open('audit_data.json'))"
+    },
+    {
+      "time": "2026-12-27T00:58:54.296Z",
+      "message": "# show transfers"
+    },
+    {
+      "time": "2026-12-27T00:58:54.296Z",
+      "message": "for t in d.get('transfers',[]):"
+    },
+    {
+      "time": "2026-12-27T00:58:54.296Z",
+      "message": "print(t)"
+    },
+    {
+      "time": "2026-12-27T00:58:54.296Z",
+      "message": "PY"
+    },
+    {
+      "time": "2026-12-27T00:58:54.296Z",
+      "message": "{'tx_hash': '0x0434268e7cf3a1201c4b888af25ef0c2b2cae7780e34834365774ad8630294b7', 'block': 139269336, 'block_hash': '0xde0e706935d0a0510c70421809381f59125ca23a6adbdcb799ecd9d57d4ca980', 'tx_index': 77, 'timestamp': 1797238485, 'utc': '2026-12-14T08:54:45Z', 'cot': '2026-12-14 03:54:45', 'from': '0x7c34e9e21ee28a49ff0b84b61774119e6633359f', 'to': '0x90c8889f428f9ebb77bb8f15cad3a50a9ac680df', 'nonce': 1361, 'input': '0xa9059cbb000000000000000000000000fb200657f7266157a45dfcc6c09690726daa24e60000000"
+    },
+    {
+      "time": "2026-12-27T00:58:54.297Z",
+      "message": "{'tx_hash': '0x58ed52abb69f89ca08fbed8e6f8e13a1629fd736930ef6c96c5d81b9c0bb5432', 'block': 139398712, 'block_hash': '0x71b6bf9dfc190db1f25b170f4a27bf2900ef7a315b5707a48b2a4d430344afb0', 'tx_index': 51, 'timestamp': 1797296787, 'utc': '2026-12-15T01:06:27Z', 'cot': '2026-12-14 20:06:27', 'from': '0x7c34e9e21ee28a49ff0b84b61774119e6633359f', 'to': '0x90c8889f428f9ebb77bb8f15cad3a50a9ac680df', 'nonce': 1362, 'input': '0xa9059cbb000000000000000000000000e8797a6bb4693674d78e933e85cb159a0219d03b0000000"
+    },
+    {
+      "time": "2026-12-27T00:58:54.514Z",
+      "message": "$ grep -n \"12-16\\|Dec 16\\|December 16\\|during 12\" audit_page.md | head"
+    },
+    {
+      "time": "2026-12-27T00:58:54.515Z",
+      "message": "(no output)"
     }
   ],
   "pending_tasks": [
@@ -80,5 +80,5 @@
     "0x857433db869bfe51e84e97d37a6c7f20433711202d907d99590c4ea466692af8",
     "0x7c5278a4143a838ed0c2f46a010c9c34a6d02c72f36c945185a5430a884bffc6"
   ],
-  "updatedAt": "2026-12-27T00:58:37.501Z"
+  "updatedAt": "2026-12-27T00:58:54.515Z"
 }
