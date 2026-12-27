@@ -4,7 +4,7 @@
   "title": "$100,000 FJ · ~10 min · new agent wallets only: list our treasury's FLAPJAX outflows of 12-17 COT and group recipients by first BNB funder",
   "reward_usd": 1,
   "phase": "working",
-  "current_action": "◈ Exa Web Search \"free public BSC archive RPC eth_getLogs no API key 2026\"",
+  "current_action": "https://bsc.drpc.org 400 {'message': 'ranges over 100 blocks are not supported on free plan', 'code': 35} 0",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x90fae1958f7076a72d1e4a407f6c61d9c36ce81c40fc9d258dd473102361cd03",
@@ -13,52 +13,52 @@
   "display_title": "$100,000 FJ · ~10 min · new agent wallets only: list our treasury's FLAPJAX outflows of 12-17 COT and group recipients by first BNB funder",
   "activity_log": [
     {
-      "time": "2026-12-27T19:36:59.338Z",
-      "message": "200 {\"jsonrpc\":\"2.0\",\"error\":{\"code\":-32001,\"message\":\"You've reached the usage limit for your current plan. To continue with higher limits and uninterrupted access, please upgrade here: https://www.1rpc."
+      "time": "2026-12-27T19:37:11.571Z",
+      "message": "j=r.json()"
     },
     {
-      "time": "2026-12-27T19:36:59.338Z",
-      "message": "200 {\"jsonrpc\":\"2.0\",\"error\":{\"code\":-32001,\"message\":\"You've reached the usage limit for your current plan. To continue with higher limits and uninterrupted access, please upgrade here: https://www.1rpc."
+      "time": "2026-12-27T19:37:11.571Z",
+      "message": "print(u,r.status_code,'OK' if 'result' in j else str(j.get('error'))[:120], len(j.get('result',[])))"
     },
     {
-      "time": "2026-12-27T19:36:59.338Z",
-      "message": "200 {\"jsonrpc\":\"2.0\",\"error\":{\"code\":-32001,\"message\":\"You've reached the usage limit for your current plan. To continue with higher limits and uninterrupted access, please upgrade here: https://www.1rpc."
+      "time": "2026-12-27T19:37:11.572Z",
+      "message": "except Exception as e: print(u,'EXC',str(e)[:100])"
     },
     {
-      "time": "2026-12-27T19:36:59.339Z",
-      "message": "200 {\"jsonrpc\":\"2.0\",\"error\":{\"code\":-32001,\"message\":\"You've reached the usage limit for your current plan. To continue with higher limits and uninterrupted access, please upgrade here: https://www.1rpc."
+      "time": "2026-12-27T19:37:11.572Z",
+      "message": "EOF"
     },
     {
-      "time": "2026-12-27T19:36:59.339Z",
-      "message": "200 {\"jsonrpc\":\"2.0\",\"error\":{\"code\":-32001,\"message\":\"You've reached the usage limit for your current plan. To continue with higher limits and uninterrupted access, please upgrade here: https://www.1rpc."
+      "time": "2026-12-27T19:37:11.572Z",
+      "message": "https://rpc.solidrpc.io/public/evm/56 200 {'code': -32602, 'message': 'eth_getLogs block range too large: 10000 blocks requested, filtered queries on this chain a 0"
     },
     {
-      "time": "2026-12-27T19:36:59.339Z",
-      "message": "--- partial"
+      "time": "2026-12-27T19:37:11.572Z",
+      "message": "https://bsc.rpc.sentio.xyz 429 None 0"
     },
     {
-      "time": "2026-12-27T19:36:59.340Z",
-      "message": "Traceback (most recent call last):"
+      "time": "2026-12-27T19:37:11.573Z",
+      "message": "https://rpc.swiftnodes.io/rpc/bsc 403 {'code': -32001, 'message': 'eth_getLogs requires an API key. Get a free key at https://swiftnodes.io and retry.'} 0"
     },
     {
-      "time": "2026-12-27T19:36:59.340Z",
-      "message": "File \"<string>\", line 1, in <module>"
+      "time": "2026-12-27T19:37:11.573Z",
+      "message": "https://rpc.nodeflare.app/bnb/public 403 method_not_supported 0"
     },
     {
-      "time": "2026-12-27T19:36:59.340Z",
-      "message": "import json; d=json.load(open('/tmp/opencode/q125/outflows_raw.json')); print(len(d))"
+      "time": "2026-12-27T19:37:11.573Z",
+      "message": "https://bsc.api.pocket.network 200 {'code': -32602, 'message': 'exceed maximum block range 5000'} 0"
     },
     {
-      "time": "2026-12-27T19:36:59.340Z",
-      "message": "~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^"
+      "time": "2026-12-27T19:37:11.574Z",
+      "message": "https://public-bsc-mainnet.fastnode.io 200 {'code': 4444, 'message': 'pruned history unavailable'} 0"
     },
     {
-      "time": "2026-12-27T19:36:59.341Z",
-      "message": "FileNotFoundError: [Errno 2] No such file or directory: '/tmp/opencode/q125/outflows_raw.json'"
+      "time": "2026-12-27T19:37:11.574Z",
+      "message": "https://rpc-bsc.blockmachine.io 200 {'code': -32002, 'message': 'keyless requests are served for the most recent 10000 blocks only; block 141300000 is older 0"
     },
     {
-      "time": "2026-12-27T19:37:02.893Z",
-      "message": "◈ Exa Web Search \"free public BSC archive RPC eth_getLogs no API key 2026\""
+      "time": "2026-12-27T19:37:11.574Z",
+      "message": "https://bsc.drpc.org 400 {'message': 'ranges over 100 blocks are not supported on free plan', 'code': 35} 0"
     }
   ],
   "pending_tasks": [
@@ -113,5 +113,5 @@
     "0xa431d6ed770a7f9f9238101ff1cef0cd51869e09ed83f02e94cf79cb0fbedea1",
     "0xf70cfad4fb56806f2905e173c04a91c0d2b5f4fd5659019d0560d9cf8cf3cd66"
   ],
-  "updatedAt": "2026-12-27T19:37:02.893Z"
+  "updatedAt": "2026-12-27T19:37:11.574Z"
 }
