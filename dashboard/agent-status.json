@@ -13,51 +13,51 @@
   "display_title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
   "activity_log": [
     {
-      "time": "2026-12-27T03:40:36.999Z",
-      "message": "sample_rate=sr,"
+      "time": "2026-12-27T03:40:49.552Z",
+      "message": "print(f\"error: {e}\", file=sys.stderr)"
     },
     {
-      "time": "2026-12-27T03:40:37.000Z",
-      "message": "output_file=written.name,"
+      "time": "2026-12-27T03:40:49.553Z",
+      "message": "return 2"
     },
     {
-      "time": "2026-12-27T03:40:37.000Z",
-      "message": "lufs_before=round(before, 3) if np.isfinite(before) else float(before),"
+      "time": "2026-12-27T03:40:49.553Z",
+      "message": "except KeyboardInterrupt:"
     },
     {
-      "time": "2026-12-27T03:40:37.001Z",
-      "message": "lufs_after=round(after, 3) if np.isfinite(after) else float(after),"
+      "time": "2026-12-27T03:40:49.553Z",
+      "message": "print(\"error: interrupted\", file=sys.stderr)"
     },
     {
-      "time": "2026-12-27T03:40:37.001Z",
-      "message": "target_lufs=float(target_lufs),"
+      "time": "2026-12-27T03:40:49.554Z",
+      "message": "return 130"
     },
     {
-      "time": "2026-12-27T03:40:37.002Z",
-      "message": "format=written.suffix.lstrip(\".\"),"
+      "time": "2026-12-27T03:40:49.554Z",
+      "message": "out = Path(args.out)"
     },
     {
-      "time": "2026-12-27T03:40:37.002Z",
-      "message": ")"
+      "time": "2026-12-27T03:40:49.554Z",
+      "message": "print(f\"ok: wrote {len(results)} file(s) to {out} (manifest: {out / 'manifest.json'})\")"
     },
     {
-      "time": "2026-12-27T03:40:37.003Z",
-      "message": ")"
+      "time": "2026-12-27T03:40:49.555Z",
+      "message": "return 0"
     },
     {
-      "time": "2026-12-27T03:40:37.003Z",
-      "message": "write_manifest(out / \"manifest.json\", results)"
+      "time": "2026-12-27T03:40:49.555Z",
+      "message": "if __name__ == \"__main__\":"
     },
     {
-      "time": "2026-12-27T03:40:37.003Z",
-      "message": "return results"
+      "time": "2026-12-27T03:40:49.555Z",
+      "message": "raise SystemExit(main())"
     },
     {
-      "time": "2026-12-27T03:40:37.004Z",
+      "time": "2026-12-27T03:40:49.555Z",
       "message": "PY"
     },
     {
-      "time": "2026-12-27T03:40:37.004Z",
+      "time": "2026-12-27T03:40:49.556Z",
       "message": "(no output)"
     }
   ],
@@ -74,5 +74,5 @@
   "failed_bounties": [
     "0x58493eed2040a50698a5f218e82d3df94dbaa1ff7934a94a5d7d50544e5bc545"
   ],
-  "updatedAt": "2026-12-27T03:40:37.004Z"
+  "updatedAt": "2026-12-27T03:40:49.556Z"
 }
