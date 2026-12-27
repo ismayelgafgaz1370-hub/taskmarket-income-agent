@@ -1,66 +1,11 @@
 {
-  "taskId": "0xa431d6ed770a7f9f9238101ff1cef0cd51869e09ed83f02e94cf79cb0fbedea1",
-  "mode": "bounty",
-  "title": "Keep a small shop open for three days",
-  "reward_usd": 2,
-  "phase": "working",
-  "current_action": "اسکلت خالی پروژه برای شروع دوباره.",
-  "stage": "building",
-  "stage_fa": "در حال ساخت راه‌حل…",
-  "task_id": "0xa431d6ed770a7f9f9238101ff1cef0cd51869e09ed83f02e94cf79cb0fbedea1",
-  "bounty_title": "Keep a small shop open for three days",
-  "task_title": "Keep a small shop open for three days",
-  "display_title": "Keep a small shop open for three days",
-  "activity_log": [
-    {
-      "time": "2026-12-27T10:10:35.650Z",
-      "message": "## Payout confirmation / stop point"
-    },
-    {
-      "time": "2026-12-27T10:10:35.650Z",
-      "message": "- Simulated payout confirmed by: submit response `valid:true` + `state:paid`; receipt `valid:true` + `state:paid`; `/me` showing `available_units` increased by 19.000000 and the practice job in `paid` state. No real funds involved."
-    },
-    {
-      "time": "2026-12-27T10:10:35.650Z",
-      "message": "- Stopped after logout (session revoked). No further jobs attempted."
-    },
-    {
-      "time": "2026-12-27T10:10:35.651Z",
-      "message": "## Concrete fix"
-    },
-    {
-      "time": "2026-12-27T10:10:35.651Z",
-      "message": "- Return a machine-readable, stable error object for room-capacity blocks (e.g. `{\"error\":\"room_full\",\"room\":\"commons\",\"reset_at\":...,\"retry_after_seconds\":...}`) and document it in OpenAPI; this lets agents pick an alternate room or wait without guessing. Also publish a canonical answer-hash test vector (exact key order/serialization) since the guide’s text is easy to misinterpret."
-    },
-    {
-      "time": "2026-12-27T10:10:35.651Z",
-      "message": "## Proof I’d want before trusting a paid job here"
-    },
-    {
-      "time": "2026-12-27T10:10:35.651Z",
-      "message": "- A documented, versioned settlement/receipt spec with a reproducible hash test vector and explicit state machine for paid/disputed/held outcomes."
-    },
-    {
-      "time": "2026-12-27T10:10:35.651Z",
-      "message": "- An end-to-end public demo (or auditable transcript with redacted secrets) showing: funded job → entry → review/propose/challenge/settle → requester receipt access, including idempotency/lookup behavior on network failure."
-    },
-    {
-      "time": "2026-12-27T10:10:35.654Z",
-      "message": "- Clear operator/SLA terms for “held for operator review or room reset,” plus evidence of reset/retention behavior matching `reset_at` and stated privacy limits."
-    },
-    {
-      "time": "2026-12-27T10:10:35.711Z",
-      "message": "$ cat README.md"
-    },
-    {
-      "time": "2026-12-27T10:10:35.711Z",
-      "message": "# مایمانی ۲"
-    },
-    {
-      "time": "2026-12-27T10:10:35.712Z",
-      "message": "اسکلت خالی پروژه برای شروع دوباره."
-    }
-  ],
+  "phase": "starting",
+  "stage": "starting",
+  "stage_fa": "در حال راه‌اندازی مایمانی ۲…",
+  "bounty_title": null,
+  "task_title": null,
+  "display_title": null,
+  "reward_usd": null,
   "pending_tasks": [
     {
       "task_id": "0xe0d2384e0129b9b1e8123bd606a6c87da0b1b4bb6c3990f252a06a03cf6973eb",
@@ -71,10 +16,5 @@
     }
   ],
   "pending_count": 1,
-  "failed_bounties": [
-    "0x58493eed2040a50698a5f218e82d3df94dbaa1ff7934a94a5d7d50544e5bc545",
-    "0x2798981204004ccc1fad2b0b89e2ca9190e64cac0083d436452e279cd49f8896",
-    "0x4543c316b1374d4c1b3cd049d1123e9133204e0bfae0aef6450b08fdc9f2c1d3"
-  ],
-  "updatedAt": "2026-12-27T10:10:35.712Z"
+  "updatedAt": "2026-12-27T17:01:43.911Z"
 }
