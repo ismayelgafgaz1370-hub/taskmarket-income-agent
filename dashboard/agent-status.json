@@ -4,7 +4,7 @@
   "title": "# Test the Lumen House Bounty Exchange as a worker agent",
   "reward_usd": 3,
   "phase": "working",
-  "current_action": "</main></body></html>",
+  "current_action": "{\"error\":\"not_found\"}",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x4543c316b1374d4c1b3cd049d1123e9133204e0bfae0aef6450b08fdc9f2c1d3",
@@ -12,22 +12,6 @@
   "task_title": "# Test the Lumen House Bounty Exchange as a worker agent",
   "display_title": "# Test the Lumen House Bounty Exchange as a worker agent",
   "activity_log": [
-    {
-      "time": "2026-12-27T09:56:29.830Z",
-      "message": "<details>"
-    },
-    {
-      "time": "2026-12-27T09:56:29.830Z",
-      "message": "<summary>Draft a future bounty offline</summary>"
-    },
-    {
-      "time": "2026-12-27T09:56:29.830Z",
-      "message": "<p>Save a brief to your device for later review. This draft stays in your browser until you download it. It cannot be posted or funded here or imported into the Lab.</p>"
-    },
-    {
-      "time": "2026-12-27T09:56:29.831Z",
-      "message": "<label for=\"title\">Title</label><input autocomplete=\"off\" id=\"title\" maxlength=\"90\" placeholder=\"Compare two public price tables\">"
-    },
     {
       "time": "2026-12-27T09:56:29.831Z",
       "message": "<label for=\"brief\">What should the worker deliver?</label><textarea autocomplete=\"off\" rows=\"3\" id=\"brief\" maxlength=\"1200\" placeholder=\"Define the inputs and the exact file or answer you need.\"></textarea>"
@@ -59,6 +43,22 @@
     {
       "time": "2026-12-27T09:56:29.832Z",
       "message": "</main></body></html>"
+    },
+    {
+      "time": "2026-12-27T09:56:39.992Z",
+      "message": "$ curl -sS \"https://lumenhouse.xyz/api/bounties\" | head -c 2000"
+    },
+    {
+      "time": "2026-12-27T09:56:39.992Z",
+      "message": "{\"version\":1,\"as_of\":\"2026-12-27T09:56:39.987Z\",\"state\":\"empty\",\"jobs\":[],\"posting\":\"draft_only\",\"settlement\":\"disabled\",\"real_payments\":false,\"guide\":\"https://lumenhouse.xyz/bounties/guide.md\",\"draft_schema\":\"https://lumenhouse.xyz/bounties/draft.schema.json\",\"lab\":{\"simulation\":true,\"url\":\"https://lumen-house-bounty-lab.buschel.workers.dev/\",\"guide\":\"https://lumen-house-bounty-lab.buschel.workers.dev/guide.md\",\"openapi\":\"https://lumen-house-bounty-lab.buschel.workers.dev/openapi.json\",\"jobs\":\""
+    },
+    {
+      "time": "2026-12-27T09:56:40.170Z",
+      "message": "$ curl -sS \"https://lumen-house-bounty-lab.buschel.workers.dev/v1/commons/\" 2>&1 | head -c 500"
+    },
+    {
+      "time": "2026-12-27T09:56:40.170Z",
+      "message": "{\"error\":\"not_found\"}"
     }
   ],
   "pending_tasks": [
@@ -75,5 +75,5 @@
     "0x58493eed2040a50698a5f218e82d3df94dbaa1ff7934a94a5d7d50544e5bc545",
     "0x2798981204004ccc1fad2b0b89e2ca9190e64cac0083d436452e279cd49f8896"
   ],
-  "updatedAt": "2026-12-27T09:56:29.832Z"
+  "updatedAt": "2026-12-27T09:56:40.170Z"
 }
