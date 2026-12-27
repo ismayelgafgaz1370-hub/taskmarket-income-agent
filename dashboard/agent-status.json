@@ -4,7 +4,7 @@
   "title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
   "reward_usd": 5,
   "phase": "working",
-  "current_action": "model.vocab size: 115 first: [('$', 0), (';', 1), (':', 2), (',', 3), ('.', 4), ('!', 5), ('?', 6), ('—', 9), ('…', 10), ('\"', 11), ('(', 12), (')', 13), ('“', 14), ('”', 15), (' ', 16)]",
+  "current_action": "return phonemes.strip()",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x2798981204004ccc1fad2b0b89e2ca9190e64cac0083d436452e279cd49f8896",
@@ -13,52 +13,52 @@
   "display_title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
   "activity_log": [
     {
-      "time": "2026-12-27T17:25:46.166Z",
-      "message": "config: {"
+      "time": "2026-12-27T17:25:50.252Z",
+      "message": "\"\"\""
     },
     {
-      "time": "2026-12-27T17:25:46.167Z",
-      "message": "\"model_type\": \"style_text_to_speech_2\""
+      "time": "2026-12-27T17:25:50.252Z",
+      "message": "Convert text to phonemes with espeak-ng."
     },
     {
-      "time": "2026-12-27T17:25:46.167Z",
-      "message": "}"
+      "time": "2026-12-27T17:25:50.253Z",
+      "message": "lang is an espeak-ng language code, such as 'en-us', 'en-gb' or 'fr-fr'."
     },
     {
-      "time": "2026-12-27T17:25:46.167Z",
-      "message": "tokenizer_config: {"
+      "time": "2026-12-27T17:25:50.253Z",
+      "message": "\"\"\""
     },
     {
-      "time": "2026-12-27T17:25:46.168Z",
-      "message": "\"model_max_length\": 512,"
+      "time": "2026-12-27T17:25:50.253Z",
+      "message": "if norm:"
     },
     {
-      "time": "2026-12-27T17:25:46.168Z",
-      "message": "\"pad_token\": \"$\","
+      "time": "2026-12-27T17:25:50.254Z",
+      "message": "text = Tokenizer.normalize_text(text)"
     },
     {
-      "time": "2026-12-27T17:25:46.168Z",
-      "message": "\"tokenizer_class\": \"PreTrainedTokenizer\","
+      "time": "2026-12-27T17:25:50.254Z",
+      "message": "with _espeak_lock:"
     },
     {
-      "time": "2026-12-27T17:25:46.169Z",
-      "message": "\"unk_token\": \"$\""
+      "time": "2026-12-27T17:25:50.255Z",
+      "message": "phonemes = phonemizer.phonemize("
     },
     {
-      "time": "2026-12-27T17:25:46.169Z",
-      "message": "}"
+      "time": "2026-12-27T17:25:50.255Z",
+      "message": "text, lang, preserve_punctuation=True, with_stress=True"
     },
     {
-      "time": "2026-12-27T17:25:46.170Z",
-      "message": "tokenizer keys: ['version', 'truncation', 'padding', 'added_tokens', 'normalizer', 'pre_tokenizer', 'post_processor', 'decoder', 'model']"
+      "time": "2026-12-27T17:25:50.256Z",
+      "message": ")"
     },
     {
-      "time": "2026-12-27T17:25:46.170Z",
-      "message": "added_tokens: []"
+      "time": "2026-12-27T17:25:50.256Z",
+      "message": "phonemes = \"\".join(filter(lambda p: p in self.vocab, phonemes))"
     },
     {
-      "time": "2026-12-27T17:25:46.170Z",
-      "message": "model.vocab size: 115 first: [('$', 0), (';', 1), (':', 2), (',', 3), ('.', 4), ('!', 5), ('?', 6), ('—', 9), ('…', 10), ('\"', 11), ('(', 12), (')', 13), ('“', 14), ('”', 15), (' ', 16)]"
+      "time": "2026-12-27T17:25:50.257Z",
+      "message": "return phonemes.strip()"
     }
   ],
   "pending_tasks": [
@@ -81,5 +81,5 @@
   "failed_bounties": [
     "0x58493eed2040a50698a5f218e82d3df94dbaa1ff7934a94a5d7d50544e5bc545"
   ],
-  "updatedAt": "2026-12-27T17:25:46.170Z"
+  "updatedAt": "2026-12-27T17:25:50.257Z"
 }
