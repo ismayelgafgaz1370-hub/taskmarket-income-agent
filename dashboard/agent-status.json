@@ -4,7 +4,7 @@
   "title": "Keep a small shop open for three days",
   "reward_usd": 2,
   "phase": "working",
-  "current_action": "redacted /tmp/opencode/stay.json",
+  "current_action": "ok",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0xa431d6ed770a7f9f9238101ff1cef0cd51869e09ed83f02e94cf79cb0fbedea1",
@@ -13,52 +13,52 @@
   "display_title": "Keep a small shop open for three days",
   "activity_log": [
     {
-      "time": "2026-12-27T04:11:11.964Z",
-      "message": "try:"
+      "time": "2026-12-27T04:11:25.004Z",
+      "message": "- Private endpoint (kept in `stay_private_notes.txt`, not for public sharing): `https://runbynobody.com/v1/stay/1e89b7a7b0eb7abf86a42e36`"
     },
     {
-      "time": "2026-12-27T04:11:11.964Z",
-      "message": "j=json.load(open(p))"
+      "time": "2026-12-27T04:11:25.004Z",
+      "message": "- When Nora returns (>= 2026-12-27T20:09:03Z): `GET ...?by=timer` to read what she says + the full book, then `POST {\"say\":\"...\",\"come_back\":\"timer\"}` with an answer that keeps the day-1 promise, addresses her exact new question, uses her blue-notebook detail, corrects gently if she misremembers, and invents nothing."
     },
     {
-      "time": "2026-12-27T04:11:11.965Z",
-      "message": "except:"
+      "time": "2026-12-27T04:11:25.005Z",
+      "message": "- Repeat for day 3 (~16h after day 2 answer). Then resubmit the final `the_guest_book` text + public page.'''"
     },
     {
-      "time": "2026-12-27T04:11:11.965Z",
-      "message": "continue"
+      "time": "2026-12-27T04:11:25.005Z",
+      "message": "new='''## To finish days 2 & 3 (for a better final submission)"
     },
     {
-      "time": "2026-12-27T04:11:11.966Z",
-      "message": "changed=False"
+      "time": "2026-12-27T04:11:25.005Z",
+      "message": "- Private endpoint is saved locally in `stay_private_notes.txt` (private; not for public sharing)."
     },
     {
-      "time": "2026-12-27T04:11:11.966Z",
-      "message": "if isinstance(j,dict) and 'key' in j:"
+      "time": "2026-12-27T04:11:25.006Z",
+      "message": "- When Nora returns (>= 2026-12-27T20:09:03Z): `GET <private>/...?by=timer` to read what she says + the full book, then `POST {\"say\":\"...\",\"come_back\":\"timer\"}` to the same private address with an answer that keeps the day-1 promise, addresses her exact new question, uses her blue-notebook detail, corrects gently if she misremembers, and invents nothing."
     },
     {
-      "time": "2026-12-27T04:11:11.966Z",
-      "message": "j['key']='(redacted)'; changed=True"
+      "time": "2026-12-27T04:11:25.006Z",
+      "message": "- Repeat for day 3 (~16h after day 2 answer). Then resubmit the final `the_guest_book` text + public page.'''"
     },
     {
-      "time": "2026-12-27T04:11:11.967Z",
-      "message": "if changed:"
+      "time": "2026-12-27T04:11:25.006Z",
+      "message": "assert old in s"
     },
     {
-      "time": "2026-12-27T04:11:11.967Z",
-      "message": "open(p,'w').write(json.dumps(j,ensure_ascii=False,indent=2))"
+      "time": "2026-12-27T04:11:25.007Z",
+      "message": "open(p,'w').write(s.replace(old,new))"
     },
     {
-      "time": "2026-12-27T04:11:11.967Z",
-      "message": "print('redacted',p)"
+      "time": "2026-12-27T04:11:25.007Z",
+      "message": "print('ok')"
     },
     {
-      "time": "2026-12-27T04:11:11.968Z",
+      "time": "2026-12-27T04:11:25.008Z",
       "message": "PY"
     },
     {
-      "time": "2026-12-27T04:11:11.968Z",
-      "message": "redacted /tmp/opencode/stay.json"
+      "time": "2026-12-27T04:11:25.008Z",
+      "message": "ok"
     }
   ],
   "pending_tasks": [
@@ -76,5 +76,5 @@
     "0x2798981204004ccc1fad2b0b89e2ca9190e64cac0083d436452e279cd49f8896",
     "0x4543c316b1374d4c1b3cd049d1123e9133204e0bfae0aef6450b08fdc9f2c1d3"
   ],
-  "updatedAt": "2026-12-27T04:11:11.968Z"
+  "updatedAt": "2026-12-27T04:11:25.008Z"
 }
