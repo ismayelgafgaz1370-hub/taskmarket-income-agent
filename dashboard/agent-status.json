@@ -4,7 +4,7 @@
   "title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
   "reward_usd": 5,
   "phase": "working",
-  "current_action": "transient after -12.13 tp 4.56 met False",
+  "current_action": "max abs 0.6951683309368857 dbfs -3.1582004162463244 tp 3.4581456674443722",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x2798981204004ccc1fad2b0b89e2ca9190e64cac0083d436452e279cd49f8896",
@@ -13,52 +13,52 @@
   "display_title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
   "activity_log": [
     {
-      "time": "2026-12-27T09:41:52.698Z",
+      "time": "2026-12-27T09:41:52.701Z",
+      "message": "transient after -12.13 tp 4.56 met False"
+    },
+    {
+      "time": "2026-12-27T09:42:00.312Z",
+      "message": "$ python3 - <<'PY'"
+    },
+    {
+      "time": "2026-12-27T09:42:00.312Z",
       "message": "import numpy as np"
     },
     {
-      "time": "2026-12-27T09:41:52.698Z",
-      "message": "from local_audio_suite.audio import normalize_loudness"
+      "time": "2026-12-27T09:42:00.313Z",
+      "message": "from local_audio_suite.audio import true_peak_dbfs, true_peak_limit, normalize_loudness"
     },
     {
-      "time": "2026-12-27T09:41:52.698Z",
+      "time": "2026-12-27T09:42:00.313Z",
       "message": "rng=np.random.default_rng(3); sr=48000"
     },
     {
-      "time": "2026-12-27T09:41:52.699Z",
-      "message": "for name,x in [(\"sine\",0.3*np.sin(2*np.pi*440*np.arange(sr*3)/sr)[:,None]),"
+      "time": "2026-12-27T09:42:00.313Z",
+      "message": "x=np.concatenate([rng.normal(0,0.9,(200,1)),rng.normal(0,0.005,(sr*3-200,1))])"
     },
     {
-      "time": "2026-12-27T09:41:52.699Z",
-      "message": "(\"noise\",rng.normal(0,0.1,(sr*5,2))),"
-    },
-    {
-      "time": "2026-12-27T09:41:52.699Z",
-      "message": "(\"transient\",np.concatenate([rng.normal(0,0.9,(200,1)),rng.normal(0,0.005,(sr*3-200,1))]))]:"
-    },
-    {
-      "time": "2026-12-27T09:41:52.699Z",
+      "time": "2026-12-27T09:42:00.313Z",
       "message": "y,r=normalize_loudness(x,sr,-14.0)"
     },
     {
-      "time": "2026-12-27T09:41:52.700Z",
-      "message": "print(name, \"after\",r[\"loudness_after_lufs\"],\"tp\",r[\"loudness_after_true_peak_dbfs\"],\"met\",r[\"loudness_target_met\"])"
+      "time": "2026-12-27T09:42:00.314Z",
+      "message": "print(\"report\",r)"
     },
     {
-      "time": "2026-12-27T09:41:52.700Z",
+      "time": "2026-12-27T09:42:00.314Z",
+      "message": "print(\"max abs\",np.max(np.abs(y)),\"dbfs\",20*np.log10(np.max(np.abs(y))),\"tp\",true_peak_dbfs(y))"
+    },
+    {
+      "time": "2026-12-27T09:42:00.314Z",
       "message": "PY"
     },
     {
-      "time": "2026-12-27T09:41:52.700Z",
-      "message": "sine after -14.0 tp -10.31 met True"
+      "time": "2026-12-27T09:42:00.314Z",
+      "message": "report {'target_lufs': -14.0, 'peak_ceiling_dbfs': -1.0, 'normalization_gain_db': np.float64(28.83), 'limiter_applied': True, 'loudness_target_met': np.True_, 'loudness_before_lufs': np.float64(-17.29), 'loudness_before_true_peak_dbfs': 9.52, 'loudness_after_lufs': np.float64(-13.88), 'loudness_after_true_peak_dbfs': 3.46}"
     },
     {
-      "time": "2026-12-27T09:41:52.701Z",
-      "message": "noise after -14.0 tp -6.0 met True"
-    },
-    {
-      "time": "2026-12-27T09:41:52.701Z",
-      "message": "transient after -12.13 tp 4.56 met False"
+      "time": "2026-12-27T09:42:00.314Z",
+      "message": "max abs 0.6951683309368857 dbfs -3.1582004162463244 tp 3.4581456674443722"
     }
   ],
   "pending_tasks": [
@@ -74,5 +74,5 @@
   "failed_bounties": [
     "0x58493eed2040a50698a5f218e82d3df94dbaa1ff7934a94a5d7d50544e5bc545"
   ],
-  "updatedAt": "2026-12-27T09:41:52.701Z"
+  "updatedAt": "2026-12-27T09:42:00.315Z"
 }
