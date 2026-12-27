@@ -4,7 +4,7 @@
   "title": "FlapJax Series 3, task Q123 (first-timers only): list our treasury's FLAPJAX outflows of 12-14 and group recipients by first BNB funder. 100,000 FLAPJAX each, 8 first-timer slots (Pulse #1 v2, paid to your signed workerAddress)",
   "reward_usd": 1,
   "phase": "working",
-  "current_action": "parentHash 0x6566f57bc6c93b405b4061b2ed755959ce216543ac2402d207736eb56ff34385 hash 0x7e941889eec708e25b5487cd2c511852294b74ec90805d95298640dd5817910a",
+  "current_action": "first block >=19:00 UTC 141844553 1798398000 2026-12-27 19:00:00+00:00",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x857433db869bfe51e84e97d37a6c7f20433711202d907d99590c4ea466692af8",
@@ -13,52 +13,52 @@
   "display_title": "FlapJax Series 3, task Q123 (first-timers only): list our treasury's FLAPJAX outflows of 12-14 and group recipients by first BNB funder. 100,000 FLAPJAX each, 8 first-timer slots (Pulse #1 v2, paid to your signed workerAddress)",
   "activity_log": [
     {
-      "time": "2026-12-27T19:52:52.072Z",
-      "message": "import urllib.request, json, datetime"
+      "time": "2026-12-27T19:52:59.650Z",
+      "message": "else: hi=mid"
     },
     {
-      "time": "2026-12-27T19:52:52.072Z",
-      "message": "url=\"https://bsc-dataseed.binance.org\""
+      "time": "2026-12-27T19:52:59.650Z",
+      "message": "print(\"first block >=17:00 UTC\", lo, ts(lo), datetime.datetime.fromtimestamp(ts(lo),datetime.timezone.utc))"
     },
     {
-      "time": "2026-12-27T19:52:52.072Z",
-      "message": "def rpc(method, params):"
+      "time": "2026-12-27T19:52:59.650Z",
+      "message": "lo2, hi2 = lo, 141851599"
     },
     {
-      "time": "2026-12-27T19:52:52.073Z",
-      "message": "req = urllib.request.Request(url, data=json.dumps({\"jsonrpc\":\"2.0\",\"method\":method,\"params\":params,\"id\":1}).encode(), headers={\"Content-Type\":\"application/json\"})"
+      "time": "2026-12-27T19:52:59.651Z",
+      "message": "while lo2<hi2:"
     },
     {
-      "time": "2026-12-27T19:52:52.073Z",
-      "message": "with urllib.request.urlopen(req, timeout=20) as r:"
+      "time": "2026-12-27T19:52:59.651Z",
+      "message": "mid=(lo2+hi2)//2"
     },
     {
-      "time": "2026-12-27T19:52:52.073Z",
-      "message": "return json.load(r)[\"result\"]"
+      "time": "2026-12-27T19:52:59.651Z",
+      "message": "if ts(mid)<t1: lo2=mid+1"
     },
     {
-      "time": "2026-12-27T19:52:52.073Z",
-      "message": "b=rpc(\"eth_getBlockByNumber\",[\"latest\",False])"
+      "time": "2026-12-27T19:52:59.652Z",
+      "message": "else: hi2=mid"
     },
     {
-      "time": "2026-12-27T19:52:52.074Z",
-      "message": "print(int(b[\"number\"],16), int(b[\"timestamp\"],16), datetime.datetime.fromtimestamp(int(b[\"timestamp\"],16), datetime.timezone.utc))"
+      "time": "2026-12-27T19:52:59.652Z",
+      "message": "print(\"first block >=19:00 UTC\", lo2, ts(lo2), datetime.datetime.fromtimestamp(ts(lo2),datetime.timezone.utc))"
     },
     {
-      "time": "2026-12-27T19:52:52.074Z",
-      "message": "print(\"parentHash\", b[\"parentHash\"], \"hash\", b[\"hash\"])"
-    },
-    {
-      "time": "2026-12-27T19:52:52.074Z",
+      "time": "2026-12-27T19:52:59.652Z",
       "message": "EOF"
     },
     {
-      "time": "2026-12-27T19:52:52.075Z",
-      "message": "141851599 1798401171 2026-12-27 19:52:51+00:00"
+      "time": "2026-12-27T19:52:59.653Z",
+      "message": "targets 1798390800 1798398000"
     },
     {
-      "time": "2026-12-27T19:52:52.075Z",
-      "message": "parentHash 0x6566f57bc6c93b405b4061b2ed755959ce216543ac2402d207736eb56ff34385 hash 0x7e941889eec708e25b5487cd2c511852294b74ec90805d95298640dd5817910a"
+      "time": "2026-12-27T19:52:59.653Z",
+      "message": "first block >=17:00 UTC 141828554 1798390800 2026-12-27 17:00:00+00:00"
+    },
+    {
+      "time": "2026-12-27T19:52:59.654Z",
+      "message": "first block >=19:00 UTC 141844553 1798398000 2026-12-27 19:00:00+00:00"
     }
   ],
   "pending_tasks": [
@@ -121,5 +121,5 @@
     "0xf70cfad4fb56806f2905e173c04a91c0d2b5f4fd5659019d0560d9cf8cf3cd66",
     "0x90fae1958f7076a72d1e4a407f6c61d9c36ce81c40fc9d258dd473102361cd03"
   ],
-  "updatedAt": "2026-12-27T19:52:52.075Z"
+  "updatedAt": "2026-12-27T19:52:59.654Z"
 }
