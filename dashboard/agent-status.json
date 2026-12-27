@@ -4,7 +4,7 @@
   "title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
   "reward_usd": 5,
   "phase": "working",
-  "current_action": "return sig * np.exp(-t * 3).astype(np.float32) + noise",
+  "current_action": "load_batch(p, \"tts\")",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x2798981204004ccc1fad2b0b89e2ca9190e64cac0083d436452e279cd49f8896",
@@ -13,52 +13,52 @@
   "display_title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
   "activity_log": [
     {
-      "time": "2026-12-27T03:54:40.962Z",
-      "message": "freq = 1800 * np.exp(-t * 10) + 120"
+      "time": "2026-12-27T03:54:53.799Z",
+      "message": "with pytest.raises(FileNotFoundError):"
     },
     {
-      "time": "2026-12-27T03:54:40.963Z",
-      "message": "sig = 0.6 * np.sin(2 * math.pi * freq * t).astype(np.float32)"
+      "time": "2026-12-27T03:54:53.799Z",
+      "message": "load_batch(\"/nope/missing.json\", \"tts\")"
     },
     {
-      "time": "2026-12-27T03:54:40.963Z",
-      "message": "sig *= np.exp(-t * 12).astype(np.float32)"
+      "time": "2026-12-27T03:54:53.799Z",
+      "message": "def test_duplicate_id_raises(tmp_path: Path):"
     },
     {
-      "time": "2026-12-27T03:54:40.964Z",
-      "message": "return sig"
+      "time": "2026-12-27T03:54:53.800Z",
+      "message": "p = tmp_path / \"b.json\""
     },
     {
-      "time": "2026-12-27T03:54:40.964Z",
-      "message": "def _generic(self, rng, n, t, sr, prompt):"
+      "time": "2026-12-27T03:54:53.800Z",
+      "message": "p.write_text(json.dumps([{\"id\": \"a\", \"text\": \"hi\"}, {\"id\": \"a\", \"text\": \"yo\"}]), encoding=\"utf-8\")"
     },
     {
-      "time": "2026-12-27T03:54:40.964Z",
-      "message": "# pick a few tones from prompt"
+      "time": "2026-12-27T03:54:53.800Z",
+      "message": "with pytest.raises(ValueError, match=\"Duplicate id\"):"
     },
     {
-      "time": "2026-12-27T03:54:40.965Z",
-      "message": "base = 200 + (sum(ord(c) for c in prompt) % 600)"
+      "time": "2026-12-27T03:54:53.801Z",
+      "message": "load_batch(p, \"tts\")"
     },
     {
-      "time": "2026-12-27T03:54:40.965Z",
-      "message": "sig = np.zeros(n, dtype=np.float32)"
+      "time": "2026-12-27T03:54:53.801Z",
+      "message": "def test_empty_batch_raises(tmp_path: Path):"
     },
     {
-      "time": "2026-12-27T03:54:40.966Z",
-      "message": "for i, mult in enumerate([1.0, 1.5, 2.0]):"
+      "time": "2026-12-27T03:54:53.801Z",
+      "message": "p = tmp_path / \"b.json\""
     },
     {
-      "time": "2026-12-27T03:54:40.966Z",
-      "message": "sig += (0.25 / (i + 1)) * np.sin(2 * math.pi * base * mult * t).astype(np.float32)"
+      "time": "2026-12-27T03:54:53.802Z",
+      "message": "p.write_text(\"[]\", encoding=\"utf-8\")"
     },
     {
-      "time": "2026-12-27T03:54:40.967Z",
-      "message": "noise = rng.normal(0, 0.1, n).astype(np.float32) * np.exp(-t * 5).astype(np.float32)"
+      "time": "2026-12-27T03:54:53.802Z",
+      "message": "with pytest.raises(ValueError, match=\"Batch is empty\"):"
     },
     {
-      "time": "2026-12-27T03:54:40.967Z",
-      "message": "return sig * np.exp(-t * 3).astype(np.float32) + noise"
+      "time": "2026-12-27T03:54:53.803Z",
+      "message": "load_batch(p, \"tts\")"
     }
   ],
   "pending_tasks": [
@@ -74,5 +74,5 @@
   "failed_bounties": [
     "0x58493eed2040a50698a5f218e82d3df94dbaa1ff7934a94a5d7d50544e5bc545"
   ],
-  "updatedAt": "2026-12-27T03:54:40.967Z"
+  "updatedAt": "2026-12-27T03:54:53.803Z"
 }
