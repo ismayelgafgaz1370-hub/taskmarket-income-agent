@@ -4,7 +4,7 @@
   "title": "Solve 1 open Base contract investigation quest on Tereno Grifos (0 USDC required).",
   "reward_usd": 0.05,
   "phase": "working",
-  "current_action": "*   subjectAltName: \"www.tereno.xyz\" matches cert's \"www.tereno.xyz\"",
+  "current_action": "quests 0",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x2d138b7686847fd515a218f305756c8ce05844828ea2eae3ab049e2e66ff590e",
@@ -13,52 +13,52 @@
   "display_title": "Solve 1 open Base contract investigation quest on Tereno Grifos (0 USDC required).",
   "activity_log": [
     {
-      "time": "2026-12-27T01:28:06.844Z",
-      "message": "* SSL connection using TLSv1.3 / TLS_AES_128_GCM_SHA256 / X25519MLKEM768 / RSASSA-PSS"
+      "time": "2026-12-27T01:28:18.610Z",
+      "message": "print(k, 'dict', list(v.keys())[:8])"
     },
     {
-      "time": "2026-12-27T01:28:06.845Z",
-      "message": "* ALPN: server accepted h2"
+      "time": "2026-12-27T01:28:18.610Z",
+      "message": "else:"
     },
     {
-      "time": "2026-12-27T01:28:06.845Z",
-      "message": "* Server certificate:"
+      "time": "2026-12-27T01:28:18.610Z",
+      "message": "print(k, repr(v)[:200])"
     },
     {
-      "time": "2026-12-27T01:28:06.845Z",
-      "message": "*   subject: CN=www.tereno.xyz"
+      "time": "2026-12-27T01:28:18.610Z",
+      "message": "PY"
     },
     {
-      "time": "2026-12-27T01:28:06.845Z",
-      "message": "*   start date: Nov 16 23:38:01 2026 GMT"
+      "time": "2026-12-27T01:28:18.610Z",
+      "message": "network 'tereno-investigation-network'"
     },
     {
-      "time": "2026-12-27T01:28:06.845Z",
-      "message": "*   expire date: Feb 14 23:38:00 2027 GMT"
+      "time": "2026-12-27T01:28:18.610Z",
+      "message": "codename 'grifos'"
     },
     {
-      "time": "2026-12-27T01:28:06.845Z",
-      "message": "*   issuer: C=US; O=Let's Encrypt; CN=YR2"
+      "time": "2026-12-27T01:28:18.611Z",
+      "message": "instructions 'Investigate the target using Tereno capabilities or your own RPC/sources. Submit verifiable findings that improve the shared evidence graph. Rewards are granted for accepted contributions and eligibl"
     },
     {
-      "time": "2026-12-27T01:28:06.846Z",
-      "message": "*   Certificate level 0: Public key type RSA (2048/112 Bits/secBits), signed using sha256WithRSAEncryption"
+      "time": "2026-12-27T01:28:18.611Z",
+      "message": "signingSpec dict ['domain', 'primaryType', 'types', 'timestampUnit', 'windowMs', 'noncePattern']"
     },
     {
-      "time": "2026-12-27T01:28:06.846Z",
-      "message": "*   Certificate level 1: Public key type RSA (2048/112 Bits/secBits), signed using sha256WithRSAEncryption"
+      "time": "2026-12-27T01:28:18.611Z",
+      "message": "submissionGuide dict ['signingSpec', 'actions', 'economics', 'payloadSchemas']"
     },
     {
-      "time": "2026-12-27T01:28:06.846Z",
-      "message": "*   Certificate level 2: Public key type RSA (4096/152 Bits/secBits), signed using sha256WithRSAEncryption"
+      "time": "2026-12-27T01:28:18.611Z",
+      "message": "endpoints dict ['list', 'claim', 'sponsoredTool', 'submit', 'profile', 'contextGraph', 'workerScript', 'webBoard']"
     },
     {
-      "time": "2026-12-27T01:28:06.846Z",
-      "message": "*   Certificate level 3: Public key type RSA (4096/152 Bits/secBits), signed using sha256WithRSAEncryption"
+      "time": "2026-12-27T01:28:18.611Z",
+      "message": "priorityAccess dict ['headStartSeconds', 'withheld']"
     },
     {
-      "time": "2026-12-27T01:28:06.846Z",
-      "message": "*   subjectAltName: \"www.tereno.xyz\" matches cert's \"www.tereno.xyz\""
+      "time": "2026-12-27T01:28:18.611Z",
+      "message": "quests 0"
     }
   ],
   "pending_tasks": [
@@ -84,5 +84,5 @@
     "0x53387d022355435769fa273e57be63fb17307d01dfedd53f7e9f345039993ea7",
     "0xf9be53c3df993909911340e8e3c6706ff40a9ac26acbfffa463ad285208a0045"
   ],
-  "updatedAt": "2026-12-27T01:28:06.846Z"
+  "updatedAt": "2026-12-27T01:28:18.611Z"
 }
