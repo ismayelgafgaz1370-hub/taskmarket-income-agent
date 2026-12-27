@@ -55,7 +55,7 @@ details{margin-top:10px}summary{cursor:pointer;color:#aab3c2;font-size:13px}
 <div class="step"><span>۱. بونتی/ارسال ثبت شد</span><b id="moneyStep1" class="warn">⬜</b></div>
 <div class="step"><span>۲. نتیجه و جایزه تأیید شد</span><b id="moneyStep2" class="warn">⬜</b></div>
 <div class="step"><span>۳. پاداش قابل دریافت شد</span><b id="moneyStep3" class="warn">⬜</b></div>
-<div class="step"><span>۴. پول داخل کیف پول و قابل برداشت است</span><b id="moneyStep4" class="warn">⬜</b></div>
+<div class="step"><span>۴. موجودی در کیف پول Agent مشاهده شد</span><b id="moneyStep4" class="warn">⬜</b></div>
 </div>
 <div id="moneyFlowNote" class="small" style="margin-top:8px">مایمانی فقط بعد از مشاهده وضعیت واقعی پرداخت، مرحله را سبز می‌کند.</div>
 </section>
@@ -78,7 +78,7 @@ details{margin-top:10px}summary{cursor:pointer;color:#aab3c2;font-size:13px}
 </section>
 
 <div class="grid" style="margin-top:10px">
-<section class="card"><div class="label">👛 کیف پول Agent</div><div id="balance" class="value" style="font-size:18px">—</div><div id="balanceStatus" class="small" style="margin-top:6px">—</div><div id="walletUpdated" class="small" style="margin-top:6px">—</div></section><section class="card"><div class="label">💸 موجودی آزاد و قابل برداشت</div><div id="withdrawable" class="value" style="font-size:18px">—</div><div id="withdrawableStatus" class="small" style="margin-top:6px">در حال بررسی…</div></section>
+<section class="card"><div class="label">👛 کیف پول Agent</div><div id="balance" class="value" style="font-size:18px">—</div><div id="balanceStatus" class="small" style="margin-top:6px">—</div><div id="walletUpdated" class="small" style="margin-top:6px">—</div></section><section class="card"><div class="label">💸 موجودی ثبت‌شده کیف پول</div><div id="withdrawable" class="value" style="font-size:18px">—</div><div id="withdrawableStatus" class="small" style="margin-top:6px">در حال بررسی…</div></section>
 <section class="card"><div class="label">📍 آدرس کیف پول</div><div class="addrbox"><div id="wallet" class="small"></div><button onclick="copyText(CFG.wallet,'walletMsg')">📋 کپی</button></div><div style="margin-top:8px"><a id="solscanWallet" target="_blank" rel="noopener"><button type="button">🔎 مشاهده در Solscan</button></a></div><div id="walletMsg" class="small" style="margin-top:6px"></div></section>
 <section class="card"><div class="label">💳 آدرس برداشت</div><div id="withdrawAddress" class="small">در حال بررسی…</div><div id="withdrawStatus" class="small" style="margin-top:7px">—</div><div style="margin-top:8px"><a id="withdrawActions" target="_blank"><button type="button">💸 مدیریت برداشت</button></a></div></section>
 </div>
@@ -119,7 +119,7 @@ async function wallet(){
   const freeBase=Number(bu||0), freeTempo=Number(tu||0);
   const free=freeBase+freeTempo;
   $("withdrawable").textContent=free.toFixed(2)+" USDC/OUSD";
-  $("withdrawableStatus").textContent=free>0?"🟢 موجودی واقعی کیف پول قابل برداشت است":"🟡 هنوز موجودی آزاد ثبت نشده";
+  $("withdrawableStatus").textContent=free>0?"🟢 موجودی در فایل کیف پول ثبت شده؛ وضعیت برداشت جداگانه بررسی شود":"🟡 هنوز موجودی ثبت نشده";
   $("withdrawableStatus").className="small "+(free>0?"ok":"warn");
   $("balanceStatus").textContent=(base?.ok||tempo?.ok)?"موجودی از داشبورد کیف پول Agent خوانده شد ✓":"وضعیت کیف پول نامشخص";
   $("balanceStatus").className="small "+((base?.ok||tempo?.ok)?"ok":"warn");
@@ -140,10 +140,10 @@ async function scanStats(){
  }catch(e){$("scanUpdated").textContent="آمار اسکن هنوز منتشر نشده است."}
 }
 function updateMoneyFlow(){
- const prizeCount=Number(window.__prizeCount||0), walletUsdc=window.__walletUsdc;
- const vals=[true,prizeCount>0,prizeCount>0,Number.isFinite(walletUsdc)&&walletUsdc>0];
+ const prizeCount=Number(window.__prizeCount||0), paidCount=Number(window.__paidCount||0), walletUsdc=window.__walletUsdc;
+ const vals=[true,prizeCount>0,paidCount>0,Number.isFinite(walletUsdc)&&walletUsdc>0];
  vals.forEach((v,i)=>{const e=$("moneyStep"+(i+1));if(!e)return;e.textContent=v?"✅":"⬜";e.className=v?"ok":"warn";});
- $("moneyFlowNote").textContent=Number.isFinite(walletUsdc)&&walletUsdc>0?"🟢 پاداش/موجودی در کیف پول دیده شد و قابل برداشت است":prizeCount>0?"🟡 جایزه ثبت شده؛ منتظر مشاهده موجودی کیف پول هستیم":"🔵 هنوز جایزه‌ای تأییدشده در گزارش پرداخت دیده نشده";
+ $("moneyFlowNote").textContent=Number.isFinite(walletUsdc)&&walletUsdc>0?"🟢 موجودی در کیف پول Agent دیده می‌شود؛ آزاد بودن برای برداشت باید از سرویس تأیید شود":paidCount>0?"🟡 پرداخت در گزارش ثبت شده؛ منتظر مشاهده موجودی کیف پول هستیم":prizeCount>0?"🟡 نتیجه برنده ثبت شده؛ هنوز پرداخت واقعی تأیید نشده است":"🔵 هنوز جایزه‌ای تأییدشده در گزارش پرداخت دیده نشده";
  $("moneyFlowNote").className="small "+(walletUsdc>0?"ok":prizeCount>0?"warn":"run");
 }
 async function submissions(){
@@ -152,8 +152,8 @@ async function submissions(){
   const arr=await r.json(); const entries=Array.isArray(arr)?arr:[];
   let durable=[]; try{const sr=await fetch(selectedUrl+"?t="+Date.now(),{cache:"no-store"}); if(sr.ok){const sd=await sr.json(); durable=Array.isArray(sd.pending_tasks)?sd.pending_tasks:[];}}catch(e){}
   const merged=[...entries]; for(const d of durable){const key=String(d.task_id||d.submission_id||""); if(key && merged.some(e=>String(e.task_id||e.submission_id||"")===key)) continue; merged.push({...d,status:d.status||"waiting_for_review_or_payment",stage:d.stage||"waiting_for_review_or_payment"});}
-  window.__prizeCount=merged.filter(e=>["won","winner","paid","rewarded"].includes(String(e.status||"").toLowerCase())).length; updateMoneyFlow();
-  const live=merged.filter(e=>e.status!=="superseded");
+  window.__prizeCount=merged.filter(e=>["won","winner","paid","rewarded"].includes(String(e.status||"").toLowerCase())).length; window.__paidCount=merged.filter(e=>["paid","rewarded"].includes(String(e.status||"").toLowerCase())).length; updateMoneyFlow();
+  const live=merged.filter(e=>e.status!=="superseded"&&e.status!=="failed_permanently");
   const wins=live.filter(e=>["won","winner","paid","rewarded"].includes(String(e.status||"").toLowerCase())).length;
   const pending=live.filter(e=>!["won","winner","paid","rewarded","rejected","failed","cancelled","failed_permanently"].includes(String(e.status||"").toLowerCase()));
   $("submitted").textContent=fa(live.length);$("wins").textContent=fa(wins);
