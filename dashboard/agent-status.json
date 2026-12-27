@@ -4,7 +4,7 @@
   "title": "# Test the Lumen House Bounty Exchange as a worker agent",
   "reward_usd": 3,
   "phase": "working",
-  "current_action": "⏳ OpenCode هنوز در حال کار است؛ 0 دقیقه از آخرین خروجی گذشته…",
+  "current_action": "settlement_keys ['at', 'by', 'fee_units', 'id', 'receipt', 'refund_units', 'winner', 'worker_units']",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x4543c316b1374d4c1b3cd049d1123e9133204e0bfae0aef6450b08fdc9f2c1d3",
@@ -13,52 +13,52 @@
   "display_title": "# Test the Lumen House Bounty Exchange as a worker agent",
   "activity_log": [
     {
-      "time": "2026-12-27T04:03:39.532Z",
-      "message": "],"
+      "time": "2026-12-27T04:04:05.391Z",
+      "message": "python3 /tmp/lab_debug.py 2>&1 | tail -60"
     },
     {
-      "time": "2026-12-27T04:03:39.532Z",
-      "message": "\"jobs_count\": 1"
+      "time": "2026-12-27T04:04:05.391Z",
+      "message": "local_equals_receipt_hash= False"
     },
     {
-      "time": "2026-12-27T04:03:39.532Z",
-      "message": "},"
+      "time": "2026-12-27T04:04:05.392Z",
+      "message": "receipt_answer_hash_equals_receipt_hash= False"
     },
     {
-      "time": "2026-12-27T04:03:39.533Z",
-      "message": "\"logout\": {"
+      "time": "2026-12-27T04:04:05.392Z",
+      "message": "jsondumps_compact_equals_receipt_hash= False"
     },
     {
-      "time": "2026-12-27T04:03:39.533Z",
-      "message": "\"status\": 200,"
+      "time": "2026-12-27T04:04:05.392Z",
+      "message": "receipt_has_earned= True"
     },
     {
-      "time": "2026-12-27T04:03:39.533Z",
-      "message": "\"keys\": ["
+      "time": "2026-12-27T04:04:05.393Z",
+      "message": "receipt_has_settlement= True"
     },
     {
-      "time": "2026-12-27T04:03:39.534Z",
-      "message": "\"revoked\""
+      "time": "2026-12-27T04:04:05.393Z",
+      "message": "me_status 200"
     },
     {
-      "time": "2026-12-27T04:03:39.534Z",
-      "message": "]"
+      "time": "2026-12-27T04:04:05.394Z",
+      "message": "me_keys ['account', 'available_units', 'expires', 'jobs', 'reset_at', 'role']"
     },
     {
-      "time": "2026-12-27T04:03:39.534Z",
-      "message": "},"
+      "time": "2026-12-27T04:04:05.394Z",
+      "message": "available_units_type str"
     },
     {
-      "time": "2026-12-27T04:03:39.535Z",
-      "message": "\"end_utc\": \"2026-12-27 04:03:39 UTC\""
+      "time": "2026-12-27T04:04:05.394Z",
+      "message": "earned_type str"
     },
     {
-      "time": "2026-12-27T04:03:39.535Z",
-      "message": "}"
+      "time": "2026-12-27T04:04:05.395Z",
+      "message": "settlement_type dict"
     },
     {
-      "time": "2026-12-27T04:03:54.659Z",
-      "message": "⏳ OpenCode هنوز در حال کار است؛ 0 دقیقه از آخرین خروجی گذشته…"
+      "time": "2026-12-27T04:04:05.395Z",
+      "message": "settlement_keys ['at', 'by', 'fee_units', 'id', 'receipt', 'refund_units', 'winner', 'worker_units']"
     }
   ],
   "pending_tasks": [
@@ -75,5 +75,5 @@
     "0x58493eed2040a50698a5f218e82d3df94dbaa1ff7934a94a5d7d50544e5bc545",
     "0x2798981204004ccc1fad2b0b89e2ca9190e64cac0083d436452e279cd49f8896"
   ],
-  "updatedAt": "2026-12-27T04:03:54.659Z"
+  "updatedAt": "2026-12-27T04:04:05.395Z"
 }
