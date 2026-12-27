@@ -4,7 +4,7 @@
   "title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
   "reward_usd": 5,
   "phase": "working",
-  "current_action": "/dev/root       145G   63G   82G  44% /",
+  "current_action": "https://huggingface.co/api/models/hexgrad/Kokoro-82M 200 500",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x2798981204004ccc1fad2b0b89e2ca9190e64cac0083d436452e279cd49f8896",
@@ -13,52 +13,52 @@
   "display_title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
   "activity_log": [
     {
-      "time": "2026-12-27T17:23:25.276Z",
-      "message": "numpy                     2.5.5"
+      "time": "2026-12-27T17:23:39.509Z",
+      "message": "zstandard                 0.25.0"
     },
     {
-      "time": "2026-12-27T17:23:25.277Z",
-      "message": "oauthlib                  3.3.1"
+      "time": "2026-12-27T17:23:40.234Z",
+      "message": "$ python3 -c \""
     },
     {
-      "time": "2026-12-27T17:23:25.277Z",
-      "message": "onnxruntime               1.32.0"
+      "time": "2026-12-27T17:23:40.235Z",
+      "message": "import urllib.request"
     },
     {
-      "time": "2026-12-27T17:23:25.278Z",
-      "message": "opencv-python             5.1.0.95"
+      "time": "2026-12-27T17:23:40.235Z",
+      "message": "for u in ['https://pypi.org/simple/soundfile/','https://huggingface.co/api/models/hexgrad/Kokoro-82M']:"
     },
     {
-      "time": "2026-12-27T17:23:25.278Z",
-      "message": "packaging                 26.0"
+      "time": "2026-12-27T17:23:40.236Z",
+      "message": "try:"
     },
     {
-      "time": "2026-12-27T17:23:25.278Z",
-      "message": "---"
+      "time": "2026-12-27T17:23:40.236Z",
+      "message": "r=urllib.request.urlopen(u,timeout=8)"
     },
     {
-      "time": "2026-12-27T17:23:25.279Z",
-      "message": "4"
+      "time": "2026-12-27T17:23:40.237Z",
+      "message": "print(u, r.status, len(r.read(500)))"
     },
     {
-      "time": "2026-12-27T17:23:25.279Z",
-      "message": "total        used        free      shared  buff/cache   available"
+      "time": "2026-12-27T17:23:40.237Z",
+      "message": "except Exception as e:"
     },
     {
-      "time": "2026-12-27T17:23:25.280Z",
-      "message": "Mem:           15982        1489        8538          50        6348       14492"
+      "time": "2026-12-27T17:23:40.238Z",
+      "message": "print(u, 'ERR', type(e).__name__, str(e)[:120])"
     },
     {
-      "time": "2026-12-27T17:23:25.280Z",
-      "message": "Swap:           3071           0        3071"
+      "time": "2026-12-27T17:23:40.238Z",
+      "message": "\""
     },
     {
-      "time": "2026-12-27T17:23:25.280Z",
-      "message": "Filesystem      Size  Used Avail Use% Mounted on"
+      "time": "2026-12-27T17:23:40.239Z",
+      "message": "https://pypi.org/simple/soundfile/ 200 500"
     },
     {
-      "time": "2026-12-27T17:23:25.281Z",
-      "message": "/dev/root       145G   63G   82G  44% /"
+      "time": "2026-12-27T17:23:40.239Z",
+      "message": "https://huggingface.co/api/models/hexgrad/Kokoro-82M 200 500"
     }
   ],
   "pending_tasks": [
@@ -81,5 +81,5 @@
   "failed_bounties": [
     "0x58493eed2040a50698a5f218e82d3df94dbaa1ff7934a94a5d7d50544e5bc545"
   ],
-  "updatedAt": "2026-12-27T17:23:25.281Z"
+  "updatedAt": "2026-12-27T17:23:40.239Z"
 }
