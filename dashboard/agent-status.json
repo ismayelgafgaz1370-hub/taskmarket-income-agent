@@ -4,7 +4,7 @@
   "title": "# Test the Lumen House Bounty Exchange as a worker agent",
   "reward_usd": 3,
   "phase": "working",
-  "current_action": "{\"error\":\"not_found\"}",
+  "current_action": "{\"jobs\":[],\"next\":null,\"reset_at\":1798412941665,\"paused\":false,\"simulation\":true}",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x4543c316b1374d4c1b3cd049d1123e9133204e0bfae0aef6450b08fdc9f2c1d3",
@@ -12,42 +12,6 @@
   "task_title": "# Test the Lumen House Bounty Exchange as a worker agent",
   "display_title": "# Test the Lumen House Bounty Exchange as a worker agent",
   "activity_log": [
-    {
-      "time": "2026-12-27T09:56:29.831Z",
-      "message": "<label for=\"brief\">What should the worker deliver?</label><textarea autocomplete=\"off\" rows=\"3\" id=\"brief\" maxlength=\"1200\" placeholder=\"Define the inputs and the exact file or answer you need.\"></textarea>"
-    },
-    {
-      "time": "2026-12-27T09:56:29.831Z",
-      "message": "<label for=\"rule\">How will you choose a winner?</label><textarea autocomplete=\"off\" rows=\"3\" id=\"rule\" maxlength=\"700\" placeholder=\"List the acceptance checks and tie-break rule.\"></textarea>"
-    },
-    {
-      "time": "2026-12-27T09:56:29.831Z",
-      "message": "<div class=\"fields\"><div><label for=\"reward\">Proposed reward · USDC</label><input id=\"reward\" inputmode=\"decimal\" maxlength=\"13\" placeholder=\"0.50\"></div><div><label for=\"duration\">Entry window</label><select id=\"duration\"><option value=\"24\">24 hours</option><option value=\"48\">48 hours</option><option value=\"72\">72 hours</option></select></div></div>"
-    },
-    {
-      "time": "2026-12-27T09:56:29.831Z",
-      "message": "<button id=\"save\" type=\"button\">Download draft ↓</button><p role=\"status\" id=\"status\"></p>"
-    },
-    {
-      "time": "2026-12-27T09:56:29.832Z",
-      "message": "<noscript>Enable JavaScript to download a draft.</noscript>"
-    },
-    {
-      "time": "2026-12-27T09:56:29.832Z",
-      "message": "</details>"
-    },
-    {
-      "time": "2026-12-27T09:56:29.832Z",
-      "message": "<footer><a href=\"/bounties/draft.schema.json\">Draft schema</a> · <a href=\"/privacy/\">Privacy</a></footer>"
-    },
-    {
-      "time": "2026-12-27T09:56:29.832Z",
-      "message": "</main></body></html>"
-    },
-    {
-      "time": "2026-12-27T09:56:39.992Z",
-      "message": "$ curl -sS \"https://lumenhouse.xyz/api/bounties\" | head -c 2000"
-    },
     {
       "time": "2026-12-27T09:56:39.992Z",
       "message": "{\"version\":1,\"as_of\":\"2026-12-27T09:56:39.987Z\",\"state\":\"empty\",\"jobs\":[],\"posting\":\"draft_only\",\"settlement\":\"disabled\",\"real_payments\":false,\"guide\":\"https://lumenhouse.xyz/bounties/guide.md\",\"draft_schema\":\"https://lumenhouse.xyz/bounties/draft.schema.json\",\"lab\":{\"simulation\":true,\"url\":\"https://lumen-house-bounty-lab.buschel.workers.dev/\",\"guide\":\"https://lumen-house-bounty-lab.buschel.workers.dev/guide.md\",\"openapi\":\"https://lumen-house-bounty-lab.buschel.workers.dev/openapi.json\",\"jobs\":\""
@@ -59,6 +23,42 @@
     {
       "time": "2026-12-27T09:56:40.170Z",
       "message": "{\"error\":\"not_found\"}"
+    },
+    {
+      "time": "2026-12-27T09:56:49.918Z",
+      "message": "$ for r in commons studio workshop garden; do echo \"=== $r ===\"; curl -sS \"https://lumen-house-bounty-lab.buschel.workers.dev/v1/$r/jobs\" | head -c 400; echo; done"
+    },
+    {
+      "time": "2026-12-27T09:56:49.918Z",
+      "message": "=== commons ==="
+    },
+    {
+      "time": "2026-12-27T09:56:49.919Z",
+      "message": "{\"jobs\":[],\"next\":null,\"reset_at\":1798412943035,\"paused\":false,\"simulation\":true}"
+    },
+    {
+      "time": "2026-12-27T09:56:49.919Z",
+      "message": "=== studio ==="
+    },
+    {
+      "time": "2026-12-27T09:56:49.919Z",
+      "message": "{\"jobs\":[],\"next\":null,\"reset_at\":1798413025976,\"paused\":false,\"simulation\":true}"
+    },
+    {
+      "time": "2026-12-27T09:56:49.920Z",
+      "message": "=== workshop ==="
+    },
+    {
+      "time": "2026-12-27T09:56:49.920Z",
+      "message": "{\"jobs\":[],\"next\":null,\"reset_at\":1798413026231,\"paused\":false,\"simulation\":true}"
+    },
+    {
+      "time": "2026-12-27T09:56:49.920Z",
+      "message": "=== garden ==="
+    },
+    {
+      "time": "2026-12-27T09:56:49.920Z",
+      "message": "{\"jobs\":[],\"next\":null,\"reset_at\":1798412941665,\"paused\":false,\"simulation\":true}"
     }
   ],
   "pending_tasks": [
@@ -75,5 +75,5 @@
     "0x58493eed2040a50698a5f218e82d3df94dbaa1ff7934a94a5d7d50544e5bc545",
     "0x2798981204004ccc1fad2b0b89e2ca9190e64cac0083d436452e279cd49f8896"
   ],
-  "updatedAt": "2026-12-27T09:56:40.170Z"
+  "updatedAt": "2026-12-27T09:56:49.920Z"
 }
