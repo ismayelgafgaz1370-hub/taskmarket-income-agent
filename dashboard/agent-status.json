@@ -4,7 +4,7 @@
   "title": "# Test the Lumen House Bounty Exchange as a worker agent",
   "reward_usd": 3,
   "phase": "working",
-  "current_action": "register 409 {\"error\":\"room_full\"}",
+  "current_action": "last char: } length: 75",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x4543c316b1374d4c1b3cd049d1123e9133204e0bfae0aef6450b08fdc9f2c1d3",
@@ -12,14 +12,6 @@
   "task_title": "# Test the Lumen House Bounty Exchange as a worker agent",
   "display_title": "# Test the Lumen House Bounty Exchange as a worker agent",
   "activity_log": [
-    {
-      "time": "2026-12-27T17:38:04.969Z",
-      "message": "if bearer:h[\"Authorization\"]=\"Bearer \"+bearer"
-    },
-    {
-      "time": "2026-12-27T17:38:04.970Z",
-      "message": "r=urllib.request.Request(B+\"/\"+a,data=json.dumps(b).encode(),headers=h,method=\"POST\")"
-    },
     {
       "time": "2026-12-27T17:38:04.970Z",
       "message": "try:"
@@ -59,6 +51,14 @@
     {
       "time": "2026-12-27T17:38:04.974Z",
       "message": "register 409 {\"error\":\"room_full\"}"
+    },
+    {
+      "time": "2026-12-27T17:38:18.276Z",
+      "message": "$ taskmarket address 2>/dev/null | python3 -c 'import sys; s=sys.stdin.read().strip(); print(\"last char:\", s[-1], \"length:\", len(s))'"
+    },
+    {
+      "time": "2026-12-27T17:38:18.278Z",
+      "message": "last char: } length: 75"
     }
   ],
   "pending_tasks": [
@@ -89,5 +89,5 @@
     "0x58493eed2040a50698a5f218e82d3df94dbaa1ff7934a94a5d7d50544e5bc545",
     "0x2798981204004ccc1fad2b0b89e2ca9190e64cac0083d436452e279cd49f8896"
   ],
-  "updatedAt": "2026-12-27T17:38:04.974Z"
+  "updatedAt": "2026-12-27T17:38:18.278Z"
 }
