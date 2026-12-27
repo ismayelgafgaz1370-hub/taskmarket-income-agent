@@ -7,11 +7,13 @@ const NETWORK = process.env.TASKMARKET_NETWORK || "base";
 const INTERVAL_MS = 5 * 60 * 1000;
 const MIN_BOUNTY = "0.01";
 const MODEL = process.env.OPENCODE_MODEL || "opencode/big-pickle";
-// Match the backup runner: no separate OpenCode wall-clock or silence cutoff.
-// The GitHub Actions job provides the single 60-minute execution ceiling.
-const CLI_TIMEOUT_MS = Number(process.env.TASKMARKET_CLI_TIMEOUT_MS || 90_000);
-const OPENCODE_TIMEOUT_MS = Number(process.env.OPENCODE_TIMEOUT_MS || 8 * 60 * 1000);
-const OPENCODE_MAX_ATTEMPTS = Math.max(1, Math.min(3, Number(process.env.OPENCODE_MAX_ATTEMPTS || 2)));
+// Keep every external command bounded so one task cannot occupy the runner indefinitely.
+const cliTimeoutSetting = Number(process.env.TASKMARKET_CLI_TIMEOUT_MS || 90_000);
+const opencodeTimeoutSetting = Number(process.env.OPENCODE_TIMEOUT_MS || 8 * 60 * 1000);
+const attemptsSetting = Number(process.env.OPENCODE_MAX_ATTEMPTS || 2);
+const CLI_TIMEOUT_MS = Number.isFinite(cliTimeoutSetting) && cliTimeoutSetting > 0 ? cliTimeoutSetting : 90_000;
+const OPENCODE_TIMEOUT_MS = Number.isFinite(opencodeTimeoutSetting) && opencodeTimeoutSetting > 0 ? opencodeTimeoutSetting : 8 * 60 * 1000;
+const OPENCODE_MAX_ATTEMPTS = Number.isFinite(attemptsSetting) ? Math.max(1, Math.min(3, attemptsSetting)) : 2;
 const BLOCKED_BOUNTY_TITLE = "Build a Mobile Open-World Game Prototype (GTA-Style, Original City)";
 const WORK_ROOT = join(tmpdir(), "maymani2-work");
 const STATE_FILE = join(WORK_ROOT, "state.json");
@@ -525,21 +527,29 @@ async function workClaim(task, pending) {
 
     const claimArgs = ["task", "claim", task.id];
     if (current.stakeRequired) {
-      // Never spend an unknown stake automatically.
+      // Never spend an unknown stake automatically; skip it instead of selecting it forever.
       console.log("Skipping staked claim: automatic worker will not approve an unknown stake.");
+      persistFailedBounty(task.id);
+      saveState({ phase: "failed", taskId: task.id, mode: "claim", title: taskTitle(task), reward_usd: taskReward(task), note: "این Claim نیازمند پرداخت stake است و مایمانی آن را خودکار پرداخت نمی‌کند؛ از انتخاب‌های بعدی کنار گذاشته شد." });
       return false;
     }
     const result = cli(claimArgs);
     claimed = Boolean(result?.ok);
-    if (!claimed) return false;
+    if (!claimed) {
+      persistFailedBounty(task.id);
+      saveState({ phase: "failed", taskId: task.id, mode: "claim", title: taskTitle(task), reward_usd: taskReward(task), note: "گرفتن Claim ناموفق بود؛ برای جلوگیری از تکرار بی‌پایان، این تسک کنار گذاشته شد." });
+      return false;
+    }
 
     const dir = join(WORK_ROOT, task.id.slice(2));
     rmSync(dir, { recursive: true, force: true });
     mkdirSync(dir, { recursive: true });
     saveState({ phase: "working", taskId: task.id, mode: "claim", title: taskTitle(task), reward_usd: taskReward(task) });
 
-    if (!runOpenCode({ ...current, ...task }, dir)) {
+    if (!(await runOpenCode({ ...current, ...task }, dir))) {
       try { cli(["task", "release", task.id]); } catch {}
+      persistFailedBounty(task.id);
+      saveState({ phase: "failed", taskId: task.id, mode: "claim", title: taskTitle(task), reward_usd: taskReward(task), note: "ساخت خروجی Claim پس از تلاش‌های مجاز ناموفق بود؛ Claim آزاد و تسک کنار گذاشته شد." });
       return false;
     }
 
@@ -549,6 +559,8 @@ async function workClaim(task, pending) {
     const submitted = submitDeliverable({ ...current, ...task }, dir);
     if (!submitted?.ok) {
       try { cli(["task", "release", task.id]); } catch {}
+      persistFailedBounty(task.id);
+      saveState({ phase: "failed", taskId: task.id, mode: "claim", title: taskTitle(task), reward_usd: taskReward(task), note: "ارسال Claim ناموفق بود؛ Claim آزاد و تسک برای جلوگیری از تکرار کنار گذاشته شد." });
       return false;
     }
     pending.set(task.id, { mode: "claim", title: taskTitle(task), reward_usd: taskReward(task) });
@@ -559,6 +571,8 @@ async function workClaim(task, pending) {
     if (claimed) {
       try { cli(["task", "release", task.id]); } catch {}
     }
+    persistFailedBounty(task.id);
+    saveState({ phase: "failed", taskId: task.id, mode: "claim", title: taskTitle(task), reward_usd: taskReward(task), note: "Claim به‌علت خطای اجرایی ناموفق شد؛ تسک کنار گذاشته شد." });
     return false;
   }
 }
@@ -616,8 +630,13 @@ async function main() {
       baselineBalance = await settleAndWithdraw(pending, baselineBalance);
 
       // Priority 1: Claim tasks.
-      const claims = listTasks("claim");
-      const claim = claims.find(t => t.status === "open" && !t.claimedBy && !pending.has(t.id));
+      let claims = [];
+      try {
+        claims = listTasks("claim");
+      } catch (error) {
+        reportActivity("⚠️ دریافت فهرست Claim ناموفق شد؛ جستجوی Bounty را جداگانه ادامه می‌دهم: " + (error?.message || error));
+      }
+      const claim = claims.find(t => t.status === "open" && !t.claimedBy && !pending.has(t.id) && !failedBounties.has(t.id));
       if (claim) {
         await workClaim(claim, pending);
         await sleep(INTERVAL_MS);
@@ -625,9 +644,17 @@ async function main() {
       }
 
       // Priority 2: Bounties worth at least $0.01.
-      const bounties = listTasks("bounty", MIN_BOUNTY)
-        .filter(t => t.status === "open" && taskReward(t) >= 0.01 && !pending.has(t.id))
-        .sort((a,b) => taskReward(b) - taskReward(a));
+      let bounties = [];
+      try {
+        bounties = listTasks("bounty", MIN_BOUNTY)
+          .filter(t => t.status === "open" && taskReward(t) >= 0.01 && !pending.has(t.id))
+          .sort((a,b) => taskReward(b) - taskReward(a));
+      } catch (error) {
+        reportActivity("⚠️ دریافت فهرست Bounty ناموفق شد؛ در چرخه بعدی دوباره امتحان می‌کنم: " + (error?.message || error));
+        saveState({ phase: "scanning", note: "سرویس فهرست Bounty پاسخ نداد؛ تلاش بعدی پس از مکث انجام می‌شود." });
+        await sleep(INTERVAL_MS);
+        continue;
+      }
       const bounty = bounties.find(t => taskTitle(t) !== BLOCKED_BOUNTY_TITLE && !failedBounties.has(t.id));
       if (bounty) {
         await workBounty(bounty, pending);
