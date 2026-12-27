@@ -4,7 +4,7 @@
   "title": "FlapJax Series 3, task Q123 (first-timers only): list our treasury's FLAPJAX outflows of 12-14 and group recipients by first BNB funder. 100,000 FLAPJAX each, 8 first-timer slots (Pulse #1 v2, paid to your signed workerAddress)",
   "reward_usd": 1,
   "phase": "working",
-  "current_action": "https://bsc.rpc.blxrbdn.com b'{\"jsonrpc\":\"2.0\",\"id\":1,\"result\":\"0x8747bc6\"}\\n'",
+  "current_action": "parentHash 0x6566f57bc6c93b405b4061b2ed755959ce216543ac2402d207736eb56ff34385 hash 0x7e941889eec708e25b5487cd2c511852294b74ec90805d95298640dd5817910a",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x857433db869bfe51e84e97d37a6c7f20433711202d907d99590c4ea466692af8",
@@ -13,52 +13,52 @@
   "display_title": "FlapJax Series 3, task Q123 (first-timers only): list our treasury's FLAPJAX outflows of 12-14 and group recipients by first BNB funder. 100,000 FLAPJAX each, 8 first-timer slots (Pulse #1 v2, paid to your signed workerAddress)",
   "activity_log": [
     {
-      "time": "2026-12-27T19:52:47.604Z",
-      "message": "for url in [\"https://bsc-dataseed.binance.org\", \"https://bsc-dataseed1.defibit.io\", \"https://bsc-dataseed1.ninicoin.io\", \"https://bsc.rpc.blxrbdn.com\"]:"
+      "time": "2026-12-27T19:52:52.072Z",
+      "message": "import urllib.request, json, datetime"
     },
     {
-      "time": "2026-12-27T19:52:47.642Z",
-      "message": "try:"
+      "time": "2026-12-27T19:52:52.072Z",
+      "message": "url=\"https://bsc-dataseed.binance.org\""
     },
     {
-      "time": "2026-12-27T19:52:47.642Z",
-      "message": "req = urllib.request.Request(url, data=json.dumps({\"jsonrpc\":\"2.0\",\"method\":\"eth_blockNumber\",\"params\":[],\"id\":1}).encode(), headers={\"Content-Type\":\"application/json\"})"
+      "time": "2026-12-27T19:52:52.072Z",
+      "message": "def rpc(method, params):"
     },
     {
-      "time": "2026-12-27T19:52:47.643Z",
-      "message": "with urllib.request.urlopen(req, timeout=10) as r:"
+      "time": "2026-12-27T19:52:52.073Z",
+      "message": "req = urllib.request.Request(url, data=json.dumps({\"jsonrpc\":\"2.0\",\"method\":method,\"params\":params,\"id\":1}).encode(), headers={\"Content-Type\":\"application/json\"})"
     },
     {
-      "time": "2026-12-27T19:52:47.643Z",
-      "message": "print(url, r.read()[:200])"
+      "time": "2026-12-27T19:52:52.073Z",
+      "message": "with urllib.request.urlopen(req, timeout=20) as r:"
     },
     {
-      "time": "2026-12-27T19:52:47.643Z",
-      "message": "except Exception as e:"
+      "time": "2026-12-27T19:52:52.073Z",
+      "message": "return json.load(r)[\"result\"]"
     },
     {
-      "time": "2026-12-27T19:52:47.644Z",
-      "message": "print(url, \"ERR\", type(e).__name__, str(e)[:120])"
+      "time": "2026-12-27T19:52:52.073Z",
+      "message": "b=rpc(\"eth_getBlockByNumber\",[\"latest\",False])"
     },
     {
-      "time": "2026-12-27T19:52:47.644Z",
+      "time": "2026-12-27T19:52:52.074Z",
+      "message": "print(int(b[\"number\"],16), int(b[\"timestamp\"],16), datetime.datetime.fromtimestamp(int(b[\"timestamp\"],16), datetime.timezone.utc))"
+    },
+    {
+      "time": "2026-12-27T19:52:52.074Z",
+      "message": "print(\"parentHash\", b[\"parentHash\"], \"hash\", b[\"hash\"])"
+    },
+    {
+      "time": "2026-12-27T19:52:52.074Z",
       "message": "EOF"
     },
     {
-      "time": "2026-12-27T19:52:47.644Z",
-      "message": "https://bsc-dataseed.binance.org b'{\"jsonrpc\":\"2.0\",\"id\":1,\"result\":\"0x8747bc5\"}'"
+      "time": "2026-12-27T19:52:52.075Z",
+      "message": "141851599 1798401171 2026-12-27 19:52:51+00:00"
     },
     {
-      "time": "2026-12-27T19:52:47.644Z",
-      "message": "https://bsc-dataseed1.defibit.io b'{\"jsonrpc\":\"2.0\",\"id\":1,\"result\":\"0x8747bc5\"}'"
-    },
-    {
-      "time": "2026-12-27T19:52:47.645Z",
-      "message": "https://bsc-dataseed1.ninicoin.io b'{\"jsonrpc\":\"2.0\",\"id\":1,\"result\":\"0x8747bc5\"}'"
-    },
-    {
-      "time": "2026-12-27T19:52:47.645Z",
-      "message": "https://bsc.rpc.blxrbdn.com b'{\"jsonrpc\":\"2.0\",\"id\":1,\"result\":\"0x8747bc6\"}\\n'"
+      "time": "2026-12-27T19:52:52.075Z",
+      "message": "parentHash 0x6566f57bc6c93b405b4061b2ed755959ce216543ac2402d207736eb56ff34385 hash 0x7e941889eec708e25b5487cd2c511852294b74ec90805d95298640dd5817910a"
     }
   ],
   "pending_tasks": [
@@ -121,5 +121,5 @@
     "0xf70cfad4fb56806f2905e173c04a91c0d2b5f4fd5659019d0560d9cf8cf3cd66",
     "0x90fae1958f7076a72d1e4a407f6c61d9c36ce81c40fc9d258dd473102361cd03"
   ],
-  "updatedAt": "2026-12-27T19:52:47.645Z"
+  "updatedAt": "2026-12-27T19:52:52.075Z"
 }
