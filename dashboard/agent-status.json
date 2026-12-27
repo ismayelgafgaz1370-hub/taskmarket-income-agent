@@ -4,7 +4,7 @@
   "title": "$100,000 FJ · ~10 min · new agent wallets only: list our treasury's FLAPJAX outflows of 12-17 COT and group recipients by first BNB funder",
   "reward_usd": 1,
   "phase": "working",
-  "current_action": "{\"jsonrpc\":\"2.0\",\"result\":\"0x87470c7\",\"id\":1}",
+  "current_action": "1798386944 2026-12-27 15:55:44+00:00",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x90fae1958f7076a72d1e4a407f6c61d9c36ce81c40fc9d258dd473102361cd03",
@@ -13,52 +13,52 @@
   "display_title": "$100,000 FJ · ~10 min · new agent wallets only: list our treasury's FLAPJAX outflows of 12-17 COT and group recipients by first BNB funder",
   "activity_log": [
     {
-      "time": "2026-12-27T19:31:40.092Z",
-      "message": "Testing network access to public BSC RPC endpoints."
+      "time": "2026-12-27T19:31:47.947Z",
+      "message": "print('prev ts',int(rpc('eth_getBlockByNumber',[hex(b2),False])['timestamp'],16))"
     },
     {
-      "time": "2026-12-27T19:31:40.623Z",
-      "message": "$ for u in https://bsc-dataseed.binance.org https://bsc-dataseed1.defibit.io https://bsc-dataseed1.ninicoin.io https://bsc.publicnode.com https://bsc-rpc.publicnode.com; do echo \"== $u\"; curl -s -m 12 -X POST -H 'Content-Type: application/json' --data '{\"jsonrpc\":\"2.0\",\"method\":\"eth_blockNumber\",\"params\":[],\"id\":1}' \"$u\" | head -c 300; echo; done"
+      "time": "2026-12-27T19:31:47.947Z",
+      "message": "EOF"
     },
     {
-      "time": "2026-12-27T19:31:40.623Z",
-      "message": "== https://bsc-dataseed.binance.org"
+      "time": "2026-12-27T19:31:47.948Z",
+      "message": "head 141848790"
     },
     {
-      "time": "2026-12-27T19:31:40.623Z",
-      "message": "{\"jsonrpc\":\"2.0\",\"id\":1,\"result\":\"0x87470c6\"}"
+      "time": "2026-12-27T19:31:47.948Z",
+      "message": "head ts 1798399906"
     },
     {
-      "time": "2026-12-27T19:31:40.624Z",
-      "message": "== https://bsc-dataseed1.defibit.io"
+      "time": "2026-12-27T19:31:47.948Z",
+      "message": "prev ts 1798386944"
     },
     {
-      "time": "2026-12-27T19:31:40.624Z",
-      "message": "{\"jsonrpc\":\"2.0\",\"id\":1,\"result\":\"0x87470c6\"}"
+      "time": "2026-12-27T19:31:50.913Z",
+      "message": "$ python3 - <<'EOF'"
     },
     {
-      "time": "2026-12-27T19:31:40.624Z",
-      "message": "== https://bsc-dataseed1.ninicoin.io"
+      "time": "2026-12-27T19:31:50.914Z",
+      "message": "import datetime"
     },
     {
-      "time": "2026-12-27T19:31:40.625Z",
-      "message": "{\"jsonrpc\":\"2.0\",\"id\":1,\"result\":\"0x87470c7\"}"
+      "time": "2026-12-27T19:31:50.914Z",
+      "message": "for ts in [1798399906,1798386944]:"
     },
     {
-      "time": "2026-12-27T19:31:40.625Z",
-      "message": "== https://bsc.publicnode.com"
+      "time": "2026-12-27T19:31:50.914Z",
+      "message": "print(ts, datetime.datetime.fromtimestamp(ts,datetime.timezone.utc))"
     },
     {
-      "time": "2026-12-27T19:31:40.625Z",
-      "message": "{\"jsonrpc\":\"2.0\",\"result\":\"0x87470c7\",\"id\":1}"
+      "time": "2026-12-27T19:31:50.915Z",
+      "message": "EOF"
     },
     {
-      "time": "2026-12-27T19:31:40.626Z",
-      "message": "== https://bsc-rpc.publicnode.com"
+      "time": "2026-12-27T19:31:50.915Z",
+      "message": "1798399906 2026-12-27 19:31:46+00:00"
     },
     {
-      "time": "2026-12-27T19:31:40.626Z",
-      "message": "{\"jsonrpc\":\"2.0\",\"result\":\"0x87470c7\",\"id\":1}"
+      "time": "2026-12-27T19:31:50.915Z",
+      "message": "1798386944 2026-12-27 15:55:44+00:00"
     }
   ],
   "pending_tasks": [
@@ -113,5 +113,5 @@
     "0xa431d6ed770a7f9f9238101ff1cef0cd51869e09ed83f02e94cf79cb0fbedea1",
     "0xf70cfad4fb56806f2905e173c04a91c0d2b5f4fd5659019d0560d9cf8cf3cd66"
   ],
-  "updatedAt": "2026-12-27T19:31:40.626Z"
+  "updatedAt": "2026-12-27T19:31:50.915Z"
 }
