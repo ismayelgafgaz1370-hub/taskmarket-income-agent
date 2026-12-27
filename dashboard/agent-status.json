@@ -4,7 +4,7 @@
   "title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
   "reward_usd": 5,
   "phase": "working",
-  "current_action": "......................                                                   [100%]",
+  "current_action": "return out.astype(np.float32)",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x2798981204004ccc1fad2b0b89e2ca9190e64cac0083d436452e279cd49f8896",
@@ -13,52 +13,52 @@
   "display_title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
   "activity_log": [
     {
-      "time": "2026-12-27T03:54:20.425Z",
-      "message": "print(f\"error: {e}\", file=sys.stderr)"
+      "time": "2026-12-27T03:54:33.972Z",
+      "message": "if n < cf * 4 or cf <= 0:"
     },
     {
-      "time": "2026-12-27T03:54:20.426Z",
-      "message": "return 2"
+      "time": "2026-12-27T03:54:33.973Z",
+      "message": "return audio"
     },
     {
-      "time": "2026-12-27T03:54:20.426Z",
-      "message": "except KeyboardInterrupt:"
+      "time": "2026-12-27T03:54:33.973Z",
+      "message": "fade_out = np.linspace(1.0, 0.0, cf, dtype=np.float32)"
     },
     {
-      "time": "2026-12-27T03:54:20.428Z",
-      "message": "print(\"error: interrupted\", file=sys.stderr)"
+      "time": "2026-12-27T03:54:33.973Z",
+      "message": "fade_in = np.linspace(0.0, 1.0, cf, dtype=np.float32)"
     },
     {
-      "time": "2026-12-27T03:54:20.428Z",
-      "message": "return 130"
+      "time": "2026-12-27T03:54:33.974Z",
+      "message": "# blend tail into head"
     },
     {
-      "time": "2026-12-27T03:54:20.428Z",
-      "message": "out = Path(args.out)"
+      "time": "2026-12-27T03:54:33.974Z",
+      "message": "head = audio[:cf].copy()"
     },
     {
-      "time": "2026-12-27T03:54:20.429Z",
-      "message": "print(f\"ok: wrote {len(results)} file(s) to {out} (manifest: {out / 'manifest.json'})\")"
+      "time": "2026-12-27T03:54:33.974Z",
+      "message": "tail = audio[-cf:].copy()"
     },
     {
-      "time": "2026-12-27T03:54:20.429Z",
-      "message": "return 0"
+      "time": "2026-12-27T03:54:33.975Z",
+      "message": "blended = tail * fade_out + head * fade_in"
     },
     {
-      "time": "2026-12-27T03:54:20.430Z",
-      "message": "if __name__ == \"__main__\":"
+      "time": "2026-12-27T03:54:33.975Z",
+      "message": "out = audio.copy()"
     },
     {
-      "time": "2026-12-27T03:54:20.430Z",
-      "message": "raise SystemExit(main())"
+      "time": "2026-12-27T03:54:33.975Z",
+      "message": "out[:cf] = blended"
     },
     {
-      "time": "2026-12-27T03:54:24.155Z",
-      "message": "$ cd /home/runner/work/taskmarket-income-agent/taskmarket-income-agent/audio_suite && PYTHONPATH=src python -m pytest -q 2>&1 | tail -40"
+      "time": "2026-12-27T03:54:33.976Z",
+      "message": "out = out[:-cf]  # trim overlapped tail"
     },
     {
-      "time": "2026-12-27T03:54:24.156Z",
-      "message": "......................                                                   [100%]"
+      "time": "2026-12-27T03:54:33.976Z",
+      "message": "return out.astype(np.float32)"
     }
   ],
   "pending_tasks": [
@@ -74,5 +74,5 @@
   "failed_bounties": [
     "0x58493eed2040a50698a5f218e82d3df94dbaa1ff7934a94a5d7d50544e5bc545"
   ],
-  "updatedAt": "2026-12-27T03:54:24.156Z"
+  "updatedAt": "2026-12-27T03:54:33.976Z"
 }
