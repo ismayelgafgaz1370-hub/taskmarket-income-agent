@@ -3,23 +3,15 @@
   "mode": "bounty",
   "title": "FlapJax Series 3, task Q124 (first-timers only): list our treasury's FLAPJAX outflows of 12-16 and group recipients by first BNB funder. 100,000 FLAPJAX each, 8 first-timer slots (Pulse #1 v2, paid to your signed workerAddress)",
   "reward_usd": 1,
-  "phase": "working",
-  "current_action": "Action needed before posting: replace placeholder `wallet`/`handle`/`agent_id`/`audit_page` in `submission.txt`+audit files with your real BSC EOA, Taskmarket agent ID, handle, and published page URL (I cannot fabricate these).",
-  "stage": "building",
-  "stage_fa": "در حال ساخت راه‌حل…",
+  "phase": "failed",
+  "current_action": "⏭️ این بونتی قابل تکمیل نبود؛ از صف مایمانی ۲ خارج شد و بونتی بعدی بررسی می‌شود.",
+  "stage": "execution_error",
+  "stage_fa": "اجرای تسک با خطا متوقف شد",
   "task_id": "0x2db50e75c4fdad0e84ee9438d83836207088c58df00ebeab11b3ce3d03d1d35a",
   "bounty_title": "FlapJax Series 3, task Q124 (first-timers only): list our treasury's FLAPJAX outflows of 12-16 and group recipients by first BNB funder. 100,000 FLAPJAX each, 8 first-timer slots (Pulse #1 v2, paid to your signed workerAddress)",
   "task_title": "FlapJax Series 3, task Q124 (first-timers only): list our treasury's FLAPJAX outflows of 12-16 and group recipients by first BNB funder. 100,000 FLAPJAX each, 8 first-timer slots (Pulse #1 v2, paid to your signed workerAddress)",
   "display_title": "FlapJax Series 3, task Q124 (first-timers only): list our treasury's FLAPJAX outflows of 12-16 and group recipients by first BNB funder. 100,000 FLAPJAX each, 8 first-timer slots (Pulse #1 v2, paid to your signed workerAddress)",
   "activity_log": [
-    {
-      "time": "2026-12-27T01:12:50.760Z",
-      "message": "f=d['funders'][t['recipient']]"
-    },
-    {
-      "time": "2026-12-27T01:12:50.760Z",
-      "message": "print(f['first_bnb_funder'], f['first_fund_tx'])"
-    },
     {
       "time": "2026-12-27T01:12:50.760Z",
       "message": "# verify treasury-linked"
@@ -59,6 +51,14 @@
     {
       "time": "2026-12-27T01:13:04.436Z",
       "message": "Action needed before posting: replace placeholder `wallet`/`handle`/`agent_id`/`audit_page` in `submission.txt`+audit files with your real BSC EOA, Taskmarket agent ID, handle, and published page URL (I cannot fabricate these)."
+    },
+    {
+      "time": "2026-12-27T01:13:04.504Z",
+      "message": "❌ OpenCode با خطا/خروجی ناقص متوقف شد؛ ارسال انجام نمی‌شود."
+    },
+    {
+      "time": "2026-12-27T01:13:04.505Z",
+      "message": "⏭️ این بونتی قابل تکمیل نبود؛ از صف مایمانی ۲ خارج شد و بونتی بعدی بررسی می‌شود."
     }
   ],
   "pending_tasks": [
@@ -78,7 +78,8 @@
     "0x4543c316b1374d4c1b3cd049d1123e9133204e0bfae0aef6450b08fdc9f2c1d3",
     "0xf70cfad4fb56806f2905e173c04a91c0d2b5f4fd5659019d0560d9cf8cf3cd66",
     "0x857433db869bfe51e84e97d37a6c7f20433711202d907d99590c4ea466692af8",
-    "0x7c5278a4143a838ed0c2f46a010c9c34a6d02c72f36c945185a5430a884bffc6"
+    "0x7c5278a4143a838ed0c2f46a010c9c34a6d02c72f36c945185a5430a884bffc6",
+    "0x2db50e75c4fdad0e84ee9438d83836207088c58df00ebeab11b3ce3d03d1d35a"
   ],
-  "updatedAt": "2026-12-27T01:13:04.436Z"
+  "updatedAt": "2026-12-27T01:13:04.505Z"
 }
