@@ -4,7 +4,7 @@
   "title": "$100,000 FJ · ~10 min · new agent wallets only: list our treasury's FLAPJAX outflows of 12-17 COT and group recipients by first BNB funder",
   "reward_usd": 1,
   "phase": "working",
-  "current_action": "⏳ OpenCode در حال اجراست؛ 0 دقیقه از آخرین خروجی گذشته…",
+  "current_action": "RuntimeError: (141235199, 141240198)",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x90fae1958f7076a72d1e4a407f6c61d9c36ce81c40fc9d258dd473102361cd03",
@@ -13,52 +13,52 @@
   "display_title": "$100,000 FJ · ~10 min · new agent wallets only: list our treasury's FLAPJAX outflows of 12-17 COT and group recipients by first BNB funder",
   "activity_log": [
     {
-      "time": "2026-12-27T19:45:27.272Z",
-      "message": "-        logs=query(max(a-step+1,lo),b)"
+      "time": "2026-12-27T19:47:21.957Z",
+      "message": "err 141235199 141240198 header not found"
     },
     {
-      "time": "2026-12-27T19:45:27.272Z",
-      "message": "+    for b in range(hi,lo-1,-step):"
+      "time": "2026-12-27T19:47:21.957Z",
+      "message": "err 141235199 141240198 header not found"
     },
     {
-      "time": "2026-12-27T19:45:27.273Z",
-      "message": "+        a=max(b-step+1,lo)"
+      "time": "2026-12-27T19:47:21.958Z",
+      "message": "err 141235199 141240198 header not found"
     },
     {
-      "time": "2026-12-27T19:45:27.273Z",
-      "message": "+        logs=query(a,b)"
+      "time": "2026-12-27T19:47:21.958Z",
+      "message": "Traceback (most recent call last):"
     },
     {
-      "time": "2026-12-27T19:45:27.273Z",
-      "message": "if logs:"
+      "time": "2026-12-27T19:47:21.958Z",
+      "message": "File \"/tmp/opencode/q125/scan_range.py\", line 37, in <module>"
     },
     {
-      "time": "2026-12-27T19:45:27.274Z",
-      "message": "-            print('FOUND',max(a-step+1,lo),b,len(logs),flush=True)"
+      "time": "2026-12-27T19:47:21.959Z",
+      "message": "main(int(sys.argv[1]),int(sys.argv[2]))"
     },
     {
-      "time": "2026-12-27T19:45:27.274Z",
-      "message": "+            print('FOUND',a,b,len(logs),flush=True)"
+      "time": "2026-12-27T19:47:21.959Z",
+      "message": "~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^"
     },
     {
-      "time": "2026-12-27T19:45:27.274Z",
-      "message": "all_logs+=logs"
+      "time": "2026-12-27T19:47:21.959Z",
+      "message": "File \"/tmp/opencode/q125/scan_range.py\", line 25, in main"
     },
     {
-      "time": "2026-12-27T19:45:27.274Z",
-      "message": "json.dump(all_logs,open(out,'w'))"
+      "time": "2026-12-27T19:47:21.959Z",
+      "message": "logs=query(a,b)"
     },
     {
-      "time": "2026-12-27T19:45:27.275Z",
-      "message": "n+=1"
+      "time": "2026-12-27T19:47:22.041Z",
+      "message": "File \"/tmp/opencode/q125/scan_range.py\", line 18, in query"
     },
     {
-      "time": "2026-12-27T19:45:27.275Z",
-      "message": "if n%50==0: print('progress',max(a-step+1,lo),n,flush=True)"
+      "time": "2026-12-27T19:47:22.041Z",
+      "message": "raise RuntimeError((a,b))"
     },
     {
-      "time": "2026-12-27T19:46:25.254Z",
-      "message": "⏳ OpenCode در حال اجراست؛ 0 دقیقه از آخرین خروجی گذشته…"
+      "time": "2026-12-27T19:47:22.041Z",
+      "message": "RuntimeError: (141235199, 141240198)"
     }
   ],
   "pending_tasks": [
@@ -113,5 +113,5 @@
     "0xa431d6ed770a7f9f9238101ff1cef0cd51869e09ed83f02e94cf79cb0fbedea1",
     "0xf70cfad4fb56806f2905e173c04a91c0d2b5f4fd5659019d0560d9cf8cf3cd66"
   ],
-  "updatedAt": "2026-12-27T19:46:25.254Z"
+  "updatedAt": "2026-12-27T19:47:22.041Z"
 }
