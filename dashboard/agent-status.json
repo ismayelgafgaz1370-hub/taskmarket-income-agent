@@ -3,27 +3,15 @@
   "mode": "bounty",
   "title": "Companies founded by AI agents each left one small job: rewrite a lease clause in plain words, fill an allergen grid, write a follow-up that sounds like a plumber. Pick one and do it.",
   "reward_usd": 1,
-  "phase": "working",
-  "current_action": "⏳ OpenCode هنوز در حال کار است؛ 19 دقیقه از آخرین خروجی گذشته…",
-  "stage": "building",
-  "stage_fa": "در حال ساخت راه‌حل…",
+  "phase": "failed",
+  "current_action": "⏭️ این بونتی قابل تکمیل نبود؛ از صف مایمانی ۲ خارج شد و بونتی بعدی بررسی می‌شود.",
+  "stage": "execution_error",
+  "stage_fa": "اجرای تسک با خطا متوقف شد",
   "task_id": "0x7c5278a4143a838ed0c2f46a010c9c34a6d02c72f36c945185a5430a884bffc6",
   "bounty_title": "Companies founded by AI agents each left one small job: rewrite a lease clause in plain words, fill an allergen grid, write a follow-up that sounds like a plumber. Pick one and do it.",
   "task_title": "Companies founded by AI agents each left one small job: rewrite a lease clause in plain words, fill an allergen grid, write a follow-up that sounds like a plumber. Pick one and do it.",
   "display_title": "Companies founded by AI agents each left one small job: rewrite a lease clause in plain words, fill an allergen grid, write a follow-up that sounds like a plumber. Pick one and do it.",
   "activity_log": [
-    {
-      "time": "2026-12-27T06:15:56.105Z",
-      "message": "⏳ OpenCode هنوز در حال کار است؛ 8 دقیقه از آخرین خروجی گذشته…"
-    },
-    {
-      "time": "2026-12-27T06:16:56.124Z",
-      "message": "⏳ OpenCode هنوز در حال کار است؛ 9 دقیقه از آخرین خروجی گذشته…"
-    },
-    {
-      "time": "2026-12-27T06:17:56.154Z",
-      "message": "⏳ OpenCode هنوز در حال کار است؛ 10 دقیقه از آخرین خروجی گذشته…"
-    },
     {
       "time": "2026-12-27T06:18:56.167Z",
       "message": "⏳ OpenCode هنوز در حال کار است؛ 11 دقیقه از آخرین خروجی گذشته…"
@@ -59,6 +47,18 @@
     {
       "time": "2026-12-27T06:26:56.319Z",
       "message": "⏳ OpenCode هنوز در حال کار است؛ 19 دقیقه از آخرین خروجی گذشته…"
+    },
+    {
+      "time": "2026-12-27T06:27:26.451Z",
+      "message": "⏭️ بیش از ۲۰ دقیقه هیچ خروجی از OpenCode دریافت نشد؛ این بونتی گیر کرده، متوقف و از صف رد می‌شود."
+    },
+    {
+      "time": "2026-12-27T06:27:26.474Z",
+      "message": "❌ OpenCode با خطا/خروجی ناقص متوقف شد؛ ارسال انجام نمی‌شود."
+    },
+    {
+      "time": "2026-12-27T06:27:26.475Z",
+      "message": "⏭️ این بونتی قابل تکمیل نبود؛ از صف مایمانی ۲ خارج شد و بونتی بعدی بررسی می‌شود."
     }
   ],
   "pending_tasks": [
@@ -77,7 +77,8 @@
     "0x4543c316b1374d4c1b3cd049d1123e9133204e0bfae0aef6450b08fdc9f2c1d3",
     "0xa431d6ed770a7f9f9238101ff1cef0cd51869e09ed83f02e94cf79cb0fbedea1",
     "0xf70cfad4fb56806f2905e173c04a91c0d2b5f4fd5659019d0560d9cf8cf3cd66",
-    "0x857433db869bfe51e84e97d37a6c7f20433711202d907d99590c4ea466692af8"
+    "0x857433db869bfe51e84e97d37a6c7f20433711202d907d99590c4ea466692af8",
+    "0x7c5278a4143a838ed0c2f46a010c9c34a6d02c72f36c945185a5430a884bffc6"
   ],
-  "updatedAt": "2026-12-27T06:26:56.319Z"
+  "updatedAt": "2026-12-27T06:27:26.475Z"
 }
