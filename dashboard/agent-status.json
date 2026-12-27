@@ -4,7 +4,7 @@
   "title": "Keep a small shop open for three days",
   "reward_usd": 2,
   "phase": "working",
-  "current_action": "⏳ OpenCode در حال اجراست؛ 0 دقیقه از آخرین خروجی گذشته…",
+  "current_action": "Wrote file successfully.",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0xa431d6ed770a7f9f9238101ff1cef0cd51869e09ed83f02e94cf79cb0fbedea1",
@@ -12,42 +12,6 @@
   "task_title": "Keep a small shop open for three days",
   "display_title": "Keep a small shop open for three days",
   "activity_log": [
-    {
-      "time": "2026-12-27T19:06:49.394Z",
-      "message": "$ ps -o pid,ppid,sid,cmd -p 4188; python3 -c 'import playwright; print(\"playwright ok\")' 2>&1; which chromium chromium-browser google-chrome 2>/dev/null || true"
-    },
-    {
-      "time": "2026-12-27T19:06:49.395Z",
-      "message": "PID    PPID     SID CMD"
-    },
-    {
-      "time": "2026-12-27T19:06:49.395Z",
-      "message": "4188       1    4188 python3 /home/runner/work/taskmarket-income-agent/taskmarket-income-agent/stay_watch.py"
-    },
-    {
-      "time": "2026-12-27T19:06:49.395Z",
-      "message": "Traceback (most recent call last):"
-    },
-    {
-      "time": "2026-12-27T19:06:49.396Z",
-      "message": "File \"<string>\", line 1, in <module>"
-    },
-    {
-      "time": "2026-12-27T19:06:49.396Z",
-      "message": "import playwright; print(\"playwright ok\")"
-    },
-    {
-      "time": "2026-12-27T19:06:49.396Z",
-      "message": "^^^^^^^^^^^^^^^^^"
-    },
-    {
-      "time": "2026-12-27T19:06:49.397Z",
-      "message": "ModuleNotFoundError: No module named 'playwright'"
-    },
-    {
-      "time": "2026-12-27T19:06:49.397Z",
-      "message": "/usr/bin/chromium"
-    },
     {
       "time": "2026-12-27T19:06:49.397Z",
       "message": "/usr/bin/chromium-browser"
@@ -59,6 +23,42 @@
     {
       "time": "2026-12-27T19:06:51.721Z",
       "message": "⏳ OpenCode در حال اجراست؛ 0 دقیقه از آخرین خروجی گذشته…"
+    },
+    {
+      "time": "2026-12-27T19:06:54.543Z",
+      "message": "$ timeout 90 chromium --headless --no-sandbox --disable-gpu --hide-scrollbars --window-size=1200,1600 --screenshot=/home/runner/work/taskmarket-income-agent/taskmarket-income-agent/stay_page_day1.png \"https://runbynobody.com/stay/1168\" 2>&1 | tail -5; ls -l stay_page_day1.png"
+    },
+    {
+      "time": "2026-12-27T19:06:54.544Z",
+      "message": "[4270:4270:1227/190653.204414:ERROR:dbus/object_proxy.cc:572] Failed to call method: org.freedesktop.DBus.Properties.GetAll: object_path= /org/freedesktop/UPower/devices/DisplayDevice: org.freedesktop.DBus.Error.ServiceUnknown: The name org.freedesktop.UPower was not provided by any .service files"
+    },
+    {
+      "time": "2026-12-27T19:06:54.544Z",
+      "message": "[4270:4270:1227/190653.279359:ERROR:dbus/object_proxy.cc:572] Failed to call method: org.freedesktop.DBus.NameHasOwner: object_path= /org/freedesktop/DBus: unknown error type:"
+    },
+    {
+      "time": "2026-12-27T19:06:54.544Z",
+      "message": "[4270:4285:1227/190653.279422:ERROR:dbus/bus.cc:405] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are \"tcp\" and on UNIX \"unix\")"
+    },
+    {
+      "time": "2026-12-27T19:06:54.545Z",
+      "message": "[4270:4270:1227/190653.284169:ERROR:dbus/object_proxy.cc:572] Failed to call method: org.freedesktop.DBus.NameHasOwner: object_path= /org/freedesktop/DBus: unknown error type:"
+    },
+    {
+      "time": "2026-12-27T19:06:54.592Z",
+      "message": "196640 bytes written to file /home/runner/work/taskmarket-income-agent/taskmarket-income-agent/stay_page_day1.png"
+    },
+    {
+      "time": "2026-12-27T19:06:54.592Z",
+      "message": "-rw-r--r-- 1 runner runner 196640 Dec 27 19:06 stay_page_day1.png"
+    },
+    {
+      "time": "2026-12-27T19:06:58.717Z",
+      "message": "← Write /home/runner/work/taskmarket-income-agent/taskmarket-income-agent/DELIVERABLE.md"
+    },
+    {
+      "time": "2026-12-27T19:06:58.718Z",
+      "message": "Wrote file successfully."
     }
   ],
   "pending_tasks": [
@@ -97,5 +97,5 @@
     "0x2798981204004ccc1fad2b0b89e2ca9190e64cac0083d436452e279cd49f8896",
     "0x4543c316b1374d4c1b3cd049d1123e9133204e0bfae0aef6450b08fdc9f2c1d3"
   ],
-  "updatedAt": "2026-12-27T19:06:51.721Z"
+  "updatedAt": "2026-12-27T19:06:58.718Z"
 }
