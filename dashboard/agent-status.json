@@ -4,7 +4,7 @@
   "title": "FlapJax Series 3, task Q123 (first-timers only): list our treasury's FLAPJAX outflows of 12-14 and group recipients by first BNB funder. 100,000 FLAPJAX each, 8 first-timer slots (Pulse #1 v2, paid to your signed workerAddress)",
   "reward_usd": 1,
   "phase": "working",
-  "current_action": "eth_getBlockByNumber (200, '{\"jsonrpc\":\"2.0\",\"id\":1,\"result\":{\"hash\":\"0xca371a7d424250cd30e7f4d5d76379e3bd3c25c13816916f337693a071d35231\",\"parentHash\":\"0xb10d97c6e55cc51051ab5011d33cc475dd8d4a9299bad1e21bc283d95b5f8fa5\",\"sha3Unc')",
+  "current_action": "139429809 1363",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x857433db869bfe51e84e97d37a6c7f20433711202d907d99590c4ea466692af8",
@@ -13,52 +13,52 @@
   "display_title": "FlapJax Series 3, task Q123 (first-timers only): list our treasury's FLAPJAX outflows of 12-14 and group recipients by first BNB funder. 100,000 FLAPJAX each, 8 first-timer slots (Pulse #1 v2, paid to your signed workerAddress)",
   "activity_log": [
     {
-      "time": "2026-12-27T00:27:16.560Z",
+      "time": "2026-12-27T00:27:29.013Z",
+      "message": "U=\"https://bsc-mainnet.public.blastapi.io\""
+    },
+    {
+      "time": "2026-12-27T00:27:29.013Z",
+      "message": "TREAS=\"0x7C34E9e21eE28A49Ff0b84B61774119E6633359f\""
+    },
+    {
+      "time": "2026-12-27T00:27:29.013Z",
+      "message": "def rpc(m,p):"
+    },
+    {
+      "time": "2026-12-27T00:27:29.013Z",
       "message": "d=json.dumps({\"jsonrpc\":\"2.0\",\"method\":m,\"params\":p,\"id\":1}).encode()"
     },
     {
-      "time": "2026-12-27T00:27:16.560Z",
-      "message": "try:"
+      "time": "2026-12-27T00:27:29.014Z",
+      "message": "return json.loads(urllib.request.urlopen(urllib.request.Request(U,d,headers={\"Content-Type\":\"application/json\",\"User-Agent\":\"Mozilla/5.0\"}),timeout=30).read())['result']"
     },
     {
-      "time": "2026-12-27T00:27:16.560Z",
-      "message": "r=urllib.request.urlopen(urllib.request.Request(U,d,headers={\"Content-Type\":\"application/json\",\"User-Agent\":\"Mozilla/5.0\"}),timeout=20)"
+      "time": "2026-12-27T00:27:29.014Z",
+      "message": "for b in [139238048,139238049,139429808,139429809]:"
     },
     {
-      "time": "2026-12-27T00:27:16.560Z",
-      "message": "return r.status, r.read()[:200].decode()"
+      "time": "2026-12-27T00:27:29.014Z",
+      "message": "print(b, int(rpc(\"eth_getTransactionCount\",[TREAS,hex(b)]),16))"
     },
     {
-      "time": "2026-12-27T00:27:16.560Z",
-      "message": "except Exception as e: return \"ERR\", str(e)"
-    },
-    {
-      "time": "2026-12-27T00:27:16.560Z",
-      "message": "for m,p in [(\"eth_blockNumber\",[]),(\"eth_getTransactionCount\",[TREAS,hex(139238048)]),(\"eth_getBalance\",[TREAS,hex(139238048)]),(\"eth_getBlockByNumber\",[hex(139238048),False])]:"
-    },
-    {
-      "time": "2026-12-27T00:27:16.561Z",
-      "message": "print(m, rpc(m,p)); time.sleep(1)"
-    },
-    {
-      "time": "2026-12-27T00:27:16.561Z",
+      "time": "2026-12-27T00:27:29.014Z",
       "message": "PY"
     },
     {
-      "time": "2026-12-27T00:27:16.561Z",
-      "message": "eth_blockNumber (200, '{\"jsonrpc\":\"2.0\",\"id\":1,\"result\":\"0x8721cea\"}')"
+      "time": "2026-12-27T00:27:29.014Z",
+      "message": "139238048 1361"
     },
     {
-      "time": "2026-12-27T00:27:16.561Z",
-      "message": "eth_getTransactionCount (200, '{\"id\":1,\"result\":\"0x551\",\"jsonrpc\":\"2.0\"}\\n')"
+      "time": "2026-12-27T00:27:29.014Z",
+      "message": "139238049 1361"
     },
     {
-      "time": "2026-12-27T00:27:16.561Z",
-      "message": "eth_getBalance (200, '{\"jsonrpc\":\"2.0\",\"id\":1,\"result\":\"0x1ebefc512f6a7f5\"}')"
+      "time": "2026-12-27T00:27:29.014Z",
+      "message": "139429808 1363"
     },
     {
-      "time": "2026-12-27T00:27:16.561Z",
-      "message": "eth_getBlockByNumber (200, '{\"jsonrpc\":\"2.0\",\"id\":1,\"result\":{\"hash\":\"0xca371a7d424250cd30e7f4d5d76379e3bd3c25c13816916f337693a071d35231\",\"parentHash\":\"0xb10d97c6e55cc51051ab5011d33cc475dd8d4a9299bad1e21bc283d95b5f8fa5\",\"sha3Unc')"
+      "time": "2026-12-27T00:27:29.014Z",
+      "message": "139429809 1363"
     }
   ],
   "pending_tasks": [
@@ -78,5 +78,5 @@
     "0x4543c316b1374d4c1b3cd049d1123e9133204e0bfae0aef6450b08fdc9f2c1d3",
     "0xf70cfad4fb56806f2905e173c04a91c0d2b5f4fd5659019d0560d9cf8cf3cd66"
   ],
-  "updatedAt": "2026-12-27T00:27:16.561Z"
+  "updatedAt": "2026-12-27T00:27:29.014Z"
 }
