@@ -4,7 +4,7 @@
   "title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
   "reward_usd": 5,
   "phase": "working",
-  "current_action": "IndexError: list index out of range",
+  "current_action": "482             ps, rating = self.get_number(word, t.currency, t.is_head, t.num_flags)",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x2798981204004ccc1fad2b0b89e2ca9190e64cac0083d436452e279cd49f8896",
@@ -13,52 +13,52 @@
   "display_title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
   "activity_log": [
     {
-      "time": "2026-12-27T17:26:32.296Z",
-      "message": "686                 w[0].phonemes, w[0].rating = self.fallback(t)"
+      "time": "2026-12-27T17:26:36.892Z",
+      "message": "471                 break"
     },
     {
-      "time": "2026-12-27T17:26:32.296Z",
-      "message": "687                 for j in range(1, len(w)):"
+      "time": "2026-12-27T17:26:36.893Z",
+      "message": "472         return all(c.isdigit() or c in ',.' or (is_head and i == 0 and c == '-') for i, c in enumerate(word))"
     },
     {
-      "time": "2026-12-27T17:26:32.297Z",
-      "message": "688                     w[j].phonemes = ''"
+      "time": "2026-12-27T17:26:36.893Z",
+      "message": "473"
     },
     {
-      "time": "2026-12-27T17:26:32.298Z",
-      "message": "689                     w[j].rating = w[0].rating"
+      "time": "2026-12-27T17:26:36.894Z",
+      "message": "474     def __call__(self, t, ctx):"
     },
     {
-      "time": "2026-12-27T17:26:32.298Z",
-      "message": "690             else:"
+      "time": "2026-12-27T17:26:36.894Z",
+      "message": "475         word = (t.text if t.alias is None else t.alias).replace(chr(8216), \"'\").replace(chr(8217), \"'\")"
     },
     {
-      "time": "2026-12-27T17:26:32.299Z",
-      "message": "691                 G2P.resolve_tokens(w)"
+      "time": "2026-12-27T17:26:36.894Z",
+      "message": "476         word = unicodedata.normalize('NFKC', word)"
     },
     {
-      "time": "2026-12-27T17:26:32.299Z",
-      "message": "692         tokens = [MToken.merge_tokens(t, unk=self.unk) if isinstance(t, list) else t for t in tokens]"
+      "time": "2026-12-27T17:26:36.895Z",
+      "message": "477         stress = None if word == word.lower() else self.cap_stresses[int(word == word.upper())]"
     },
     {
-      "time": "2026-12-27T17:26:32.300Z",
-      "message": "693         result = ''.join(t.phonemes + t.whitespace for t in tokens)"
+      "time": "2026-12-27T17:26:36.895Z",
+      "message": "478         ps, rating = self.get_word(word, t.tag, stress, ctx)"
     },
     {
-      "time": "2026-12-27T17:26:32.300Z",
-      "message": "694         return result, tokens"
+      "time": "2026-12-27T17:26:36.895Z",
+      "message": "479         if ps is not None:"
     },
     {
-      "time": "2026-12-27T17:26:32.301Z",
-      "message": "Traceback (most recent call last):"
+      "time": "2026-12-27T17:26:36.896Z",
+      "message": "480             return apply_stress(self.append_currency(ps, t.currency), t.stress), rating"
     },
     {
-      "time": "2026-12-27T17:26:32.301Z",
-      "message": "File \"<stdin>\", line 3, in <module>"
+      "time": "2026-12-27T17:26:36.896Z",
+      "message": "481         elif Lexicon.is_number(word, t.is_head):"
     },
     {
-      "time": "2026-12-27T17:26:32.302Z",
-      "message": "IndexError: list index out of range"
+      "time": "2026-12-27T17:26:36.896Z",
+      "message": "482             ps, rating = self.get_number(word, t.currency, t.is_head, t.num_flags)"
     }
   ],
   "pending_tasks": [
@@ -81,5 +81,5 @@
   "failed_bounties": [
     "0x58493eed2040a50698a5f218e82d3df94dbaa1ff7934a94a5d7d50544e5bc545"
   ],
-  "updatedAt": "2026-12-27T17:26:32.302Z"
+  "updatedAt": "2026-12-27T17:26:36.896Z"
 }
