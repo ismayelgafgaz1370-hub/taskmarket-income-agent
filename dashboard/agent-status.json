@@ -4,7 +4,7 @@
   "title": "FlapJax Series 3, task Q123 (first-timers only): list our treasury's FLAPJAX outflows of 12-14 and group recipients by first BNB funder. 100,000 FLAPJAX each, 8 first-timer slots (Pulse #1 v2, paid to your signed workerAddress)",
   "reward_usd": 1,
   "phase": "working",
-  "current_action": "NameError: name 'URLs' is not defined. Did you mean: 'URLS'?",
+  "current_action": "https://bsc-rpc.gateway.pokt.network ERR <urlopen error [Errno -2] Name or service not known>",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x857433db869bfe51e84e97d37a6c7f20433711202d907d99590c4ea466692af8",
@@ -13,52 +13,52 @@
   "display_title": "FlapJax Series 3, task Q123 (first-timers only): list our treasury's FLAPJAX outflows of 12-14 and group recipients by first BNB funder. 100,000 FLAPJAX each, 8 first-timer slots (Pulse #1 v2, paid to your signed workerAddress)",
   "activity_log": [
     {
-      "time": "2026-12-27T00:26:52.821Z",
-      "message": "TOKEN=\"0x90c8889f428F9Ebb77BB8f15CAD3a50a9aC680df\""
+      "time": "2026-12-27T00:27:00.878Z",
+      "message": "https://bsc-dataseed4.ninicoin.io/ {'code': -32000, 'message': 'missing trie node'}"
     },
     {
-      "time": "2026-12-27T00:26:52.821Z",
-      "message": "TREAS=\"0x7C34E9e21eE28A49Ff0b84B61774119E6633359f\""
+      "time": "2026-12-27T00:27:00.878Z",
+      "message": "https://bsc-rpc.publicnode.com ERR HTTP Error 403: Forbidden"
     },
     {
-      "time": "2026-12-27T00:26:52.821Z",
-      "message": "data=json.dumps({\"jsonrpc\":\"2.0\",\"method\":\"eth_call\",\"params\":[{\"to\":TOKEN,\"data\":\"0x70a08231\"+\"0\"*24+TREAS[2:].lower()},hex(139238048)],\"id\":1}).encode()"
+      "time": "2026-12-27T00:27:00.878Z",
+      "message": "https://bscarchive.publicnode.com ERR HTTP Error 404: Not Found"
     },
     {
-      "time": "2026-12-27T00:26:52.821Z",
-      "message": "for u in URLs:"
+      "time": "2026-12-27T00:27:00.878Z",
+      "message": "https://bsc-mainnet.public.blastapi.io 0x000000000000000000000000000000000000000002b8a8ece672b83bad9bf2c3"
     },
     {
-      "time": "2026-12-27T00:26:52.821Z",
-      "message": "try:"
+      "time": "2026-12-27T00:27:00.879Z",
+      "message": "https://1rpc.io/bsc ERR HTTP Error 403: Forbidden"
     },
     {
-      "time": "2026-12-27T00:26:52.821Z",
-      "message": "r=json.loads(urllib.request.urlopen(urllib.request.Request(u,data=data,headers={\"Content-Type\":\"application/json\",\"User-Agent\":\"Mozilla/5.0\"}),timeout=8).read())"
+      "time": "2026-12-27T00:27:00.879Z",
+      "message": "https://bsc.blockpi.network/v1/rpc/public ERR HTTP Error 503: Service Unavailable"
     },
     {
-      "time": "2026-12-27T00:26:52.822Z",
-      "message": "print(u, r.get('result') or r.get('error'))"
+      "time": "2026-12-27T00:27:00.879Z",
+      "message": "https://bsc.drpc.org ERR HTTP Error 400: Bad Request"
     },
     {
-      "time": "2026-12-27T00:26:52.822Z",
-      "message": "except Exception as e: print(u,\"ERR\",str(e)[:80])"
+      "time": "2026-12-27T00:27:00.879Z",
+      "message": "https://bsc.meowrpc.com {'code': -32000, 'message': 'The method eth_call is not supported.'}"
     },
     {
-      "time": "2026-12-27T00:26:52.822Z",
-      "message": "PY"
+      "time": "2026-12-27T00:27:00.879Z",
+      "message": "https://bsc-pokt.nodies.app ERR HTTP Error 403: Forbidden"
     },
     {
-      "time": "2026-12-27T00:26:52.822Z",
-      "message": "Traceback (most recent call last):"
+      "time": "2026-12-27T00:27:00.879Z",
+      "message": "https://bsc.therpc.io ERR <urlopen error [Errno -2] Name or service not known>"
     },
     {
-      "time": "2026-12-27T00:26:52.822Z",
-      "message": "File \"<stdin>\", line 23, in <module>"
+      "time": "2026-12-27T00:27:00.879Z",
+      "message": "https://rpc.ankr.com/bsc {'code': -32000, 'message': 'Unauthorized: You must authenticate your request with an API key. Create an account on https://www.ankr.com/rpc/ and generate your personal API key for free.'}"
     },
     {
-      "time": "2026-12-27T00:26:52.822Z",
-      "message": "NameError: name 'URLs' is not defined. Did you mean: 'URLS'?"
+      "time": "2026-12-27T00:27:00.879Z",
+      "message": "https://bsc-rpc.gateway.pokt.network ERR <urlopen error [Errno -2] Name or service not known>"
     }
   ],
   "pending_tasks": [
@@ -78,5 +78,5 @@
     "0x4543c316b1374d4c1b3cd049d1123e9133204e0bfae0aef6450b08fdc9f2c1d3",
     "0xf70cfad4fb56806f2905e173c04a91c0d2b5f4fd5659019d0560d9cf8cf3cd66"
   ],
-  "updatedAt": "2026-12-27T00:26:52.822Z"
+  "updatedAt": "2026-12-27T00:27:00.879Z"
 }
