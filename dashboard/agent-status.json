@@ -4,7 +4,7 @@
   "title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
   "reward_usd": 5,
   "phase": "working",
-  "current_action": "}",
+  "current_action": "assert entry[\"loudness\"][\"loudness_before_lufs\"] > -120.0",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x2798981204004ccc1fad2b0b89e2ca9190e64cac0083d436452e279cd49f8896",
@@ -13,52 +13,52 @@
   "display_title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
   "activity_log": [
     {
-      "time": "2026-12-27T09:47:49.532Z",
-      "message": "\"realtime_factor\": 0.209,"
+      "time": "2026-12-27T09:47:53.578Z",
+      "message": "+++ /home/runner/work/taskmarket-income-agent/taskmarket-income-agent/audio-suite/tests/test_manifest.py"
     },
     {
-      "time": "2026-12-27T09:47:49.533Z",
-      "message": "\"param_voice\": \"ivy\","
+      "time": "2026-12-27T09:47:53.578Z",
+      "message": "@@ -32,9 +32,9 @@"
     },
     {
-      "time": "2026-12-27T09:47:49.533Z",
-      "message": "\"param_speed\": 1.0,"
+      "time": "2026-12-27T09:47:53.578Z",
+      "message": "assert required <= set(entry)"
     },
     {
-      "time": "2026-12-27T09:47:49.535Z",
-      "message": "\"hardware\": {"
+      "time": "2026-12-27T09:47:53.578Z",
+      "message": "assert entry[\"sample_rate\"] == 48000"
     },
     {
-      "time": "2026-12-27T09:47:49.536Z",
-      "message": "\"python\": \"3.14.4\","
+      "time": "2026-12-27T09:47:53.579Z",
+      "message": "assert entry[\"license\"] == \"MIT\""
     },
     {
-      "time": "2026-12-27T09:47:49.536Z",
-      "message": "\"platform\": \"Linux-7.0.0-1024-azure-x86_64-with-glibc2.43\","
+      "time": "2026-12-27T09:47:53.579Z",
+      "message": "assert entry[\"model\"][\"weight_license\"] == \"MIT\""
     },
     {
-      "time": "2026-12-27T09:47:49.536Z",
-      "message": "\"cpu\": \"AMD EPYC 7763 64-Core Processor\","
+      "time": "2026-12-27T09:47:53.579Z",
+      "message": "-assert entry[\"model_source\"].startswith(\"bundled:\")"
     },
     {
-      "time": "2026-12-27T09:47:49.536Z",
-      "message": "\"cpu_threads\": 4,"
+      "time": "2026-12-27T09:47:53.580Z",
+      "message": "+assert entry[\"model\"][\"model_source\"].startswith(\"bundled:\")"
     },
     {
-      "time": "2026-12-27T09:47:49.537Z",
-      "message": "\"ram_gb\": 15.6,"
+      "time": "2026-12-27T09:47:53.580Z",
+      "message": "assert isinstance(entry[\"seed\"], int)"
     },
     {
-      "time": "2026-12-27T09:47:49.537Z",
-      "message": "\"gpu\": \"none detected\""
+      "time": "2026-12-27T09:47:53.581Z",
+      "message": "assert entry[\"duration_seconds\"] > 0.5"
     },
     {
-      "time": "2026-12-27T09:47:49.537Z",
-      "message": "}"
+      "time": "2026-12-27T09:47:53.581Z",
+      "message": "assert abs(entry[\"loudness\"][\"loudness_after_lufs\"] + 14.0) <= 0.5"
     },
     {
-      "time": "2026-12-27T09:47:49.537Z",
-      "message": "}"
+      "time": "2026-12-27T09:47:53.581Z",
+      "message": "assert entry[\"loudness\"][\"loudness_before_lufs\"] > -120.0"
     }
   ],
   "pending_tasks": [
@@ -74,5 +74,5 @@
   "failed_bounties": [
     "0x58493eed2040a50698a5f218e82d3df94dbaa1ff7934a94a5d7d50544e5bc545"
   ],
-  "updatedAt": "2026-12-27T09:47:49.537Z"
+  "updatedAt": "2026-12-27T09:47:53.581Z"
 }
