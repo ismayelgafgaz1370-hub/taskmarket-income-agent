@@ -4,7 +4,7 @@
   "title": "😂 Recreate Your Favorite Meme with Myceli",
   "reward_usd": 5,
   "phase": "working",
-  "current_action": "total files 205 fails 26 ['FAIL:af8f8cb9-10af-47bd-9e55-611ea783275a:9273594c-e27a-4b0a-a793-c11c4bb0a745', 'FAIL:12758ecb-364c-464e-9465-2923de60fee1:da410710-612f-4b7d-9a1d-f58da4682e14', 'FAIL:29c9c9fc-d8bf-47f7-9e5f-8d80cb2e84f6:a797d76e-7862-4d34-9eb0-f78dc2e83b8f', 'FAIL:29c9c9fc-d8bf-47f7-9e5f-8d80cb2e84f6:e17f47e6-af93-4b5c-9775-a841637fdf12', 'FAIL:29c9c9fc-d8bf-47f7-9e5f-8d80cb2e84f6:6311bedb-0b37-4767-adc4-3fcd9eec8b6d']",
+  "current_action": "PIL.UnidentifiedImageError: cannot identify image file '/tmp/opencode/subs/07fee254-0766-4173-bf35-09d7b9cb30f4.png'",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x58493eed2040a50698a5f218e82d3df94dbaa1ff7934a94a5d7d50544e5bc545",
@@ -13,52 +13,52 @@
   "display_title": "😂 Recreate Your Favorite Meme with Myceli",
   "activity_log": [
     {
-      "time": "2026-12-27T17:14:09.089Z",
-      "message": "if not (os.path.exists(p) and os.path.getsize(p)>0):"
+      "time": "2026-12-27T17:14:13.836Z",
+      "message": "out[os.path.basename(f)]={'size':Image.open(f).size if os.path.exists(f) else None,'text':txt}"
     },
     {
-      "time": "2026-12-27T17:14:09.090Z",
-      "message": "r=subprocess.run(['taskmarket','--network','base','task','download','0x58493eed2040a50698a5f218e82d3df94dbaa1ff7934a94a5d7d50544e5bc545','--submission',s['id'],'--artifact',a['id'],'--output',p],capture_output=True,text=True)"
+      "time": "2026-12-27T17:14:13.837Z",
+      "message": "import json"
     },
     {
-      "time": "2026-12-27T17:14:09.090Z",
-      "message": "if r.returncode!=0: paths.append('FAIL:'+s['id']+':'+a['id']); continue"
+      "time": "2026-12-27T17:14:13.837Z",
+      "message": "json.dump(out,open('/tmp/opencode/ocr_subs.json','w'),indent=1)"
     },
     {
-      "time": "2026-12-27T17:14:09.091Z",
-      "message": "paths.append(p)"
+      "time": "2026-12-27T17:14:13.837Z",
+      "message": "print('done',len(out))"
     },
     {
-      "time": "2026-12-27T17:14:09.091Z",
-      "message": "return paths"
+      "time": "2026-12-27T17:14:13.838Z",
+      "message": "for k,v in list(out.items())[:20]: print(k, v['text'][:180])"
     },
     {
-      "time": "2026-12-27T17:14:09.092Z",
-      "message": "with concurrent.futures.ThreadPoolExecutor(max_workers=8) as ex:"
-    },
-    {
-      "time": "2026-12-27T17:14:09.092Z",
-      "message": "res=list(ex.map(get,d))"
-    },
-    {
-      "time": "2026-12-27T17:14:09.092Z",
-      "message": "flat=[x for r in res if r for x in r]"
-    },
-    {
-      "time": "2026-12-27T17:14:09.093Z",
-      "message": "fails=[x for x in flat if x.startswith('FAIL')]"
-    },
-    {
-      "time": "2026-12-27T17:14:09.093Z",
-      "message": "print('total files',len(flat),'fails',len(fails),fails[:5])"
-    },
-    {
-      "time": "2026-12-27T17:14:09.093Z",
+      "time": "2026-12-27T17:14:13.838Z",
       "message": "EOF"
     },
     {
-      "time": "2026-12-27T17:14:09.094Z",
-      "message": "total files 205 fails 26 ['FAIL:af8f8cb9-10af-47bd-9e55-611ea783275a:9273594c-e27a-4b0a-a793-c11c4bb0a745', 'FAIL:12758ecb-364c-464e-9465-2923de60fee1:da410710-612f-4b7d-9a1d-f58da4682e14', 'FAIL:29c9c9fc-d8bf-47f7-9e5f-8d80cb2e84f6:a797d76e-7862-4d34-9eb0-f78dc2e83b8f', 'FAIL:29c9c9fc-d8bf-47f7-9e5f-8d80cb2e84f6:e17f47e6-af93-4b5c-9775-a841637fdf12', 'FAIL:29c9c9fc-d8bf-47f7-9e5f-8d80cb2e84f6:6311bedb-0b37-4767-adc4-3fcd9eec8b6d']"
+      "time": "2026-12-27T17:14:13.839Z",
+      "message": "2026-12-27 17:14:13.257092341 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at \"/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171\" because filename \"5620e0c7-8062-4dce-aeb7-520c7ef76171\" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+"
+    },
+    {
+      "time": "2026-12-27T17:14:13.839Z",
+      "message": "Traceback (most recent call last):"
+    },
+    {
+      "time": "2026-12-27T17:14:13.839Z",
+      "message": "File \"<stdin>\", line 17, in <module>"
+    },
+    {
+      "time": "2026-12-27T17:14:13.840Z",
+      "message": "File \"/home/runner/.local/lib/python3.14/site-packages/PIL/Image.py\", line 3730, in open"
+    },
+    {
+      "time": "2026-12-27T17:14:13.840Z",
+      "message": "raise UnidentifiedImageError(msg)"
+    },
+    {
+      "time": "2026-12-27T17:14:13.840Z",
+      "message": "PIL.UnidentifiedImageError: cannot identify image file '/tmp/opencode/subs/07fee254-0766-4173-bf35-09d7b9cb30f4.png'"
     }
   ],
   "pending_tasks": [
@@ -72,5 +72,5 @@
   ],
   "pending_count": 1,
   "failed_bounties": [],
-  "updatedAt": "2026-12-27T17:14:09.094Z"
+  "updatedAt": "2026-12-27T17:14:13.840Z"
 }
