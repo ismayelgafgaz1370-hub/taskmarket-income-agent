@@ -4,7 +4,7 @@
   "title": "😂 Recreate Your Favorite Meme with Myceli",
   "reward_usd": 5,
   "phase": "working",
-  "current_action": "⏳ OpenCode در حال اجراست؛ 0 دقیقه از آخرین خروجی گذشته…",
+  "current_action": "downloaded 46 fails 35 ['FAIL:f62aab64-802c-4d90-8f42-9b64c9167a97:', 'FAIL:5dfaaaf0-9024-4ec1-a407-b8e6bd1b92bb:', 'FAIL:9b29c584-02b1-4fdb-8242-45dab8c8c055:', 'FAIL:fd8dd598-ebcf-4d19-aef1-6465b8700e7f:', 'FAIL:004c654d-d20c-4864-b423-3d28862fd1c1:']",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x58493eed2040a50698a5f218e82d3df94dbaa1ff7934a94a5d7d50544e5bc545",
@@ -13,52 +13,52 @@
   "display_title": "😂 Recreate Your Favorite Meme with Myceli",
   "activity_log": [
     {
-      "time": "2026-12-27T17:11:36.757Z",
-      "message": "[[[1059.0, 776.0], [1123.0, 776.0], [1123.0, 793.0], [1059.0, 793.0]], 'SNEAKY', '0.7683512994221279']"
+      "time": "2026-12-27T17:12:20.792Z",
+      "message": "os.makedirs('/tmp/opencode/subs',exist_ok=True)"
     },
     {
-      "time": "2026-12-27T17:11:36.757Z",
-      "message": "[[[1366.0, 776.0], [1417.0, 776.0], [1417.0, 793.0], [1366.0, 793.0]], 'SLEEP', '0.8191421031951904']"
+      "time": "2026-12-27T17:12:20.792Z",
+      "message": "def get(s):"
     },
     {
-      "time": "2026-12-27T17:11:36.758Z",
-      "message": "[[[1237.0, 821.0], [1377.0, 821.0], [1377.0, 837.0], [1237.0, 837.0]], 'COLOR PALETTE', '0.7701853726591382']"
+      "time": "2026-12-27T17:12:20.793Z",
+      "message": "p=f\"/tmp/opencode/subs/{s['id']}.png\""
     },
     {
-      "time": "2026-12-27T17:11:36.758Z",
-      "message": "[[[1238.0, 928.0], [1306.0, 930.0], [1306.0, 948.0], [1238.0, 946.0]], '#EDEOD4', '0.826414093375206']"
+      "time": "2026-12-27T17:12:20.793Z",
+      "message": "if os.path.exists(p) and os.path.getsize(p)>0: return p"
     },
     {
-      "time": "2026-12-27T17:11:36.758Z",
-      "message": "[[[1342.0, 928.0], [1403.0, 928.0], [1403.0, 948.0], [1342.0, 948.0]], '#1B1A17', '0.7998901978135109']"
+      "time": "2026-12-27T17:12:20.793Z",
+      "message": "r=subprocess.run(['taskmarket','--network','base','task','download','0x58493eed2040a50698a5f218e82d3df94dbaa1ff7934a94a5d7d50544e5bc545','--submission',s['id'],'--output',p],capture_output=True,text=True)"
     },
     {
-      "time": "2026-12-27T17:11:36.759Z",
-      "message": "[[[1438.0, 928.0], [1501.0, 928.0], [1501.0, 948.0], [1438.0, 948.0]], '#5C7057', '0.8641256019473076']"
+      "time": "2026-12-27T17:12:20.794Z",
+      "message": "return p if r.returncode==0 else 'FAIL:'+s['id']+':'+r.stdout[:200]"
     },
     {
-      "time": "2026-12-27T17:11:36.759Z",
-      "message": "[[[1245.0, 951.0], [1300.0, 955.0], [1299.0, 972.0], [1244.0, 968.0]], 'Primary', '0.8679883480072021']"
+      "time": "2026-12-27T17:12:20.794Z",
+      "message": "with concurrent.futures.ThreadPoolExecutor(max_workers=8) as ex:"
     },
     {
-      "time": "2026-12-27T17:11:36.760Z",
-      "message": "[[[1329.0, 950.0], [1415.0, 952.0], [1415.0, 972.0], [1329.0, 970.0]], 'Background', '0.906821689822457']"
+      "time": "2026-12-27T17:12:20.794Z",
+      "message": "res=list(ex.map(get,d))"
     },
     {
-      "time": "2026-12-27T17:11:36.760Z",
-      "message": "[[[1445.0, 953.0], [1497.0, 953.0], [1497.0, 970.0], [1445.0, 970.0]], 'Accent', '0.8050006542887006']"
+      "time": "2026-12-27T17:12:20.795Z",
+      "message": "fails=[x for x in res if x.startswith('FAIL')]"
     },
     {
-      "time": "2026-12-27T17:11:36.760Z",
-      "message": "[[[149.0, 963.0], [333.0, 963.0], [333.0, 980.0], [149.0, 980.0]], 'LOGO VARIATIONS', '0.821079708635807']"
+      "time": "2026-12-27T17:12:20.795Z",
+      "message": "print('downloaded',len(res)-len(fails),'fails',len(fails), fails[:5])"
     },
     {
-      "time": "2026-12-27T17:11:36.761Z",
-      "message": "[[[509.0, 965.0], [756.0, 965.0], [756.0, 981.0], [509.0, 981.0]], 'PROFILEICON EXAMPLES', '0.8526071934472947']"
+      "time": "2026-12-27T17:12:20.796Z",
+      "message": "EOF"
     },
     {
-      "time": "2026-12-27T17:11:47.721Z",
-      "message": "⏳ OpenCode در حال اجراست؛ 0 دقیقه از آخرین خروجی گذشته…"
+      "time": "2026-12-27T17:12:20.796Z",
+      "message": "downloaded 46 fails 35 ['FAIL:f62aab64-802c-4d90-8f42-9b64c9167a97:', 'FAIL:5dfaaaf0-9024-4ec1-a407-b8e6bd1b92bb:', 'FAIL:9b29c584-02b1-4fdb-8242-45dab8c8c055:', 'FAIL:fd8dd598-ebcf-4d19-aef1-6465b8700e7f:', 'FAIL:004c654d-d20c-4864-b423-3d28862fd1c1:']"
     }
   ],
   "pending_tasks": [
@@ -72,5 +72,5 @@
   ],
   "pending_count": 1,
   "failed_bounties": [],
-  "updatedAt": "2026-12-27T17:11:47.721Z"
+  "updatedAt": "2026-12-27T17:12:20.796Z"
 }
