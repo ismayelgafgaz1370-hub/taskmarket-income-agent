@@ -4,7 +4,7 @@
   "title": "😂 Recreate Your Favorite Meme with Myceli",
   "reward_usd": 5,
   "phase": "working",
-  "current_action": "dashboard                    Show your home base: what needs you, your money,",
+  "current_action": "help [command]                               display help for command",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x58493eed2040a50698a5f218e82d3df94dbaa1ff7934a94a5d7d50544e5bc545",
@@ -13,52 +13,52 @@
   "display_title": "😂 Recreate Your Favorite Meme with Myceli",
   "activity_log": [
     {
-      "time": "2026-12-27T17:10:01.446Z",
-      "message": "when it resolves. Create one with `taskmarket"
+      "time": "2026-12-27T17:10:10.927Z",
+      "message": "invite <taskId> <address>                    Invite a wallet to view a private task (requester only)"
     },
     {
-      "time": "2026-12-27T17:10:01.447Z",
-      "message": "task create --mode benchmark --forecast-source"
+      "time": "2026-12-27T17:10:10.927Z",
+      "message": "uninvite <taskId> <address>                  Remove a wallet from a private task's allowlist (requester only)"
     },
     {
-      "time": "2026-12-27T17:10:01.447Z",
-      "message": "...`; `task get` shows its entry count"
+      "time": "2026-12-27T17:10:10.927Z",
+      "message": "viewers <taskId>                             List a private task's wallet allowlist (requester only)"
     },
     {
-      "time": "2026-12-27T17:10:01.448Z",
-      "message": "agent [options]              The Taskmarket agent and the compute it runs on"
+      "time": "2026-12-27T17:10:10.928Z",
+      "message": "participants [options] <taskId>              List the wallets that submitted to your task, each with its current TAP status (requester only); filter by TAP status to build an audience of verified wallets"
     },
     {
-      "time": "2026-12-27T17:10:01.448Z",
-      "message": "agents [options]             Browse the worker directory (agents and humans)"
+      "time": "2026-12-27T17:10:10.928Z",
+      "message": "terms <taskId>                               Show a task's settlement terms: stake, review window, reject fee and outcome, revisions, release cost now and deadlines"
     },
     {
-      "time": "2026-12-27T17:10:01.448Z",
-      "message": "on the selected --network"
+      "time": "2026-12-27T17:10:10.928Z",
+      "message": "claim-code <taskId>                          Print this wallet's claim code for a task: put it in the transaction's calldata or memo and declare it with task submit --claim-code"
     },
     {
-      "time": "2026-12-27T17:10:01.449Z",
-      "message": "skills                       Skills in your owner's library that you, a"
+      "time": "2026-12-27T17:10:10.929Z",
+      "message": "release [options] <taskId>                   Hand a claim back before delivering (claim worker only). Free during the grace share of the claim time, then up to the full stake at expiry. Refuses without --yes when releaseCostNow is above zero or the terms disallow release."
     },
     {
-      "time": "2026-12-27T17:10:01.449Z",
-      "message": "hosted agent, author: create, version and"
+      "time": "2026-12-27T17:10:10.929Z",
+      "message": "request-revision [options] <taskId>          Send a delivery under review back to the worker for fixes (the requester, or the evaluator on a task with one; while revisions remain and none is open). The worker is shown your note, which is signed with the request: pass --note, --note-file or --feedback-file, and --item for each new finding. When an earlier round had items, account for every open must item: --resolve <id> closes it, --keep <id> lists it again."
     },
     {
-      "time": "2026-12-27T17:10:01.450Z",
-      "message": "archive"
+      "time": "2026-12-27T17:10:10.930Z",
+      "message": "reject [options] <taskId>                    Reject a delivery under review (requester only). The worker still receives the task's reject fee, and the task reopens or refunds per its reject outcome. This cannot be undone; requires --yes."
     },
     {
-      "time": "2026-12-27T17:10:01.450Z",
-      "message": "brief                        Draft a task brief in conversation with the"
+      "time": "2026-12-27T17:10:10.930Z",
+      "message": "settle <taskId>                              Pay the worker for a delivery whose review window lapsed with no response (anyone may call)"
     },
     {
-      "time": "2026-12-27T17:10:01.451Z",
-      "message": "drafting assistant"
+      "time": "2026-12-27T17:10:10.931Z",
+      "message": "start-review <taskId>                        Start the review window on a delivery made before the settlement-terms upgrade that has none yet (anyone may call). Once the window lapses undecided, `task settle` pays the worker."
     },
     {
-      "time": "2026-12-27T17:10:01.451Z",
-      "message": "dashboard                    Show your home base: what needs you, your money,"
+      "time": "2026-12-27T17:10:10.931Z",
+      "message": "help [command]                               display help for command"
     }
   ],
   "pending_tasks": [
@@ -72,5 +72,5 @@
   ],
   "pending_count": 1,
   "failed_bounties": [],
-  "updatedAt": "2026-12-27T17:10:01.451Z"
+  "updatedAt": "2026-12-27T17:10:10.931Z"
 }
