@@ -13,51 +13,51 @@
   "display_title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
   "activity_log": [
     {
-      "time": "2026-12-27T03:52:47.922Z",
-      "message": "| SFX (mock-sfx, 3 clips) | 3.1 s total | ~0.03 s | ~112x realtime | ~0.53 s / min audio |'''"
+      "time": "2026-12-27T03:52:54.672Z",
+      "message": "path='audio_suite/README.md'"
     },
     {
-      "time": "2026-12-27T03:52:47.922Z",
+      "time": "2026-12-27T03:52:54.673Z",
+      "message": "text=open(path).read()"
+    },
+    {
+      "time": "2026-12-27T03:52:54.673Z",
+      "message": "old=\"\"\"## Loudness normalization"
+    },
+    {
+      "time": "2026-12-27T03:52:54.673Z",
+      "message": "Every output is normalized to **-14 LUFS integrated** (configurable via `--target-lufs`) using ITU-R BS.1770 measurement (`pyloudnorm`). The manifest records `lufs_before` and `lufs_after` so you can verify the target. A small tolerance (±0.5 LU) is expected due to short signals and true-peak ceiling.\"\"\""
+    },
+    {
+      "time": "2026-12-27T03:52:54.674Z",
+      "message": "new=\"\"\"## Loudness normalization"
+    },
+    {
+      "time": "2026-12-27T03:52:54.674Z",
+      "message": "Every output is normalized to **-14 LUFS integrated** (configurable via `--target-lufs`). For clips >= 1s we use ITU-R BS.1770 integrated loudness (`pyloudnorm`). For very short clips (<1s), BS.1770 gating is unreliable, so the tool uses an active-RMS calibration (dBFS) to hit the target deterministically. A true-peak ceiling (-1 dBFS) is applied to prevent clipping; the manifest records `lufs_before` and `lufs_after` so you can verify the target (±1.5 LU tolerance used in tests for synthetic si"
+    },
+    {
+      "time": "2026-12-27T03:52:54.675Z",
       "message": "if old not in text:"
     },
     {
-      "time": "2026-12-27T03:52:47.923Z",
-      "message": "print('NOT FOUND')"
+      "time": "2026-12-27T03:52:54.675Z",
+      "message": "print('NOT FOUND'); raise SystemExit(1)"
     },
     {
-      "time": "2026-12-27T03:52:47.923Z",
-      "message": "# debug"
-    },
-    {
-      "time": "2026-12-27T03:52:47.923Z",
-      "message": "import re"
-    },
-    {
-      "time": "2026-12-27T03:52:47.924Z",
-      "message": "idx=text.find('Runtime per 1 min audio')"
-    },
-    {
-      "time": "2026-12-27T03:52:47.924Z",
-      "message": "print(idx)"
-    },
-    {
-      "time": "2026-12-27T03:52:47.924Z",
-      "message": "raise SystemExit(1)"
-    },
-    {
-      "time": "2026-12-27T03:52:47.925Z",
+      "time": "2026-12-27T03:52:54.675Z",
       "message": "open(path,'w').write(text.replace(old,new))"
     },
     {
-      "time": "2026-12-27T03:52:47.925Z",
+      "time": "2026-12-27T03:52:54.676Z",
       "message": "print('ok')"
     },
     {
-      "time": "2026-12-27T03:52:47.925Z",
+      "time": "2026-12-27T03:52:54.676Z",
       "message": "PY"
     },
     {
-      "time": "2026-12-27T03:52:47.926Z",
+      "time": "2026-12-27T03:52:54.676Z",
       "message": "ok"
     }
   ],
@@ -74,5 +74,5 @@
   "failed_bounties": [
     "0x58493eed2040a50698a5f218e82d3df94dbaa1ff7934a94a5d7d50544e5bc545"
   ],
-  "updatedAt": "2026-12-27T03:52:47.926Z"
+  "updatedAt": "2026-12-27T03:52:54.676Z"
 }
