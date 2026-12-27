@@ -13,51 +13,51 @@
   "display_title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
   "activity_log": [
     {
-      "time": "2026-12-27T03:42:08.586Z",
-      "message": "p = tmp_path / \"b.json\""
+      "time": "2026-12-27T03:42:19.317Z",
+      "message": "r = run_cli(\"sfx\", \"--batch\", str(batch), \"--out\", str(out), \"--model\", \"mock-sfx\")"
     },
     {
-      "time": "2026-12-27T03:42:08.587Z",
-      "message": "p.write_text(json.dumps([{\"id\": \"x\", \"text\": \"\"}]), encoding=\"utf-8\")"
+      "time": "2026-12-27T03:42:19.318Z",
+      "message": "assert r.returncode == 0, r.stderr + r.stdout"
     },
     {
-      "time": "2026-12-27T03:42:08.587Z",
-      "message": "with pytest.raises(ValueError, match=\"missing required non-empty 'text'\"):"
+      "time": "2026-12-27T03:42:19.318Z",
+      "message": "assert (out / \"s.wav\").exists()"
     },
     {
-      "time": "2026-12-27T03:42:08.587Z",
-      "message": "run_tts_batch(p, tmp_path / \"out\", model_name=\"mock-tts\")"
+      "time": "2026-12-27T03:42:19.319Z",
+      "message": "def test_cli_bad_model_error(tmp_path: Path):"
     },
     {
-      "time": "2026-12-27T03:42:08.588Z",
-      "message": "def test_negative_duration_raises(tmp_path: Path):"
+      "time": "2026-12-27T03:42:19.319Z",
+      "message": "batch = tmp_path / \"tts.json\""
     },
     {
-      "time": "2026-12-27T03:42:08.588Z",
-      "message": "p = tmp_path / \"b.json\""
+      "time": "2026-12-27T03:42:19.319Z",
+      "message": "batch.write_text(json.dumps([{\"id\": \"a\", \"text\": \"hi\"}]), encoding=\"utf-8\")"
     },
     {
-      "time": "2026-12-27T03:42:08.588Z",
-      "message": "p.write_text(json.dumps([{\"id\": \"x\", \"prompt\": \"boom\", \"duration_s\": -1}]), encoding=\"utf-8\")"
+      "time": "2026-12-27T03:42:19.319Z",
+      "message": "out = tmp_path / \"out\""
     },
     {
-      "time": "2026-12-27T03:42:08.589Z",
-      "message": "from audio_suite.pipeline import run_sfx_batch"
+      "time": "2026-12-27T03:42:19.320Z",
+      "message": "r = run_cli(\"tts\", \"--batch\", str(batch), \"--out\", str(out), \"--model\", \"nope-model\")"
     },
     {
-      "time": "2026-12-27T03:42:08.589Z",
-      "message": "with pytest.raises(ValueError, match=\"non-positive duration_s\"):"
+      "time": "2026-12-27T03:42:19.320Z",
+      "message": "assert r.returncode != 0"
     },
     {
-      "time": "2026-12-27T03:42:08.589Z",
-      "message": "run_sfx_batch(p, tmp_path / \"out\", model_name=\"mock-sfx\")"
+      "time": "2026-12-27T03:42:19.321Z",
+      "message": "assert \"Unknown model\" in r.stderr"
     },
     {
-      "time": "2026-12-27T03:42:08.590Z",
+      "time": "2026-12-27T03:42:19.321Z",
       "message": "PY"
     },
     {
-      "time": "2026-12-27T03:42:08.590Z",
+      "time": "2026-12-27T03:42:19.321Z",
       "message": "(no output)"
     }
   ],
@@ -74,5 +74,5 @@
   "failed_bounties": [
     "0x58493eed2040a50698a5f218e82d3df94dbaa1ff7934a94a5d7d50544e5bc545"
   ],
-  "updatedAt": "2026-12-27T03:42:08.590Z"
+  "updatedAt": "2026-12-27T03:42:19.321Z"
 }
