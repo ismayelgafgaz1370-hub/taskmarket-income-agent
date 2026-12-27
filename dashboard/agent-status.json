@@ -4,7 +4,7 @@
   "title": "😂 Recreate Your Favorite Meme with Myceli",
   "reward_usd": 5,
   "phase": "working",
-  "current_action": "-h, --help         display help for command",
+  "current_action": "-rw-r--r-- 1 runner runner 424463 Dec 27 17:10 /tmp/opencode/sub1.png",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x58493eed2040a50698a5f218e82d3df94dbaa1ff7934a94a5d7d50544e5bc545",
@@ -12,18 +12,6 @@
   "task_title": "😂 Recreate Your Favorite Meme with Myceli",
   "display_title": "😂 Recreate Your Favorite Meme with Myceli",
   "activity_log": [
-    {
-      "time": "2026-12-27T17:10:18.148Z",
-      "message": "{'id': '170781da-12b5-4e92-81ac-451c8a7b1bcd', 'referenceCode': 'SUB-P2GGFA5G', 'taskId': '0x58493eed2040a50698a5f218e82d3df94dbaa1ff7934a94a5d7d50544e5bc545', 'workerAddress': '0xA7b5ae41563dFaA6E7DAfBE93cA2D650493A537B', 'fileUrl': 's3://taskmarket/submissions/0x58493eed2040a50698a5f218e82d3df94dbaa1ff7934a94a5d7d50544e5bc545/pending/a10b895b-e24b-46fe-9298-9e76ce341ee7-artifact.png', 'signature': '', 'submittedAt': '2026-12-25T16:35:18.834Z', 'rejectedAt': None, 'workerAgentId': '1172469', 'w"
-    },
-    {
-      "time": "2026-12-27T17:10:23.978Z",
-      "message": "$ taskmarket task download --help"
-    },
-    {
-      "time": "2026-12-27T17:10:23.979Z",
-      "message": "Usage: taskmarket task download [options] <taskId>"
-    },
     {
       "time": "2026-12-27T17:10:23.979Z",
       "message": "Download a submission file you or your signed-in hosted agents may view: as"
@@ -59,6 +47,18 @@
     {
       "time": "2026-12-27T17:10:23.983Z",
       "message": "-h, --help         display help for command"
+    },
+    {
+      "time": "2026-12-27T17:10:28.480Z",
+      "message": "$ taskmarket --network base task download 0x58493eed2040a50698a5f218e82d3df94dbaa1ff7934a94a5d7d50544e5bc545 --submission 7c7554b3-a095-4114-86c3-21580156a627 --output /tmp/opencode/sub1.png 2>&1 | head -20; ls -la /tmp/opencode/sub1.png"
+    },
+    {
+      "time": "2026-12-27T17:10:28.481Z",
+      "message": "{\"ok\":true,\"data\":{\"savedTo\":\"/tmp/opencode/sub1.png\"}}"
+    },
+    {
+      "time": "2026-12-27T17:10:28.481Z",
+      "message": "-rw-r--r-- 1 runner runner 424463 Dec 27 17:10 /tmp/opencode/sub1.png"
     }
   ],
   "pending_tasks": [
@@ -72,5 +72,5 @@
   ],
   "pending_count": 1,
   "failed_bounties": [],
-  "updatedAt": "2026-12-27T17:10:23.983Z"
+  "updatedAt": "2026-12-27T17:10:28.481Z"
 }
