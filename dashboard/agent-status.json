@@ -4,7 +4,7 @@
   "title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
   "reward_usd": 5,
   "phase": "working",
-  "current_action": "Wrote file successfully.",
+  "current_action": "+        resolve_model(\"tts\", fake.id, check_files=False)",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x2798981204004ccc1fad2b0b89e2ca9190e64cac0083d436452e279cd49f8896",
@@ -13,52 +13,52 @@
   "display_title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
   "activity_log": [
     {
-      "time": "2026-12-27T09:45:09.715Z",
-      "message": "← Write /home/runner/work/taskmarket-income-agent/taskmarket-income-agent/audio-suite/pyproject.toml"
+      "time": "2026-12-27T09:45:49.784Z",
+      "message": "+"
     },
     {
-      "time": "2026-12-27T09:45:09.715Z",
-      "message": "Wrote file successfully."
+      "time": "2026-12-27T09:45:49.784Z",
+      "message": "+    banned = (\"musicgen-small\", \"audioldm2\", \"xtts-v2\", \"stable-audio-open-1.0\")"
     },
     {
-      "time": "2026-12-27T09:45:09.716Z",
-      "message": "Now writing the test suite covering batch parsing, manifest fields, loudness tolerance, error clarity, and fully offline mock execution."
+      "time": "2026-12-27T09:45:49.785Z",
+      "message": "+    for name in banned:"
     },
     {
-      "time": "2026-12-27T09:45:15.210Z",
-      "message": "⏳ OpenCode هنوز در حال اجراست؛ 0 دقیقه از آخرین خروجی گذشته…"
+      "time": "2026-12-27T09:45:49.785Z",
+      "message": "+        assert not any(spec.id == name for spec in list_models())"
     },
     {
-      "time": "2026-12-27T09:45:18.752Z",
-      "message": "← Write /home/runner/work/taskmarket-income-agent/taskmarket-income-agent/audio-suite/tests/test_batch.py"
+      "time": "2026-12-27T09:45:49.785Z",
+      "message": "+    fake = ModelSpec("
     },
     {
-      "time": "2026-12-27T09:45:18.752Z",
-      "message": "Wrote file successfully."
+      "time": "2026-12-27T09:45:49.785Z",
+      "message": "+        id=\"fake-nc\", pipeline=\"tts\", source=\"https://example.invalid\","
     },
     {
-      "time": "2026-12-27T09:45:27.864Z",
-      "message": "← Write /home/runner/work/taskmarket-income-agent/taskmarket-income-agent/audio-suite/tests/test_audio.py"
+      "time": "2026-12-27T09:45:49.786Z",
+      "message": "+        weight_license=\"CC-BY-NC-4.0\", code_license=\"MIT\", commercial_ok=False,"
     },
     {
-      "time": "2026-12-27T09:45:27.864Z",
-      "message": "Wrote file successfully."
+      "time": "2026-12-27T09:45:49.786Z",
+      "message": "+        size_mb=1.0, bundled=False, requires=(\"numpy\",),"
     },
     {
-      "time": "2026-12-27T09:45:36.754Z",
-      "message": "← Write /home/runner/work/taskmarket-income-agent/taskmarket-income-agent/audio-suite/tests/test_manifest.py"
+      "time": "2026-12-27T09:45:49.786Z",
+      "message": "+    )"
     },
     {
-      "time": "2026-12-27T09:45:36.754Z",
-      "message": "Wrote file successfully."
+      "time": "2026-12-27T09:45:49.786Z",
+      "message": "+    monkeypatch.setitem(models.MODELS, fake.id, fake)"
     },
     {
-      "time": "2026-12-27T09:45:43.677Z",
-      "message": "← Write /home/runner/work/taskmarket-income-agent/taskmarket-income-agent/audio-suite/tests/test_models.py"
+      "time": "2026-12-27T09:45:49.786Z",
+      "message": "+    with pytest.raises(ModelError, match=\"non-commercial weights\"):"
     },
     {
-      "time": "2026-12-27T09:45:43.677Z",
-      "message": "Wrote file successfully."
+      "time": "2026-12-27T09:45:49.787Z",
+      "message": "+        resolve_model(\"tts\", fake.id, check_files=False)"
     }
   ],
   "pending_tasks": [
@@ -74,5 +74,5 @@
   "failed_bounties": [
     "0x58493eed2040a50698a5f218e82d3df94dbaa1ff7934a94a5d7d50544e5bc545"
   ],
-  "updatedAt": "2026-12-27T09:45:43.677Z"
+  "updatedAt": "2026-12-27T09:45:49.787Z"
 }
