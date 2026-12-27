@@ -13,51 +13,51 @@
   "display_title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
   "activity_log": [
     {
-      "time": "2026-12-27T09:42:37.190Z",
+      "time": "2026-12-27T09:42:42.472Z",
       "message": "out=np.fft.irfft(np.fft.rfft(y,n)*np.fft.rfft(h,n),n)[:len(y)]"
     },
     {
-      "time": "2026-12-27T09:42:37.190Z",
+      "time": "2026-12-27T09:42:42.472Z",
       "message": "print(\"out min/max\",out.min(),out.max())"
     },
     {
-      "time": "2026-12-27T09:42:37.190Z",
+      "time": "2026-12-27T09:42:42.472Z",
       "message": "t=np.arange(48000)/48000"
     },
     {
-      "time": "2026-12-27T09:42:37.190Z",
+      "time": "2026-12-27T09:42:42.472Z",
       "message": "for name,x in [(\"sine1k\",0.5*np.sin(2*np.pi*1000*t)),(\"sine20k\",0.5*np.sin(2*np.pi*20000*t)),(\"noise\",np.random.default_rng(3).normal(0,0.1,48000))]:"
     },
     {
-      "time": "2026-12-27T09:42:37.191Z",
+      "time": "2026-12-27T09:42:42.472Z",
       "message": "yy=np.zeros(len(x)*4); yy[::4]=x"
     },
     {
-      "time": "2026-12-27T09:42:37.191Z",
+      "time": "2026-12-27T09:42:42.473Z",
       "message": "n=1<<int(np.ceil(np.log2(len(yy)+len(h)-1)))"
     },
     {
-      "time": "2026-12-27T09:42:37.191Z",
+      "time": "2026-12-27T09:42:42.473Z",
       "message": "o=np.fft.irfft(np.fft.rfft(yy,n)*np.fft.rfft(h,n),n)[:len(yy)]"
     },
     {
-      "time": "2026-12-27T09:42:37.191Z",
+      "time": "2026-12-27T09:42:42.473Z",
       "message": "print(name,\"orig\",round(float(np.max(np.abs(x))),4),\"sinc4x\",round(float(np.max(np.abs(o))),4),\"db diff\",round(20*np.log10(np.max(np.abs(o))/np.max(np.abs(x))),2))"
     },
     {
-      "time": "2026-12-27T09:42:37.192Z",
+      "time": "2026-12-27T09:42:42.473Z",
       "message": "PY"
     },
     {
-      "time": "2026-12-27T09:42:37.192Z",
+      "time": "2026-12-27T09:42:42.474Z",
       "message": "Traceback (most recent call last):"
     },
     {
-      "time": "2026-12-27T09:42:37.192Z",
+      "time": "2026-12-27T09:42:42.474Z",
       "message": "File \"<stdin>\", line 4, in <module>"
     },
     {
-      "time": "2026-12-27T09:42:37.192Z",
+      "time": "2026-12-27T09:42:42.474Z",
       "message": "NameError: name 'h' is not defined"
     }
   ],
@@ -74,5 +74,5 @@
   "failed_bounties": [
     "0x58493eed2040a50698a5f218e82d3df94dbaa1ff7934a94a5d7d50544e5bc545"
   ],
-  "updatedAt": "2026-12-27T09:42:37.192Z"
+  "updatedAt": "2026-12-27T09:42:42.474Z"
 }
