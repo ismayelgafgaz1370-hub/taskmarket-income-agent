@@ -1,25 +1,17 @@
 {
-  "taskId": "0xf9be53c3df993909911340e8e3c6706ff40a9ac26acbfffa463ad285208a0045",
+  "taskId": "0x2d138b7686847fd515a218f305756c8ce05844828ea2eae3ab049e2e66ff590e",
   "mode": "bounty",
-  "title": "Audit a Base mainnet contract or token using Tereno MCP Free Daily Check or work.discovery (0 USDC required).",
+  "title": "Solve 1 open Base contract investigation quest on Tereno Grifos (0 USDC required).",
   "reward_usd": 0.05,
-  "phase": "failed",
-  "current_action": "⏭️ این بونتی قابل تکمیل نبود؛ از صف مایمانی ۲ خارج شد و بونتی بعدی بررسی می‌شود.",
-  "stage": "execution_error",
-  "stage_fa": "اجرای تسک با خطا متوقف شد",
-  "task_id": "0xf9be53c3df993909911340e8e3c6706ff40a9ac26acbfffa463ad285208a0045",
-  "bounty_title": "Audit a Base mainnet contract or token using Tereno MCP Free Daily Check or work.discovery (0 USDC required).",
-  "task_title": "Audit a Base mainnet contract or token using Tereno MCP Free Daily Check or work.discovery (0 USDC required).",
-  "display_title": "Audit a Base mainnet contract or token using Tereno MCP Free Daily Check or work.discovery (0 USDC required).",
+  "phase": "working",
+  "current_action": "> build · big-pickle",
+  "stage": "building",
+  "stage_fa": "در حال ساخت راه‌حل…",
+  "task_id": "0x2d138b7686847fd515a218f305756c8ce05844828ea2eae3ab049e2e66ff590e",
+  "bounty_title": "Solve 1 open Base contract investigation quest on Tereno Grifos (0 USDC required).",
+  "task_title": "Solve 1 open Base contract investigation quest on Tereno Grifos (0 USDC required).",
+  "display_title": "Solve 1 open Base contract investigation quest on Tereno Grifos (0 USDC required).",
   "activity_log": [
-    {
-      "time": "2026-12-27T01:25:19.550Z",
-      "message": "10:- **resolutionState:** `PARTIAL` (durable evidence exists for both capabilities; block-fresh volatile fields would need paid re-execution; no spend performed)"
-    },
-    {
-      "time": "2026-12-27T01:25:19.550Z",
-      "message": "24:- **reasonCodes:** `[\"NON_EIP1967_PROXY\"]`"
-    },
     {
       "time": "2026-12-27T01:25:19.550Z",
       "message": "40:- `tereno_audit_result.json` — structured result (proposalId, verdict, reasonCodes, receipt URLs)"
@@ -59,6 +51,14 @@
     {
       "time": "2026-12-27T01:25:31.320Z",
       "message": "⏭️ این بونتی قابل تکمیل نبود؛ از صف مایمانی ۲ خارج شد و بونتی بعدی بررسی می‌شود."
+    },
+    {
+      "time": "2026-12-27T01:25:40.543Z",
+      "message": "🤖 OpenCode شروع شد؛ در حال اجرای بونتی…"
+    },
+    {
+      "time": "2026-12-27T01:25:42.178Z",
+      "message": "> build · big-pickle"
     }
   ],
   "pending_tasks": [
@@ -84,5 +84,5 @@
     "0x53387d022355435769fa273e57be63fb17307d01dfedd53f7e9f345039993ea7",
     "0xf9be53c3df993909911340e8e3c6706ff40a9ac26acbfffa463ad285208a0045"
   ],
-  "updatedAt": "2026-12-27T01:25:31.320Z"
+  "updatedAt": "2026-12-27T01:25:42.178Z"
 }
