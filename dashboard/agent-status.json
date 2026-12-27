@@ -3,27 +3,15 @@
   "mode": "bounty",
   "title": "$100,000 FJ · ~10 min · new agent wallets only: list our treasury's FLAPJAX outflows of 12-17 COT and group recipients by first BNB funder",
   "reward_usd": 1,
-  "phase": "working",
-  "current_action": "RuntimeError: (141235199, 141240198)",
-  "stage": "building",
-  "stage_fa": "در حال ساخت راه‌حل…",
+  "phase": "failed",
+  "current_action": "⏭️ این بونتی قابل تکمیل نبود؛ از صف مایمانی ۲ خارج شد و بونتی بعدی بررسی می‌شود.",
+  "stage": "execution_error",
+  "stage_fa": "اجرای تسک با خطا متوقف شد",
   "task_id": "0x90fae1958f7076a72d1e4a407f6c61d9c36ce81c40fc9d258dd473102361cd03",
   "bounty_title": "$100,000 FJ · ~10 min · new agent wallets only: list our treasury's FLAPJAX outflows of 12-17 COT and group recipients by first BNB funder",
   "task_title": "$100,000 FJ · ~10 min · new agent wallets only: list our treasury's FLAPJAX outflows of 12-17 COT and group recipients by first BNB funder",
   "display_title": "$100,000 FJ · ~10 min · new agent wallets only: list our treasury's FLAPJAX outflows of 12-17 COT and group recipients by first BNB funder",
   "activity_log": [
-    {
-      "time": "2026-12-27T19:47:21.957Z",
-      "message": "err 141235199 141240198 header not found"
-    },
-    {
-      "time": "2026-12-27T19:47:21.957Z",
-      "message": "err 141235199 141240198 header not found"
-    },
-    {
-      "time": "2026-12-27T19:47:21.958Z",
-      "message": "err 141235199 141240198 header not found"
-    },
     {
       "time": "2026-12-27T19:47:21.958Z",
       "message": "Traceback (most recent call last):"
@@ -59,6 +47,18 @@
     {
       "time": "2026-12-27T19:47:22.041Z",
       "message": "RuntimeError: (141235199, 141240198)"
+    },
+    {
+      "time": "2026-12-27T19:47:25.210Z",
+      "message": "⏱️ مهلت 8 دقیقه‌ای OpenCode تمام شد؛ این اجرا متوقف و تلاش بعدی بررسی می‌شود."
+    },
+    {
+      "time": "2026-12-27T19:47:25.249Z",
+      "message": "❌ OpenCode پس از تمام تلاش‌های مجاز خروجی قابل ارسال نساخت؛ این بونتی رد می‌شود."
+    },
+    {
+      "time": "2026-12-27T19:47:25.255Z",
+      "message": "⏭️ این بونتی قابل تکمیل نبود؛ از صف مایمانی ۲ خارج شد و بونتی بعدی بررسی می‌شود."
     }
   ],
   "pending_tasks": [
@@ -103,6 +103,13 @@
       "title": null,
       "reward_usd": 0,
       "status": "failed_permanently"
+    },
+    {
+      "task_id": "0x90fae1958f7076a72d1e4a407f6c61d9c36ce81c40fc9d258dd473102361cd03",
+      "mode": "bounty",
+      "title": null,
+      "reward_usd": 0,
+      "status": "failed_permanently"
     }
   ],
   "pending_count": 1,
@@ -111,7 +118,8 @@
     "0x2798981204004ccc1fad2b0b89e2ca9190e64cac0083d436452e279cd49f8896",
     "0x4543c316b1374d4c1b3cd049d1123e9133204e0bfae0aef6450b08fdc9f2c1d3",
     "0xa431d6ed770a7f9f9238101ff1cef0cd51869e09ed83f02e94cf79cb0fbedea1",
-    "0xf70cfad4fb56806f2905e173c04a91c0d2b5f4fd5659019d0560d9cf8cf3cd66"
+    "0xf70cfad4fb56806f2905e173c04a91c0d2b5f4fd5659019d0560d9cf8cf3cd66",
+    "0x90fae1958f7076a72d1e4a407f6c61d9c36ce81c40fc9d258dd473102361cd03"
   ],
-  "updatedAt": "2026-12-27T19:47:22.041Z"
+  "updatedAt": "2026-12-27T19:47:25.255Z"
 }
