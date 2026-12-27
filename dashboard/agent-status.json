@@ -4,7 +4,7 @@
   "title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
   "reward_usd": 5,
   "phase": "working",
-  "current_action": "assert entry[\"loudness\"][\"target_lufs\"] == -16.0",
+  "current_action": "+    assert exc.value.code == 2",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x2798981204004ccc1fad2b0b89e2ca9190e64cac0083d436452e279cd49f8896",
@@ -13,52 +13,52 @@
   "display_title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
   "activity_log": [
     {
-      "time": "2026-12-27T09:47:28.360Z",
-      "message": "assert Path(entry[\"output\"]).stat().st_size > 1000"
+      "time": "2026-12-27T09:47:32.026Z",
+      "message": "Index: /home/runner/work/taskmarket-income-agent/taskmarket-income-agent/audio-suite/tests/test_batch.py"
     },
     {
-      "time": "2026-12-27T09:47:28.360Z",
-      "message": "def test_custom_lufs_and_csv_batch(tmp_path):"
+      "time": "2026-12-27T09:47:32.027Z",
+      "message": "==================================================================="
     },
     {
-      "time": "2026-12-27T09:47:28.360Z",
-      "message": "+    csv_path = tmp_path / \"no_lufs.csv\""
+      "time": "2026-12-27T09:47:32.027Z",
+      "message": "--- /home/runner/work/taskmarket-income-agent/taskmarket-income-agent/audio-suite/tests/test_batch.py"
     },
     {
-      "time": "2026-12-27T09:47:28.361Z",
-      "message": "+    csv_path.write_text(\"id,pipeline,prompt\\nline1,sfx,a soft click\\nline2,music,a calm loop\\n\")"
+      "time": "2026-12-27T09:47:32.027Z",
+      "message": "+++ /home/runner/work/taskmarket-income-agent/taskmarket-income-agent/audio-suite/tests/test_batch.py"
     },
     {
-      "time": "2026-12-27T09:47:28.361Z",
-      "message": "out = tmp_path / \"csv_out\""
+      "time": "2026-12-27T09:47:32.028Z",
+      "message": "@@ -80,5 +80,7 @@"
     },
     {
-      "time": "2026-12-27T09:47:28.361Z",
-      "message": "-    manifest = run_batch(ROOT / \"samples\" / \"input\" / \"demo.csv\", out, default_lufs=-16.0)"
+      "time": "2026-12-27T09:47:32.028Z",
+      "message": "def test_cli_bad_pipeline_returns_exit_code_2(tmp_path):"
     },
     {
-      "time": "2026-12-27T09:47:28.361Z",
-      "message": "-    assert len(manifest[\"items\"]) == 3"
+      "time": "2026-12-27T09:47:32.028Z",
+      "message": "batch = tmp_path / \"b.json\""
     },
     {
-      "time": "2026-12-27T09:47:28.362Z",
-      "message": "+    manifest = run_batch(csv_path, out, default_lufs=-16.0)"
+      "time": "2026-12-27T09:47:32.029Z",
+      "message": "batch.write_text('[{\"pipeline\":\"tts\",\"text\":\"hi\"}]')"
     },
     {
-      "time": "2026-12-27T09:47:28.362Z",
-      "message": "+    assert len(manifest[\"items\"]) == 2"
+      "time": "2026-12-27T09:47:32.029Z",
+      "message": "-    assert main([\"run\", \"--batch\", str(batch), \"--out\", str(tmp_path / \"out\"), \"--pipeline\", \"video\"]) == 2"
     },
     {
-      "time": "2026-12-27T09:47:28.362Z",
-      "message": "for entry in manifest[\"items\"]:"
+      "time": "2026-12-27T09:47:32.029Z",
+      "message": "+    with pytest.raises(SystemExit) as exc:"
     },
     {
-      "time": "2026-12-27T09:47:28.362Z",
-      "message": "assert abs(entry[\"loudness\"][\"loudness_after_lufs\"] + 16.0) <= 0.5"
+      "time": "2026-12-27T09:47:32.029Z",
+      "message": "+        main([\"run\", \"--batch\", str(batch), \"--out\", str(tmp_path / \"out\"), \"--pipeline\", \"video\"])"
     },
     {
-      "time": "2026-12-27T09:47:28.362Z",
-      "message": "assert entry[\"loudness\"][\"target_lufs\"] == -16.0"
+      "time": "2026-12-27T09:47:32.030Z",
+      "message": "+    assert exc.value.code == 2"
     }
   ],
   "pending_tasks": [
@@ -74,5 +74,5 @@
   "failed_bounties": [
     "0x58493eed2040a50698a5f218e82d3df94dbaa1ff7934a94a5d7d50544e5bc545"
   ],
-  "updatedAt": "2026-12-27T09:47:28.362Z"
+  "updatedAt": "2026-12-27T09:47:32.030Z"
 }
