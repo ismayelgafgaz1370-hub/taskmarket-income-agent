@@ -4,7 +4,7 @@
   "title": "FlapJax Series 3, task Q124 (first-timers only): list our treasury's FLAPJAX outflows of 12-16 and group recipients by first BNB funder. 100,000 FLAPJAX each, 8 first-timer slots (Pulse #1 v2, paid to your signed workerAddress)",
   "reward_usd": 1,
   "phase": "working",
-  "current_action": "inp = tx.get(\"input\", \"0x\")",
+  "current_action": "\"amount_wei\": 20000000000000000000000,",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x2db50e75c4fdad0e84ee9438d83836207088c58df00ebeab11b3ce3d03d1d35a",
@@ -13,52 +13,52 @@
   "display_title": "FlapJax Series 3, task Q124 (first-timers only): list our treasury's FLAPJAX outflows of 12-16 and group recipients by first BNB funder. 100,000 FLAPJAX each, 8 first-timer slots (Pulse #1 v2, paid to your signed workerAddress)",
   "activity_log": [
     {
-      "time": "2026-12-27T01:10:40.198Z",
-      "message": "treasury_logs = ["
+      "time": "2026-12-27T01:10:53.397Z",
+      "message": "\"tx_index\": 88,"
     },
     {
-      "time": "2026-12-27T01:10:40.198Z",
-      "message": "log for log in receipt[\"logs\"]"
+      "time": "2026-12-27T01:10:53.397Z",
+      "message": "\"timestamp\": 1797404494,"
     },
     {
-      "time": "2026-12-27T01:10:40.198Z",
-      "message": "if log.get(\"address\", \"\").lower() == TOKEN.lower()"
+      "time": "2026-12-27T01:10:53.397Z",
+      "message": "\"utc\": \"2026-12-16T07:01:34Z\","
     },
     {
-      "time": "2026-12-27T01:10:40.198Z",
-      "message": "and len(log.get(\"topics\", [])) == 3"
+      "time": "2026-12-27T01:10:53.397Z",
+      "message": "\"cot\": \"2026-12-16 02:01:34\","
     },
     {
-      "time": "2026-12-27T01:10:40.198Z",
-      "message": "and log[\"topics\"][0].lower() == TRANSFER_TOPIC.lower()"
+      "time": "2026-12-27T01:10:53.397Z",
+      "message": "\"from\": \"0x7c34e9e21ee28a49ff0b84b61774119e6633359f\","
     },
     {
-      "time": "2026-12-27T01:10:40.198Z",
-      "message": "and log[\"topics\"][1].lower() == (\"0x\" + \"0\" * 24 + TREASURY[2:].lower()).lower()"
+      "time": "2026-12-27T01:10:53.397Z",
+      "message": "\"to\": \"0x90c8889f428f9ebb77bb8f15cad3a50a9ac680df\","
     },
     {
-      "time": "2026-12-27T01:10:40.198Z",
-      "message": "]"
+      "time": "2026-12-27T01:10:53.398Z",
+      "message": "\"nonce\": 1367,"
     },
     {
-      "time": "2026-12-27T01:10:40.198Z",
-      "message": "for log in treasury_logs:"
+      "time": "2026-12-27T01:10:53.398Z",
+      "message": "\"input\": \"0xa9059cbb000000000000000000000000d8ef7b0ead57345265f376940b0644e75c9b482e00000000000000000000000000000000000000000000043c33c1937564800000\","
     },
     {
-      "time": "2026-12-27T01:10:40.199Z",
-      "message": "recipient = \"0x\" + log[\"topics\"][2][-40:]"
+      "time": "2026-12-27T01:10:53.398Z",
+      "message": "\"status\": 1,"
     },
     {
-      "time": "2026-12-27T01:10:40.199Z",
-      "message": "amount = int(log[\"data\"], 16)"
+      "time": "2026-12-27T01:10:53.398Z",
+      "message": "\"gas_used\": 36608,"
     },
     {
-      "time": "2026-12-27T01:10:40.199Z",
-      "message": "# decode input"
+      "time": "2026-12-27T01:10:53.398Z",
+      "message": "\"recipient\": \"0xd8ef7b0ead57345265f376940b0644e75c9b482e\","
     },
     {
-      "time": "2026-12-27T01:10:40.199Z",
-      "message": "inp = tx.get(\"input\", \"0x\")"
+      "time": "2026-12-27T01:10:53.398Z",
+      "message": "\"amount_wei\": 20000000000000000000000,"
     }
   ],
   "pending_tasks": [
@@ -80,5 +80,5 @@
     "0x857433db869bfe51e84e97d37a6c7f20433711202d907d99590c4ea466692af8",
     "0x7c5278a4143a838ed0c2f46a010c9c34a6d02c72f36c945185a5430a884bffc6"
   ],
-  "updatedAt": "2026-12-27T01:10:40.199Z"
+  "updatedAt": "2026-12-27T01:10:53.398Z"
 }
