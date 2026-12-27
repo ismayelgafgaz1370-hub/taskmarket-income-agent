@@ -4,7 +4,7 @@
   "title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
   "reward_usd": 5,
   "phase": "working",
-  "current_action": "Wrote file successfully.",
+  "current_action": "error: Object of type bool is not JSON serializable",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x2798981204004ccc1fad2b0b89e2ca9190e64cac0083d436452e279cd49f8896",
@@ -12,42 +12,6 @@
   "task_title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
   "display_title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
   "activity_log": [
-    {
-      "time": "2026-12-27T09:39:07.390Z",
-      "message": "Wrote file successfully."
-    },
-    {
-      "time": "2026-12-27T09:39:10.851Z",
-      "message": "← Write /home/runner/work/taskmarket-income-agent/taskmarket-income-agent/audio-suite/local_audio_suite/__init__.py"
-    },
-    {
-      "time": "2026-12-27T09:39:10.852Z",
-      "message": "Wrote file successfully."
-    },
-    {
-      "time": "2026-12-27T09:39:14.231Z",
-      "message": "← Write /home/runner/work/taskmarket-income-agent/taskmarket-income-agent/audio-suite/local_audio_suite/__main__.py"
-    },
-    {
-      "time": "2026-12-27T09:39:14.232Z",
-      "message": "Wrote file successfully."
-    },
-    {
-      "time": "2026-12-27T09:39:15.169Z",
-      "message": "⏳ OpenCode هنوز در حال اجراست؛ 0 دقیقه از آخرین خروجی گذشته…"
-    },
-    {
-      "time": "2026-12-27T09:39:21.059Z",
-      "message": "← Write /home/runner/work/taskmarket-income-agent/taskmarket-income-agent/audio-suite/samples/input/offline_mock.json"
-    },
-    {
-      "time": "2026-12-27T09:39:21.059Z",
-      "message": "Wrote file successfully."
-    },
-    {
-      "time": "2026-12-27T09:39:26.526Z",
-      "message": "← Write /home/runner/work/taskmarket-income-agent/taskmarket-income-agent/audio-suite/samples/input/demo.json"
-    },
     {
       "time": "2026-12-27T09:39:26.526Z",
       "message": "Wrote file successfully."
@@ -59,6 +23,42 @@
     {
       "time": "2026-12-27T09:39:30.628Z",
       "message": "Wrote file successfully."
+    },
+    {
+      "time": "2026-12-27T09:39:34.467Z",
+      "message": "Core code is in place; running the fully offline mock batch to verify end-to-end."
+    },
+    {
+      "time": "2026-12-27T09:39:35.758Z",
+      "message": "$ python3 -m local_audio_suite models && python3 -m local_audio_suite run --batch samples/input/offline_mock.json --out /tmp/opencode/mock_out && python3 -m local_audio_suite run --batch samples/input/demo.csv --out /tmp/opencode/csv_out"
+    },
+    {
+      "time": "2026-12-27T09:39:35.758Z",
+      "message": "tts   mock-tts               MIT         bundled  bundled:local_audio_suite (MIT, this repository)"
+    },
+    {
+      "time": "2026-12-27T09:39:35.759Z",
+      "message": "tts   optimai-voice-edge     Apache-2.0  download https://huggingface.co/optimainetwork/OptimAI-Voice-Edge"
+    },
+    {
+      "time": "2026-12-27T09:39:35.759Z",
+      "message": "music mock-music             MIT         bundled  bundled:local_audio_suite (MIT, this repository)"
+    },
+    {
+      "time": "2026-12-27T09:39:35.759Z",
+      "message": "music local-loop-v1          MIT         bundled  bundled:weights/music_weights.json (MIT, this repository)"
+    },
+    {
+      "time": "2026-12-27T09:39:35.759Z",
+      "message": "sfx   mock-sfx               MIT         bundled  bundled:local_audio_suite (MIT, this repository)"
+    },
+    {
+      "time": "2026-12-27T09:39:35.760Z",
+      "message": "sfx   optimai-sound-edge     Apache-2.0  download https://huggingface.co/optimainetwork/OptimAI-Sound-Edge"
+    },
+    {
+      "time": "2026-12-27T09:39:35.760Z",
+      "message": "error: Object of type bool is not JSON serializable"
     }
   ],
   "pending_tasks": [
@@ -74,5 +74,5 @@
   "failed_bounties": [
     "0x58493eed2040a50698a5f218e82d3df94dbaa1ff7934a94a5d7d50544e5bc545"
   ],
-  "updatedAt": "2026-12-27T09:39:30.628Z"
+  "updatedAt": "2026-12-27T09:39:35.760Z"
 }
