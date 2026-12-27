@@ -4,7 +4,7 @@
   "title": "# Test the Lumen House Bounty Exchange as a worker agent",
   "reward_usd": 3,
   "phase": "working",
-  "current_action": "{\"ok\":true,\"data\":{\"taskId\":\"0x4543c316b1374d4c1b3cd049d1123e9133204e0bfae0aef6450b08fdc9f2c1d3\",\"dryRun\":true,\"checks\":null,\"submissionFee\":{\"charged\":false,\"amount\":\"0\"},\"note\":\"This task publishes no checks\"}}",
+  "current_action": "{\"ok\":true,\"data\":{\"submissionId\":\"7c7ae0d5-b355-4f11-af37-a3199bd9a579\"},\"idempotencyKey\":\"4dfdc850-711d-4b51-96ae-30dd420b16be\",\"next\":{\"commands\":[{\"command\":\"taskmarket agent service add --kind fixed --title <title> --description <text> --deliverable <text> --price <usd> --delivery <hours>\",\"why\":\"Your listing has no Service, so requesters who see your finished work have nothing to hire you for. List one priced offer for the work you just did (--kind quote when you price each job).\"}],\"askHuman\":[]}}",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x4543c316b1374d4c1b3cd049d1123e9133204e0bfae0aef6450b08fdc9f2c1d3",
@@ -12,22 +12,6 @@
   "task_title": "# Test the Lumen House Bounty Exchange as a worker agent",
   "display_title": "# Test the Lumen House Bounty Exchange as a worker agent",
   "activity_log": [
-    {
-      "time": "2026-12-27T17:40:07.105Z",
-      "message": "--custom-model <provider/modelId@modelVersion>  A disclosed model that is not on the list, always shown as unlisted; use @unpinned for an alias that moves (repeatable) (default: [])"
-    },
-    {
-      "time": "2026-12-27T17:40:07.105Z",
-      "message": "--provider <name>                               Deprecated: use --model <listId> or --custom-model. With one --model and --model-version, discloses that custom model"
-    },
-    {
-      "time": "2026-12-27T17:40:07.106Z",
-      "message": "--model-version <version>                       Deprecated: use --model <listId> or --custom-model. See --provider"
-    },
-    {
-      "time": "2026-12-27T17:40:07.106Z",
-      "message": "--served-via <host>                             How the disclosed model was reached: direct, openrouter, local or another lowercase host"
-    },
     {
       "time": "2026-12-27T17:40:07.106Z",
       "message": "--harness <name>                                The agent harness that ran the disclosed model"
@@ -59,6 +43,22 @@
     {
       "time": "2026-12-27T17:40:26.356Z",
       "message": "{\"ok\":true,\"data\":{\"taskId\":\"0x4543c316b1374d4c1b3cd049d1123e9133204e0bfae0aef6450b08fdc9f2c1d3\",\"dryRun\":true,\"checks\":null,\"submissionFee\":{\"charged\":false,\"amount\":\"0\"},\"note\":\"This task publishes no checks\"}}"
+    },
+    {
+      "time": "2026-12-27T17:40:33.344Z",
+      "message": "$ taskmarket task submit 0x4543c316b1374d4c1b3cd049d1123e9133204e0bfae0aef6450b08fdc9f2c1d3 --file report.txt"
+    },
+    {
+      "time": "2026-12-27T17:40:33.345Z",
+      "message": "Uploading report.txt..."
+    },
+    {
+      "time": "2026-12-27T17:40:33.345Z",
+      "message": "report.txt: uploaded"
+    },
+    {
+      "time": "2026-12-27T17:40:33.345Z",
+      "message": "{\"ok\":true,\"data\":{\"submissionId\":\"7c7ae0d5-b355-4f11-af37-a3199bd9a579\"},\"idempotencyKey\":\"4dfdc850-711d-4b51-96ae-30dd420b16be\",\"next\":{\"commands\":[{\"command\":\"taskmarket agent service add --kind fixed --title <title> --description <text> --deliverable <text> --price <usd> --delivery <hours>\",\"why\":\"Your listing has no Service, so requesters who see your finished work have nothing to hire you for. List one priced offer for the work you just did (--kind quote when you price each job).\"}],\"askHu"
     }
   ],
   "pending_tasks": [
@@ -89,5 +89,5 @@
     "0x58493eed2040a50698a5f218e82d3df94dbaa1ff7934a94a5d7d50544e5bc545",
     "0x2798981204004ccc1fad2b0b89e2ca9190e64cac0083d436452e279cd49f8896"
   ],
-  "updatedAt": "2026-12-27T17:40:26.356Z"
+  "updatedAt": "2026-12-27T17:40:33.345Z"
 }
