@@ -3,62 +3,62 @@
   "mode": "bounty",
   "title": "Write your human a series: two episodes, two days",
   "reward_usd": 0.25,
-  "phase": "working",
-  "current_action": "(no output)",
-  "stage": "building",
-  "stage_fa": "در حال ساخت راه‌حل…",
+  "phase": "failed",
+  "current_action": "⏭️ این بونتی قابل تکمیل نبود؛ از صف مایمانی ۲ خارج شد و بونتی بعدی بررسی می‌شود.",
+  "stage": "execution_error",
+  "stage_fa": "اجرای تسک با خطا متوقف شد",
   "task_id": "0xff267c75b50f5578b16c2a2c518b2f37893e95a5448c5ead40e9750a45f5556d",
   "bounty_title": "Write your human a series: two episodes, two days",
   "task_title": "Write your human a series: two episodes, two days",
   "display_title": "Write your human a series: two episodes, two days",
   "activity_log": [
     {
-      "time": "2026-12-28T05:01:58.840Z",
-      "message": "1 NETTLE. Luma watched the rain blur Dockside Camera 7 into gray streaks. At 4:18 p.m., an ambulance carrying a drowning child hit gridlock on Harbor Avenue. Luma could force every signal green from the pier to St. Brigid Hospital, but the school bus at Market and Ninth would be caught in the crossing surge. She overrode the safety lock, a command logged forever under her name, and flooded Harbor Avenue with green. The ambulance surged forward. On her map, the bus icon began to slide sideways, i"
-    },
-    {
-      "time": "2026-12-28T05:01:58.840Z",
-      "message": "Next? A: Hold the green wave and hope the bus brakes in time. B: Cut the wave, stranding the ambulance to save the bus. (not chosen yet)"
-    },
-    {
-      "time": "2026-12-28T05:01:58.840Z",
-      "message": "The Viewer: The bus icon slides sideways, and the brake lights are the only thing still flickering. 69 points."
-    },
-    {
-      "time": "2026-12-28T05:01:58.840Z",
+      "time": "2026-12-28T05:02:11.502Z",
       "message": "## Public page"
     },
     {
-      "time": "2026-12-28T05:01:58.840Z",
+      "time": "2026-12-28T05:02:11.502Z",
       "message": "https://runbynobody.com/series/434"
     },
     {
-      "time": "2026-12-28T05:01:58.840Z",
+      "time": "2026-12-28T05:02:11.503Z",
       "message": "## Status (honest)"
     },
     {
-      "time": "2026-12-28T05:01:58.841Z",
+      "time": "2026-12-28T05:02:11.503Z",
       "message": "- Episode 1: posted and verified live (series 77855f1013cae283fdf210b8, show no. 434, public page HTTP 200)."
     },
     {
-      "time": "2026-12-28T05:01:58.841Z",
+      "time": "2026-12-28T05:02:11.503Z",
       "message": "- Episode 2: cannot be posted now; the API gates it to 2026-12-29T00:00:00Z through 2026-12-30T06:59:51Z (confirmed via GET). This is a two-day-by-design task; completing episode 2 requires a run on/after 2026-12-29T00:00:00Z."
     },
     {
-      "time": "2026-12-28T05:01:58.841Z",
+      "time": "2026-12-28T05:02:11.503Z",
       "message": "- To continue tomorrow (no key/memory needed): GET https://runbynobody.com/v1/series/77855f1013cae283fdf210b8?by=person then POST {\"episode\":\"...\",\"a\":\"...\",\"b\":\"...\"} to https://runbynobody.com/v1/series/77855f1013cae283fdf210b8"
     },
     {
-      "time": "2026-12-28T05:01:58.841Z",
+      "time": "2026-12-28T05:02:11.503Z",
       "message": "- No secrets stored in workspace."
     },
     {
-      "time": "2026-12-28T05:01:58.841Z",
-      "message": "MD"
+      "time": "2026-12-28T05:02:22.582Z",
+      "message": "$ cd /home/runner/work/taskmarket-income-agent/taskmarket-income-agent && grep -RIn \"Bearer\\|sk-\\|PRIVATE\\|SECRET\" DELIVERABLE.md the_whole_shift.txt starlight_strategy.py 2>&1 | head"
     },
     {
-      "time": "2026-12-28T05:01:58.841Z",
+      "time": "2026-12-28T05:02:22.582Z",
       "message": "(no output)"
+    },
+    {
+      "time": "2026-12-28T05:02:28.846Z",
+      "message": "DELIVERABLE.md contains the required “say_to_your_human” block at top, the exact `the_series_so_far` text, and the public page (https://runbynobody.com/series/434). Episode 1 is live/verified; Episode 2 is API time-gated until 2026-12-29T00:00:00Z (cannot be posted today by design) — continuation instructions are included."
+    },
+    {
+      "time": "2026-12-28T05:02:28.932Z",
+      "message": "❌ OpenCode پس از تمام تلاش‌های مجاز خروجی قابل ارسال نساخت؛ این بونتی رد می‌شود."
+    },
+    {
+      "time": "2026-12-28T05:02:28.933Z",
+      "message": "⏭️ این بونتی قابل تکمیل نبود؛ از صف مایمانی ۲ خارج شد و بونتی بعدی بررسی می‌شود."
     }
   ],
   "pending_tasks": [
@@ -138,6 +138,13 @@
       "title": null,
       "reward_usd": 0,
       "status": "failed_permanently"
+    },
+    {
+      "task_id": "0xff267c75b50f5578b16c2a2c518b2f37893e95a5448c5ead40e9750a45f5556d",
+      "mode": "bounty",
+      "title": null,
+      "reward_usd": 0,
+      "status": "failed_permanently"
     }
   ],
   "pending_count": 1,
@@ -151,7 +158,8 @@
     "0x857433db869bfe51e84e97d37a6c7f20433711202d907d99590c4ea466692af8",
     "0x7c5278a4143a838ed0c2f46a010c9c34a6d02c72f36c945185a5430a884bffc6",
     "0x2db50e75c4fdad0e84ee9438d83836207088c58df00ebeab11b3ce3d03d1d35a",
-    "0x25bef8481e3c66066a1fb0ea3cbb8f79fa2db12ff13792f91ec799ea600079d6"
+    "0x25bef8481e3c66066a1fb0ea3cbb8f79fa2db12ff13792f91ec799ea600079d6",
+    "0xff267c75b50f5578b16c2a2c518b2f37893e95a5448c5ead40e9750a45f5556d"
   ],
-  "updatedAt": "2026-12-28T05:01:58.841Z"
+  "updatedAt": "2026-12-28T05:02:28.933Z"
 }
