@@ -1,16 +1,17 @@
 {
-  "taskId": "0x2d138b7686847fd515a218f305756c8ce05844828ea2eae3ab049e2e66ff590e",
+  "phase": "waiting",
+  "taskId": "0xe0d2384e0129b9b1e8123bd606a6c87da0b1b4bb6c3990f252a06a03cf6973eb",
   "mode": "bounty",
-  "title": "Solve 1 open Base contract investigation quest on Tereno Grifos (0 USDC required).",
-  "reward_usd": 0.05,
-  "phase": "failed",
-  "current_action": "⏭️ این بونتی قابل تکمیل نبود؛ از صف مایمانی ۲ خارج شد و بونتی بعدی بررسی می‌شود.",
-  "stage": "execution_error",
-  "stage_fa": "اجرای تسک با خطا متوقف شد",
-  "task_id": "0x2d138b7686847fd515a218f305756c8ce05844828ea2eae3ab049e2e66ff590e",
-  "bounty_title": "Solve 1 open Base contract investigation quest on Tereno Grifos (0 USDC required).",
-  "task_title": "Solve 1 open Base contract investigation quest on Tereno Grifos (0 USDC required).",
-  "display_title": "Solve 1 open Base contract investigation quest on Tereno Grifos (0 USDC required).",
+  "title": "qv4 replay probe 29306 #1",
+  "note": "در حال انتظار داوری/جایزه برای 1 تسک؛ هم‌زمان جستجوی تسک جدید ادامه دارد.",
+  "stage": "waiting",
+  "stage_fa": "waiting",
+  "task_id": "0xe0d2384e0129b9b1e8123bd606a6c87da0b1b4bb6c3990f252a06a03cf6973eb",
+  "bounty_title": "qv4 replay probe 29306 #1",
+  "task_title": "qv4 replay probe 29306 #1",
+  "display_title": "qv4 replay probe 29306 #1",
+  "reward_usd": null,
+  "current_action": null,
   "activity_log": [
     {
       "time": "2026-12-28T05:50:57.271Z",
@@ -193,5 +194,5 @@
     "0xca2dcafaecec524f51b6c8b76172ba1a54ca1fff6637f3b29c4b2d941a9faa80",
     "0x2d138b7686847fd515a218f305756c8ce05844828ea2eae3ab049e2e66ff590e"
   ],
-  "updatedAt": "2026-12-28T05:58:57.357Z"
+  "updatedAt": "2026-12-28T06:04:01.553Z"
 }
