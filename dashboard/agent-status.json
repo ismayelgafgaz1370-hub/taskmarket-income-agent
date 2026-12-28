@@ -4,7 +4,7 @@
   "title": "FlapJax Series 3, task Q123 (first-timers only): list our treasury's FLAPJAX outflows of 12-14 and group recipients by first BNB funder. 100,000 FLAPJAX each, 8 first-timer slots (Pulse #1 v2, paid to your signed workerAddress)",
   "reward_usd": 1,
   "phase": "working",
-  "current_action": "https://bsc.backrun.io",
+  "current_action": "🔁 پایان مهلت اجرا؛ تلاش 2 از 2 شروع می‌شود.",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x857433db869bfe51e84e97d37a6c7f20433711202d907d99590c4ea466692af8",
@@ -13,52 +13,52 @@
   "display_title": "FlapJax Series 3, task Q123 (first-timers only): list our treasury's FLAPJAX outflows of 12-14 and group recipients by first BNB funder. 100,000 FLAPJAX each, 8 first-timer slots (Pulse #1 v2, paid to your signed workerAddress)",
   "activity_log": [
     {
-      "time": "2026-12-28T03:59:34.558Z",
-      "message": "https://bsc-dataseed3.ninicoin.io"
+      "time": "2026-12-28T04:00:46.843Z",
+      "message": "with urllib.request.urlopen(req,timeout=20) as r: print(r.read().decode()[:1000])"
     },
     {
-      "time": "2026-12-28T03:59:34.558Z",
-      "message": "https://bsc-dataseed4.ninicoin.io"
+      "time": "2026-12-28T04:00:46.844Z",
+      "message": "# Also eth_getBlockByNumber full tx to see if block has transactions"
     },
     {
-      "time": "2026-12-28T03:59:34.559Z",
-      "message": "https://bsc-rpc.publicnode.com"
+      "time": "2026-12-28T04:00:46.844Z",
+      "message": "payload=json.dumps({\"jsonrpc\":\"2.0\",\"method\":\"eth_getBlockByNumber\",\"params\":[hex(139238049),True],\"id\":1}).encode()"
     },
     {
-      "time": "2026-12-28T03:59:34.559Z",
-      "message": "https://bsc-rpc-public.chainpulse.cc"
+      "time": "2026-12-28T04:00:46.844Z",
+      "message": "req=urllib.request.Request(u,data=payload,headers={\"Content-Type\":\"application/json\"})"
     },
     {
-      "time": "2026-12-28T03:59:34.559Z",
-      "message": "wss://bsc-rpc.publicnode.com"
+      "time": "2026-12-28T04:00:46.845Z",
+      "message": "with urllib.request.urlopen(req,timeout=30) as r:"
     },
     {
-      "time": "2026-12-28T03:59:34.559Z",
-      "message": "wss://bsc-ws-node.nariox.org"
+      "time": "2026-12-28T04:00:46.845Z",
+      "message": "d=json.loads(r.read())['result']"
     },
     {
-      "time": "2026-12-28T03:59:34.560Z",
-      "message": "https://xrpc.cl/bsc"
+      "time": "2026-12-28T04:00:46.845Z",
+      "message": "print(\"txs\",len(d['transactions']),\"txroot\",d['transactionsRoot'])"
     },
     {
-      "time": "2026-12-28T03:59:34.560Z",
-      "message": "https://bsc-rpc.blockreq.com/v1/rpc/public"
+      "time": "2026-12-28T04:00:46.845Z",
+      "message": "PY"
     },
     {
-      "time": "2026-12-28T03:59:34.560Z",
-      "message": "wss://bsc-rpc.blockreq.com/v1/rpc/public"
+      "time": "2026-12-28T04:00:46.846Z",
+      "message": "{\"jsonrpc\":\"2.0\",\"id\":1,\"error\":{\"code\":-32005,\"message\":\"limit exceeded\"}}"
     },
     {
-      "time": "2026-12-28T03:59:34.560Z",
-      "message": "https://rpc.swiftnodes.io/rpc/bsc?key=${SWIFTNODES_API_KEY}"
+      "time": "2026-12-28T04:00:46.846Z",
+      "message": "txs 67 txroot 0xabd33d18a027650629df0252f3d96ca63a7409e6508b0e3b3372f658a1f8b841"
     },
     {
-      "time": "2026-12-28T03:59:34.561Z",
-      "message": "https://api.blockvectra.com/v1/bsc_mainnet/public"
+      "time": "2026-12-28T04:00:53.049Z",
+      "message": "⏱️ مهلت 8 دقیقه‌ای OpenCode تمام شد؛ این اجرا متوقف و تلاش بعدی بررسی می‌شود."
     },
     {
-      "time": "2026-12-28T03:59:34.561Z",
-      "message": "https://bsc.backrun.io"
+      "time": "2026-12-28T04:00:53.094Z",
+      "message": "🔁 پایان مهلت اجرا؛ تلاش 2 از 2 شروع می‌شود."
     }
   ],
   "pending_tasks": [
@@ -121,5 +121,5 @@
     "0xf70cfad4fb56806f2905e173c04a91c0d2b5f4fd5659019d0560d9cf8cf3cd66",
     "0x90fae1958f7076a72d1e4a407f6c61d9c36ce81c40fc9d258dd473102361cd03"
   ],
-  "updatedAt": "2026-12-28T03:59:34.561Z"
+  "updatedAt": "2026-12-28T04:00:53.094Z"
 }
