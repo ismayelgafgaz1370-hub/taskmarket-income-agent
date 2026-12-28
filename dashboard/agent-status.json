@@ -4,7 +4,7 @@
   "title": "FlapJax Series 3, task Q123 (first-timers only): list our treasury's FLAPJAX outflows of 12-14 and group recipients by first BNB funder. 100,000 FLAPJAX each, 8 first-timer slots (Pulse #1 v2, paid to your signed workerAddress)",
   "reward_usd": 1,
   "phase": "working",
-  "current_action": "<div class=\"step\"><span>۵. انتظار داوری</span><b id=\"stage5\" class=\"warn\">⬜</b></div>",
+  "current_action": "https://bscrpc.com EX HTTP Error 401: Unauthorized",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x857433db869bfe51e84e97d37a6c7f20433711202d907d99590c4ea466692af8",
@@ -13,52 +13,52 @@
   "display_title": "FlapJax Series 3, task Q123 (first-timers only): list our treasury's FLAPJAX outflows of 12-14 and group recipients by first BNB funder. 100,000 FLAPJAX each, 8 first-timer slots (Pulse #1 v2, paid to your signed workerAddress)",
   "activity_log": [
     {
-      "time": "2026-12-28T03:56:26.781Z",
-      "message": "<div class=\"row\"><div><h1>🤖 مایمانی ۲</h1><div class=\"sub\">وضعیت درآمدزایی، بونتی‌ها و کیف پول</div></div><div style=\"display:flex;gap:7px;align-items:center\"><button id=\"installApp\" style=\"display:none\">📲 نصب اپ</button><a href=\"https://make.fun/\" target=\"_blank\" rel=\"noopener\">🌐 Make.fun</a></div></div>"
+      "time": "2026-12-28T03:57:48.635Z",
+      "message": "https://bsc.slimerpc.io EX <urlopen error [Errno -2] Name or service not known>"
     },
     {
-      "time": "2026-12-28T03:56:26.781Z",
-      "message": "<section class=\"card hero\" style=\"margin-bottom:10px\">"
+      "time": "2026-12-28T03:57:48.635Z",
+      "message": "https://bsc-rpc.publicnode.com EX HTTP Error 403: Forbidden"
     },
     {
-      "time": "2026-12-28T03:56:26.781Z",
-      "message": "<div class=\"label\">🎯 بونتی در حال کار</div>"
+      "time": "2026-12-28T03:57:48.636Z",
+      "message": "https://bsc.therpc.io EX <urlopen error [Errno -2] Name or service not known>"
     },
     {
-      "time": "2026-12-28T03:56:26.782Z",
-      "message": "<div id=\"currentBounty\" class=\"value\" style=\"font-size:19px;margin-bottom:12px\">در حال دریافت…</div>"
+      "time": "2026-12-28T03:57:48.636Z",
+      "message": "https://evm.bscchain.link EX <urlopen error [Errno -2] Name or service not known>"
     },
     {
-      "time": "2026-12-28T03:56:26.782Z",
-      "message": "<div class=\"row\"><div><div class=\"label\">⚡ وضعیت فعلی Agent</div><div id=\"current\" class=\"value\" style=\"font-size:18px\">در حال بررسی…</div></div><div id=\"agentBadge\" class=\"status run\">در حال بررسی</div></div>"
+      "time": "2026-12-28T03:57:48.637Z",
+      "message": "https://rpc.bnbchain.world EX <urlopen error [Errno -2] Name or service not known>"
     },
     {
-      "time": "2026-12-28T03:56:26.782Z",
-      "message": "<div id=\"currentNote\" class=\"small\" style=\"margin-top:7px\">گزارش زنده Agent؛ وضعیت هر ۵ ثانیه تازه می‌شود.</div><div id=\"liveAction\" class=\"small\" style=\"margin-top:8px;padding:8px;border-radius:10px;background:#f6f7fb\">آخرین اقدام: —</div><div id=\"activityLog\" class=\"steps pending-scroll\" style=\"margin-top:8px\"></div>"
+      "time": "2026-12-28T03:57:48.637Z",
+      "message": "https://bsc-seed-dataseed.binance.org EX <urlopen error [Errno -5] No address associated with hostnam"
     },
     {
-      "time": "2026-12-28T03:56:26.782Z",
-      "message": "<div id=\"liveStages\" class=\"steps\" style=\"margin-top:10px\">"
+      "time": "2026-12-28T03:57:48.638Z",
+      "message": "https://bsc-dataseed.bnbchain.org limit exceeded 0"
     },
     {
-      "time": "2026-12-28T03:56:26.783Z",
-      "message": "<div class=\"step\"><span>۱. بررسی و انتخاب بونتی</span><b id=\"stage1\" class=\"warn\">⬜</b></div>"
+      "time": "2026-12-28T03:57:48.638Z",
+      "message": "https://bsc-dataseed4.defibit.io/ limit exceeded 0"
     },
     {
-      "time": "2026-12-28T03:56:26.783Z",
-      "message": "<div class=\"step\"><span>۲. ساخت راه‌حل</span><b id=\"stage2\" class=\"warn\">⬜</b></div>"
+      "time": "2026-12-28T03:57:48.638Z",
+      "message": "https://bsc-dataseed2.ninicoin.io/ limit exceeded 0"
     },
     {
-      "time": "2026-12-28T03:56:26.783Z",
-      "message": "<div class=\"step\"><span>۳. آزمایش و کنترل کیفیت</span><b id=\"stage3\" class=\"warn\">⬜</b></div>"
+      "time": "2026-12-28T03:57:48.638Z",
+      "message": "https://bsc-dataseed1.ninicoin.io/ limit exceeded 0"
     },
     {
-      "time": "2026-12-28T03:56:26.783Z",
-      "message": "<div class=\"step\"><span>۴. ارسال بونتی</span><b id=\"stage4\" class=\"warn\">⬜</b></div>"
+      "time": "2026-12-28T03:57:48.639Z",
+      "message": "https://rpc.bsc-metadata.com EX <urlopen error [Errno -2] Name or service not known>"
     },
     {
-      "time": "2026-12-28T03:56:26.784Z",
-      "message": "<div class=\"step\"><span>۵. انتظار داوری</span><b id=\"stage5\" class=\"warn\">⬜</b></div>"
+      "time": "2026-12-28T03:57:48.639Z",
+      "message": "https://bscrpc.com EX HTTP Error 401: Unauthorized"
     }
   ],
   "pending_tasks": [
@@ -121,5 +121,5 @@
     "0xf70cfad4fb56806f2905e173c04a91c0d2b5f4fd5659019d0560d9cf8cf3cd66",
     "0x90fae1958f7076a72d1e4a407f6c61d9c36ce81c40fc9d258dd473102361cd03"
   ],
-  "updatedAt": "2026-12-28T03:56:26.784Z"
+  "updatedAt": "2026-12-28T03:57:48.639Z"
 }
