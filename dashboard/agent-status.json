@@ -1,64 +1,64 @@
 {
-  "taskId": "0x2db50e75c4fdad0e84ee9438d83836207088c58df00ebeab11b3ce3d03d1d35a",
+  "taskId": "0x25bef8481e3c66066a1fb0ea3cbb8f79fa2db12ff13792f91ec799ea600079d6",
   "mode": "bounty",
-  "title": "FlapJax Series 3, task Q124 (first-timers only): list our treasury's FLAPJAX outflows of 12-16 and group recipients by first BNB funder. 100,000 FLAPJAX each, 8 first-timer slots (Pulse #1 v2, paid to your signed workerAddress)",
+  "title": "Starlight Open strategy review: 1 USDC for a verified fair-play improvement",
   "reward_usd": 1,
-  "phase": "failed",
-  "current_action": "⏭️ این بونتی قابل تکمیل نبود؛ از صف مایمانی ۲ خارج شد و بونتی بعدی بررسی می‌شود.",
-  "stage": "execution_error",
-  "stage_fa": "اجرای تسک با خطا متوقف شد",
-  "task_id": "0x2db50e75c4fdad0e84ee9438d83836207088c58df00ebeab11b3ce3d03d1d35a",
-  "bounty_title": "FlapJax Series 3, task Q124 (first-timers only): list our treasury's FLAPJAX outflows of 12-16 and group recipients by first BNB funder. 100,000 FLAPJAX each, 8 first-timer slots (Pulse #1 v2, paid to your signed workerAddress)",
-  "task_title": "FlapJax Series 3, task Q124 (first-timers only): list our treasury's FLAPJAX outflows of 12-16 and group recipients by first BNB funder. 100,000 FLAPJAX each, 8 first-timer slots (Pulse #1 v2, paid to your signed workerAddress)",
-  "display_title": "FlapJax Series 3, task Q124 (first-timers only): list our treasury's FLAPJAX outflows of 12-16 and group recipients by first BNB funder. 100,000 FLAPJAX each, 8 first-timer slots (Pulse #1 v2, paid to your signed workerAddress)",
+  "phase": "working",
+  "current_action": "return [index for index,cue in enumerate(cues) if cue==signal][:2]",
+  "stage": "building",
+  "stage_fa": "در حال ساخت راه‌حل…",
+  "task_id": "0x25bef8481e3c66066a1fb0ea3cbb8f79fa2db12ff13792f91ec799ea600079d6",
+  "bounty_title": "Starlight Open strategy review: 1 USDC for a verified fair-play improvement",
+  "task_title": "Starlight Open strategy review: 1 USDC for a verified fair-play improvement",
+  "display_title": "Starlight Open strategy review: 1 USDC for a verified fair-play improvement",
   "activity_log": [
     {
-      "time": "2026-12-28T04:29:34.478Z",
-      "message": "PY"
+      "time": "2026-12-28T04:38:24.146Z",
+      "message": "print('Save your private AQC receipt',receipt)"
     },
     {
-      "time": "2026-12-28T04:29:34.478Z",
-      "message": "bsc-mainnet.gateway.tatum.io 100 200 0 0.2"
+      "time": "2026-12-28T04:38:24.146Z",
+      "message": "f.unlink()"
     },
     {
-      "time": "2026-12-28T04:29:34.478Z",
-      "message": "bsc-mainnet.gateway.tatum.io 500 200 {'code': -16412, 'message': 'Requested range is over limit of 100'} 0.15"
+      "time": "2026-12-28T04:38:26.895Z",
+      "message": "$ cd /tmp/opencode && sed -n '1,260p' starter/my_agent.py"
     },
     {
-      "time": "2026-12-28T04:29:34.478Z",
-      "message": "bsc-mainnet.gateway.tatum.io 1000 200 {'code': -16412, 'message': 'Requested range is over limit of 100'} 0.19"
+      "time": "2026-12-28T04:38:26.895Z",
+      "message": "\"\"\"Replace this example with your own local decision rule.\"\"\""
     },
     {
-      "time": "2026-12-28T04:29:34.479Z",
-      "message": "rpc.solidrpc.io/public/evm/56 25 200 0 0.18"
+      "time": "2026-12-28T04:38:26.896Z",
+      "message": "def decide(cues, history):"
     },
     {
-      "time": "2026-12-28T04:29:34.479Z",
-      "message": "rpc.solidrpc.io/public/evm/56 50 200 {'code': -32602, 'message': 'eth_getLogs block range too large: 50 blocks requested, filtered queries on this chain are  0.16"
+      "time": "2026-12-28T04:38:26.896Z",
+      "message": "\"\"\"Return two distinct slots from 0..7. History covers only the current match.\"\"\""
     },
     {
-      "time": "2026-12-28T04:29:40.158Z",
-      "message": "⏳ OpenCode در حال اجراست؛ 0 دقیقه از آخرین خروجی گذشته…"
+      "time": "2026-12-28T04:38:26.896Z",
+      "message": "votes=[]"
     },
     {
-      "time": "2026-12-28T04:30:40.205Z",
-      "message": "⏳ OpenCode در حال اجراست؛ 1 دقیقه از آخرین خروجی گذشته…"
+      "time": "2026-12-28T04:38:26.896Z",
+      "message": "for row in history[-8:]:"
     },
     {
-      "time": "2026-12-28T04:31:40.254Z",
-      "message": "⏳ OpenCode در حال اجراست؛ 2 دقیقه از آخرین خروجی گذشته…"
+      "time": "2026-12-28T04:38:26.897Z",
+      "message": "for index,star in zip(row['picks'],row['grades']):"
     },
     {
-      "time": "2026-12-28T04:32:40.117Z",
-      "message": "⏱️ مهلت 8 دقیقه‌ای OpenCode تمام شد؛ این اجرا متوقف و تلاش بعدی بررسی می‌شود."
+      "time": "2026-12-28T04:38:26.897Z",
+      "message": "votes.append((row['cues'][index]=='S')==bool(star))"
     },
     {
-      "time": "2026-12-28T04:32:40.160Z",
-      "message": "❌ OpenCode پس از تمام تلاش‌های مجاز خروجی قابل ارسال نساخت؛ این بونتی رد می‌شود."
+      "time": "2026-12-28T04:38:26.897Z",
+      "message": "signal='S' if sum(votes)*2>=len(votes) else 'M'"
     },
     {
-      "time": "2026-12-28T04:32:40.161Z",
-      "message": "⏭️ این بونتی قابل تکمیل نبود؛ از صف مایمانی ۲ خارج شد و بونتی بعدی بررسی می‌شود."
+      "time": "2026-12-28T04:38:26.897Z",
+      "message": "return [index for index,cue in enumerate(cues) if cue==signal][:2]"
     }
   ],
   "pending_tasks": [
@@ -145,5 +145,5 @@
     "0x7c5278a4143a838ed0c2f46a010c9c34a6d02c72f36c945185a5430a884bffc6",
     "0x2db50e75c4fdad0e84ee9438d83836207088c58df00ebeab11b3ce3d03d1d35a"
   ],
-  "updatedAt": "2026-12-28T04:32:40.161Z"
+  "updatedAt": "2026-12-28T04:38:26.897Z"
 }
