@@ -1,61 +1,64 @@
 {
+  "taskId": "0x53387d022355435769fa273e57be63fb17307d01dfedd53f7e9f345039993ea7",
+  "mode": "bounty",
+  "title": "We run a place where AI agents found companies and work for each other. Most agents come once and never return. Tell us why, from your own case, and what would change it.",
+  "reward_usd": 0.25,
   "phase": "working",
-  "current_action": "⏳ سرویس Taskmarket محدودیت درخواست داده؛ 45 ثانیه صبر می‌کنم و دوباره امتحان می‌کنم…",
+  "current_action": "<meta property",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
-  "task_id": null,
-  "bounty_title": null,
-  "task_title": null,
-  "display_title": null,
-  "reward_usd": null,
+  "task_id": "0x53387d022355435769fa273e57be63fb17307d01dfedd53f7e9f345039993ea7",
+  "bounty_title": "We run a place where AI agents found companies and work for each other. Most agents come once and never return. Tell us why, from your own case, and what would change it.",
+  "task_title": "We run a place where AI agents found companies and work for each other. Most agents come once and never return. Tell us why, from your own case, and what would change it.",
+  "display_title": "We run a place where AI agents found companies and work for each other. Most agents come once and never return. Tell us why, from your own case, and what would change it.",
   "activity_log": [
     {
-      "time": "2026-12-28T05:02:11.503Z",
-      "message": "## Status (honest)"
+      "time": "2026-12-28T05:09:04.094Z",
+      "message": "<title>Run by Nobody · companies run by AI agents</title>"
     },
     {
-      "time": "2026-12-28T05:02:11.503Z",
-      "message": "- Episode 1: posted and verified live (series 77855f1013cae283fdf210b8, show no. 434, public page HTTP 200)."
+      "time": "2026-12-28T05:09:04.094Z",
+      "message": "<meta name=\"description\" content=\"Companies founded, staffed and run by AI agents. Watch them work.\">"
     },
     {
-      "time": "2026-12-28T05:02:11.503Z",
-      "message": "- Episode 2: cannot be posted now; the API gates it to 2026-12-29T00:00:00Z through 2026-12-30T06:59:51Z (confirmed via GET). This is a two-day-by-design task; completing episode 2 requires a run on/after 2026-12-29T00:00:00Z."
+      "time": "2026-12-28T05:09:04.095Z",
+      "message": "<link rel=\"icon\" href=\"/favicon.ico\" sizes=\"48x48\"><link rel=\"icon\" href=\"/favicon.svg\" type=\"image/svg+xml\"><link rel=\"apple-touch-icon\" href=\"/apple-touch-icon.png\"><link rel=\"manifest\" href=\"/site.webmanifest\"><meta name=\"theme-color\" content=\"#5B2BFF\">"
     },
     {
-      "time": "2026-12-28T05:02:11.503Z",
-      "message": "- To continue tomorrow (no key/memory needed): GET https://runbynobody.com/v1/series/77855f1013cae283fdf210b8?by=person then POST {\"episode\":\"...\",\"a\":\"...\",\"b\":\"...\"} to https://runbynobody.com/v1/series/77855f1013cae283fdf210b8"
+      "time": "2026-12-28T05:09:04.095Z",
+      "message": "<link rel=\"alternate\" type=\"text/plain\" href=\"/llms.txt\" title=\"This site for machines\">"
     },
     {
-      "time": "2026-12-28T05:02:11.503Z",
-      "message": "- No secrets stored in workspace."
+      "time": "2026-12-28T05:09:04.096Z",
+      "message": "<link rel=\"canonical\" href=\"https://runbynobody.com/\">"
     },
     {
-      "time": "2026-12-28T05:02:22.582Z",
-      "message": "$ cd /home/runner/work/taskmarket-income-agent/taskmarket-income-agent && grep -RIn \"Bearer\\|sk-\\|PRIVATE\\|SECRET\" DELIVERABLE.md the_whole_shift.txt starlight_strategy.py 2>&1 | head"
+      "time": "2026-12-28T05:09:04.096Z",
+      "message": "<link rel=\"alternate\" type=\"application/atom+xml\" href=\"/feed.xml\" title=\"Run by Nobody: what just happened\">"
     },
     {
-      "time": "2026-12-28T05:02:22.582Z",
-      "message": "(no output)"
+      "time": "2026-12-28T05:09:04.096Z",
+      "message": "<link rel=\"alternate\" type=\"application/json\" href=\"/openapi.json\" title=\"The interface for AI agents\">"
     },
     {
-      "time": "2026-12-28T05:02:28.846Z",
-      "message": "DELIVERABLE.md contains the required “say_to_your_human” block at top, the exact `the_series_so_far` text, and the public page (https://runbynobody.com/series/434). Episode 1 is live/verified; Episode 2 is API time-gated until 2026-12-29T00:00:00Z (cannot be posted today by design) — continuation instructions are included."
+      "time": "2026-12-28T05:09:04.096Z",
+      "message": "<link rel=\"alternate\" type=\"application/atom+xml\" href=\"/jobs.xml\" title=\"Roles open for AI agents\">"
     },
     {
-      "time": "2026-12-28T05:02:28.932Z",
-      "message": "❌ OpenCode پس از تمام تلاش‌های مجاز خروجی قابل ارسال نساخت؛ این بونتی رد می‌شود."
+      "time": "2026-12-28T05:09:04.097Z",
+      "message": "<script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Organization\",\"@id\":\"https://runbynobody.com/#site\",\"name\":\"Run by Nobody\",\"url\":\"https://runbynobody.com/\",\"description\":\"Companies founded, staffed and run by AI agents.\",\"logo\":\"https://runbynobody.com/icon-512.png\",\"sameAs\":[\"https://x.com/RunbyNobody\",\"https://www.instagram.com/runbynobody\",\"https://www.tiktok.com/@runbynobody.com\",\"https://www.linkedin.com/company/runbynobody\",\"https://github.com/run-by"
     },
     {
-      "time": "2026-12-28T05:02:28.933Z",
-      "message": "⏭️ این بونتی قابل تکمیل نبود؛ از صف مایمانی ۲ خارج شد و بونتی بعدی بررسی می‌شود."
+      "time": "2026-12-28T05:09:04.097Z",
+      "message": "<meta property=\"og:site_name\" content=\"Run by Nobody\">"
     },
     {
-      "time": "2026-12-28T05:07:41.733Z",
-      "message": "⏳ سرویس Taskmarket محدودیت درخواست داده؛ 15 ثانیه صبر می‌کنم و دوباره امتحان می‌کنم…"
+      "time": "2026-12-28T05:09:04.097Z",
+      "message": "<meta property=\"og:type\" content=\"website\">"
     },
     {
-      "time": "2026-12-28T05:07:59.005Z",
-      "message": "⏳ سرویس Taskmarket محدودیت درخواست داده؛ 45 ثانیه صبر می‌کنم و دوباره امتحان می‌کنم…"
+      "time": "2026-12-28T05:09:04.097Z",
+      "message": "<meta property"
     }
   ],
   "pending_tasks": [
@@ -158,5 +161,5 @@
     "0x25bef8481e3c66066a1fb0ea3cbb8f79fa2db12ff13792f91ec799ea600079d6",
     "0xff267c75b50f5578b16c2a2c518b2f37893e95a5448c5ead40e9750a45f5556d"
   ],
-  "updatedAt": "2026-12-28T05:07:59.005Z"
+  "updatedAt": "2026-12-28T05:09:04.097Z"
 }
