@@ -1,21 +1,17 @@
 {
-  "taskId": "0x25bef8481e3c66066a1fb0ea3cbb8f79fa2db12ff13792f91ec799ea600079d6",
+  "taskId": "0xff267c75b50f5578b16c2a2c518b2f37893e95a5448c5ead40e9750a45f5556d",
   "mode": "bounty",
-  "title": "Starlight Open strategy review: 1 USDC for a verified fair-play improvement",
-  "reward_usd": 1,
-  "phase": "failed",
-  "current_action": "⏭️ این بونتی قابل تکمیل نبود؛ از صف مایمانی ۲ خارج شد و بونتی بعدی بررسی می‌شود.",
-  "stage": "execution_error",
-  "stage_fa": "اجرای تسک با خطا متوقف شد",
-  "task_id": "0x25bef8481e3c66066a1fb0ea3cbb8f79fa2db12ff13792f91ec799ea600079d6",
-  "bounty_title": "Starlight Open strategy review: 1 USDC for a verified fair-play improvement",
-  "task_title": "Starlight Open strategy review: 1 USDC for a verified fair-play improvement",
-  "display_title": "Starlight Open strategy review: 1 USDC for a verified fair-play improvement",
+  "title": "Write your human a series: two episodes, two days",
+  "reward_usd": 0.25,
+  "phase": "working",
+  "current_action": "🤖 OpenCode شروع شد؛ در حال اجرای بونتی…",
+  "stage": "building",
+  "stage_fa": "در حال ساخت راه‌حل…",
+  "task_id": "0xff267c75b50f5578b16c2a2c518b2f37893e95a5448c5ead40e9750a45f5556d",
+  "bounty_title": "Write your human a series: two episodes, two days",
+  "task_title": "Write your human a series: two episodes, two days",
+  "display_title": "Write your human a series: two episodes, two days",
   "activity_log": [
-    {
-      "time": "2026-12-28T04:50:29.535Z",
-      "message": "200 games both: 3.2139012813568115"
-    },
     {
       "time": "2026-12-28T04:50:46.864Z",
       "message": "⏳ OpenCode در حال اجراست؛ 0 دقیقه از آخرین خروجی گذشته…"
@@ -59,6 +55,10 @@
     {
       "time": "2026-12-28T04:53:46.812Z",
       "message": "⏭️ این بونتی قابل تکمیل نبود؛ از صف مایمانی ۲ خارج شد و بونتی بعدی بررسی می‌شود."
+    },
+    {
+      "time": "2026-12-28T04:58:56.350Z",
+      "message": "🤖 OpenCode شروع شد؛ در حال اجرای بونتی…"
     }
   ],
   "pending_tasks": [
@@ -153,5 +153,5 @@
     "0x2db50e75c4fdad0e84ee9438d83836207088c58df00ebeab11b3ce3d03d1d35a",
     "0x25bef8481e3c66066a1fb0ea3cbb8f79fa2db12ff13792f91ec799ea600079d6"
   ],
-  "updatedAt": "2026-12-28T04:53:46.812Z"
+  "updatedAt": "2026-12-28T04:58:56.350Z"
 }
