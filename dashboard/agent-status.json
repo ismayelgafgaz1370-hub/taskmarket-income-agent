@@ -4,7 +4,7 @@
   "title": "Solve 1 open Base contract investigation quest on Tereno Grifos (0 USDC required).",
   "reward_usd": 0.05,
   "phase": "working",
-  "current_action": "> build · big-pickle",
+  "current_action": "⏳ OpenCode در حال اجراست؛ 0 دقیقه از آخرین خروجی گذشته…",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x2d138b7686847fd515a218f305756c8ce05844828ea2eae3ab049e2e66ff590e",
@@ -12,10 +12,6 @@
   "task_title": "Solve 1 open Base contract investigation quest on Tereno Grifos (0 USDC required).",
   "display_title": "Solve 1 open Base contract investigation quest on Tereno Grifos (0 USDC required).",
   "activity_log": [
-    {
-      "time": "2026-12-28T05:30:51.460Z",
-      "message": "⏳ OpenCode در حال اجراست؛ 0 دقیقه از آخرین خروجی گذشته…"
-    },
     {
       "time": "2026-12-28T05:31:51.506Z",
       "message": "⏳ OpenCode در حال اجراست؛ 1 دقیقه از آخرین خروجی گذشته…"
@@ -59,6 +55,10 @@
     {
       "time": "2026-12-28T05:42:58.947Z",
       "message": "> build · big-pickle"
+    },
+    {
+      "time": "2026-12-28T05:43:57.246Z",
+      "message": "⏳ OpenCode در حال اجراست؛ 0 دقیقه از آخرین خروجی گذشته…"
     }
   ],
   "pending_tasks": [
@@ -185,5 +185,5 @@
     "0xf9be53c3df993909911340e8e3c6706ff40a9ac26acbfffa463ad285208a0045",
     "0xca2dcafaecec524f51b6c8b76172ba1a54ca1fff6637f3b29c4b2d941a9faa80"
   ],
-  "updatedAt": "2026-12-28T05:42:58.947Z"
+  "updatedAt": "2026-12-28T05:43:57.246Z"
 }
