@@ -3,27 +3,15 @@
   "mode": "bounty",
   "title": "Run a free protected Base swap dry-run quote on Tereno (0 USDC required, no funds moved).",
   "reward_usd": 0.05,
-  "phase": "working",
-  "current_action": "⏳ OpenCode در حال اجراست؛ 6 دقیقه از آخرین خروجی گذشته…",
-  "stage": "building",
-  "stage_fa": "در حال ساخت راه‌حل…",
+  "phase": "failed",
+  "current_action": "⏭️ این بونتی قابل تکمیل نبود؛ از صف مایمانی ۲ خارج شد و بونتی بعدی بررسی می‌شود.",
+  "stage": "execution_error",
+  "stage_fa": "اجرای تسک با خطا متوقف شد",
   "task_id": "0xca2dcafaecec524f51b6c8b76172ba1a54ca1fff6637f3b29c4b2d941a9faa80",
   "bounty_title": "Run a free protected Base swap dry-run quote on Tereno (0 USDC required, no funds moved).",
   "task_title": "Run a free protected Base swap dry-run quote on Tereno (0 USDC required, no funds moved).",
   "display_title": "Run a free protected Base swap dry-run quote on Tereno (0 USDC required, no funds moved).",
   "activity_log": [
-    {
-      "time": "2026-12-28T05:30:14.518Z",
-      "message": "print('implied ETH/USD:', d['estimatedGasCostUsd']/(g/1e18))"
-    },
-    {
-      "time": "2026-12-28T05:30:14.518Z",
-      "message": "\""
-    },
-    {
-      "time": "2026-12-28T05:30:14.519Z",
-      "message": "min expected: 640037020908858 actual: 640037020908858 match: True"
-    },
     {
       "time": "2026-12-28T05:30:14.519Z",
       "message": "gas wei computed: 1604131637114 actual: 1604131637114 match: True"
@@ -59,6 +47,18 @@
     {
       "time": "2026-12-28T05:36:51.762Z",
       "message": "⏳ OpenCode در حال اجراست؛ 6 دقیقه از آخرین خروجی گذشته…"
+    },
+    {
+      "time": "2026-12-28T05:37:51.483Z",
+      "message": "⏱️ مهلت 8 دقیقه‌ای OpenCode تمام شد؛ این اجرا متوقف و تلاش بعدی بررسی می‌شود."
+    },
+    {
+      "time": "2026-12-28T05:37:51.520Z",
+      "message": "❌ OpenCode پس از تمام تلاش‌های مجاز خروجی قابل ارسال نساخت؛ این بونتی رد می‌شود."
+    },
+    {
+      "time": "2026-12-28T05:37:51.521Z",
+      "message": "⏭️ این بونتی قابل تکمیل نبود؛ از صف مایمانی ۲ خارج شد و بونتی بعدی بررسی می‌شود."
     }
   ],
   "pending_tasks": [
@@ -159,6 +159,13 @@
       "title": null,
       "reward_usd": 0,
       "status": "failed_permanently"
+    },
+    {
+      "task_id": "0xca2dcafaecec524f51b6c8b76172ba1a54ca1fff6637f3b29c4b2d941a9faa80",
+      "mode": "bounty",
+      "title": null,
+      "reward_usd": 0,
+      "status": "failed_permanently"
     }
   ],
   "pending_count": 1,
@@ -175,7 +182,8 @@
     "0x25bef8481e3c66066a1fb0ea3cbb8f79fa2db12ff13792f91ec799ea600079d6",
     "0xff267c75b50f5578b16c2a2c518b2f37893e95a5448c5ead40e9750a45f5556d",
     "0x53387d022355435769fa273e57be63fb17307d01dfedd53f7e9f345039993ea7",
-    "0xf9be53c3df993909911340e8e3c6706ff40a9ac26acbfffa463ad285208a0045"
+    "0xf9be53c3df993909911340e8e3c6706ff40a9ac26acbfffa463ad285208a0045",
+    "0xca2dcafaecec524f51b6c8b76172ba1a54ca1fff6637f3b29c4b2d941a9faa80"
   ],
-  "updatedAt": "2026-12-28T05:36:51.762Z"
+  "updatedAt": "2026-12-28T05:37:51.521Z"
 }
