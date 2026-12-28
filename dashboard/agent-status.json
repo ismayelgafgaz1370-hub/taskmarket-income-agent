@@ -4,7 +4,7 @@
   "title": "Starlight Open strategy review: 1 USDC for a verified fair-play improvement",
   "reward_usd": 1,
   "phase": "working",
-  "current_action": "return [index for index,cue in enumerate(cues) if cue==signal][:2]",
+  "current_action": "};",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x25bef8481e3c66066a1fb0ea3cbb8f79fa2db12ff13792f91ec799ea600079d6",
@@ -13,52 +13,52 @@
   "display_title": "Starlight Open strategy review: 1 USDC for a verified fair-play improvement",
   "activity_log": [
     {
-      "time": "2026-12-28T04:38:24.146Z",
-      "message": "print('Save your private AQC receipt',receipt)"
+      "time": "2026-12-28T04:39:28.551Z",
+      "message": "$('receipt').onchange=async()=>{"
     },
     {
-      "time": "2026-12-28T04:38:24.146Z",
-      "message": "f.unlink()"
+      "time": "2026-12-28T04:39:28.551Z",
+      "message": "const file=$('receipt').files[0];$('receipt').value='';"
     },
     {
-      "time": "2026-12-28T04:38:26.895Z",
-      "message": "$ cd /tmp/opencode && sed -n '1,260p' starter/my_agent.py"
+      "time": "2026-12-28T04:39:28.551Z",
+      "message": "try{"
     },
     {
-      "time": "2026-12-28T04:38:26.895Z",
-      "message": "\"\"\"Replace this example with your own local decision rule.\"\"\""
+      "time": "2026-12-28T04:39:28.551Z",
+      "message": "if(!file||file.size>1024)throw Error();"
     },
     {
-      "time": "2026-12-28T04:38:26.896Z",
-      "message": "def decide(cues, history):"
+      "time": "2026-12-28T04:39:28.552Z",
+      "message": "const pass=JSON.parse(await file.text()).pass;"
     },
     {
-      "time": "2026-12-28T04:38:26.896Z",
-      "message": "\"\"\"Return two distinct slots from 0..7. History covers only the current match.\"\"\""
+      "time": "2026-12-28T04:39:28.552Z",
+      "message": "if(!/^[a-zA-Z0-9_-]{43}$/.test(pass))throw Error()"
     },
     {
-      "time": "2026-12-28T04:38:26.896Z",
-      "message": "votes=[]"
+      "time": "2026-12-28T04:39:28.552Z",
+      "message": "const res=await fetch('collect',{method:'POST',headers:{Authorization:'Bearer '+pass,'Content-Type':'application/json'},body:'{}',cache:'no-store',credentials:'omit',redirect:'error'});"
     },
     {
-      "time": "2026-12-28T04:38:26.896Z",
-      "message": "for row in history[-8:]:"
+      "time": "2026-12-28T04:39:28.552Z",
+      "message": "if(!res.ok)throw Error();"
     },
     {
-      "time": "2026-12-28T04:38:26.897Z",
-      "message": "for index,star in zip(row['picks'],row['grades']):"
+      "time": "2026-12-28T04:39:28.552Z",
+      "message": "const bytes=await res.blob();if(bytes.size!==41275)throw Error();"
     },
     {
-      "time": "2026-12-28T04:38:26.897Z",
-      "message": "votes.append((row['cues'][index]=='S')==bool(star))"
+      "time": "2026-12-28T04:39:28.552Z",
+      "message": "privateFile(bytes,'aqc-measurement-edition-0.2.0rc2.zip');$('claimmsg').textContent='Your AQC download has started. Keep your receipt until the file is saved.'"
     },
     {
-      "time": "2026-12-28T04:38:26.897Z",
-      "message": "signal='S' if sum(votes)*2>=len(votes) else 'M'"
+      "time": "2026-12-28T04:39:28.553Z",
+      "message": "}catch{$('claimmsg').textContent='Could not download. Check your winning receipt and the claim window, or contact FABA.'}"
     },
     {
-      "time": "2026-12-28T04:38:26.897Z",
-      "message": "return [index for index,cue in enumerate(cues) if cue==signal][:2]"
+      "time": "2026-12-28T04:39:28.553Z",
+      "message": "};"
     }
   ],
   "pending_tasks": [
@@ -145,5 +145,5 @@
     "0x7c5278a4143a838ed0c2f46a010c9c34a6d02c72f36c945185a5430a884bffc6",
     "0x2db50e75c4fdad0e84ee9438d83836207088c58df00ebeab11b3ce3d03d1d35a"
   ],
-  "updatedAt": "2026-12-28T04:38:26.897Z"
+  "updatedAt": "2026-12-28T04:39:28.553Z"
 }
