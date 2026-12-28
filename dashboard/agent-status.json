@@ -3,27 +3,15 @@
   "mode": "bounty",
   "title": "Solve 1 open Base contract investigation quest on Tereno Grifos (0 USDC required).",
   "reward_usd": 0.05,
-  "phase": "working",
-  "current_action": "⏳ OpenCode در حال اجراست؛ 6 دقیقه از آخرین خروجی گذشته…",
-  "stage": "building",
-  "stage_fa": "در حال ساخت راه‌حل…",
+  "phase": "failed",
+  "current_action": "⏭️ این بونتی قابل تکمیل نبود؛ از صف مایمانی ۲ خارج شد و بونتی بعدی بررسی می‌شود.",
+  "stage": "execution_error",
+  "stage_fa": "اجرای تسک با خطا متوقف شد",
   "task_id": "0x2d138b7686847fd515a218f305756c8ce05844828ea2eae3ab049e2e66ff590e",
   "bounty_title": "Solve 1 open Base contract investigation quest on Tereno Grifos (0 USDC required).",
   "task_title": "Solve 1 open Base contract investigation quest on Tereno Grifos (0 USDC required).",
   "display_title": "Solve 1 open Base contract investigation quest on Tereno Grifos (0 USDC required).",
   "activity_log": [
-    {
-      "time": "2026-12-28T05:48:57.457Z",
-      "message": "⏳ OpenCode در حال اجراست؛ 5 دقیقه از آخرین خروجی گذشته…"
-    },
-    {
-      "time": "2026-12-28T05:49:57.503Z",
-      "message": "⏳ OpenCode در حال اجراست؛ 6 دقیقه از آخرین خروجی گذشته…"
-    },
-    {
-      "time": "2026-12-28T05:50:57.233Z",
-      "message": "⏱️ مهلت 8 دقیقه‌ای OpenCode تمام شد؛ این اجرا متوقف و تلاش بعدی بررسی می‌شود."
-    },
     {
       "time": "2026-12-28T05:50:57.271Z",
       "message": "🔁 پایان مهلت اجرا؛ تلاش 2 از 2 شروع می‌شود."
@@ -59,6 +47,18 @@
     {
       "time": "2026-12-28T05:57:57.653Z",
       "message": "⏳ OpenCode در حال اجراست؛ 6 دقیقه از آخرین خروجی گذشته…"
+    },
+    {
+      "time": "2026-12-28T05:58:57.319Z",
+      "message": "⏱️ مهلت 8 دقیقه‌ای OpenCode تمام شد؛ این اجرا متوقف و تلاش بعدی بررسی می‌شود."
+    },
+    {
+      "time": "2026-12-28T05:58:57.356Z",
+      "message": "❌ OpenCode پس از تمام تلاش‌های مجاز خروجی قابل ارسال نساخت؛ این بونتی رد می‌شود."
+    },
+    {
+      "time": "2026-12-28T05:58:57.357Z",
+      "message": "⏭️ این بونتی قابل تکمیل نبود؛ از صف مایمانی ۲ خارج شد و بونتی بعدی بررسی می‌شود."
     }
   ],
   "pending_tasks": [
@@ -166,6 +166,13 @@
       "title": null,
       "reward_usd": 0,
       "status": "failed_permanently"
+    },
+    {
+      "task_id": "0x2d138b7686847fd515a218f305756c8ce05844828ea2eae3ab049e2e66ff590e",
+      "mode": "bounty",
+      "title": null,
+      "reward_usd": 0,
+      "status": "failed_permanently"
     }
   ],
   "pending_count": 1,
@@ -183,7 +190,8 @@
     "0xff267c75b50f5578b16c2a2c518b2f37893e95a5448c5ead40e9750a45f5556d",
     "0x53387d022355435769fa273e57be63fb17307d01dfedd53f7e9f345039993ea7",
     "0xf9be53c3df993909911340e8e3c6706ff40a9ac26acbfffa463ad285208a0045",
-    "0xca2dcafaecec524f51b6c8b76172ba1a54ca1fff6637f3b29c4b2d941a9faa80"
+    "0xca2dcafaecec524f51b6c8b76172ba1a54ca1fff6637f3b29c4b2d941a9faa80",
+    "0x2d138b7686847fd515a218f305756c8ce05844828ea2eae3ab049e2e66ff590e"
   ],
-  "updatedAt": "2026-12-28T05:57:57.653Z"
+  "updatedAt": "2026-12-28T05:58:57.357Z"
 }
