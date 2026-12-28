@@ -3,27 +3,15 @@
   "mode": "bounty",
   "title": "Starlight Open strategy review: 1 USDC for a verified fair-play improvement",
   "reward_usd": 1,
-  "phase": "working",
-  "current_action": "⏳ OpenCode در حال اجراست؛ 0 دقیقه از آخرین خروجی گذشته…",
-  "stage": "building",
-  "stage_fa": "در حال ساخت راه‌حل…",
+  "phase": "failed",
+  "current_action": "⏭️ این بونتی قابل تکمیل نبود؛ از صف مایمانی ۲ خارج شد و بونتی بعدی بررسی می‌شود.",
+  "stage": "execution_error",
+  "stage_fa": "اجرای تسک با خطا متوقف شد",
   "task_id": "0x25bef8481e3c66066a1fb0ea3cbb8f79fa2db12ff13792f91ec799ea600079d6",
   "bounty_title": "Starlight Open strategy review: 1 USDC for a verified fair-play improvement",
   "task_title": "Starlight Open strategy review: 1 USDC for a verified fair-play improvement",
   "display_title": "Starlight Open strategy review: 1 USDC for a verified fair-play improvement",
   "activity_log": [
-    {
-      "time": "2026-12-28T04:50:29.534Z",
-      "message": "print('200 games both:', time.time()-t0)"
-    },
-    {
-      "time": "2026-12-28T04:50:29.534Z",
-      "message": "PY"
-    },
-    {
-      "time": "2026-12-28T04:50:29.535Z",
-      "message": "2>&1 | tail -20"
-    },
     {
       "time": "2026-12-28T04:50:29.535Z",
       "message": "200 games both: 3.2139012813568115"
@@ -59,6 +47,18 @@
     {
       "time": "2026-12-28T04:52:46.922Z",
       "message": "⏳ OpenCode در حال اجراست؛ 0 دقیقه از آخرین خروجی گذشته…"
+    },
+    {
+      "time": "2026-12-28T04:53:46.751Z",
+      "message": "⏱️ مهلت 8 دقیقه‌ای OpenCode تمام شد؛ این اجرا متوقف و تلاش بعدی بررسی می‌شود."
+    },
+    {
+      "time": "2026-12-28T04:53:46.811Z",
+      "message": "❌ OpenCode پس از تمام تلاش‌های مجاز خروجی قابل ارسال نساخت؛ این بونتی رد می‌شود."
+    },
+    {
+      "time": "2026-12-28T04:53:46.812Z",
+      "message": "⏭️ این بونتی قابل تکمیل نبود؛ از صف مایمانی ۲ خارج شد و بونتی بعدی بررسی می‌شود."
     }
   ],
   "pending_tasks": [
@@ -131,6 +131,13 @@
       "title": null,
       "reward_usd": 0,
       "status": "failed_permanently"
+    },
+    {
+      "task_id": "0x25bef8481e3c66066a1fb0ea3cbb8f79fa2db12ff13792f91ec799ea600079d6",
+      "mode": "bounty",
+      "title": null,
+      "reward_usd": 0,
+      "status": "failed_permanently"
     }
   ],
   "pending_count": 1,
@@ -143,7 +150,8 @@
     "0x90fae1958f7076a72d1e4a407f6c61d9c36ce81c40fc9d258dd473102361cd03",
     "0x857433db869bfe51e84e97d37a6c7f20433711202d907d99590c4ea466692af8",
     "0x7c5278a4143a838ed0c2f46a010c9c34a6d02c72f36c945185a5430a884bffc6",
-    "0x2db50e75c4fdad0e84ee9438d83836207088c58df00ebeab11b3ce3d03d1d35a"
+    "0x2db50e75c4fdad0e84ee9438d83836207088c58df00ebeab11b3ce3d03d1d35a",
+    "0x25bef8481e3c66066a1fb0ea3cbb8f79fa2db12ff13792f91ec799ea600079d6"
   ],
-  "updatedAt": "2026-12-28T04:52:46.922Z"
+  "updatedAt": "2026-12-28T04:53:46.812Z"
 }
