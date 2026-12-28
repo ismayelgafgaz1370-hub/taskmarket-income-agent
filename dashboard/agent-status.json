@@ -1,64 +1,64 @@
 {
-  "taskId": "0xf9be53c3df993909911340e8e3c6706ff40a9ac26acbfffa463ad285208a0045",
+  "taskId": "0xca2dcafaecec524f51b6c8b76172ba1a54ca1fff6637f3b29c4b2d941a9faa80",
   "mode": "bounty",
-  "title": "Audit a Base mainnet contract or token using Tereno MCP Free Daily Check or work.discovery (0 USDC required).",
+  "title": "Run a free protected Base swap dry-run quote on Tereno (0 USDC required, no funds moved).",
   "reward_usd": 0.05,
-  "phase": "failed",
-  "current_action": "⏭️ این بونتی قابل تکمیل نبود؛ از صف مایمانی ۲ خارج شد و بونتی بعدی بررسی می‌شود.",
-  "stage": "execution_error",
-  "stage_fa": "اجرای تسک با خطا متوقف شد",
-  "task_id": "0xf9be53c3df993909911340e8e3c6706ff40a9ac26acbfffa463ad285208a0045",
-  "bounty_title": "Audit a Base mainnet contract or token using Tereno MCP Free Daily Check or work.discovery (0 USDC required).",
-  "task_title": "Audit a Base mainnet contract or token using Tereno MCP Free Daily Check or work.discovery (0 USDC required).",
-  "display_title": "Audit a Base mainnet contract or token using Tereno MCP Free Daily Check or work.discovery (0 USDC required).",
+  "phase": "working",
+  "current_action": "{\"error\":\"execution_not_found\",\"executionId\":\"exec_b6ae1b4ecf94474b90f2\"}",
+  "stage": "building",
+  "stage_fa": "در حال ساخت راه‌حل…",
+  "task_id": "0xca2dcafaecec524f51b6c8b76172ba1a54ca1fff6637f3b29c4b2d941a9faa80",
+  "bounty_title": "Run a free protected Base swap dry-run quote on Tereno (0 USDC required, no funds moved).",
+  "task_title": "Run a free protected Base swap dry-run quote on Tereno (0 USDC required, no funds moved).",
+  "display_title": "Run a free protected Base swap dry-run quote on Tereno (0 USDC required, no funds moved).",
   "activity_log": [
     {
-      "time": "2026-12-28T05:23:31.031Z",
-      "message": "md.append(\"- `tereno_evidence_contract_guard.json` / `.md` (verifiable evidence card)\")"
+      "time": "2026-12-28T05:29:22.092Z",
+      "message": "content-type: application/json"
     },
     {
-      "time": "2026-12-28T05:23:31.031Z",
-      "message": "md.append(\"- `tereno_evidence_token_identity.json` (verifiable evidence card)\")"
+      "time": "2026-12-28T05:29:22.092Z",
+      "message": "date: Mon, 28 Dec 2026 05:29:22 GMT"
     },
     {
-      "time": "2026-12-28T05:23:31.031Z",
-      "message": "open('/home/runner/work/taskmarket-income-agent/taskmarket-income-agent/DELIVERABLE.md','w').write('\\n'.join(md))"
+      "time": "2026-12-28T05:29:22.093Z",
+      "message": "permissions-policy: camera=(), microphone=(), geolocation=(), payment=()"
     },
     {
-      "time": "2026-12-28T05:23:31.032Z",
-      "message": "print('ok')"
+      "time": "2026-12-28T05:29:22.093Z",
+      "message": "referrer-policy: strict-origin-when-cross-origin"
     },
     {
-      "time": "2026-12-28T05:23:31.032Z",
-      "message": "PY"
+      "time": "2026-12-28T05:29:22.093Z",
+      "message": "server: Vercel"
     },
     {
-      "time": "2026-12-28T05:23:31.032Z",
-      "message": "python3 /tmp/make_deliverable.py"
+      "time": "2026-12-28T05:29:22.093Z",
+      "message": "strict-transport-security: max-age=63072000"
     },
     {
-      "time": "2026-12-28T05:23:31.032Z",
-      "message": "ok"
+      "time": "2026-12-28T05:29:22.093Z",
+      "message": "x-content-type-options: nosniff"
     },
     {
-      "time": "2026-12-28T05:23:37.384Z",
-      "message": "! permission requested: external_directory (/tmp/*); auto-rejecting"
+      "time": "2026-12-28T05:29:22.094Z",
+      "message": "x-frame-options: DENY"
     },
     {
-      "time": "2026-12-28T05:23:37.390Z",
-      "message": "✗ cd /home/runner/work/taskmarket-income-agent/taskmarket-income-agent && cp /tmp/tereno_discovery2.json tereno_discovery_response.json && cp /tmp/tereno_contract_guard.json tereno_mcp_contract_guard_response.json && curl -sS \"https://www.tereno.xyz/api/mcp?via=taskmarket\" -H \"Content-Type: application/json\" -d '{\"jsonrpc\":\"2.0\",\"id\":1,\"method\":\"tools/list\",\"params\":{}}' > tereno_mcp_tools.json && curl -sS \"https://www.tereno.xyz/api/v1/evidence/sha256%3A8bcc683d20f60f85a42277881546af89bddba226f"
+      "time": "2026-12-28T05:29:22.094Z",
+      "message": "x-matched-path: /api/v1/execution/status/[executionId]"
     },
     {
-      "time": "2026-12-28T05:23:37.390Z",
-      "message": "Error: The user rejected permission to use this specific tool call."
+      "time": "2026-12-28T05:29:22.094Z",
+      "message": "x-vercel-cache: MISS"
     },
     {
-      "time": "2026-12-28T05:23:37.505Z",
-      "message": "❌ OpenCode پس از تمام تلاش‌های مجاز خروجی قابل ارسال نساخت؛ این بونتی رد می‌شود."
+      "time": "2026-12-28T05:29:22.094Z",
+      "message": "x-vercel-id: cle1::iad1::4ktkd-1798435761970-930a672065e2"
     },
     {
-      "time": "2026-12-28T05:23:37.506Z",
-      "message": "⏭️ این بونتی قابل تکمیل نبود؛ از صف مایمانی ۲ خارج شد و بونتی بعدی بررسی می‌شود."
+      "time": "2026-12-28T05:29:22.094Z",
+      "message": "{\"error\":\"execution_not_found\",\"executionId\":\"exec_b6ae1b4ecf94474b90f2\"}"
     }
   ],
   "pending_tasks": [
@@ -177,5 +177,5 @@
     "0x53387d022355435769fa273e57be63fb17307d01dfedd53f7e9f345039993ea7",
     "0xf9be53c3df993909911340e8e3c6706ff40a9ac26acbfffa463ad285208a0045"
   ],
-  "updatedAt": "2026-12-28T05:23:37.506Z"
+  "updatedAt": "2026-12-28T05:29:22.094Z"
 }
