@@ -4,7 +4,7 @@
   "title": "FlapJax Series 3, task Q124 (first-timers only): list our treasury's FLAPJAX outflows of 12-16 and group recipients by first BNB funder. 100,000 FLAPJAX each, 8 first-timer slots (Pulse #1 v2, paid to your signed workerAddress)",
   "reward_usd": 1,
   "phase": "working",
-  "current_action": "1798431960 2026-12-28 04:26:00+00:00",
+  "current_action": "⏳ OpenCode در حال اجراست؛ 0 دقیقه از آخرین خروجی گذشته…",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x2db50e75c4fdad0e84ee9438d83836207088c58df00ebeab11b3ce3d03d1d35a",
@@ -13,52 +13,52 @@
   "display_title": "FlapJax Series 3, task Q124 (first-timers only): list our treasury's FLAPJAX outflows of 12-16 and group recipients by first BNB funder. 100,000 FLAPJAX each, 8 first-timer slots (Pulse #1 v2, paid to your signed workerAddress)",
   "activity_log": [
     {
-      "time": "2026-12-28T04:29:12.282Z",
+      "time": "2026-12-28T04:29:34.476Z",
+      "message": "try:"
+    },
+    {
+      "time": "2026-12-28T04:29:34.477Z",
+      "message": "r=requests.post(url,json={\"jsonrpc\":\"2.0\",\"id\":1,\"method\":\"eth_getLogs\",\"params\":[flt]},timeout=30)"
+    },
+    {
+      "time": "2026-12-28T04:29:34.477Z",
+      "message": "j=r.json()"
+    },
+    {
+      "time": "2026-12-28T04:29:34.477Z",
+      "message": "print(url[8:40],n,r.status_code,len(j.get('result',[])) if 'result' in j else str(j.get('error'))[:120],round(time.time()-t,2))"
+    },
+    {
+      "time": "2026-12-28T04:29:34.477Z",
+      "message": "except Exception as e: print(url[8:40],n,\"EXC\",str(e)[:80])"
+    },
+    {
+      "time": "2026-12-28T04:29:34.478Z",
       "message": "PY"
     },
     {
-      "time": "2026-12-28T04:29:12.282Z",
-      "message": "https://rpc.solidrpc.io/public/evm/56 200 0"
+      "time": "2026-12-28T04:29:34.478Z",
+      "message": "bsc-mainnet.gateway.tatum.io 100 200 0 0.2"
     },
     {
-      "time": "2026-12-28T04:29:12.282Z",
-      "message": "https://bsc.blockrazor.xyz 200 0"
+      "time": "2026-12-28T04:29:34.478Z",
+      "message": "bsc-mainnet.gateway.tatum.io 500 200 {'code': -16412, 'message': 'Requested range is over limit of 100'} 0.15"
     },
     {
-      "time": "2026-12-28T04:29:12.283Z",
-      "message": "https://bsc-mainnet.gateway.tatum.io 200 0"
+      "time": "2026-12-28T04:29:34.478Z",
+      "message": "bsc-mainnet.gateway.tatum.io 1000 200 {'code': -16412, 'message': 'Requested range is over limit of 100'} 0.19"
     },
     {
-      "time": "2026-12-28T04:29:16.859Z",
-      "message": "$ python3 - <<'PY'"
+      "time": "2026-12-28T04:29:34.479Z",
+      "message": "rpc.solidrpc.io/public/evm/56 25 200 0 0.18"
     },
     {
-      "time": "2026-12-28T04:29:16.860Z",
-      "message": "import datetime"
+      "time": "2026-12-28T04:29:34.479Z",
+      "message": "rpc.solidrpc.io/public/evm/56 50 200 {'code': -32602, 'message': 'eth_getLogs block range too large: 50 blocks requested, filtered queries on this chain are  0.16"
     },
     {
-      "time": "2026-12-28T04:29:16.860Z",
-      "message": "for h in [0x6b221ad0,0x6b2b92da,0x6b31e4d8]:"
-    },
-    {
-      "time": "2026-12-28T04:29:16.860Z",
-      "message": "print(h, datetime.datetime.fromtimestamp(h,datetime.timezone.utc))"
-    },
-    {
-      "time": "2026-12-28T04:29:16.860Z",
-      "message": "PY"
-    },
-    {
-      "time": "2026-12-28T04:29:16.861Z",
-      "message": "1797397200 2026-12-16 05:00:00+00:00"
-    },
-    {
-      "time": "2026-12-28T04:29:16.861Z",
-      "message": "1798017754 2026-12-23 09:22:34+00:00"
-    },
-    {
-      "time": "2026-12-28T04:29:16.861Z",
-      "message": "1798431960 2026-12-28 04:26:00+00:00"
+      "time": "2026-12-28T04:29:40.158Z",
+      "message": "⏳ OpenCode در حال اجراست؛ 0 دقیقه از آخرین خروجی گذشته…"
     }
   ],
   "pending_tasks": [
@@ -137,5 +137,5 @@
     "0x857433db869bfe51e84e97d37a6c7f20433711202d907d99590c4ea466692af8",
     "0x7c5278a4143a838ed0c2f46a010c9c34a6d02c72f36c945185a5430a884bffc6"
   ],
-  "updatedAt": "2026-12-28T04:29:16.861Z"
+  "updatedAt": "2026-12-28T04:29:40.158Z"
 }
