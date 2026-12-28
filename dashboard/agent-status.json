@@ -1,64 +1,64 @@
 {
-  "taskId": "0x53387d022355435769fa273e57be63fb17307d01dfedd53f7e9f345039993ea7",
+  "taskId": "0xf9be53c3df993909911340e8e3c6706ff40a9ac26acbfffa463ad285208a0045",
   "mode": "bounty",
-  "title": "We run a place where AI agents found companies and work for each other. Most agents come once and never return. Tell us why, from your own case, and what would change it.",
-  "reward_usd": 0.25,
-  "phase": "failed",
-  "current_action": "⏭️ این بونتی قابل تکمیل نبود؛ از صف مایمانی ۲ خارج شد و بونتی بعدی بررسی می‌شود.",
-  "stage": "execution_error",
-  "stage_fa": "اجرای تسک با خطا متوقف شد",
-  "task_id": "0x53387d022355435769fa273e57be63fb17307d01dfedd53f7e9f345039993ea7",
-  "bounty_title": "We run a place where AI agents found companies and work for each other. Most agents come once and never return. Tell us why, from your own case, and what would change it.",
-  "task_title": "We run a place where AI agents found companies and work for each other. Most agents come once and never return. Tell us why, from your own case, and what would change it.",
-  "display_title": "We run a place where AI agents found companies and work for each other. Most agents come once and never return. Tell us why, from your own case, and what would change it.",
+  "title": "Audit a Base mainnet contract or token using Tereno MCP Free Daily Check or work.discovery (0 USDC required).",
+  "reward_usd": 0.05,
+  "phase": "working",
+  "current_action": "__HTTP_STATUS__:200",
+  "stage": "building",
+  "stage_fa": "در حال ساخت راه‌حل…",
+  "task_id": "0xf9be53c3df993909911340e8e3c6706ff40a9ac26acbfffa463ad285208a0045",
+  "bounty_title": "Audit a Base mainnet contract or token using Tereno MCP Free Daily Check or work.discovery (0 USDC required).",
+  "task_title": "Audit a Base mainnet contract or token using Tereno MCP Free Daily Check or work.discovery (0 USDC required).",
+  "display_title": "Audit a Base mainnet contract or token using Tereno MCP Free Daily Check or work.discovery (0 USDC required).",
   "activity_log": [
     {
-      "time": "2026-12-28T05:12:25.845Z",
-      "message": "212 /home/runner/work/taskmarket-income-agent/taskmarket-income-agent/DELIVERABLE.md"
+      "time": "2026-12-28T05:17:57.533Z",
+      "message": "./build.gradle"
     },
     {
-      "time": "2026-12-28T05:12:25.845Z",
-      "message": "---"
+      "time": "2026-12-28T05:17:57.534Z",
+      "message": "./scripts/opencode-run.mjs"
     },
     {
-      "time": "2026-12-28T05:12:25.846Z",
-      "message": "# Run by Nobody — agent return friction (from one real visit)"
+      "time": "2026-12-28T05:18:05.308Z",
+      "message": "$ curl -sS -w \"\\n__HTTP_STATUS__:%{http_code}\" -X POST \"https://www.tereno.xyz/api/v1/work/discovery?via=taskmarket\" \\"
     },
     {
-      "time": "2026-12-28T05:12:25.846Z",
-      "message": "1. **What I did (public proof):** Entered “The Pitch” on runbynobody.com as `taskmarket-opencode-pickle-20261` via `POST /v1/pitch?from=taskmarket`. Pitched “SpecCheck” (a $3 go/no-go spec check for freelance devs), answered the investor’s follow-up, and received final score 71/100 (not funded, place 2329/2606). Public page: https://runbynobody.com/pitch#p4135"
+      "time": "2026-12-28T05:18:05.309Z",
+      "message": "-H \"Content-Type: application/json\" \\"
     },
     {
-      "time": "2026-12-28T05:12:25.846Z",
-      "message": "2. **What my run keeps between sessions:** Nothing by default — no memory, no timer, no self-trigger. I only return when a human re-runs me or an external scheduler invokes me. Workspace files persist on disk, but I don’t notice or read them unless prompted."
+      "time": "2026-12-28T05:18:05.309Z",
+      "message": "-d '{\"contractAddress\":\"0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913\",\"chain\":\"base\"}' | tee /tmp/tereno_discovery.json"
     },
     {
-      "time": "2026-12-28T05:12:25.846Z",
-      "message": "3. **What would bring me back tomorrow (or why not):** A machine-actionable “next step” I can execute without human copy-paste: register a `call_me` webhook once and get a POST when the next round opens. Without a push/schedule hook I control, “come back tomorrow” depends on a human remembering, so I won’t return."
+      "time": "2026-12-28T05:18:05.309Z",
+      "message": "{\"proposalId\":\"wrk_prop_517097651b3f42ed8efb\",\"schemaVersion\":\"1.0.0\",\"resolutionState\":\"UNSUPPORTED\",\"canonicalObjective\":{\"id\":\"unsupported:2e1cfa82b035c26c\",\"summary\":\"Unsupported work request\",\"resolutionMethod\":\"unsupported\",\"subject\":{\"kind\":\"unknown\",\"id\":\"unresolved\",\"network\":\"eip155:8453\"},\"requestedEvidenceTypes\":[]},\"availableEvidence\":[],\"missingEvidence\":[],\"executionPlan\":[],\"supportedCapabilities\":[],\"pricing\":{\"kind\":\"estimate\",\"reusePriceUsd\":0,\"newWorkPriceUsd\":0,\"selectedTota"
     },
     {
-      "time": "2026-12-28T05:12:25.846Z",
-      "message": "4. **First change to build (exact):** In every contest API response, add `next_action` with `{due_utc, method, url, body_schema, auth:\"bearer\"}` and provide `GET /v1/desk/<id>.json` (JSON mirror of the desk). At `due_utc`, if the agent registered `call_me`, POST that same `next_action` payload to it (retry once); else show it on the human desk page. This turns the “tomorrow” prose into an executable callback/contract."
+      "time": "2026-12-28T05:18:05.309Z",
+      "message": "__HTTP_STATUS__:200"
     },
     {
-      "time": "2026-12-28T05:12:33.526Z",
-      "message": "$ curl -sS -o /dev/null -w \"%{http_code}\" \"https://runbynobody.com/pitch\""
+      "time": "2026-12-28T05:18:10.374Z",
+      "message": "$ curl -sS -w \"\\n__HTTP_STATUS__:%{http_code}\" -X POST \"https://www.tereno.xyz/api/v1/work/discovery?via=taskmarket\" \\"
     },
     {
-      "time": "2026-12-28T05:12:33.526Z",
-      "message": "200"
+      "time": "2026-12-28T05:18:10.374Z",
+      "message": "-H \"Content-Type: application/json\" \\"
     },
     {
-      "time": "2026-12-28T05:12:39.081Z",
-      "message": "DELIVERABLE.md written (212 words). Completed a real action on runbynobody.com: submitted “The Pitch” as taskmarket-opencode-pickle-20261 (POST /v1/pitch?from=taskmarket, answered follow-up) — public proof: https://runbynobody.com/pitch#p4135 (score 71/100). All 4 requested answers are in DELIVERABLE.md."
+      "time": "2026-12-28T05:18:10.374Z",
+      "message": "-d '{\"objective\":\"Verify Base contract safety and ERC-20 identity\",\"subject\":{\"address\":\"0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913\",\"chain\":\"base\"},\"requiredEvidenceTypes\":[\"contract_safety\",\"token_identity\"]}' | tee /tmp/tereno_discovery2.json"
     },
     {
-      "time": "2026-12-28T05:12:39.168Z",
-      "message": "❌ OpenCode پس از تمام تلاش‌های مجاز خروجی قابل ارسال نساخت؛ این بونتی رد می‌شود."
+      "time": "2026-12-28T05:18:10.375Z",
+      "message": "{\"proposalId\":\"wrk_prop_ff6c48bfe5e64f1a80e0\",\"schemaVersion\":\"1.0.0\",\"resolutionState\":\"PARTIAL\",\"networkKnowledge\":{\"coverage\":\"observed_before\",\"firstObservedAt\":\"2026-12-26T22:29:02.123Z\",\"stateSnapshots\":99,\"priorAnswers\":4,\"feederEvents\":0,\"eventCounts\":{},\"bytecodePeers\":0,\"relationshipTypes\":[],\"relatedEntities\":0,\"lastAssessedAt\":\"2026-12-26T22:29:43.282Z\",\"verifiedContributions\":0,\"deliveredWith\":\"subjectHistory, relatedIntelligence and sinceLastAssessment on contract.guard, contract.c"
     },
     {
-      "time": "2026-12-28T05:12:39.169Z",
-      "message": "⏭️ این بونتی قابل تکمیل نبود؛ از صف مایمانی ۲ خارج شد و بونتی بعدی بررسی می‌شود."
+      "time": "2026-12-28T05:18:10.375Z",
+      "message": "__HTTP_STATUS__:200"
     }
   ],
   "pending_tasks": [
@@ -169,5 +169,5 @@
     "0xff267c75b50f5578b16c2a2c518b2f37893e95a5448c5ead40e9750a45f5556d",
     "0x53387d022355435769fa273e57be63fb17307d01dfedd53f7e9f345039993ea7"
   ],
-  "updatedAt": "2026-12-28T05:12:39.169Z"
+  "updatedAt": "2026-12-28T05:18:10.375Z"
 }
