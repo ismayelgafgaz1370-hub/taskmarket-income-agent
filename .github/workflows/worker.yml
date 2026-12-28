@@ -3,6 +3,8 @@ name: Maymani 2 - Continuous Worker
 on:
   workflow_dispatch:
   push:
+    branches:
+      - main
     paths-ignore:
       - dashboard/agent-status.json
 
@@ -16,7 +18,7 @@ permissions:
 jobs:
   worker:
     runs-on: ubuntu-latest
-    timeout-minutes: 60
+    timeout-minutes: 350
     env:
       TASKMARKET_NETWORK: ${{ vars.TASKMARKET_NETWORK || 'base' }}
       TASKMARKET_KEYSTORE_B64: ${{ secrets.TASKMARKET_KEYSTORE_B64 }}
@@ -114,14 +116,17 @@ jobs:
           set +e
           node scripts/maymani2-worker.mjs &
           WORKER_PID=$!
+          last_push=0
           while kill -0 "$WORKER_PID" 2>/dev/null; do
-            if [ -f /tmp/maymani2-work/state.json ]; then
+            now=$(date +%s)
+            if [ -f /tmp/maymani2-work/state.json ] && [ $((now-last_push)) -ge 60 ]; then
               cp /tmp/maymani2-work/state.json dashboard/agent-status.json
               git config user.name "github-actions[bot]"
               git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
               git add dashboard/agent-status.json
               git diff --cached --quiet || git commit -m "agent: live status update"
               git push origin HEAD:main || true
+              last_push=$now
             fi
             sleep 5
           done
