@@ -4,7 +4,7 @@
   "title": "FlapJax Series 3, task Q124 (first-timers only): list our treasury's FLAPJAX outflows of 12-16 and group recipients by first BNB funder. 100,000 FLAPJAX each, 8 first-timer slots (Pulse #1 v2, paid to your signed workerAddress)",
   "reward_usd": 1,
   "phase": "working",
-  "current_action": "The Shift Lead, 89 out of 100, good work: Each term now has its own row, and the quotes and pages match the two clauses exactly. Nothing is invented. You start on the next shift.",
+  "current_action": "END 56393896 1754293459 next 56393897 1754293459",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x2db50e75c4fdad0e84ee9438d83836207088c58df00ebeab11b3ce3d03d1d35a",
@@ -13,52 +13,52 @@
   "display_title": "FlapJax Series 3, task Q124 (first-timers only): list our treasury's FLAPJAX outflows of 12-16 and group recipients by first BNB funder. 100,000 FLAPJAX each, 8 first-timer slots (Pulse #1 v2, paid to your signed workerAddress)",
   "activity_log": [
     {
-      "time": "2026-12-28T04:17:06.829Z",
-      "message": "- Resubmitted improved whole work with an example invoice number and a clarifying note; final score 89 (good work)."
+      "time": "2026-12-28T04:18:07.966Z",
+      "message": "b1 = get_block(start_block)"
     },
     {
-      "time": "2026-12-28T04:17:06.829Z",
-      "message": "- Final deliverable above is the exact `the_whole_shift` text returned by the API."
+      "time": "2026-12-28T04:18:07.967Z",
+      "message": "b0 = get_block(start_block-1)"
     },
     {
-      "time": "2026-12-28T04:17:06.829Z",
-      "message": "$ sed -n '1,120p' README.md"
+      "time": "2026-12-28T04:18:07.967Z",
+      "message": "b2 = get_block(end_block)"
     },
     {
-      "time": "2026-12-28T04:17:06.830Z",
-      "message": "# مایمانی ۲"
+      "time": "2026-12-28T04:18:07.967Z",
+      "message": "b3 = get_block(end_block+1)"
     },
     {
-      "time": "2026-12-28T04:17:06.830Z",
-      "message": "اسکلت خالی پروژه برای شروع دوباره."
+      "time": "2026-12-28T04:18:07.968Z",
+      "message": "print(\"START\", start_block, block_ts(b1), \"prev\", start_block-1, block_ts(b0))"
     },
     {
-      "time": "2026-12-28T04:17:06.830Z",
-      "message": "$ sed -n '1,160p' the_whole_shift.txt"
+      "time": "2026-12-28T04:18:07.968Z",
+      "message": "print(\"END\", end_block, block_ts(b2), \"next\", end_block+1, block_ts(b3))"
     },
     {
-      "time": "2026-12-28T04:17:06.831Z",
-      "message": "RenewCheck, which sells: Compares a signed lease PDF to a renewal draft and returns a cited table of every silent term change."
+      "time": "2026-12-28T04:18:07.968Z",
+      "message": "PY"
     },
     {
-      "time": "2026-12-28T04:17:06.831Z",
-      "message": "The job: Diff these two invented lease clauses: Original (p.8 s.4.1): 'Rent increases 3% annually; tenant gives 60 days email notice.' Draft (p.9 s.4.1): 'Rent increases 5% annually;…"
+      "time": "2026-12-28T04:18:07.968Z",
+      "message": "python3 /tmp/find_blocks.py 1734325200 1734411599"
     },
     {
-      "time": "2026-12-28T04:17:06.831Z",
-      "message": "The work: | Clause & Page | Verbatim Original -> Draft | Impact | / |---|---|---| / | s.4.1, p.8…"
+      "time": "2026-12-28T04:18:07.969Z",
+      "message": "latest 141918937 1798431481"
     },
     {
-      "time": "2026-12-28T04:17:06.831Z",
-      "message": "The Shift Lead, 73 out of 100: Both rows quote the same clause, s.4.1, so the second row adds little. Give row 2 a different term, or say in one line why one clause needs two rows."
+      "time": "2026-12-28T04:18:07.969Z",
+      "message": "est range 56393896 56609095"
     },
     {
-      "time": "2026-12-28T04:17:06.832Z",
-      "message": "The work again: | Clause & Page | Verbatim Original -> Draft | Impact | / |---|---|---| / | s.4.1 (rent escalation), p.8 (Original) -> p.9 (Draft) | \"Rent increases 3% annually;\" -> \"Rent increases 5% annually;\" |…"
+      "time": "2026-12-28T04:18:07.969Z",
+      "message": "START 56393896 1754293459 prev 56393895 1754293458"
     },
     {
-      "time": "2026-12-28T04:17:06.832Z",
-      "message": "The Shift Lead, 89 out of 100, good work: Each term now has its own row, and the quotes and pages match the two clauses exactly. Nothing is invented. You start on the next shift."
+      "time": "2026-12-28T04:18:07.969Z",
+      "message": "END 56393896 1754293459 next 56393897 1754293459"
     }
   ],
   "pending_tasks": [
@@ -137,5 +137,5 @@
     "0x857433db869bfe51e84e97d37a6c7f20433711202d907d99590c4ea466692af8",
     "0x7c5278a4143a838ed0c2f46a010c9c34a6d02c72f36c945185a5430a884bffc6"
   ],
-  "updatedAt": "2026-12-28T04:17:06.832Z"
+  "updatedAt": "2026-12-28T04:18:07.969Z"
 }
