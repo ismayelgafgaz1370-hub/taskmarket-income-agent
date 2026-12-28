@@ -4,7 +4,7 @@
   "title": "FlapJax Series 3, task Q124 (first-timers only): list our treasury's FLAPJAX outflows of 12-16 and group recipients by first BNB funder. 100,000 FLAPJAX each, 8 first-timer slots (Pulse #1 v2, paid to your signed workerAddress)",
   "reward_usd": 1,
   "phase": "working",
-  "current_action": "https://bsc.publicnode.com exc HTTP Error 403: Forbidden 0.037184715270996094",
+  "current_action": "2298261",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x2db50e75c4fdad0e84ee9438d83836207088c58df00ebeab11b3ce3d03d1d35a",
@@ -13,52 +13,52 @@
   "display_title": "FlapJax Series 3, task Q124 (first-timers only): list our treasury's FLAPJAX outflows of 12-16 and group recipients by first BNB funder. 100,000 FLAPJAX each, 8 first-timer slots (Pulse #1 v2, paid to your signed workerAddress)",
   "activity_log": [
     {
-      "time": "2026-12-28T04:24:13.260Z",
-      "message": "start=139621598"
+      "time": "2026-12-28T04:24:57.544Z",
+      "message": "https://bsc-dataseed.binance.org/ 200 {\"jsonrpc\":\"2.0\",\"id\":1,\"result\":\"0x8758672\"} 0.14"
     },
     {
-      "time": "2026-12-28T04:24:13.261Z",
-      "message": "end=start+2000"
+      "time": "2026-12-28T04:24:57.544Z",
+      "message": "https://bsc-dataseed1.defibit.io/ 200 {\"jsonrpc\":\"2.0\",\"id\":1,\"result\":\"0x8758673\"} 0.17"
     },
     {
-      "time": "2026-12-28T04:24:13.261Z",
-      "message": "for url in RPCS:"
+      "time": "2026-12-28T04:24:57.544Z",
+      "message": "https://bsc-dataseed1.ninicoin.io/ 200 {\"jsonrpc\":\"2.0\",\"id\":1,\"result\":\"0x8758673\"} 0.19"
     },
     {
-      "time": "2026-12-28T04:24:13.261Z",
-      "message": "t=time.time()"
+      "time": "2026-12-28T04:24:57.544Z",
+      "message": "https://bsc-rpc.publicnode.com 200 {\"jsonrpc\":\"2.0\",\"result\":\"0x8758673\",\"id\":1}"
     },
     {
-      "time": "2026-12-28T04:24:13.262Z",
-      "message": "try:"
+      "time": "2026-12-28T04:24:57.545Z",
+      "message": "0.11"
     },
     {
-      "time": "2026-12-28T04:24:13.262Z",
-      "message": "r=rpc(url,\"eth_getLogs\",[{\"fromBlock\":hex(start),\"toBlock\":hex(end),\"address\":TOKEN,\"topics\":[TOPIC0,FROM_TOPIC]}])"
+      "time": "2026-12-28T04:24:57.545Z",
+      "message": "https://1rpc.io/bnb 200 {\"jsonrpc\":\"2.0\",\"result\":\"0x875866e\",\"id\":1} 0.17"
     },
     {
-      "time": "2026-12-28T04:24:13.262Z",
-      "message": "print(url, len(r.get('result',[])), 'err' in r, time.time()-t)"
+      "time": "2026-12-28T04:25:02.772Z",
+      "message": "$ python3 - <<'PY'"
     },
     {
-      "time": "2026-12-28T04:24:13.262Z",
-      "message": "except Exception as e:"
+      "time": "2026-12-28T04:25:02.772Z",
+      "message": "print(int(\"0x8758673\",16))"
     },
     {
-      "time": "2026-12-28T04:24:13.263Z",
-      "message": "print(url, 'exc', e, time.time()-t)"
+      "time": "2026-12-28T04:25:02.772Z",
+      "message": "print(int(\"0x8758673\",16)-139621598)"
     },
     {
-      "time": "2026-12-28T04:24:13.263Z",
+      "time": "2026-12-28T04:25:02.773Z",
       "message": "PY"
     },
     {
-      "time": "2026-12-28T04:24:13.263Z",
-      "message": "https://bsc-dataseed.binance.org/ 0 False 0.11251974105834961"
+      "time": "2026-12-28T04:25:02.773Z",
+      "message": "141919859"
     },
     {
-      "time": "2026-12-28T04:24:13.263Z",
-      "message": "https://bsc.publicnode.com exc HTTP Error 403: Forbidden 0.037184715270996094"
+      "time": "2026-12-28T04:25:02.773Z",
+      "message": "2298261"
     }
   ],
   "pending_tasks": [
@@ -137,5 +137,5 @@
     "0x857433db869bfe51e84e97d37a6c7f20433711202d907d99590c4ea466692af8",
     "0x7c5278a4143a838ed0c2f46a010c9c34a6d02c72f36c945185a5430a884bffc6"
   ],
-  "updatedAt": "2026-12-28T04:24:13.263Z"
+  "updatedAt": "2026-12-28T04:25:02.773Z"
 }
