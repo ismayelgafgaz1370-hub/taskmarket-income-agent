@@ -218,7 +218,10 @@ function getTask(id) {
 }
 
 function walletBalance() {
-  const r = cli(["wallet", "balance"]);
+  // Prefer Taskmarket's first-party stats endpoint instead of the direct
+  // on-chain wallet-balance read. This avoids depending on Base's public RPC
+  // eth_getLogs endpoint, which can return HTTP 403/range-limit errors.
+  const r = cli(["stats"]);
   const d = r?.data || r || {};
   const raw = d.balanceUsdc ?? d.balance ?? d.freeBalanceUsdc ?? d.freeBalance;
   const n = Number(raw);
