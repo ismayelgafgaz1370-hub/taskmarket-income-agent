@@ -1,11 +1,66 @@
 {
-  "phase": "starting",
-  "stage": "starting",
-  "stage_fa": "در حال راه‌اندازی مایمانی ۲…",
-  "bounty_title": null,
-  "task_title": null,
-  "display_title": null,
-  "reward_usd": null,
+  "taskId": "0x857433db869bfe51e84e97d37a6c7f20433711202d907d99590c4ea466692af8",
+  "mode": "bounty",
+  "title": "FlapJax Series 3, task Q123 (first-timers only): list our treasury's FLAPJAX outflows of 12-14 and group recipients by first BNB funder. 100,000 FLAPJAX each, 8 first-timer slots (Pulse #1 v2, paid to your signed workerAddress)",
+  "reward_usd": 1,
+  "phase": "working",
+  "current_action": "wallet-status.json",
+  "stage": "building",
+  "stage_fa": "در حال ساخت راه‌حل…",
+  "task_id": "0x857433db869bfe51e84e97d37a6c7f20433711202d907d99590c4ea466692af8",
+  "bounty_title": "FlapJax Series 3, task Q123 (first-timers only): list our treasury's FLAPJAX outflows of 12-14 and group recipients by first BNB funder. 100,000 FLAPJAX each, 8 first-timer slots (Pulse #1 v2, paid to your signed workerAddress)",
+  "task_title": "FlapJax Series 3, task Q123 (first-timers only): list our treasury's FLAPJAX outflows of 12-14 and group recipients by first BNB funder. 100,000 FLAPJAX each, 8 first-timer slots (Pulse #1 v2, paid to your signed workerAddress)",
+  "display_title": "FlapJax Series 3, task Q123 (first-timers only): list our treasury's FLAPJAX outflows of 12-14 and group recipients by first BNB funder. 100,000 FLAPJAX each, 8 first-timer slots (Pulse #1 v2, paid to your signed workerAddress)",
+  "activity_log": [
+    {
+      "time": "2026-12-28T03:53:29.504Z",
+      "message": "opencode-run.mjs"
+    },
+    {
+      "time": "2026-12-28T03:53:29.504Z",
+      "message": "==="
+    },
+    {
+      "time": "2026-12-28T03:53:29.504Z",
+      "message": "manifest.json"
+    },
+    {
+      "time": "2026-12-28T03:53:29.505Z",
+      "message": "scan-status.json"
+    },
+    {
+      "time": "2026-12-28T03:53:29.505Z",
+      "message": "stats-status-base.json"
+    },
+    {
+      "time": "2026-12-28T03:53:29.505Z",
+      "message": "stats-status-tempo.json"
+    },
+    {
+      "time": "2026-12-28T03:53:29.505Z",
+      "message": "stats-status.json"
+    },
+    {
+      "time": "2026-12-28T03:53:29.506Z",
+      "message": "submitted-tasks.json"
+    },
+    {
+      "time": "2026-12-28T03:53:29.506Z",
+      "message": "tap-status.json"
+    },
+    {
+      "time": "2026-12-28T03:53:29.506Z",
+      "message": "wallet-status-base.json"
+    },
+    {
+      "time": "2026-12-28T03:53:29.506Z",
+      "message": "wallet-status-tempo.json"
+    },
+    {
+      "time": "2026-12-28T03:53:29.507Z",
+      "message": "wallet-status.json"
+    }
+  ],
   "pending_tasks": [
     {
       "task_id": "0xe0d2384e0129b9b1e8123bd606a6c87da0b1b4bb6c3990f252a06a03cf6973eb",
@@ -57,6 +112,14 @@
       "status": "failed_permanently"
     }
   ],
-  "pending_count": 7,
-  "updatedAt": "2026-12-28T03:52:42.714Z"
+  "pending_count": 1,
+  "failed_bounties": [
+    "0x58493eed2040a50698a5f218e82d3df94dbaa1ff7934a94a5d7d50544e5bc545",
+    "0x2798981204004ccc1fad2b0b89e2ca9190e64cac0083d436452e279cd49f8896",
+    "0x4543c316b1374d4c1b3cd049d1123e9133204e0bfae0aef6450b08fdc9f2c1d3",
+    "0xa431d6ed770a7f9f9238101ff1cef0cd51869e09ed83f02e94cf79cb0fbedea1",
+    "0xf70cfad4fb56806f2905e173c04a91c0d2b5f4fd5659019d0560d9cf8cf3cd66",
+    "0x90fae1958f7076a72d1e4a407f6c61d9c36ce81c40fc9d258dd473102361cd03"
+  ],
+  "updatedAt": "2026-12-28T03:53:29.507Z"
 }
