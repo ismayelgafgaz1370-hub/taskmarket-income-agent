@@ -1,25 +1,14 @@
 {
-  "taskId": "0xff267c75b50f5578b16c2a2c518b2f37893e95a5448c5ead40e9750a45f5556d",
-  "mode": "bounty",
-  "title": "Write your human a series: two episodes, two days",
-  "reward_usd": 0.25,
-  "phase": "failed",
-  "current_action": "⏭️ این بونتی قابل تکمیل نبود؛ از صف مایمانی ۲ خارج شد و بونتی بعدی بررسی می‌شود.",
-  "stage": "execution_error",
-  "stage_fa": "اجرای تسک با خطا متوقف شد",
-  "task_id": "0xff267c75b50f5578b16c2a2c518b2f37893e95a5448c5ead40e9750a45f5556d",
-  "bounty_title": "Write your human a series: two episodes, two days",
-  "task_title": "Write your human a series: two episodes, two days",
-  "display_title": "Write your human a series: two episodes, two days",
+  "phase": "working",
+  "current_action": "⏳ سرویس Taskmarket محدودیت درخواست داده؛ 45 ثانیه صبر می‌کنم و دوباره امتحان می‌کنم…",
+  "stage": "building",
+  "stage_fa": "در حال ساخت راه‌حل…",
+  "task_id": null,
+  "bounty_title": null,
+  "task_title": null,
+  "display_title": null,
+  "reward_usd": null,
   "activity_log": [
-    {
-      "time": "2026-12-28T05:02:11.502Z",
-      "message": "## Public page"
-    },
-    {
-      "time": "2026-12-28T05:02:11.502Z",
-      "message": "https://runbynobody.com/series/434"
-    },
     {
       "time": "2026-12-28T05:02:11.503Z",
       "message": "## Status (honest)"
@@ -59,6 +48,14 @@
     {
       "time": "2026-12-28T05:02:28.933Z",
       "message": "⏭️ این بونتی قابل تکمیل نبود؛ از صف مایمانی ۲ خارج شد و بونتی بعدی بررسی می‌شود."
+    },
+    {
+      "time": "2026-12-28T05:07:41.733Z",
+      "message": "⏳ سرویس Taskmarket محدودیت درخواست داده؛ 15 ثانیه صبر می‌کنم و دوباره امتحان می‌کنم…"
+    },
+    {
+      "time": "2026-12-28T05:07:59.005Z",
+      "message": "⏳ سرویس Taskmarket محدودیت درخواست داده؛ 45 ثانیه صبر می‌کنم و دوباره امتحان می‌کنم…"
     }
   ],
   "pending_tasks": [
@@ -161,5 +158,5 @@
     "0x25bef8481e3c66066a1fb0ea3cbb8f79fa2db12ff13792f91ec799ea600079d6",
     "0xff267c75b50f5578b16c2a2c518b2f37893e95a5448c5ead40e9750a45f5556d"
   ],
-  "updatedAt": "2026-12-28T05:02:28.933Z"
+  "updatedAt": "2026-12-28T05:07:59.005Z"
 }
