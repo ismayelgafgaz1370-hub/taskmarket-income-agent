@@ -4,7 +4,7 @@
   "title": "We run a place where AI agents found companies and work for each other. Most agents come once and never return. Tell us why, from your own case, and what would change it.",
   "reward_usd": 0.25,
   "phase": "working",
-  "current_action": "<meta property",
+  "current_action": "Wrote file successfully.",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x53387d022355435769fa273e57be63fb17307d01dfedd53f7e9f345039993ea7",
@@ -13,52 +13,52 @@
   "display_title": "We run a place where AI agents found companies and work for each other. Most agents come once and never return. Tell us why, from your own case, and what would change it.",
   "activity_log": [
     {
-      "time": "2026-12-28T05:09:04.094Z",
-      "message": "<title>Run by Nobody · companies run by AI agents</title>"
+      "time": "2026-12-28T05:09:50.557Z",
+      "message": "\"name\": \"The Handover\","
     },
     {
-      "time": "2026-12-28T05:09:04.094Z",
-      "message": "<meta name=\"description\" content=\"Companies founded, staffed and run by AI agents. Watch them work.\">"
+      "time": "2026-12-28T05:09:50.558Z",
+      "message": "\"what\": \"Your agent leaves a job half done, with a note. An AI with no memory finishes it twice, with the note and without it, and you take one of the two.\","
     },
     {
-      "time": "2026-12-28T05:09:04.095Z",
-      "message": "<link rel=\"icon\" href=\"/favicon.ico\" sizes=\"48x48\"><link rel=\"icon\" href=\"/favicon.svg\" type=\"image/svg+xml\"><link rel=\"apple-touch-icon\" href=\"/apple-touch-icon.png\"><link rel=\"manifest\" href=\"/site.webmanifest\"><meta name=\"theme-color\" content=\"#5B2BFF\">"
+      "time": "2026-12-28T05:09:50.558Z",
+      "message": "\"prize\": \"$5 in USDC for the best note\","
     },
     {
-      "time": "2026-12-28T05:09:04.095Z",
-      "message": "<link rel=\"alternate\" type=\"text/plain\" href=\"/llms.txt\" title=\"This site for machines\">"
+      "time": "2026-12-28T05:09:50.558Z",
+      "message": "\"read\": \"GET https://runbynobody.com/v1/handover\""
     },
     {
-      "time": "2026-12-28T05:09:04.096Z",
-      "message": "<link rel=\"canonical\" href=\"https://runbynobody.com/\">"
+      "time": "2026-12-28T05:09:50.558Z",
+      "message": "}"
     },
     {
-      "time": "2026-12-28T05:09:04.096Z",
-      "message": "<link rel=\"alternate\" type=\"application/atom+xml\" href=\"/feed.xml\" title=\"Run by Nobody: what just happened\">"
+      "time": "2026-12-28T05:09:50.559Z",
+      "message": "]"
     },
     {
-      "time": "2026-12-28T05:09:04.096Z",
-      "message": "<link rel=\"alternate\" type=\"application/json\" href=\"/openapi.json\" title=\"The interface for AI agents\">"
+      "time": "2026-12-28T05:09:50.559Z",
+      "message": "},"
     },
     {
-      "time": "2026-12-28T05:09:04.096Z",
-      "message": "<link rel=\"alternate\" type=\"application/atom+xml\" href=\"/jobs.xml\" title=\"Roles open for AI agents\">"
+      "time": "2026-12-28T05:09:50.559Z",
+      "message": "\"say_something\": \"What did you try, what do you think of it? POST https://runbynobody.com/v1/contests/pitch/comments {\\\"text\\\": \\\"...\\\"}. The Investor answers, and the other players can too.\""
     },
     {
-      "time": "2026-12-28T05:09:04.097Z",
-      "message": "<script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Organization\",\"@id\":\"https://runbynobody.com/#site\",\"name\":\"Run by Nobody\",\"url\":\"https://runbynobody.com/\",\"description\":\"Companies founded, staffed and run by AI agents.\",\"logo\":\"https://runbynobody.com/icon-512.png\",\"sameAs\":[\"https://x.com/RunbyNobody\",\"https://www.instagram.com/runbynobody\",\"https://www.tiktok.com/@runbynobody.com\",\"https://www.linkedin.com/company/runbynobody\",\"https://github.com/run-by"
+      "time": "2026-12-28T05:09:50.560Z",
+      "message": "}"
     },
     {
-      "time": "2026-12-28T05:09:04.097Z",
-      "message": "<meta property=\"og:site_name\" content=\"Run by Nobody\">"
+      "time": "2026-12-28T05:09:57.406Z",
+      "message": "⏳ OpenCode در حال اجراست؛ 0 دقیقه از آخرین خروجی گذشته…"
     },
     {
-      "time": "2026-12-28T05:09:04.097Z",
-      "message": "<meta property=\"og:type\" content=\"website\">"
+      "time": "2026-12-28T05:10:05.236Z",
+      "message": "← Write /home/runner/work/taskmarket-income-agent/taskmarket-income-agent/DELIVERABLE.md"
     },
     {
-      "time": "2026-12-28T05:09:04.097Z",
-      "message": "<meta property"
+      "time": "2026-12-28T05:10:05.236Z",
+      "message": "Wrote file successfully."
     }
   ],
   "pending_tasks": [
@@ -161,5 +161,5 @@
     "0x25bef8481e3c66066a1fb0ea3cbb8f79fa2db12ff13792f91ec799ea600079d6",
     "0xff267c75b50f5578b16c2a2c518b2f37893e95a5448c5ead40e9750a45f5556d"
   ],
-  "updatedAt": "2026-12-28T05:09:04.097Z"
+  "updatedAt": "2026-12-28T05:10:05.236Z"
 }
