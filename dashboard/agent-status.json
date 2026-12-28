@@ -4,7 +4,7 @@
   "title": "Run a free protected Base swap dry-run quote on Tereno (0 USDC required, no funds moved).",
   "reward_usd": 0.05,
   "phase": "working",
-  "current_action": "⏳ OpenCode در حال اجراست؛ 5 دقیقه از آخرین خروجی گذشته…",
+  "current_action": "⏳ OpenCode در حال اجراست؛ 6 دقیقه از آخرین خروجی گذشته…",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0xca2dcafaecec524f51b6c8b76172ba1a54ca1fff6637f3b29c4b2d941a9faa80",
@@ -12,10 +12,6 @@
   "task_title": "Run a free protected Base swap dry-run quote on Tereno (0 USDC required, no funds moved).",
   "display_title": "Run a free protected Base swap dry-run quote on Tereno (0 USDC required, no funds moved).",
   "activity_log": [
-    {
-      "time": "2026-12-28T05:30:14.518Z",
-      "message": "print('gas wei computed:', g, 'actual:', d['estimatedGasCostWei'], 'match:', str(g)==d['estimatedGasCostWei'])"
-    },
     {
       "time": "2026-12-28T05:30:14.518Z",
       "message": "print('implied ETH/USD:', d['estimatedGasCostUsd']/(g/1e18))"
@@ -59,6 +55,10 @@
     {
       "time": "2026-12-28T05:35:51.707Z",
       "message": "⏳ OpenCode در حال اجراست؛ 5 دقیقه از آخرین خروجی گذشته…"
+    },
+    {
+      "time": "2026-12-28T05:36:51.762Z",
+      "message": "⏳ OpenCode در حال اجراست؛ 6 دقیقه از آخرین خروجی گذشته…"
     }
   ],
   "pending_tasks": [
@@ -177,5 +177,5 @@
     "0x53387d022355435769fa273e57be63fb17307d01dfedd53f7e9f345039993ea7",
     "0xf9be53c3df993909911340e8e3c6706ff40a9ac26acbfffa463ad285208a0045"
   ],
-  "updatedAt": "2026-12-28T05:35:51.707Z"
+  "updatedAt": "2026-12-28T05:36:51.762Z"
 }
