@@ -4,7 +4,7 @@
   "title": "Audit a Base mainnet contract or token using Tereno MCP Free Daily Check or work.discovery (0 USDC required).",
   "reward_usd": 0.05,
   "phase": "working",
-  "current_action": "{\"schema\":\"https://tereno.xyz/evidence/v1\",\"artifactId\":\"sha256:8bcc683d20f60f85a42277881546af89bddba226f94476cb01945c0bb38c7be3\",\"shareable\":true,\"producer\":{\"id\":\"tereno.xyz\",\"capabilityId\":\"contract.guard\",\"capabilityVersion\":\"durable-field/1\"},\"provenance\":{\"inputHash\":null,\"computedAt\":\"2026-12-26T22:29:27.656Z\",\"validUntil\":\"2026-12-28T22:40:49.210Z\"},\"verification\":{\"href\":\"https://www.tereno.xyz/api/v1/evidence/sha256%3A8bcc683d20f60f85a42277881546af89bddba226f94476cb01945c0bb38c7be3\",\"method\":\"GET\"},\"reproduce\":{\"invoke\":\"/api/v1/capabilities/contract.guard/invoke\",\"normalizedInput\":{\"address\":\"0x833589fcd6edb6e08f4c7c32d4f71b54bda02913\"}},\"participate\":{\"mcp\":\"npx tereno-mcp\",\"sdk\":\"npm install tereno-client\",\"eliza\":\"npm install plugin-tereno\"},\"share\":{\"url\":\"https://www.tereno.xyz/evidence/sha256:8bcc683d20f60f85a42277881546af89bddba226f94476cb01945c0bb38c7be3\",\"markdownUrl\":\"https://www.tereno.xyz/api/v1/evidence/sha256:8bcc683d20f60f85a42277881546af89bddba226f94476cb01945c0bb38c7be3?format=md\"},\"limitations\":[\"This reference proves Tereno provenance and declared freshness, not an audit or guarantee.\",\"Reuse is inside the declared validity window.\"],\"observation\":{\"re",
+  "current_action": "\"existingPortableReferenceUrl\": \"https://www.tereno.xyz/api/v1/work/references/wrk%3Atoken-identity%3Asha256%3A5eb0b0270cacc13c0e873037258fe0aeceb76e3441211d8a",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0xf9be53c3df993909911340e8e3c6706ff40a9ac26acbfffa463ad285208a0045",
@@ -13,52 +13,52 @@
   "display_title": "Audit a Base mainnet contract or token using Tereno MCP Free Daily Check or work.discovery (0 USDC required).",
   "activity_log": [
     {
-      "time": "2026-12-28T05:18:42.438Z",
-      "message": "\"Snapshots include states the Base feeder records on its own: addresses it sees upgrade, pause or launch, and a daily revisit of recently answered addresses.\","
+      "time": "2026-12-28T05:20:17.376Z",
+      "message": "\"min\": 180,"
     },
     {
-      "time": "2026-12-28T05:18:42.439Z",
-      "message": "\"priorVerdicts are the verdicts given at their own block; they describe the past state, not the current one.\""
+      "time": "2026-12-28T05:20:17.376Z",
+      "message": "\"max\": 600"
     },
     {
-      "time": "2026-12-28T05:18:42.439Z",
-      "message": "]"
-    },
-    {
-      "time": "2026-12-28T05:18:42.439Z",
+      "time": "2026-12-28T05:20:17.376Z",
       "message": "},"
     },
     {
-      "time": "2026-12-28T05:18:42.439Z",
-      "message": "\"trial\": {"
+      "time": "2026-12-28T05:20:17.376Z",
+      "message": "\"invokeMethod\": \"GET\","
     },
     {
-      "time": "2026-12-28T05:18:42.440Z",
-      "message": "\"status\": \"free_daily_trial_active\","
+      "time": "2026-12-28T05:20:17.377Z",
+      "message": "\"invokePath\": \"/api/v1/capabilities/token.metadata/invoke\","
     },
     {
-      "time": "2026-12-28T05:18:42.440Z",
-      "message": "\"consumedToday\": 1,"
+      "time": "2026-12-28T05:20:17.377Z",
+      "message": "\"quoteEndpoint\": \"/api/v1/quotes?capability=token.metadata&address=0x833589fcd6edb6e08f4c7c32d4f71b54bda02913\","
     },
     {
-      "time": "2026-12-28T05:18:42.440Z",
-      "message": "\"dailyLimit\": 1,"
+      "time": "2026-12-28T05:20:17.377Z",
+      "message": "\"supportedSettlementNetworks\": ["
     },
     {
-      "time": "2026-12-28T05:18:42.440Z",
-      "message": "\"remainingCredits\":"
+      "time": "2026-12-28T05:20:17.378Z",
+      "message": "\"eip155:8453\","
     },
     {
-      "time": "2026-12-28T05:18:49.013Z",
-      "message": "⏳ OpenCode در حال اجراست؛ 0 دقیقه از آخرین خروجی گذشته…"
+      "time": "2026-12-28T05:20:17.378Z",
+      "message": "\"eip155:42161\""
     },
     {
-      "time": "2026-12-28T05:18:50.582Z",
-      "message": "$ curl -sS \"https://www.tereno.xyz/api/v1/evidence/sha256%3A8bcc683d20f60f85a42277881546af89bddba226f94476cb01945c0bb38c7be3\" | head -c 1200"
+      "time": "2026-12-28T05:20:17.378Z",
+      "message": "],"
     },
     {
-      "time": "2026-12-28T05:18:50.583Z",
-      "message": "{\"schema\":\"https://tereno.xyz/evidence/v1\",\"artifactId\":\"sha256:8bcc683d20f60f85a42277881546af89bddba226f94476cb01945c0bb38c7be3\",\"shareable\":true,\"producer\":{\"id\":\"tereno.xyz\",\"capabilityId\":\"contract.guard\",\"capabilityVersion\":\"durable-field/1\"},\"provenance\":{\"inputHash\":null,\"computedAt\":\"2026-12-26T22:29:27.656Z\",\"validUntil\":\"2026-12-28T22:40:49.210Z\"},\"verification\":{\"href\":\"https://www.tereno.xyz/api/v1/evidence/sha256%3A8bcc683d20f60f85a42277881546af89bddba226f94476cb01945c0bb38c7be3\",\"m"
+      "time": "2026-12-28T05:20:17.378Z",
+      "message": "\"existingWorkId\": \"wrk:token-identity:sha256:5eb0b0270cacc13c0e873037258fe0aeceb76e3441211d8a6efcf4688fde8728\","
+    },
+    {
+      "time": "2026-12-28T05:20:17.379Z",
+      "message": "\"existingPortableReferenceUrl\": \"https://www.tereno.xyz/api/v1/work/references/wrk%3Atoken-identity%3Asha256%3A5eb0b0270cacc13c0e873037258fe0aeceb76e3441211d8a"
     }
   ],
   "pending_tasks": [
@@ -169,5 +169,5 @@
     "0xff267c75b50f5578b16c2a2c518b2f37893e95a5448c5ead40e9750a45f5556d",
     "0x53387d022355435769fa273e57be63fb17307d01dfedd53f7e9f345039993ea7"
   ],
-  "updatedAt": "2026-12-28T05:18:50.583Z"
+  "updatedAt": "2026-12-28T05:20:17.379Z"
 }
