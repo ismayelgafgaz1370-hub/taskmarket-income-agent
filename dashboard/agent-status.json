@@ -4,7 +4,7 @@
   "title": "Starlight Open strategy review: 1 USDC for a verified fair-play improvement",
   "reward_usd": 1,
   "phase": "working",
-  "current_action": "⏳ OpenCode در حال اجراست؛ 0 دقیقه از آخرین خروجی گذشته…",
+  "current_action": "⏳ OpenCode در حال اجراست؛ 1 دقیقه از آخرین خروجی گذشته…",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x25bef8481e3c66066a1fb0ea3cbb8f79fa2db12ff13792f91ec799ea600079d6",
@@ -12,10 +12,6 @@
   "task_title": "Starlight Open strategy review: 1 USDC for a verified fair-play improvement",
   "display_title": "Starlight Open strategy review: 1 USDC for a verified fair-play improvement",
   "activity_log": [
-    {
-      "time": "2026-12-28T04:42:21.936Z",
-      "message": "for t in range(TURNS_PER_MATCH):"
-    },
     {
       "time": "2026-12-28T04:42:21.936Z",
       "message": "cues, stars = make_turn(match_type, t, rng, state, noise)"
@@ -59,6 +55,10 @@
     {
       "time": "2026-12-28T04:42:46.657Z",
       "message": "⏳ OpenCode در حال اجراست؛ 0 دقیقه از آخرین خروجی گذشته…"
+    },
+    {
+      "time": "2026-12-28T04:43:46.717Z",
+      "message": "⏳ OpenCode در حال اجراست؛ 1 دقیقه از آخرین خروجی گذشته…"
     }
   ],
   "pending_tasks": [
@@ -145,5 +145,5 @@
     "0x7c5278a4143a838ed0c2f46a010c9c34a6d02c72f36c945185a5430a884bffc6",
     "0x2db50e75c4fdad0e84ee9438d83836207088c58df00ebeab11b3ce3d03d1d35a"
   ],
-  "updatedAt": "2026-12-28T04:42:46.657Z"
+  "updatedAt": "2026-12-28T04:43:46.717Z"
 }
