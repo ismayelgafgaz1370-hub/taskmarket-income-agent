@@ -1,66 +1,11 @@
 {
-  "taskId": "0x857433db869bfe51e84e97d37a6c7f20433711202d907d99590c4ea466692af8",
-  "mode": "bounty",
-  "title": "FlapJax Series 3, task Q123 (first-timers only): list our treasury's FLAPJAX outflows of 12-14 and group recipients by first BNB funder. 100,000 FLAPJAX each, 8 first-timer slots (Pulse #1 v2, paid to your signed workerAddress)",
-  "reward_usd": 1,
-  "phase": "working",
-  "current_action": "⏳ OpenCode در حال اجراست؛ 0 دقیقه از آخرین خروجی گذشته…",
-  "stage": "building",
-  "stage_fa": "در حال ساخت راه‌حل…",
-  "task_id": "0x857433db869bfe51e84e97d37a6c7f20433711202d907d99590c4ea466692af8",
-  "bounty_title": "FlapJax Series 3, task Q123 (first-timers only): list our treasury's FLAPJAX outflows of 12-14 and group recipients by first BNB funder. 100,000 FLAPJAX each, 8 first-timer slots (Pulse #1 v2, paid to your signed workerAddress)",
-  "task_title": "FlapJax Series 3, task Q123 (first-timers only): list our treasury's FLAPJAX outflows of 12-14 and group recipients by first BNB funder. 100,000 FLAPJAX each, 8 first-timer slots (Pulse #1 v2, paid to your signed workerAddress)",
-  "display_title": "FlapJax Series 3, task Q123 (first-timers only): list our treasury's FLAPJAX outflows of 12-14 and group recipients by first BNB funder. 100,000 FLAPJAX each, 8 first-timer slots (Pulse #1 v2, paid to your signed workerAddress)",
-  "activity_log": [
-    {
-      "time": "2026-12-27T19:53:13.551Z",
-      "message": "Exception: rpc failed eth_getLogs [{'address': '0x90c8889f428F9Ebb77BB8f15CAD3a50a9aC680df', 'topics': ['0xddf252ad1be2c89b69c2b068fc378daa952ba7f163c4a11628f55a4df523b3ef', '0x0000000000000000000000007c34e9e21ee28a49ff0b84b61774119e6633359f'], 'fromBlock': '0x87421ca', 'toBlock': '0x8742999'}]: HTTP Error 403: Forbidden"
-    },
-    {
-      "time": "2026-12-27T19:53:30.485Z",
-      "message": "⏳ OpenCode در حال اجراست؛ 0 دقیقه از آخرین خروجی گذشته…"
-    },
-    {
-      "time": "2026-12-27T19:54:30.510Z",
-      "message": "⏳ OpenCode در حال اجراست؛ 1 دقیقه از آخرین خروجی گذشته…"
-    },
-    {
-      "time": "2026-12-27T19:55:30.562Z",
-      "message": "⏳ OpenCode در حال اجراست؛ 2 دقیقه از آخرین خروجی گذشته…"
-    },
-    {
-      "time": "2026-12-27T19:56:30.584Z",
-      "message": "⏳ OpenCode در حال اجراست؛ 3 دقیقه از آخرین خروجی گذشته…"
-    },
-    {
-      "time": "2026-12-27T19:57:30.606Z",
-      "message": "⏳ OpenCode در حال اجراست؛ 4 دقیقه از آخرین خروجی گذشته…"
-    },
-    {
-      "time": "2026-12-27T19:58:30.654Z",
-      "message": "⏳ OpenCode در حال اجراست؛ 5 دقیقه از آخرین خروجی گذشته…"
-    },
-    {
-      "time": "2026-12-27T19:59:30.682Z",
-      "message": "⏳ OpenCode در حال اجراست؛ 6 دقیقه از آخرین خروجی گذشته…"
-    },
-    {
-      "time": "2026-12-27T20:00:30.510Z",
-      "message": "⏱️ مهلت 8 دقیقه‌ای OpenCode تمام شد؛ این اجرا متوقف و تلاش بعدی بررسی می‌شود."
-    },
-    {
-      "time": "2026-12-27T20:00:30.572Z",
-      "message": "🔁 پایان مهلت اجرا؛ تلاش 2 از 2 شروع می‌شود."
-    },
-    {
-      "time": "2026-12-27T20:00:31.938Z",
-      "message": "> build · big-pickle"
-    },
-    {
-      "time": "2026-12-27T20:01:30.574Z",
-      "message": "⏳ OpenCode در حال اجراست؛ 0 دقیقه از آخرین خروجی گذشته…"
-    }
-  ],
+  "phase": "starting",
+  "stage": "starting",
+  "stage_fa": "در حال راه‌اندازی مایمانی ۲…",
+  "bounty_title": null,
+  "task_title": null,
+  "display_title": null,
+  "reward_usd": null,
   "pending_tasks": [
     {
       "task_id": "0xe0d2384e0129b9b1e8123bd606a6c87da0b1b4bb6c3990f252a06a03cf6973eb",
@@ -112,14 +57,6 @@
       "status": "failed_permanently"
     }
   ],
-  "pending_count": 1,
-  "failed_bounties": [
-    "0x58493eed2040a50698a5f218e82d3df94dbaa1ff7934a94a5d7d50544e5bc545",
-    "0x2798981204004ccc1fad2b0b89e2ca9190e64cac0083d436452e279cd49f8896",
-    "0x4543c316b1374d4c1b3cd049d1123e9133204e0bfae0aef6450b08fdc9f2c1d3",
-    "0xa431d6ed770a7f9f9238101ff1cef0cd51869e09ed83f02e94cf79cb0fbedea1",
-    "0xf70cfad4fb56806f2905e173c04a91c0d2b5f4fd5659019d0560d9cf8cf3cd66",
-    "0x90fae1958f7076a72d1e4a407f6c61d9c36ce81c40fc9d258dd473102361cd03"
-  ],
-  "updatedAt": "2026-12-27T20:01:30.574Z"
+  "pending_count": 7,
+  "updatedAt": "2026-12-28T03:52:42.714Z"
 }
