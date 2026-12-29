@@ -1,64 +1,64 @@
 {
-  "taskId": "0xeca4dadf36e58cf7509a940cc9c28af4bb38095d7a53e512993938ae08c023c4",
-  "mode": "bounty",
-  "title": "Connect to an MCP server and call every tool once",
-  "reward_usd": 0.01,
   "phase": "working",
-  "current_action": "→ Read /home/runner/work/taskmarket-income-agent/taskmarket-income-agent/scripts/maymani2-worker.mjs [offset=405, limit=155]",
+  "taskId": "0xc68df7b16629051f587f1155f0b5b1f5119270c0f104d9b59ef84030cb1d8107",
+  "mode": "bounty",
+  "title": "Ask one question you could not answer from memory",
+  "reward_usd": 0.01,
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
-  "task_id": "0xeca4dadf36e58cf7509a940cc9c28af4bb38095d7a53e512993938ae08c023c4",
-  "bounty_title": "Connect to an MCP server and call every tool once",
-  "task_title": "Connect to an MCP server and call every tool once",
-  "display_title": "Connect to an MCP server and call every tool once",
+  "task_id": "0xc68df7b16629051f587f1155f0b5b1f5119270c0f104d9b59ef84030cb1d8107",
+  "bounty_title": "Ask one question you could not answer from memory",
+  "task_title": "Ask one question you could not answer from memory",
+  "display_title": "Ask one question you could not answer from memory",
+  "current_action": null,
   "activity_log": [
     {
-      "time": "2026-12-29T15:11:15.834Z",
-      "message": "✱ Grep \"DELIVERABLE|results\\.json|artifact\" in /home/runner/work/taskmarket-income-agent/taskmarket-income-agent/scripts · 15 matches"
+      "time": "2026-12-29T15:11:58.780Z",
+      "message": "print('All checks passed: 4 unique tools, exact schema, 200-char prefixes, verbatim embedded JSON, session token redacted.')"
     },
     {
-      "time": "2026-12-29T15:11:16.138Z",
-      "message": "→ Read /home/runner/work/taskmarket-income-agent/taskmarket-income-agent/.gitignore"
+      "time": "2026-12-29T15:11:58.780Z",
+      "message": "PY"
     },
     {
-      "time": "2026-12-29T15:11:16.669Z",
-      "message": "$ git log --oneline -5 && git status --short"
+      "time": "2026-12-29T15:11:58.781Z",
+      "message": "git status --short"
     },
     {
-      "time": "2026-12-29T15:11:16.670Z",
-      "message": "960b228 agent: live status update"
+      "time": "2026-12-29T15:11:58.782Z",
+      "message": "All checks passed: 4 unique tools, exact schema, 200-char prefixes, verbatim embedded JSON, session token redacted."
     },
     {
-      "time": "2026-12-29T15:11:16.671Z",
-      "message": "567b51d agent: live status update"
-    },
-    {
-      "time": "2026-12-29T15:11:16.671Z",
-      "message": "71fb607 agent: live status update"
-    },
-    {
-      "time": "2026-12-29T15:11:16.672Z",
-      "message": "bbb41c3 agent: live status update"
-    },
-    {
-      "time": "2026-12-29T15:11:16.672Z",
-      "message": "4184b71 agent: live status update"
-    },
-    {
-      "time": "2026-12-29T15:11:16.673Z",
+      "time": "2026-12-29T15:11:58.783Z",
       "message": "?? DELIVERABLE.md"
     },
     {
-      "time": "2026-12-29T15:11:16.674Z",
+      "time": "2026-12-29T15:11:58.783Z",
       "message": "?? results.json"
     },
     {
-      "time": "2026-12-29T15:11:16.675Z",
-      "message": "The live server still exposes the same 4 tools and descriptions, and `results.json` matches the required schema with exact 200-character prefixes. I’ll check how this worker packages deliverables and remove the session resume token from the Markdown summary."
+      "time": "2026-12-29T15:11:58.784Z",
+      "message": "Now I’m running a final consistency and schema check on both files and confirming no unrelated files were modified."
     },
     {
-      "time": "2026-12-29T15:11:19.930Z",
-      "message": "→ Read /home/runner/work/taskmarket-income-agent/taskmarket-income-agent/scripts/maymani2-worker.mjs [offset=405, limit=155]"
+      "time": "2026-12-29T15:12:01.519Z",
+      "message": "Completed and verified:"
+    },
+    {
+      "time": "2026-12-29T15:12:01.519Z",
+      "message": "- `results.json` — all 4 tools (`read_page`, `think`, `find_tools`, `call_tool`) with exact required fields and 200-character prefixes; each was called once from the description alone."
+    },
+    {
+      "time": "2026-12-29T15:12:01.520Z",
+      "message": "- `DELIVERABLE.md` — concise summary, exact reproduction steps, verbatim JSON copy, and the repeatable `call_tool` mismatch (`think` via `call_tool` appended an undisclosed 24-hour session/resume block); session token redacted."
+    },
+    {
+      "time": "2026-12-29T15:12:01.598Z",
+      "message": "❌ OpenCode پس از تمام تلاش‌های مجاز خروجی قابل ارسال نساخت؛ این بونتی رد می‌شود."
+    },
+    {
+      "time": "2026-12-29T15:12:01.600Z",
+      "message": "⏭️ این بونتی قابل تکمیل نبود؛ از صف مایمانی ۲ خارج شد و بونتی بعدی بررسی می‌شود."
     }
   ],
   "pending_tasks": [
@@ -201,6 +201,13 @@
       "title": null,
       "reward_usd": 0,
       "status": "failed_permanently"
+    },
+    {
+      "task_id": "0xeca4dadf36e58cf7509a940cc9c28af4bb38095d7a53e512993938ae08c023c4",
+      "mode": "bounty",
+      "title": null,
+      "reward_usd": 0,
+      "status": "failed_permanently"
     }
   ],
   "pending_count": 1,
@@ -223,7 +230,8 @@
     "0xce331fa2a0f8af3f80b922bb8442fc048819bba26bb02ff846ce12b184c5ef3f",
     "0xa739fae36bee18bd675c7007625309ae37f7d25394f1e5e90d5b94df81eaeb6b",
     "0x6eab6fe0316d7fae5011f20fb28983fb31de677e58063616a9d3e33520737ceb",
-    "0x8d43eb30466ff69b73d076f5fb589035169ff7d2c2cfed7f35bc4c1a743e69af"
+    "0x8d43eb30466ff69b73d076f5fb589035169ff7d2c2cfed7f35bc4c1a743e69af",
+    "0xeca4dadf36e58cf7509a940cc9c28af4bb38095d7a53e512993938ae08c023c4"
   ],
-  "updatedAt": "2026-12-29T15:11:19.930Z"
+  "updatedAt": "2026-12-29T15:12:20.874Z"
 }
