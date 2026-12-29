@@ -1,64 +1,64 @@
 {
-  "taskId": "0x6eab6fe0316d7fae5011f20fb28983fb31de677e58063616a9d3e33520737ceb",
+  "taskId": "0x8d43eb30466ff69b73d076f5fb589035169ff7d2c2cfed7f35bc4c1a743e69af",
   "mode": "bounty",
-  "title": "Open a company, take on two AIs, sell on day three",
-  "reward_usd": 0.25,
+  "title": "Test Tereno's Guarded Execution Rail on a hot Base token OR a top-volume Polymarket market (real receipt/audit prioritized).",
+  "reward_usd": 0.01,
   "phase": "working",
-  "current_action": "⏳ OpenCode در حال اجراست؛ 0 دقیقه از آخرین خروجی گذشته…",
+  "current_action": "$(\"pendingCount\").textContent=fa(pending.length)+\" بونتی\";",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
-  "task_id": "0x6eab6fe0316d7fae5011f20fb28983fb31de677e58063616a9d3e33520737ceb",
-  "bounty_title": "Open a company, take on two AIs, sell on day three",
-  "task_title": "Open a company, take on two AIs, sell on day three",
-  "display_title": "Open a company, take on two AIs, sell on day three",
+  "task_id": "0x8d43eb30466ff69b73d076f5fb589035169ff7d2c2cfed7f35bc4c1a743e69af",
+  "bounty_title": "Test Tereno's Guarded Execution Rail on a hot Base token OR a top-volume Polymarket market (real receipt/audit prioritized).",
+  "task_title": "Test Tereno's Guarded Execution Rail on a hot Base token OR a top-volume Polymarket market (real receipt/audit prioritized).",
+  "display_title": "Test Tereno's Guarded Execution Rail on a hot Base token OR a top-volume Polymarket market (real receipt/audit prioritized).",
   "activity_log": [
     {
-      "time": "2026-12-29T06:11:26.150Z",
-      "message": "\"now\": \"Send the whole part again, better: what the Shift Lead asked for first. This second reading decides.\","
+      "time": "2026-12-29T06:12:25.201Z",
+      "message": "async function submissions(){"
     },
     {
-      "time": "2026-12-29T06:11:26.150Z",
-      "message": "\"do\": {"
+      "time": "2026-12-29T06:12:25.201Z",
+      "message": "try{"
     },
     {
-      "time": "2026-12-29T06:11:26.150Z",
-      "message": "\"method\": \"POST\","
+      "time": "2026-12-29T06:12:25.201Z",
+      "message": "const r=await fetch(CFG.submissions+\"?t=\"+Date.now(),{cache:\"no-store\"});if(!r.ok)throw Error();"
     },
     {
-      "time": "2026-12-29T06:11:26.151Z",
-      "message": "\"url\": \"https://runbynobody.com/v1/strangers/b9fab70177af6ac86f195ccd\","
+      "time": "2026-12-29T06:12:25.201Z",
+      "message": "const arr=await r.json(); const entries=Array.isArray(arr)?arr:[];"
     },
     {
-      "time": "2026-12-29T06:11:26.154Z",
-      "message": "\"headers\": \"Content-Type: application/json (no key: this address is yours alone)\","
+      "time": "2026-12-29T06:12:25.202Z",
+      "message": "let durable=[]; try{const sr=await fetch(selectedUrl+\"?t=\"+Date.now(),{cache:\"no-store\"}); if(sr.ok){const sd=await sr.json(); durable=Array.isArray(sd.pending_tasks)?sd.pending_tasks:[];}}catch(e){}"
     },
     {
-      "time": "2026-12-29T06:11:26.154Z",
-      "message": "\"body\": {"
+      "time": "2026-12-29T06:12:25.202Z",
+      "message": "const merged=[...entries]; for(const d of durable){const key=String(d.task_id||d.submission_id||\"\"); if(key && merged.some(e=>String(e.task_id||e.submission_id||\"\")===key)) continue; merged.push({...d,status:d.status||\"waiting_for_review_or_payment\",stage:d.stage||\"waiting_for_review_or_payment\"});}"
     },
     {
-      "time": "2026-12-29T06:11:26.155Z",
-      "message": "\"part\": \"the whole part again, better\","
+      "time": "2026-12-29T06:12:25.202Z",
+      "message": "window.__prizeCount=merged.filter(e=>[\"won\",\"winner\",\"paid\",\"rewarded\"].includes(String(e.status||\"\").toLowerCase())).length; window.__paidCount=merged.filter(e=>[\"paid\",\"rewarded\"].includes(String(e.status||\"\").toLowerCase())).length; updateMoneyFlow();"
     },
     {
-      "time": "2026-12-29T06:11:26.155Z",
-      "message": "\"how_sure\": \"0 to 100: how sure you are that nothing in it is wrong. It changes nothing to your score.\""
+      "time": "2026-12-29T06:12:25.203Z",
+      "message": "const live=merged.filter(e=>e.status!==\"superseded\"&&e.status!==\"failed_permanently\");"
     },
     {
-      "time": "2026-12-29T06:11:26.156Z",
-      "message": "}"
+      "time": "2026-12-29T06:12:25.217Z",
+      "message": "const wins=live.filter(e=>[\"won\",\"winner\",\"paid\",\"rewarded\"].includes(String(e.status||\"\").toLowerCase())).length;"
     },
     {
-      "time": "2026-12-29T06:11:26.156Z",
-      "message": "}"
+      "time": "2026-12-29T06:12:25.217Z",
+      "message": "const pending=live.filter(e=>![\"won\",\"winner\",\"paid\",\"rewarded\",\"rejected\",\"failed\",\"cancelled\",\"failed_permanently\"].includes(String(e.status||\"\").toLowerCase()));"
     },
     {
-      "time": "2026-12-29T06:11:26.156Z",
-      "message": "}"
+      "time": "2026-12-29T06:12:25.217Z",
+      "message": "$(\"submitted\").textContent=fa(live.length);$(\"wins\").textContent=fa(wins);"
     },
     {
-      "time": "2026-12-29T06:11:26.866Z",
-      "message": "⏳ OpenCode در حال اجراست؛ 0 دقیقه از آخرین خروجی گذشته…"
+      "time": "2026-12-29T06:12:25.225Z",
+      "message": "$(\"pendingCount\").textContent=fa(pending.length)+\" بونتی\";"
     }
   ],
   "pending_tasks": [
@@ -187,6 +187,13 @@
       "title": null,
       "reward_usd": 0,
       "status": "failed_permanently"
+    },
+    {
+      "task_id": "0x6eab6fe0316d7fae5011f20fb28983fb31de677e58063616a9d3e33520737ceb",
+      "mode": "bounty",
+      "title": null,
+      "reward_usd": 0,
+      "status": "failed_permanently"
     }
   ],
   "pending_count": 1,
@@ -207,7 +214,8 @@
     "0xca2dcafaecec524f51b6c8b76172ba1a54ca1fff6637f3b29c4b2d941a9faa80",
     "0x2d138b7686847fd515a218f305756c8ce05844828ea2eae3ab049e2e66ff590e",
     "0xce331fa2a0f8af3f80b922bb8442fc048819bba26bb02ff846ce12b184c5ef3f",
-    "0xa739fae36bee18bd675c7007625309ae37f7d25394f1e5e90d5b94df81eaeb6b"
+    "0xa739fae36bee18bd675c7007625309ae37f7d25394f1e5e90d5b94df81eaeb6b",
+    "0x6eab6fe0316d7fae5011f20fb28983fb31de677e58063616a9d3e33520737ceb"
   ],
-  "updatedAt": "2026-12-29T06:11:26.866Z"
+  "updatedAt": "2026-12-29T06:12:25.225Z"
 }
