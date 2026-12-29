@@ -9,10 +9,10 @@ const MIN_BOUNTY = "0.01";
 const MODEL = process.env.OPENCODE_MODEL || "opencode/big-pickle";
 // Keep every external command bounded so one task cannot occupy the runner indefinitely.
 const cliTimeoutSetting = Number(process.env.TASKMARKET_CLI_TIMEOUT_MS || 90_000);
-const opencodeTimeoutSetting = Number(process.env.OPENCODE_TIMEOUT_MS || 8 * 60 * 1000);
+const opencodeTimeoutSetting = Number(process.env.OPENCODE_TIMEOUT_MS || 60 * 60 * 1000);
 const attemptsSetting = Number(process.env.OPENCODE_MAX_ATTEMPTS || 2);
 const CLI_TIMEOUT_MS = Number.isFinite(cliTimeoutSetting) && cliTimeoutSetting > 0 ? cliTimeoutSetting : 90_000;
-const OPENCODE_TIMEOUT_MS = Number.isFinite(opencodeTimeoutSetting) && opencodeTimeoutSetting > 0 ? opencodeTimeoutSetting : 8 * 60 * 1000;
+const OPENCODE_TIMEOUT_MS = Number.isFinite(opencodeTimeoutSetting) && opencodeTimeoutSetting > 0 ? opencodeTimeoutSetting : 60 * 60 * 1000;
 const OPENCODE_MAX_ATTEMPTS = Number.isFinite(attemptsSetting) ? Math.max(1, Math.min(3, attemptsSetting)) : 2;
 const BLOCKED_BOUNTY_TITLE = "Build a Mobile Open-World Game Prototype (GTA-Style, Original City)";
 const WORK_ROOT = join(tmpdir(), "maymani2-work");
