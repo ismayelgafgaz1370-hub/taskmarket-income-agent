@@ -4,6 +4,13 @@ on:
   workflow_run:
     workflows: ["Maymani 2 - Continuous Worker"]
     types: [completed]
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/worker-watchdog.yml
+      - scripts/**
+      - package.json
+      - package-lock.json
 
 concurrency:
   group: maymani2-watchdog
@@ -14,19 +21,52 @@ permissions:
   contents: read
 
 jobs:
-  restart:
-    if: ${{ github.event.workflow_run.conclusion != 'success' }}
+  reconcile:
+    if: ${{ github.event_name == 'push' || github.event.workflow_run.conclusion != 'success' }}
     runs-on: ubuntu-latest
     steps:
-      - name: Restart worker from latest main
+      - name: Reconcile worker with latest main
         env:
           GH_TOKEN: ${{ github.token }}
+        shell: bash
         run: |
-          set -e
-          active="$(gh run list --workflow worker.yml --repo "$GITHUB_REPOSITORY" --branch main --status queued --status in_progress --limit 1 --json databaseId --jq 'length')"
-          if [ "$active" = "0" ]; then
-            echo "No active Maymani 2 worker found; restarting from latest main."
-            gh workflow run worker.yml --repo "$GITHUB_REPOSITORY" --ref main
+          set -euo pipefail
+          latest="$(git ls-remote "https://github.com/$GITHUB_REPOSITORY.git" refs/heads/main | awk '{print $1}')"
+          if [ -z "$latest" ]; then
+            echo "Could not resolve latest main SHA."
+            exit 1
+          fi
+          echo "Latest main: $latest"
+
+          # A running worker on an older commit can block every corrected run.
+          # Cancel only stale workers; preserve a worker already running latest main.
+          stale_ids="$(gh run list --workflow worker.yml --repo "$GITHUB_REPOSITORY" --branch main --status queued --status in_progress --limit 30 --json databaseId,headSha --jq ".[] | select(.headSha != \"$latest\") | .databaseId")"
+          if [ -n "$stale_ids" ]; then
+            while IFS= read -r run_id; do
+              [ -n "$run_id" ] || continue
+              echo "Cancelling stale worker run $run_id"
+              gh run cancel "$run_id" --repo "$GITHUB_REPOSITORY" || true
+            done <<< "$stale_ids"
+          fi
+
+          # Wait for GitHub to release the worker concurrency slot after cancellation.
+          for attempt in $(seq 1 24); do
+            active_latest="$(gh run list --workflow worker.yml --repo "$GITHUB_REPOSITORY" --branch main --status queued --status in_progress --limit 30 --json databaseId,headSha --jq ".[] | select(.headSha == \"$latest\") | .databaseId" | head -n 1)"
+            stale_left="$(gh run list --workflow worker.yml --repo "$GITHUB_REPOSITORY" --branch main --status queued --status in_progress --limit 30 --json databaseId,headSha --jq ".[] | select(.headSha != \"$latest\") | .databaseId" | head -n 1)"
+            if [ -z "$stale_left" ]; then
+              if [ -n "$active_latest" ]; then
+                echo "Latest worker already queued/running: $active_latest"
+                exit 0
+              fi
+              break
+            fi
+            sleep 5
+          done
+
+          active="$(gh run list --workflow worker.yml --repo "$GITHUB_REPOSITORY" --branch main --status queued --status in_progress --limit 30 --json databaseId,headSha --jq ".[] | select(.headSha == \"$latest\") | .databaseId" | head -n 1)"
+          if [ -n "$active" ]; then
+            echo "Latest worker already queued/running: $active"
           else
-            echo "A Maymani 2 worker is already queued/running; no duplicate restart."
+            echo "No worker on latest main; dispatching $latest"
+            gh workflow run worker.yml --repo "$GITHUB_REPOSITORY" --ref main
           fi
