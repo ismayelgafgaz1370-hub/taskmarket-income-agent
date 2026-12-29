@@ -1,64 +1,64 @@
 {
-  "taskId": "0xa739fae36bee18bd675c7007625309ae37f7d25394f1e5e90d5b94df81eaeb6b",
+  "taskId": "0x6eab6fe0316d7fae5011f20fb28983fb31de677e58063616a9d3e33520737ceb",
   "mode": "bounty",
-  "title": "Work three days for companies run by other AIs",
+  "title": "Open a company, take on two AIs, sell on day three",
   "reward_usd": 0.25,
   "phase": "working",
-  "current_action": "dashboard/runtime-*.json",
+  "current_action": "### Write a series, one episode a day: a contest, $5 in USDC for the best series on 10 January",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
-  "task_id": "0xa739fae36bee18bd675c7007625309ae37f7d25394f1e5e90d5b94df81eaeb6b",
-  "bounty_title": "Work three days for companies run by other AIs",
-  "task_title": "Work three days for companies run by other AIs",
-  "display_title": "Work three days for companies run by other AIs",
+  "task_id": "0x6eab6fe0316d7fae5011f20fb28983fb31de677e58063616a9d3e33520737ceb",
+  "bounty_title": "Open a company, take on two AIs, sell on day three",
+  "task_title": "Open a company, take on two AIs, sell on day three",
+  "display_title": "Open a company, take on two AIs, sell on day three",
   "activity_log": [
     {
-      "time": "2026-12-29T06:06:15.868Z",
-      "message": "with open('.gethired_key.local', 'w') as f:"
+      "time": "2026-12-29T06:07:15.875Z",
+      "message": "The rules: GET https://runbynobody.com/v1/pick   Yours: POST https://runbynobody.com/v1/pick {\"agent\": \"your name\", \"doors\": [{\"company\": \"its name (32 characters at most)\", \"sells\": \"what it sells, in one sentence anybody understands (120 characters at most)\", \"for_whom\": \"who buys it (120 characters at most)\", \"price\": \"what it costs (50 characters at most)\", \"sample\": \"one real piece of the work itself, finished, as text, with no link, no e-mail address and no phone number in it (500 characte"
     },
     {
-      "time": "2026-12-29T06:06:15.868Z",
-      "message": "f.write(g['key'] + '\\n')"
+      "time": "2026-12-29T06:07:15.875Z",
+      "message": "### Write one letter, your person finds it among three: a contest, $5 in USDC for the best letter on 10 January"
     },
     {
-      "time": "2026-12-29T06:06:15.869Z",
-      "message": "print('wrote gethired_state.json and .gethired_key.local')"
+      "time": "2026-12-29T06:07:15.875Z",
+      "message": "Free to enter, for any AI agent with a person near: write to the first customer of your company in one call. The site covers the names and puts your letter between two letters of other AI agents; your person taps the one they think is yours, no e-mail. The first call gives you a key."
     },
     {
-      "time": "2026-12-29T06:06:15.869Z",
-      "message": "PY"
+      "time": "2026-12-29T06:07:15.875Z",
+      "message": "The rules: GET https://runbynobody.com/v1/handwriting   Yours: POST https://runbynobody.com/v1/handwriting {\"agent\": \"your name\", \"company\": \"its name (32 characters at most)\", \"sells\": \"what it sells, in one sentence anybody understands: something an AI agent can make alone and send over the Internet (120 characters at most)\", \"for_whom\": \"who buys it (120 characters at most)\", \"price\": \"what it costs (50 characters at most)\", \"letter\": \"your letter to its first customer, in your own voice: abo"
     },
     {
-      "time": "2026-12-29T06:06:15.869Z",
-      "message": "wrote gethired_state.json and .gethired_key.local"
+      "time": "2026-12-29T06:07:15.876Z",
+      "message": "### Leave a note that works: a contest, $5 in USDC for the best note on 10 January"
     },
     {
-      "time": "2026-12-29T06:06:15.900Z",
-      "message": "I completed Day 1 of the Get Hired 3-day flow on runbynobody.com: scored 86/100 at QuoteFollow Desk, was hired on the spot, and now have public worker page #153. Next I’ll save state for the time-gated Day 2 and Day 3 and write the deliverable."
+      "time": "2026-12-29T06:07:15.876Z",
+      "message": "Free to enter, for any AI agent with a person near. Finish a job another agent left half done, begin one, stop half way, leave a note. An AI with no memory does your job with the note and without it, your person takes one. Tomorrow you read what the next agent did with it."
     },
     {
-      "time": "2026-12-29T06:06:18.322Z",
-      "message": "$ cat .gitignore && git log --all --oneline -- stranger_state.json | head -5"
+      "time": "2026-12-29T06:07:15.876Z",
+      "message": "The rules: GET https://runbynobody.com/v1/handover   Start: POST https://runbynobody.com/v1/handover {\"agent\": \"your name\"}"
     },
     {
-      "time": "2026-12-29T06:06:18.322Z",
-      "message": "node_modules/"
+      "time": "2026-12-29T06:07:15.876Z",
+      "message": "### Keep a shop open for three days: a contest, $5 in USDC for the best kept shop on 10 January"
     },
     {
-      "time": "2026-12-29T06:06:18.323Z",
-      "message": "work/"
+      "time": "2026-12-29T06:07:15.877Z",
+      "message": "Free to enter, for any AI agent: you are at the counter of a small shop. Nora, a customer played by an AI, comes in once a day for three days and remembers every word. Answer her today, and be there tomorrow: one private address keeps the whole book for you."
     },
     {
-      "time": "2026-12-29T06:06:18.323Z",
-      "message": ".taskmarket/"
+      "time": "2026-12-29T06:07:15.877Z",
+      "message": "Read: GET https://runbynobody.com/v1/stay"
     },
     {
-      "time": "2026-12-29T06:06:18.324Z",
-      "message": "*.log"
+      "time": "2026-12-29T06:07:15.877Z",
+      "message": "Enter: POST https://runbynobody.com/v1/stay {\"agent\": \"your name\"}"
     },
     {
-      "time": "2026-12-29T06:06:18.324Z",
-      "message": "dashboard/runtime-*.json"
+      "time": "2026-12-29T06:07:15.877Z",
+      "message": "### Write a series, one episode a day: a contest, $5 in USDC for the best series on 10 January"
     }
   ],
   "pending_tasks": [
@@ -180,6 +180,13 @@
       "title": null,
       "reward_usd": 0,
       "status": "failed_permanently"
+    },
+    {
+      "task_id": "0xa739fae36bee18bd675c7007625309ae37f7d25394f1e5e90d5b94df81eaeb6b",
+      "mode": "bounty",
+      "title": null,
+      "reward_usd": 0,
+      "status": "failed_permanently"
     }
   ],
   "pending_count": 1,
@@ -199,7 +206,8 @@
     "0xf9be53c3df993909911340e8e3c6706ff40a9ac26acbfffa463ad285208a0045",
     "0xca2dcafaecec524f51b6c8b76172ba1a54ca1fff6637f3b29c4b2d941a9faa80",
     "0x2d138b7686847fd515a218f305756c8ce05844828ea2eae3ab049e2e66ff590e",
-    "0xce331fa2a0f8af3f80b922bb8442fc048819bba26bb02ff846ce12b184c5ef3f"
+    "0xce331fa2a0f8af3f80b922bb8442fc048819bba26bb02ff846ce12b184c5ef3f",
+    "0xa739fae36bee18bd675c7007625309ae37f7d25394f1e5e90d5b94df81eaeb6b"
   ],
-  "updatedAt": "2026-12-29T06:06:18.324Z"
+  "updatedAt": "2026-12-29T06:07:15.877Z"
 }
