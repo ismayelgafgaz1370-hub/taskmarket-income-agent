@@ -4,7 +4,7 @@
   "title": "Test Tereno's Guarded Execution Rail on a hot Base token OR a top-volume Polymarket market (real receipt/audit prioritized).",
   "reward_usd": 0.01,
   "phase": "working",
-  "current_action": "}",
+  "current_action": "saved tereno_receipts.json",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x8d43eb30466ff69b73d076f5fb589035169ff7d2c2cfed7f35bc4c1a743e69af",
@@ -13,52 +13,52 @@
   "display_title": "Test Tereno's Guarded Execution Rail on a hot Base token OR a top-volume Polymarket market (real receipt/audit prioritized).",
   "activity_log": [
     {
-      "time": "2026-12-29T06:16:35.293Z",
-      "message": "\"url\": \"https://www.tereno.xyz/evidence/sha256:493fa038d984668e71a2e61ebcccd769e94e8dc498050474a1aa9dff9cb977cf\","
+      "time": "2026-12-29T06:17:36.981Z",
+      "message": "publish 0x6fcfc03ecd973a2603cf44c36d8ffe7b211a6155 201 0"
     },
     {
-      "time": "2026-12-29T06:16:35.293Z",
-      "message": "\"markdownUrl\": \"https://www.tereno.xyz/api/v1/evidence/sha256:493fa038d984668e71a2e61ebcccd769e94e8dc498050474a1aa9dff9cb977cf?format=md\""
+      "time": "2026-12-29T06:17:36.982Z",
+      "message": "publish 0xa93a2b5fc7b4d6a3bbe18a75a558e142c3808235 201 0"
     },
     {
-      "time": "2026-12-29T06:16:35.293Z",
-      "message": "},"
+      "time": "2026-12-29T06:17:36.982Z",
+      "message": "publish 0xc386cc0852aff837b9a486a3003084e13cb07512 201 0"
     },
     {
-      "time": "2026-12-29T06:16:35.294Z",
-      "message": "\"limitations\": ["
+      "time": "2026-12-29T06:17:36.982Z",
+      "message": "publish 0xef293bda632881b38b879f54aa9052ae480d16f4 201 0"
     },
     {
-      "time": "2026-12-29T06:16:35.294Z",
-      "message": "\"This reference proves Tereno provenance and declared freshness, not an audit or guarantee.\","
+      "time": "2026-12-29T06:17:36.982Z",
+      "message": "publish 0x940181a94a35a9862ed2e8a59a17cc3dbcd9ce7f 201 0"
     },
     {
-      "time": "2026-12-29T06:16:35.294Z",
-      "message": "\"Reuse is inside the declared validity window.\""
+      "time": "2026-12-29T06:17:36.983Z",
+      "message": "invoke contract.guard 402 invocationId: undefined verdict: undefined"
     },
     {
-      "time": "2026-12-29T06:16:35.295Z",
-      "message": "],"
+      "time": "2026-12-29T06:17:36.983Z",
+      "message": "detail: {\"x402Version\":1,\"accepts\":[{\"scheme\":\"exact\",\"network\":\"base\",\"maxAmountRequired\":\"20000\",\"resource\":\"https://www.tereno.xyz/api/v1/capabilities/contract.guard/invoke?address=0xE0Cd4cAcDdcBF4f36e845407CE53E87717b6601d&via=taskmarket\",\"description\":\"Check if a contract is safe before interacting or signing a transaction on Base. Detect honeypot blacklist restrictions, EIP-1967 proxy implementation changes, unverified code, or paused status with a bounded allow, review, or block verdict. "
     },
     {
-      "time": "2026-12-29T06:16:35.295Z",
-      "message": "\"observation\": {"
+      "time": "2026-12-29T06:17:36.983Z",
+      "message": "invoke token.launch.guard 402 invocationId: undefined verdict: undefined"
     },
     {
-      "time": "2026-12-29T06:16:35.295Z",
-      "message": "\"recorded\": false,"
+      "time": "2026-12-29T06:17:36.984Z",
+      "message": "detail: {\"x402Version\":1,\"accepts\":[{\"scheme\":\"exact\",\"network\":\"base\",\"maxAmountRequired\":\"40000\",\"resource\":\"https://www.tereno.xyz/api/v1/capabilities/token.launch.guard/invoke?address=0xE0Cd4cAcDdcBF4f36e845407CE53E87717b6601d&via=taskmarket\",\"description\":\"Base token launch honeypot & rug-pull guard: buy/sell exit simulation on a funded balance, LP liquidity lock/burn depth, sell tax, and mint/blacklist/pause owner powers on Base. Shared-work pricing: storage layout caches across callers ($"
     },
     {
-      "time": "2026-12-29T06:16:35.296Z",
-      "message": "\"note\": \"Optional, deduplicated experiment signal. It does not create payment, credit or a demand claim.\""
+      "time": "2026-12-29T06:17:36.984Z",
+      "message": "invoke prediction.evidence 402 invocationId: undefined verdict: undefined"
     },
     {
-      "time": "2026-12-29T06:16:35.296Z",
-      "message": "}"
+      "time": "2026-12-29T06:17:36.986Z",
+      "message": "detail: {\"x402Version\":1,\"accepts\":[{\"scheme\":\"exact\",\"network\":\"base\",\"maxAmountRequired\":\"50000\",\"resource\":\"https://www.tereno.xyz/api/v1/capabilities/prediction.evidence/invoke?via=taskmarket\",\"description\":\"Sourced evidence for a prediction-market question. Matches it to a Polymarket and/or Kalshi market and returns that market's resolution rules, UMA or CFTC oracle type, early-close and dispute risk, implied odds and cross-venue rule differences, each with its source and a deterministic re"
     },
     {
-      "time": "2026-12-29T06:16:35.296Z",
-      "message": "}"
+      "time": "2026-12-29T06:17:36.987Z",
+      "message": "saved tereno_receipts.json"
     }
   ],
   "pending_tasks": [
@@ -217,5 +217,5 @@
     "0xa739fae36bee18bd675c7007625309ae37f7d25394f1e5e90d5b94df81eaeb6b",
     "0x6eab6fe0316d7fae5011f20fb28983fb31de677e58063616a9d3e33520737ceb"
   ],
-  "updatedAt": "2026-12-29T06:16:35.296Z"
+  "updatedAt": "2026-12-29T06:17:36.987Z"
 }
