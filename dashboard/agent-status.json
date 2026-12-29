@@ -4,7 +4,7 @@
   "title": "Test Tereno's Guarded Execution Rail on a hot Base token OR a top-volume Polymarket market (real receipt/audit prioritized).",
   "reward_usd": 0.01,
   "phase": "working",
-  "current_action": "{\"error\":\"not_anchored\"}",
+  "current_action": "Counter({'VERIFIED': 18})",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x8d43eb30466ff69b73d076f5fb589035169ff7d2c2cfed7f35bc4c1a743e69af",
@@ -13,52 +13,52 @@
   "display_title": "Test Tereno's Guarded Execution Rail on a hot Base token OR a top-volume Polymarket market (real receipt/audit prioritized).",
   "activity_log": [
     {
-      "time": "2026-12-29T06:20:27.560Z",
-      "message": "\"preExecutionIntelligence\": {"
+      "time": "2026-12-29T06:21:33.233Z",
+      "message": "0xe0cd4cacddcbf4f36e845407ce53e87717b6601d Base contract.guard verified for 0xe0cd4cacdd... {'externalRewardUsd': None, 'terenoCostUsd': 0.02, 'coldComputeCostUsd': 0.03, 'reuseSavingsUsd': 0.01, 'estimatedNetMarginUsd': None} guarded_swap_quote"
     },
     {
-      "time": "2026-12-29T06:20:27.561Z",
-      "message": "\"verdict\": \"review\","
+      "time": "2026-12-29T06:21:33.233Z",
+      "message": "0xd2317b9b40c2d87dc131b8d9f9f9863c1a588ed9 Base contract.guard verified for 0xd2317b9b40... {'externalRewardUsd': None, 'terenoCostUsd': 0.02, 'coldComputeCostUsd': 0.03, 'reuseSavingsUsd': 0.01, 'estimatedNetMarginUsd': None} guarded_swap_quote"
     },
     {
-      "time": "2026-12-29T06:20:27.561Z",
-      "message": "\"riskTier\": \"tier3_unverified_token\","
+      "time": "2026-12-29T06:21:33.233Z",
+      "message": "0x3c8b093915ece723d95cdc78a90d6be9fe5769bd Base contract.guard verified for 0x3c8b093915... {'externalRewardUsd': None, 'terenoCostUsd': 0.02, 'coldComputeCostUsd': 0.03, 'reuseSavingsUsd': 0.01, 'estimatedNetMarginUsd': None} guarded_swap_quote"
     },
     {
-      "time": "2026-12-29T06:20:27.561Z",
-      "message": "\"blockedReason\": null,"
+      "time": "2026-12-29T06:21:36.677Z",
+      "message": "$ curl -s --max-time 30 \"https://www.tereno.xyz/api/v1/quests?limit=100&via=taskmarket\" | python3 -c \""
     },
     {
-      "time": "2026-12-29T06:20:27.562Z",
-      "message": "\"checksCount\": 9,"
+      "time": "2026-12-29T06:21:36.678Z",
+      "message": "import json,sys"
     },
     {
-      "time": "2026-12-29T06:20:27.562Z",
-      "message": "\"reusedArtifactsCount\": 6,"
+      "time": "2026-12-29T06:21:36.678Z",
+      "message": "from collections import Counter"
     },
     {
-      "time": "2026-12-29T06:20:27.562Z",
-      "message": "\"simulationPerformed\": false,"
+      "time": "2026-12-29T06:21:36.683Z",
+      "message": "d=json.load(sys.stdin)"
     },
     {
-      "time": "2026-12-29T06:20:27.563Z",
-      "message": "\"simulationMode\": \"requires_approval\","
+      "time": "2026-12-29T06:21:36.699Z",
+      "message": "print(Counter(q['status'] for q in d['quests']))"
     },
     {
-      "time": "2026-12-29T06:20:27.563Z",
-      "message": "\"limitations\": ["
+      "time": "2026-12-29T06:21:36.699Z",
+      "message": "for q in d['quests']:"
     },
     {
-      "time": "2026-12-29T06:20:27.563Z",
-      "message": "\"Pre-execution intelligence evaluates contract safety, historical state, and deterministic swap simulation; it does not p"
+      "time": "2026-12-29T06:21:36.700Z",
+      "message": "if q['status']=='OPEN': print('OPEN',q['questId'],q['type'],q['target'])"
     },
     {
-      "time": "2026-12-29T06:20:35.287Z",
-      "message": "$ curl -s --max-time 30 \"https://www.tereno.xyz/api/v1/anchors/2026-12-28?via=taskmarket\" | head -c 2000"
+      "time": "2026-12-29T06:21:36.700Z",
+      "message": "\""
     },
     {
-      "time": "2026-12-29T06:20:35.288Z",
-      "message": "{\"error\":\"not_anchored\"}"
+      "time": "2026-12-29T06:21:36.700Z",
+      "message": "Counter({'VERIFIED': 18})"
     }
   ],
   "pending_tasks": [
@@ -217,5 +217,5 @@
     "0xa739fae36bee18bd675c7007625309ae37f7d25394f1e5e90d5b94df81eaeb6b",
     "0x6eab6fe0316d7fae5011f20fb28983fb31de677e58063616a9d3e33520737ceb"
   ],
-  "updatedAt": "2026-12-29T06:20:35.288Z"
+  "updatedAt": "2026-12-29T06:21:36.700Z"
 }
