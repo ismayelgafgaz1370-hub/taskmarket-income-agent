@@ -689,7 +689,7 @@ async function main() {
       const bounty = bounties.find(t => taskTitle(t) !== BLOCKED_BOUNTY_TITLE && !failedBounties.has(t.id));
       if (bounty) {
         await workBounty(bounty, pending);
-        await sleep(INTERVAL_MS);
+        // As soon as this bounty finishes, immediately select the next one.
         continue;
       }
 
