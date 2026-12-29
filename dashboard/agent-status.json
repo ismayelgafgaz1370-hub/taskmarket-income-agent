@@ -1,67 +1,11 @@
 {
-  "phase": "waiting",
-  "taskId": "0xe0d2384e0129b9b1e8123bd606a6c87da0b1b4bb6c3990f252a06a03cf6973eb",
-  "mode": "bounty",
-  "title": "qv4 replay probe 29306 #1",
-  "note": "در حال انتظار داوری/جایزه برای 1 تسک؛ هم‌زمان جستجوی تسک جدید ادامه دارد.",
-  "stage": "waiting",
-  "stage_fa": "waiting",
-  "task_id": "0xe0d2384e0129b9b1e8123bd606a6c87da0b1b4bb6c3990f252a06a03cf6973eb",
-  "bounty_title": "qv4 replay probe 29306 #1",
-  "task_title": "qv4 replay probe 29306 #1",
-  "display_title": "qv4 replay probe 29306 #1",
+  "phase": "starting",
+  "stage": "starting",
+  "stage_fa": "در حال راه‌اندازی مایمانی ۲…",
+  "bounty_title": null,
+  "task_title": null,
+  "display_title": null,
   "reward_usd": null,
-  "current_action": null,
-  "activity_log": [
-    {
-      "time": "2026-12-29T06:22:07.473Z",
-      "message": "d=json.load(open('tereno_evidence_bundle.json'))"
-    },
-    {
-      "time": "2026-12-29T06:22:07.473Z",
-      "message": "print('bundle keys:', len(d), 'hot exec:', d['swapQuoteHot']['body']['plan']['executionId'])"
-    },
-    {
-      "time": "2026-12-29T06:22:07.485Z",
-      "message": "print('deliverable lines:', len(open('DELIVERABLE.md').read().splitlines()))"
-    },
-    {
-      "time": "2026-12-29T06:22:07.485Z",
-      "message": "\""
-    },
-    {
-      "time": "2026-12-29T06:22:07.485Z",
-      "message": "bundle keys: 20 hot exec: exec_c1625a0a51994346bc95"
-    },
-    {
-      "time": "2026-12-29T06:22:07.486Z",
-      "message": "deliverable lines: 49"
-    },
-    {
-      "time": "2026-12-29T06:22:10.644Z",
-      "message": "⏳ OpenCode در حال اجراست؛ 0 دقیقه از آخرین خروجی گذشته…"
-    },
-    {
-      "time": "2026-12-29T06:22:11.205Z",
-      "message": "Completed Track A+B with live Tereno guarded-swap and Polymarket order/oracle evidence; summary in `DELIVERABLE.md`, raw responses in `tereno_evidence_bundle.json`."
-    },
-    {
-      "time": "2026-12-29T06:22:11.205Z",
-      "message": "Track A: hot Base token `0xE0Cd4cAcDdcBF4f36e845407CE53E87717b6601d` (ICNT), `executionId=exec_c1625a0a51994346bc95`, firewall `review`, $0.015 shared-work reuse."
-    },
-    {
-      "time": "2026-12-29T06:22:11.205Z",
-      "message": "Track B: Cuba invasion market `1107878` (`will-the-us-invade-cuba-in-2026`), orderable YES quote with `WIDE_SPREAD: 541 bps` and 10 unmet UMA-oracle bounties; paid x402 invocation was unreachable with zero USDC/no credentials."
-    },
-    {
-      "time": "2026-12-29T06:22:11.304Z",
-      "message": "❌ OpenCode پس از تمام تلاش‌های مجاز خروجی قابل ارسال نساخت؛ این بونتی رد می‌شود."
-    },
-    {
-      "time": "2026-12-29T06:22:11.305Z",
-      "message": "⏭️ این بونتی قابل تکمیل نبود؛ از صف مایمانی ۲ خارج شد و بونتی بعدی بررسی می‌شود."
-    }
-  ],
   "pending_tasks": [
     {
       "task_id": "0xe0d2384e0129b9b1e8123bd606a6c87da0b1b4bb6c3990f252a06a03cf6973eb",
@@ -204,27 +148,6 @@
       "status": "failed_permanently"
     }
   ],
-  "pending_count": 1,
-  "failed_bounties": [
-    "0x58493eed2040a50698a5f218e82d3df94dbaa1ff7934a94a5d7d50544e5bc545",
-    "0x2798981204004ccc1fad2b0b89e2ca9190e64cac0083d436452e279cd49f8896",
-    "0x4543c316b1374d4c1b3cd049d1123e9133204e0bfae0aef6450b08fdc9f2c1d3",
-    "0xa431d6ed770a7f9f9238101ff1cef0cd51869e09ed83f02e94cf79cb0fbedea1",
-    "0xf70cfad4fb56806f2905e173c04a91c0d2b5f4fd5659019d0560d9cf8cf3cd66",
-    "0x90fae1958f7076a72d1e4a407f6c61d9c36ce81c40fc9d258dd473102361cd03",
-    "0x857433db869bfe51e84e97d37a6c7f20433711202d907d99590c4ea466692af8",
-    "0x7c5278a4143a838ed0c2f46a010c9c34a6d02c72f36c945185a5430a884bffc6",
-    "0x2db50e75c4fdad0e84ee9438d83836207088c58df00ebeab11b3ce3d03d1d35a",
-    "0x25bef8481e3c66066a1fb0ea3cbb8f79fa2db12ff13792f91ec799ea600079d6",
-    "0xff267c75b50f5578b16c2a2c518b2f37893e95a5448c5ead40e9750a45f5556d",
-    "0x53387d022355435769fa273e57be63fb17307d01dfedd53f7e9f345039993ea7",
-    "0xf9be53c3df993909911340e8e3c6706ff40a9ac26acbfffa463ad285208a0045",
-    "0xca2dcafaecec524f51b6c8b76172ba1a54ca1fff6637f3b29c4b2d941a9faa80",
-    "0x2d138b7686847fd515a218f305756c8ce05844828ea2eae3ab049e2e66ff590e",
-    "0xce331fa2a0f8af3f80b922bb8442fc048819bba26bb02ff846ce12b184c5ef3f",
-    "0xa739fae36bee18bd675c7007625309ae37f7d25394f1e5e90d5b94df81eaeb6b",
-    "0x6eab6fe0316d7fae5011f20fb28983fb31de677e58063616a9d3e33520737ceb",
-    "0x8d43eb30466ff69b73d076f5fb589035169ff7d2c2cfed7f35bc4c1a743e69af"
-  ],
-  "updatedAt": "2026-12-29T06:27:18.687Z"
+  "pending_count": 20,
+  "updatedAt": "2026-12-29T06:30:27.275Z"
 }
