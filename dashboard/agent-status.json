@@ -4,7 +4,7 @@
   "title": "Test Tereno's Guarded Execution Rail on a hot Base token OR a top-volume Polymarket market (real receipt/audit prioritized).",
   "reward_usd": 0.01,
   "phase": "working",
-  "current_action": "{\"proposalId\":\"wrk_prop_009aadb791e34480af19\",\"schemaVersion\":\"1.0.0\",\"resolutionState\":\"UNSUPPORTED\",\"canonicalObjective\":{\"id\":\"unsupported:2e1cfa82b035c26c\",\"summary\":\"Unsupported work request\",\"resolutionMethod\":\"unsupported\",\"subject\":{\"kind\":\"unknown\",\"id\":\"0xe0cd4cacddcbf4f36e845407ce53e87717b6601d\",\"network\":\"eip155:8453\"},\"requestedEvidenceTypes\":[]},\"availableEvidence\":[],\"missingEvidence\":[],\"executionPlan\":[],\"supportedCapabilities\":[],\"pricing\":{\"kind\":\"estimate\",\"reusePriceUsd\":0,\"newWorkPriceUsd\":0,\"selectedTotalPriceUsd\":0,\"estimatedSavingsUsd\":null,\"deduplicatedOverlapSavingsUsd\":0,\"currency\":\"USDC\",\"supportedSettlementNetworks\":[],\"withinMaxBudget\":null,\"note\":\"Unsupported objective: no paid execution plan was constructed and zero funds are required.\"},\"verificationGuarantees\":{\"signedReceiptV2\":false,\"eip712VerdictProof\":false,\"deterministicRecomputation\":false,\"erc8004Reputation\":false,\"arlIndependentVerificationAvailable\":false},\"quoteExpiresAt\":\"2026-12-29T06:28:31.644Z\",\"estimatedDeliveryMs\":{\"min\":0,\"max\":0},\"reuseIncentives\":{\"seederDividendPct\":20,\"creditSpendableFloorUsd\":0.001,\"rewardKind\":\"non_transferable_credits\",\"note\":\"Tereno does not claim arbitrary execution outside its seven canonical verifiable capabilities.\"},\"paths\":{\"reuse\":[],\"execute\":[],\"commission\":[]},\"nextActions\":[{\"action\":\"review_limitations\",\"method\":\"POST\",\"endpoint\":\"/api/v1/work/discovery\",\"body\":{\"objective\":\"Verify Base contract safety and ERC-20 identity\",\"subject\":{\"address\":\"0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913\",\"chain\":\"base\"},\"requiredEvidenceTypes\":[\"contract_safety\",\"token_identity\"]},\"payable\":false,\"automaticSpend\":false,\"description\":\"Example supported request: check reusable contract safety & token identity on Base (free).\"},{\"action\":\"review_limitations\",\"method\":\"POST\",\"endpoint\":\"/api/v1/work/discovery\",\"body\":{\"objective\":\"Screen economic entity NVDA for sanctions and corporate structure\",\"subject\":{\"ticker\":\"NVDA\",\"domain\":\"nvidia.com\"},\"requiredEvidenceTypes\":[\"entity_identity\",\"entity_sanctions\",\"entity_corporate_structure\"]},\"payable\":false,\"automaticSpend\":false,\"description\":\"Example supported request: check reusable GLEIF/SEC/OFAC entity intelligence (free).\"},{\"action\":\"review_limitations\",\"method\":\"GET\",\"endpoint\":\"/api/v1/work/feed\",\"payable\":false,\"automaticSpend\":false,\"description\":\"Browse currently fresh publicly indexable Portable Work References (free, ETag cached).\"},{\"action\":\"review_limitations\",\"method\":\"GET\",\"endpoint\":\"/api/v1/capabilities\",\"payable\":false,\"automaticSpend\":false,\"description\":\"Inspect Tereno's seven supported canonical capabilities and required canonical subject identifiers.\"}],\"limitations\":[\"Natural-language objectives are resolved deterministically without speculative LLM planning.\",\"Supply requiredEvidenceTypes or a canonical subject (EVM 0x address, entity identifier, Polymarket/Kalshi proposition, or chain state objective).\"],\"unresolvedRequirements\":[\"Objective could not be deterministically resolved to any of Tereno's seven supported canonical capabilities.\"],\"nonAutonomousGuarantee\":{\"automaticSpend\":false,\"automaticTaskCreation\":false,\"automaticEscrow\":false},\"createdAt\":\"2026-12-29T06:13:31.644Z\"}",
+  "current_action": "⏳ OpenCode در حال اجراست؛ 0 دقیقه از آخرین خروجی گذشته…",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x8d43eb30466ff69b73d076f5fb589035169ff7d2c2cfed7f35bc4c1a743e69af",
@@ -13,52 +13,52 @@
   "display_title": "Test Tereno's Guarded Execution Rail on a hot Base token OR a top-volume Polymarket market (real receipt/audit prioritized).",
   "activity_log": [
     {
-      "time": "2026-12-29T06:13:00.489Z",
-      "message": "{\"endpoint\":\"/api/v1/polymarket/orders/quote\",\"method\":\"POST\",\"free\":true,\"description\":\"Quote against the live Polymarket order book: spread, depth, tick and size checks, builder fee. Never moves funds.\",\"requiredFields\":[\"tokenId (string)\",\"side (BUY|SELL)\",\"price\",\"size\"],\"guide\":\"/api/v1/polymarket\"}"
+      "time": "2026-12-29T06:14:13.976Z",
+      "message": "out = {"
     },
     {
-      "time": "2026-12-29T06:13:01.616Z",
-      "message": "$ curl -s \"https://www.tereno.xyz/api/v1/work/references/wrk%3Afingerprint%3Asha256%3A493fa038d984668e71a2e61ebcccd769e94e8dc498050474a1aa9dff9cb977cf?via=taskmarket\" | head -c 8000"
+      "time": "2026-12-29T06:14:13.976Z",
+      "message": "'swap_quote': swap,"
     },
     {
-      "time": "2026-12-29T06:13:01.616Z",
-      "message": "{\"schema\":\"https://tereno.xyz/schemas/portable-work-reference/v1\",\"schemaVersion\":\"1.0.0\",\"workId\":\"wrk:fingerprint:sha256:493fa038d984668e71a2e61ebcccd769e94e8dc498050474a1aa9dff9cb977cf\",\"canonicalSubject\":{\"kind\":\"evm_contract\",\"id\":\"0xe0cd4cacddcbf4f36e845407ce53e87717b6601d\",\"network\":\"eip155:8453\"},\"supportedObjectives\":[\"verify_contract_safety\",\"pre_action_security_check\"],\"evidenceCategories\":[\"contract_safety\"],\"publicSummary\":\"Durable reusable work half available at partial reuse prici"
+      "time": "2026-12-29T06:14:13.977Z",
+      "message": "'polymarket_order_quote': poly,"
     },
     {
-      "time": "2026-12-29T06:13:14.136Z",
+      "time": "2026-12-29T06:14:13.977Z",
+      "message": "'evidence_card': ev,"
+    },
+    {
+      "time": "2026-12-29T06:14:13.977Z",
+      "message": "'base_opportunity': opp,"
+    },
+    {
+      "time": "2026-12-29T06:14:13.977Z",
+      "message": "}"
+    },
+    {
+      "time": "2026-12-29T06:14:13.978Z",
+      "message": "pathlib.Path('/tmp/tereno_evidence_bundle.json').write_text(json.dumps(out, indent=2))"
+    },
+    {
+      "time": "2026-12-29T06:14:13.978Z",
+      "message": "print('ok')"
+    },
+    {
+      "time": "2026-12-29T06:14:13.978Z",
+      "message": "PY"
+    },
+    {
+      "time": "2026-12-29T06:14:13.978Z",
+      "message": "python3 /tmp/make_deliverable.py"
+    },
+    {
+      "time": "2026-12-29T06:14:13.979Z",
+      "message": "ok"
+    },
+    {
+      "time": "2026-12-29T06:14:14.136Z",
       "message": "⏳ OpenCode در حال اجراست؛ 0 دقیقه از آخرین خروجی گذشته…"
-    },
-    {
-      "time": "2026-12-29T06:13:15.827Z",
-      "message": "$ curl -s -X POST \"https://www.tereno.xyz/api/v1/execution/swap/quote?via=taskmarket\" -H \"Content-Type: application/json\" -d '{\"chainId\":8453,\"walletAddress\":\"0x1111111111111111111111111111111111111111\",\"tokenIn\":\"0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913\",\"tokenOut\":\"0xe0cd4cacddcbf4f36e845407ce53e87717b6601d\",\"amountIn\":\"1000000\",\"maxSlippageBps\":100,\"idempotencyKey\":\"taskmarket-0x8d43eb3-quote-001\"}' | tee /tmp/swap_quote.json | head -c 12000"
-    },
-    {
-      "time": "2026-12-29T06:13:15.828Z",
-      "message": "{\"status\":\"quoted\",\"capability\":\"swap.quote\",\"nextCapability\":\"swap.execute\",\"prepareEndpoint\":\"/api/v1/capabilities/swap.execute/invoke\",\"plan\":{\"planVersion\":1,\"executionId\":\"exec_540422dbdc0141ab9c64\",\"planHash\":\"sha256:b88ead77cb41d4fb2dd80a8c10e50755d0bf112a22503d10c80f0e5e988bea5d\",\"intentHash\":\"sha256:2bd15c72700b7d25190587020e88c5f1b0bef6e7029a839db187c3ba8cd9dad8\",\"operation\":\"swap.execute\",\"chainId\":8453,\"executionNetwork\":\"eip155:8453\",\"protocol\":\"uniswap_v3\",\"adapterId\":\"uniswap-dire"
-    },
-    {
-      "time": "2026-12-29T06:13:16.139Z",
-      "message": "$ curl -s -X POST \"https://www.tereno.xyz/api/v1/polymarket/orders/quote?via=taskmarket\" -H \"Content-Type: application/json\" -d '{\"tokenId\":\"1291454874125024564913411658636854434792972068510027777552181749936579562639\",\"side\":\"BUY\",\"price\":0.038,\"size\":10}' | tee /tmp/poly_quote.json | head -c 12000"
-    },
-    {
-      "time": "2026-12-29T06:13:16.139Z",
-      "message": "{\"ok\":true,\"quote\":{\"venue\":\"polymarket\",\"chainId\":137,\"network\":\"eip155:137\",\"tokenId\":\"1291454874125024564913411658636854434792972068510027777552181749936579562639\",\"side\":\"BUY\",\"price\":\"0.038\",\"size\":\"10.00\",\"notionalUsdc\":\"0.38\",\"orderable\":true,\"book\":{\"tokenId\":\"1291454874125024564913411658636854434792972068510027777552181749936579562639\",\"version\":\"v1\",\"bestBid\":\"0.036\",\"bestAsk\":\"0.037\",\"midpoint\":\"0.0365\",\"spreadBps\":274,\"bidDepthUsdc\":\"3646.29\",\"askDepthUsdc\":\"2421.84\",\"tickSize\":\"0.00"
-    },
-    {
-      "time": "2026-12-29T06:13:31.179Z",
-      "message": "$ curl -s \"https://www.tereno.xyz/api/v1/capabilities/contract.guard/invoke?address=0xe0cd4cacddcbf4f36e845407ce53e87717b6601d&via=taskmarket\" | head -c 4000"
-    },
-    {
-      "time": "2026-12-29T06:13:31.179Z",
-      "message": "{\"x402Version\":1,\"accepts\":[{\"scheme\":\"exact\",\"network\":\"base\",\"maxAmountRequired\":\"20000\",\"resource\":\"https://www.tereno.xyz/api/v1/capabilities/contract.guard/invoke?address=0xe0cd4cacddcbf4f36e845407ce53e87717b6601d&via=taskmarket\",\"description\":\"Check if a contract is safe before interacting or signing a transaction on Base. Detect honeypot blacklist restrictions, EIP-1967 proxy implementation changes, unverified code, or paused status with a bounded allow, review, or block verdict. Positive"
-    },
-    {
-      "time": "2026-12-29T06:13:31.667Z",
-      "message": "$ curl -s \"https://www.tereno.xyz/api/v1/work/discovery?subject=0xe0cd4cacddcbf4f36e845407ce53e87717b6601d&via=taskmarket\" | head -c 8000"
-    },
-    {
-      "time": "2026-12-29T06:13:31.668Z",
-      "message": "{\"proposalId\":\"wrk_prop_009aadb791e34480af19\",\"schemaVersion\":\"1.0.0\",\"resolutionState\":\"UNSUPPORTED\",\"canonicalObjective\":{\"id\":\"unsupported:2e1cfa82b035c26c\",\"summary\":\"Unsupported work request\",\"resolutionMethod\":\"unsupported\",\"subject\":{\"kind\":\"unknown\",\"id\":\"0xe0cd4cacddcbf4f36e845407ce53e87717b6601d\",\"network\":\"eip155:8453\"},\"requestedEvidenceTypes\":[]},\"availableEvidence\":[],\"missingEvidence\":[],\"executionPlan\":[],\"supportedCapabilities\":[],\"pricing\":{\"kind\":\"estimate\",\"reusePriceUsd\":0,\""
     }
   ],
   "pending_tasks": [
@@ -217,5 +217,5 @@
     "0xa739fae36bee18bd675c7007625309ae37f7d25394f1e5e90d5b94df81eaeb6b",
     "0x6eab6fe0316d7fae5011f20fb28983fb31de677e58063616a9d3e33520737ceb"
   ],
-  "updatedAt": "2026-12-29T06:13:31.668Z"
+  "updatedAt": "2026-12-29T06:14:14.136Z"
 }
