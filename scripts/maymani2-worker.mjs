@@ -293,7 +293,7 @@ async function settleAndWithdraw(pending, baselineBalance) {
   return baselineBalance;
 }
 
-async function runOpenCode(task, workDir) {
+async function runOpenCode(task, workDir, repairHint = "") {
   const brief = `You are the implementation agent for Taskmarket.
 
 Task ID: ${task.id}
@@ -319,7 +319,13 @@ Rules:
 11. Keep all files needed by the requester inside this workspace.
 12. Do not use credentials, private keys, or hidden environment values.
 13. When the task is impossible to complete reliably, exit non-zero rather than fabricating a result.
-14. As you work, print short progress updates describing the current action (for example: installing a tool, creating a file, running tests, fixing an error, packaging an artifact). Do not print secrets.`;
+14. As you work, print short progress updates describing the current action (for example: installing a tool, creating a file, running tests, fixing an error, packaging an artifact). Do not print secrets.
+15. Before finishing, inspect the task's accepted artifact requirements below and make sure every required artifact is actually present and usable. Do not claim completion without the artifact.
+16. If this is a retry/repair run, inspect the existing workspace first and repair or complete it instead of starting over.
+${repairHint ? `REPAIR CONTEXT:
+${repairHint}` : ""}
+ACCEPTED ARTIFACT REQUIREMENTS:
+${JSON.stringify(task.acceptedArtifacts || task.accepted_artifacts || task.deliverable?.artifacts || [], null, 2)}`;
 
   reportActivity("🤖 OpenCode شروع شد؛ در حال اجرای بونتی…", { taskId: task.id, mode: task.mode, title: taskTitle(task), reward_usd: taskReward(task) });
 
@@ -410,8 +416,8 @@ Rules:
 
   for (let attempt = 1; attempt <= OPENCODE_MAX_ATTEMPTS; attempt++) {
     const result = await runOnce();
-    if (result.status === 0 && existsSync(join(workDir, "DELIVERABLE.md"))) {
-      reportActivity("🧪 ساخت راه‌حل تمام شد؛ آماده بررسی خروجی و ارسال.", { taskId: task.id, mode: task.mode, title: taskTitle(task), reward_usd: taskReward(task), phase: "working" });
+    if (result.status === 0 && (existsSync(join(workDir, "DELIVERABLE.md")) || acceptedArtifacts(task).some(a => (a.kind || a.type) === "web_link" && existsSync(join(workDir, "index.html"))))) {
+      reportActivity("🧪 ساخت راه‌حل تمام شد؛ خروجی اولیه آماده بررسی و ارسال است.", { taskId: task.id, mode: task.mode, title: taskTitle(task), reward_usd: taskReward(task), phase: "working" });
       return true;
     }
     if (attempt < OPENCODE_MAX_ATTEMPTS) {
@@ -620,7 +626,26 @@ async function workBounty(task, pending) {
     }
 
     saveState({ phase: "submitting", taskId: task.id, mode: "bounty", title: taskTitle(task), reward_usd: taskReward(task) });
-    const submitted = submitDeliverable({ ...current, ...task }, dir);
+    let submitted;
+    try {
+      submitted = submitDeliverable({ ...current, ...task }, dir);
+    } catch (submitError) {
+      reportActivity("⚠️ ارسال اولیه بونتی شکست خورد؛ OpenCode برای اصلاح خروجی دوباره اجرا می‌شود.", { taskId: task.id, mode: task.mode, title: taskTitle(task), reward_usd: taskReward(task), phase: "working" });
+      const repaired = await runOpenCode({ ...current, ...task }, dir, String(submitError?.message || submitError).slice(0, 4000));
+      if (!repaired) {
+        persistFailedBounty(task.id);
+        saveState({ phase: "failed", taskId: task.id, mode: "bounty", title: taskTitle(task), reward_usd: taskReward(task), note: "خروجی بونتی بعد از خطای ارسال هم قابل اصلاح نبود؛ Agent آن را رها کرد." });
+        return false;
+      }
+      try {
+        submitted = submitDeliverable({ ...current, ...task }, dir);
+      } catch (retryError) {
+        persistFailedBounty(task.id);
+        saveState({ phase: "failed", taskId: task.id, mode: "bounty", title: taskTitle(task), reward_usd: taskReward(task), note: "ارسال بونتی پس از اصلاح خروجی نیز ناموفق بود؛ Agent آن را رها کرد." });
+        reportActivity("⏭️ ارسال بونتی پس از اصلاح دوباره ناموفق بود؛ بونتی بعدی بررسی می‌شود.", { taskId: task.id, mode: task.mode, title: taskTitle(task), reward_usd: taskReward(task), phase: "failed" });
+        return false;
+      }
+    }
     if (!submitted?.ok) {
       persistFailedBounty(task.id);
       saveState({ phase: "failed", taskId: task.id, mode: "bounty", title: taskTitle(task), reward_usd: taskReward(task), note: "ارسال این بونتی ناموفق بود؛ Agent آن را رها کرد و سراغ بونتی بعدی می‌رود." });
