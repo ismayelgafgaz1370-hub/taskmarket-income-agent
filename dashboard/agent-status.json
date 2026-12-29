@@ -1,64 +1,65 @@
 {
-  "taskId": "0x8d43eb30466ff69b73d076f5fb589035169ff7d2c2cfed7f35bc4c1a743e69af",
+  "phase": "waiting",
+  "taskId": "0xe0d2384e0129b9b1e8123bd606a6c87da0b1b4bb6c3990f252a06a03cf6973eb",
   "mode": "bounty",
-  "title": "Test Tereno's Guarded Execution Rail on a hot Base token OR a top-volume Polymarket market (real receipt/audit prioritized).",
-  "reward_usd": 0.01,
-  "phase": "working",
-  "current_action": "Counter({'VERIFIED': 18})",
-  "stage": "building",
-  "stage_fa": "در حال ساخت راه‌حل…",
-  "task_id": "0x8d43eb30466ff69b73d076f5fb589035169ff7d2c2cfed7f35bc4c1a743e69af",
-  "bounty_title": "Test Tereno's Guarded Execution Rail on a hot Base token OR a top-volume Polymarket market (real receipt/audit prioritized).",
-  "task_title": "Test Tereno's Guarded Execution Rail on a hot Base token OR a top-volume Polymarket market (real receipt/audit prioritized).",
-  "display_title": "Test Tereno's Guarded Execution Rail on a hot Base token OR a top-volume Polymarket market (real receipt/audit prioritized).",
+  "title": "qv4 replay probe 29306 #1",
+  "note": "در حال انتظار داوری/جایزه برای 1 تسک؛ هم‌زمان جستجوی تسک جدید ادامه دارد.",
+  "stage": "waiting",
+  "stage_fa": "waiting",
+  "task_id": "0xe0d2384e0129b9b1e8123bd606a6c87da0b1b4bb6c3990f252a06a03cf6973eb",
+  "bounty_title": "qv4 replay probe 29306 #1",
+  "task_title": "qv4 replay probe 29306 #1",
+  "display_title": "qv4 replay probe 29306 #1",
+  "reward_usd": null,
+  "current_action": null,
   "activity_log": [
     {
-      "time": "2026-12-29T06:21:33.233Z",
-      "message": "0xe0cd4cacddcbf4f36e845407ce53e87717b6601d Base contract.guard verified for 0xe0cd4cacdd... {'externalRewardUsd': None, 'terenoCostUsd': 0.02, 'coldComputeCostUsd': 0.03, 'reuseSavingsUsd': 0.01, 'estimatedNetMarginUsd': None} guarded_swap_quote"
+      "time": "2026-12-29T06:22:07.473Z",
+      "message": "d=json.load(open('tereno_evidence_bundle.json'))"
     },
     {
-      "time": "2026-12-29T06:21:33.233Z",
-      "message": "0xd2317b9b40c2d87dc131b8d9f9f9863c1a588ed9 Base contract.guard verified for 0xd2317b9b40... {'externalRewardUsd': None, 'terenoCostUsd': 0.02, 'coldComputeCostUsd': 0.03, 'reuseSavingsUsd': 0.01, 'estimatedNetMarginUsd': None} guarded_swap_quote"
+      "time": "2026-12-29T06:22:07.473Z",
+      "message": "print('bundle keys:', len(d), 'hot exec:', d['swapQuoteHot']['body']['plan']['executionId'])"
     },
     {
-      "time": "2026-12-29T06:21:33.233Z",
-      "message": "0x3c8b093915ece723d95cdc78a90d6be9fe5769bd Base contract.guard verified for 0x3c8b093915... {'externalRewardUsd': None, 'terenoCostUsd': 0.02, 'coldComputeCostUsd': 0.03, 'reuseSavingsUsd': 0.01, 'estimatedNetMarginUsd': None} guarded_swap_quote"
+      "time": "2026-12-29T06:22:07.485Z",
+      "message": "print('deliverable lines:', len(open('DELIVERABLE.md').read().splitlines()))"
     },
     {
-      "time": "2026-12-29T06:21:36.677Z",
-      "message": "$ curl -s --max-time 30 \"https://www.tereno.xyz/api/v1/quests?limit=100&via=taskmarket\" | python3 -c \""
-    },
-    {
-      "time": "2026-12-29T06:21:36.678Z",
-      "message": "import json,sys"
-    },
-    {
-      "time": "2026-12-29T06:21:36.678Z",
-      "message": "from collections import Counter"
-    },
-    {
-      "time": "2026-12-29T06:21:36.683Z",
-      "message": "d=json.load(sys.stdin)"
-    },
-    {
-      "time": "2026-12-29T06:21:36.699Z",
-      "message": "print(Counter(q['status'] for q in d['quests']))"
-    },
-    {
-      "time": "2026-12-29T06:21:36.699Z",
-      "message": "for q in d['quests']:"
-    },
-    {
-      "time": "2026-12-29T06:21:36.700Z",
-      "message": "if q['status']=='OPEN': print('OPEN',q['questId'],q['type'],q['target'])"
-    },
-    {
-      "time": "2026-12-29T06:21:36.700Z",
+      "time": "2026-12-29T06:22:07.485Z",
       "message": "\""
     },
     {
-      "time": "2026-12-29T06:21:36.700Z",
-      "message": "Counter({'VERIFIED': 18})"
+      "time": "2026-12-29T06:22:07.485Z",
+      "message": "bundle keys: 20 hot exec: exec_c1625a0a51994346bc95"
+    },
+    {
+      "time": "2026-12-29T06:22:07.486Z",
+      "message": "deliverable lines: 49"
+    },
+    {
+      "time": "2026-12-29T06:22:10.644Z",
+      "message": "⏳ OpenCode در حال اجراست؛ 0 دقیقه از آخرین خروجی گذشته…"
+    },
+    {
+      "time": "2026-12-29T06:22:11.205Z",
+      "message": "Completed Track A+B with live Tereno guarded-swap and Polymarket order/oracle evidence; summary in `DELIVERABLE.md`, raw responses in `tereno_evidence_bundle.json`."
+    },
+    {
+      "time": "2026-12-29T06:22:11.205Z",
+      "message": "Track A: hot Base token `0xE0Cd4cAcDdcBF4f36e845407CE53E87717b6601d` (ICNT), `executionId=exec_c1625a0a51994346bc95`, firewall `review`, $0.015 shared-work reuse."
+    },
+    {
+      "time": "2026-12-29T06:22:11.205Z",
+      "message": "Track B: Cuba invasion market `1107878` (`will-the-us-invade-cuba-in-2026`), orderable YES quote with `WIDE_SPREAD: 541 bps` and 10 unmet UMA-oracle bounties; paid x402 invocation was unreachable with zero USDC/no credentials."
+    },
+    {
+      "time": "2026-12-29T06:22:11.304Z",
+      "message": "❌ OpenCode پس از تمام تلاش‌های مجاز خروجی قابل ارسال نساخت؛ این بونتی رد می‌شود."
+    },
+    {
+      "time": "2026-12-29T06:22:11.305Z",
+      "message": "⏭️ این بونتی قابل تکمیل نبود؛ از صف مایمانی ۲ خارج شد و بونتی بعدی بررسی می‌شود."
     }
   ],
   "pending_tasks": [
@@ -194,6 +195,13 @@
       "title": null,
       "reward_usd": 0,
       "status": "failed_permanently"
+    },
+    {
+      "task_id": "0x8d43eb30466ff69b73d076f5fb589035169ff7d2c2cfed7f35bc4c1a743e69af",
+      "mode": "bounty",
+      "title": null,
+      "reward_usd": 0,
+      "status": "failed_permanently"
     }
   ],
   "pending_count": 1,
@@ -215,7 +223,8 @@
     "0x2d138b7686847fd515a218f305756c8ce05844828ea2eae3ab049e2e66ff590e",
     "0xce331fa2a0f8af3f80b922bb8442fc048819bba26bb02ff846ce12b184c5ef3f",
     "0xa739fae36bee18bd675c7007625309ae37f7d25394f1e5e90d5b94df81eaeb6b",
-    "0x6eab6fe0316d7fae5011f20fb28983fb31de677e58063616a9d3e33520737ceb"
+    "0x6eab6fe0316d7fae5011f20fb28983fb31de677e58063616a9d3e33520737ceb",
+    "0x8d43eb30466ff69b73d076f5fb589035169ff7d2c2cfed7f35bc4c1a743e69af"
   ],
-  "updatedAt": "2026-12-29T06:21:36.700Z"
+  "updatedAt": "2026-12-29T06:22:14.897Z"
 }
