@@ -4,7 +4,7 @@
   "title": "Test Tereno's Guarded Execution Rail on a hot Base token OR a top-volume Polymarket market (real receipt/audit prioritized).",
   "reward_usd": 0.01,
   "phase": "working",
-  "current_action": "⏳ OpenCode در حال اجراست؛ 0 دقیقه از آخرین خروجی گذشته…",
+  "current_action": "{\"error\":\"invalid_wallet_address\",\"message\":\"walletAddress must be a valid EVM address\",\"paymentSettled\":false}",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x8d43eb30466ff69b73d076f5fb589035169ff7d2c2cfed7f35bc4c1a743e69af",
@@ -13,52 +13,52 @@
   "display_title": "Test Tereno's Guarded Execution Rail on a hot Base token OR a top-volume Polymarket market (real receipt/audit prioritized).",
   "activity_log": [
     {
-      "time": "2026-12-29T06:14:13.976Z",
-      "message": "out = {"
+      "time": "2026-12-29T06:15:34.402Z",
+      "message": "date: Tue, 29 Dec 2026 06:15:34 GMT"
     },
     {
-      "time": "2026-12-29T06:14:13.976Z",
-      "message": "'swap_quote': swap,"
+      "time": "2026-12-29T06:15:34.402Z",
+      "message": "permissions-policy: camera=(), microphone=(), geolocation=(), payment=()"
     },
     {
-      "time": "2026-12-29T06:14:13.977Z",
-      "message": "'polymarket_order_quote': poly,"
+      "time": "2026-12-29T06:15:34.403Z",
+      "message": "referrer-policy: strict-origin-when-cross-origin"
     },
     {
-      "time": "2026-12-29T06:14:13.977Z",
-      "message": "'evidence_card': ev,"
+      "time": "2026-12-29T06:15:34.403Z",
+      "message": "server: Vercel"
     },
     {
-      "time": "2026-12-29T06:14:13.977Z",
-      "message": "'base_opportunity': opp,"
+      "time": "2026-12-29T06:15:34.403Z",
+      "message": "strict-transport-security: max-age=63072000"
     },
     {
-      "time": "2026-12-29T06:14:13.977Z",
-      "message": "}"
+      "time": "2026-12-29T06:15:34.403Z",
+      "message": "x-content-type-options: nosniff"
     },
     {
-      "time": "2026-12-29T06:14:13.978Z",
-      "message": "pathlib.Path('/tmp/tereno_evidence_bundle.json').write_text(json.dumps(out, indent=2))"
+      "time": "2026-12-29T06:15:34.404Z",
+      "message": "x-frame-options: DENY"
     },
     {
-      "time": "2026-12-29T06:14:13.978Z",
-      "message": "print('ok')"
+      "time": "2026-12-29T06:15:34.404Z",
+      "message": "x-matched-path: /api/v1/capabilities/swap.execute/invoke"
     },
     {
-      "time": "2026-12-29T06:14:13.978Z",
-      "message": "PY"
+      "time": "2026-12-29T06:15:34.405Z",
+      "message": "x-tereno-error-code: invalid_wallet_address"
     },
     {
-      "time": "2026-12-29T06:14:13.978Z",
-      "message": "python3 /tmp/make_deliverable.py"
+      "time": "2026-12-29T06:15:34.405Z",
+      "message": "x-vercel-cache: MISS"
     },
     {
-      "time": "2026-12-29T06:14:13.979Z",
-      "message": "ok"
+      "time": "2026-12-29T06:15:34.405Z",
+      "message": "x-vercel-id: iad1::iad1::qzclf-1798524934350-59ea4b033585"
     },
     {
-      "time": "2026-12-29T06:14:14.136Z",
-      "message": "⏳ OpenCode در حال اجراست؛ 0 دقیقه از آخرین خروجی گذشته…"
+      "time": "2026-12-29T06:15:34.406Z",
+      "message": "{\"error\":\"invalid_wallet_address\",\"message\":\"walletAddress must be a valid EVM address\",\"paymentSettled\":false}"
     }
   ],
   "pending_tasks": [
@@ -217,5 +217,5 @@
     "0xa739fae36bee18bd675c7007625309ae37f7d25394f1e5e90d5b94df81eaeb6b",
     "0x6eab6fe0316d7fae5011f20fb28983fb31de677e58063616a9d3e33520737ceb"
   ],
-  "updatedAt": "2026-12-29T06:14:14.136Z"
+  "updatedAt": "2026-12-29T06:15:34.406Z"
 }
