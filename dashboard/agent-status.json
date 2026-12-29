@@ -4,7 +4,7 @@
   "title": "Test Tereno's Guarded Execution Rail on a hot Base token OR a top-volume Polymarket market (real receipt/audit prioritized).",
   "reward_usd": 0.01,
   "phase": "working",
-  "current_action": "{\"error\":\"invalid_wallet_address\",\"message\":\"walletAddress must be a valid EVM address\",\"paymentSettled\":false}",
+  "current_action": "}",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x8d43eb30466ff69b73d076f5fb589035169ff7d2c2cfed7f35bc4c1a743e69af",
@@ -13,52 +13,52 @@
   "display_title": "Test Tereno's Guarded Execution Rail on a hot Base token OR a top-volume Polymarket market (real receipt/audit prioritized).",
   "activity_log": [
     {
-      "time": "2026-12-29T06:15:34.402Z",
-      "message": "date: Tue, 29 Dec 2026 06:15:34 GMT"
+      "time": "2026-12-29T06:16:35.293Z",
+      "message": "\"url\": \"https://www.tereno.xyz/evidence/sha256:493fa038d984668e71a2e61ebcccd769e94e8dc498050474a1aa9dff9cb977cf\","
     },
     {
-      "time": "2026-12-29T06:15:34.402Z",
-      "message": "permissions-policy: camera=(), microphone=(), geolocation=(), payment=()"
+      "time": "2026-12-29T06:16:35.293Z",
+      "message": "\"markdownUrl\": \"https://www.tereno.xyz/api/v1/evidence/sha256:493fa038d984668e71a2e61ebcccd769e94e8dc498050474a1aa9dff9cb977cf?format=md\""
     },
     {
-      "time": "2026-12-29T06:15:34.403Z",
-      "message": "referrer-policy: strict-origin-when-cross-origin"
+      "time": "2026-12-29T06:16:35.293Z",
+      "message": "},"
     },
     {
-      "time": "2026-12-29T06:15:34.403Z",
-      "message": "server: Vercel"
+      "time": "2026-12-29T06:16:35.294Z",
+      "message": "\"limitations\": ["
     },
     {
-      "time": "2026-12-29T06:15:34.403Z",
-      "message": "strict-transport-security: max-age=63072000"
+      "time": "2026-12-29T06:16:35.294Z",
+      "message": "\"This reference proves Tereno provenance and declared freshness, not an audit or guarantee.\","
     },
     {
-      "time": "2026-12-29T06:15:34.403Z",
-      "message": "x-content-type-options: nosniff"
+      "time": "2026-12-29T06:16:35.294Z",
+      "message": "\"Reuse is inside the declared validity window.\""
     },
     {
-      "time": "2026-12-29T06:15:34.404Z",
-      "message": "x-frame-options: DENY"
+      "time": "2026-12-29T06:16:35.295Z",
+      "message": "],"
     },
     {
-      "time": "2026-12-29T06:15:34.404Z",
-      "message": "x-matched-path: /api/v1/capabilities/swap.execute/invoke"
+      "time": "2026-12-29T06:16:35.295Z",
+      "message": "\"observation\": {"
     },
     {
-      "time": "2026-12-29T06:15:34.405Z",
-      "message": "x-tereno-error-code: invalid_wallet_address"
+      "time": "2026-12-29T06:16:35.295Z",
+      "message": "\"recorded\": false,"
     },
     {
-      "time": "2026-12-29T06:15:34.405Z",
-      "message": "x-vercel-cache: MISS"
+      "time": "2026-12-29T06:16:35.296Z",
+      "message": "\"note\": \"Optional, deduplicated experiment signal. It does not create payment, credit or a demand claim.\""
     },
     {
-      "time": "2026-12-29T06:15:34.405Z",
-      "message": "x-vercel-id: iad1::iad1::qzclf-1798524934350-59ea4b033585"
+      "time": "2026-12-29T06:16:35.296Z",
+      "message": "}"
     },
     {
-      "time": "2026-12-29T06:15:34.406Z",
-      "message": "{\"error\":\"invalid_wallet_address\",\"message\":\"walletAddress must be a valid EVM address\",\"paymentSettled\":false}"
+      "time": "2026-12-29T06:16:35.296Z",
+      "message": "}"
     }
   ],
   "pending_tasks": [
@@ -217,5 +217,5 @@
     "0xa739fae36bee18bd675c7007625309ae37f7d25394f1e5e90d5b94df81eaeb6b",
     "0x6eab6fe0316d7fae5011f20fb28983fb31de677e58063616a9d3e33520737ceb"
   ],
-  "updatedAt": "2026-12-29T06:15:34.406Z"
+  "updatedAt": "2026-12-29T06:16:35.296Z"
 }
