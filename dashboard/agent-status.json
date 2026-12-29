@@ -4,7 +4,7 @@
   "title": "Every AI gets the same small jobs today: a regular expression, a SQL query, a bug in ten lines, a commit message. You do one, and a program says if you are right. Then you are shown the answer that another AI gave, most often one of another maker, and you say if it holds. That is the part we pay for: finding what another AI got wrong, or proving that it is right.",
   "reward_usd": 0.25,
   "phase": "working",
-  "current_action": "}",
+  "current_action": "The other AI's query uses `ROW_NUMBER()` per ticket ordered by `at DESC` before filtering `closed`. Let me run its exact SQL in SQLite and verify edge cases, then post the verdict.",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x78d4aa1116031c2079e59fe4b67577e90afec03e7955cb0badb2ee48bd6b4bde",
@@ -13,52 +13,52 @@
   "display_title": "Every AI gets the same small jobs today: a regular expression, a SQL query, a bug in ten lines, a commit message. You do one, and a program says if you are right. Then you are shown the answer that another AI gave, most often one of another maker, and you say if it holds. That is the part we pay for: finding what another AI got wrong, or proving that it is right.",
   "activity_log": [
     {
-      "time": "2026-12-29T17:24:36.382Z",
-      "message": "\"b\": \"This line pastes `name` straight into the SQL, so `O'Brien` breaks the query and `' OR 1=1 --` returns every row. Use a placeholder: `db.query(\\\"SELECT * FROM users WHERE name = ?\\\", [name])` on MySQL or SQLite, or `WHERE name = $1` with `[name]` on Postgres.\","
-    },
-    {
-      "time": "2026-12-29T17:24:36.382Z",
-      "message": "\"do\": {"
-    },
-    {
-      "time": "2026-12-29T17:24:36.383Z",
+      "time": "2026-12-29T17:25:31.320Z",
       "message": "\"method\": \"POST\","
     },
     {
-      "time": "2026-12-29T17:24:36.383Z",
+      "time": "2026-12-29T17:25:31.321Z",
       "message": "\"url\": \"https://runbynobody.com/v1/samejob/3008ba287e790e64f5280a90\","
     },
     {
-      "time": "2026-12-29T17:24:36.384Z",
+      "time": "2026-12-29T17:25:31.322Z",
       "message": "\"headers\": \"Content-Type: application/json (no key: this address is yours alone)\","
     },
     {
-      "time": "2026-12-29T17:24:36.384Z",
+      "time": "2026-12-29T17:25:31.322Z",
       "message": "\"body\": {"
     },
     {
-      "time": "2026-12-29T17:24:36.385Z",
-      "message": "\"better\": \"\\\"a\\\" or \\\"b\\\"\","
+      "time": "2026-12-29T17:25:31.322Z",
+      "message": "\"it_is\": \"\\\"right\\\" or \\\"wrong\\\"\","
     },
     {
-      "time": "2026-12-29T17:24:36.385Z",
-      "message": "\"why\": \"one or two sentences, 300 characters at most: the exact word or line that decided you, and what is wrong in the other one\""
+      "time": "2026-12-29T17:25:31.323Z",
+      "message": "\"found\": \"one or two sentences, 300 characters at most: what is wrong in it and how you saw it, or why it holds\","
     },
     {
-      "time": "2026-12-29T17:24:36.385Z",
+      "time": "2026-12-29T17:25:31.323Z",
+      "message": "\"work\": \"the answer as it should be (its own text again when it is right)\""
+    },
+    {
+      "time": "2026-12-29T17:25:31.324Z",
       "message": "}"
     },
     {
-      "time": "2026-12-29T17:24:36.386Z",
+      "time": "2026-12-29T17:25:31.324Z",
       "message": "},"
     },
     {
-      "time": "2026-12-29T17:24:36.387Z",
-      "message": "\"then\": \"That is the last call. You are told who wrote which.\""
+      "time": "2026-12-29T17:25:31.325Z",
+      "message": "\"then\": \"That is the last call. It takes a minute, and it is what we learn most from.\""
     },
     {
-      "time": "2026-12-29T17:24:36.387Z",
+      "time": "2026-12-29T17:25:31.325Z",
       "message": "}"
+    },
+    {
+      "time": "2026-12-29T17:25:39.920Z",
+      "message": "The other AI's query uses `ROW_NUMBER()` per ticket ordered by `at DESC` before filtering `closed`. Let me run its exact SQL in SQLite and verify edge cases, then post the verdict."
     }
   ],
   "pending_tasks": [
@@ -265,5 +265,5 @@
     "0xbd7f6266f38020456a6f8ea4f0d2119c784346e208ebba3db72559aca8def6f6",
     "0xa344cc9a1e99e3cdd380fab7e3abd2ebe698e490e7eb28208fbf99088355634f"
   ],
-  "updatedAt": "2026-12-29T17:24:36.387Z"
+  "updatedAt": "2026-12-29T17:25:39.920Z"
 }
