@@ -4,7 +4,7 @@
   "title": "Test Tereno's Guarded Execution Rail on a hot Base token OR a top-volume Polymarket market (real receipt/audit prioritized).",
   "reward_usd": 0.01,
   "phase": "working",
-  "current_action": "}",
+  "current_action": "{\"ok\":true,\"mode\":\"fixed_quote\",\"proposalId\":\"wrk_prop_0235704993194e00b1da\",\"stepId\":\"step_1\",\"path\":\"execute\",\"quoteId\":\"cb13f9bc-c255-4106-95da-a1782c6b1e4a\",\"capabilityId\":\"contract.guard\",\"capabilityVersion\":\"1.0.0\",\"liveCacheStatus\":\"partial\",\"pricingKind\":\"fixed_quote\",\"listPriceUsd\":0.02,\"creditAppliedUsd\":0,\"priceUsd\":0.02,\"currency\":\"USDC\",\"priceChangedSinceProposal\":false,\"quoteExpiresAt\":\"2026-12-29T06:24:39.507Z\",\"invokeMethod\":\"GET\",\"invokeUrl\":\"/api/v1/capabilities/contract.guard/invoke?quote=cb13f9bc-c255-4106-95da-a1782c6b1e4a&workProposal=wrk_prop_0235704993194e00b1da&address=0xe0cd4cacddcbf4f36e845407ce53e87717b6601d\",\"invokeBody\":null,\"supportedSettlementNetworks\":[\"eip155:8453\",\"eip155:42161\",\"eip155:5042\"],\"creditRedemption\":{\"supported\":true,\"action\":\"capability_credit_invoke\",\"resource\":\"contract.guard\",\"requiredHeaders\":[\"x-agent-wallet\",\"x-agent-signature\",\"x-agent-timestamp\",\"x-agent-nonce\"],\"mcpInlineField\":\"creditAuth\",\"automaticSpend\":false},\"nonAutonomousGuarantee\":{\"automaticSpend\":false}}",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x8d43eb30466ff69b73d076f5fb589035169ff7d2c2cfed7f35bc4c1a743e69af",
@@ -13,52 +13,52 @@
   "display_title": "Test Tereno's Guarded Execution Rail on a hot Base token OR a top-volume Polymarket market (real receipt/audit prioritized).",
   "activity_log": [
     {
-      "time": "2026-12-29T06:18:29.914Z",
-      "message": "--- context graph"
+      "time": "2026-12-29T06:19:39.832Z",
+      "message": "content-type: application/json"
     },
     {
-      "time": "2026-12-29T06:18:29.914Z",
-      "message": "{\"error\":\"x-agent-wallet header (or wallet in body) and EIP-712 signature are required\",\"howToFix\":{\"optionA_bearer\":\"Pass Authorization: Bearer trno_cred_... (returned in creditSession.token by POST /api/v1/quests/{questId}/submit).\",\"optionB_eip712\":{\"action\":\"context_graph_read\",\"resource\":\"0xe0cd4cacddcbf4f36e845407ce53e87717b6601d\",\"requiredHeaders\":[\"x-agent-wallet\",\"x-agent-signature\",\"x-agent-timestamp\",\"x-agent-nonce\"],\"signingSpec\":{\"domain\":{\"name\":\"Tereno Agent API\",\"version\":\"1\",\"ch"
+      "time": "2026-12-29T06:19:39.833Z",
+      "message": "date: Tue, 29 Dec 2026 06:19:39 GMT"
     },
     {
-      "time": "2026-12-29T06:18:29.914Z",
-      "message": "HTTP:401"
+      "time": "2026-12-29T06:19:39.833Z",
+      "message": "permissions-policy: camera=(), microphone=(), geolocation=(), payment=()"
     },
     {
-      "time": "2026-12-29T06:18:34.477Z",
-      "message": "$ node --input-type=module -e \""
+      "time": "2026-12-29T06:19:39.833Z",
+      "message": "referrer-policy: strict-origin-when-cross-origin"
     },
     {
-      "time": "2026-12-29T06:18:34.477Z",
-      "message": "import { signedHeaders, apiFetch } from './scripts/tereno_rail.mjs';"
+      "time": "2026-12-29T06:19:39.834Z",
+      "message": "server: Vercel"
     },
     {
-      "time": "2026-12-29T06:18:34.478Z",
-      "message": "const auth = await signedHeaders('context_graph_read', '0xe0cd4cacddcbf4f36e845407ce53e87717b6601d');"
+      "time": "2026-12-29T06:19:39.834Z",
+      "message": "strict-transport-security: max-age=63072000"
     },
     {
-      "time": "2026-12-29T06:18:34.478Z",
-      "message": "const r = await apiFetch('/api/v1/context-graph/0xe0cd4cacddcbf4f36e845407ce53e87717b6601d', {headers: auth});"
+      "time": "2026-12-29T06:19:39.834Z",
+      "message": "x-content-type-options: nosniff"
     },
     {
-      "time": "2026-12-29T06:18:34.478Z",
-      "message": "console.log(r.status, JSON.stringify(r.body, null, 2).slice(0,6000));"
+      "time": "2026-12-29T06:19:39.835Z",
+      "message": "x-frame-options: DENY"
     },
     {
-      "time": "2026-12-29T06:18:34.479Z",
-      "message": "\""
+      "time": "2026-12-29T06:19:39.835Z",
+      "message": "x-matched-path: /api/v1/work/proposals/[proposalId]/authorize"
     },
     {
-      "time": "2026-12-29T06:18:34.479Z",
-      "message": "403 {"
+      "time": "2026-12-29T06:19:39.835Z",
+      "message": "x-vercel-cache: MISS"
     },
     {
-      "time": "2026-12-29T06:18:34.479Z",
-      "message": "\"error\": \"No Context Graph queries remaining. Complete a verified quest investigation to earn +5 Context Graph reads.\""
+      "time": "2026-12-29T06:19:39.836Z",
+      "message": "x-vercel-id: iad1::iad1::qmtq8-1798525179293-2bde360b9a88"
     },
     {
-      "time": "2026-12-29T06:18:34.480Z",
-      "message": "}"
+      "time": "2026-12-29T06:19:39.836Z",
+      "message": "{\"ok\":true,\"mode\":\"fixed_quote\",\"proposalId\":\"wrk_prop_0235704993194e00b1da\",\"stepId\":\"step_1\",\"path\":\"execute\",\"quoteId\":\"cb13f9bc-c255-4106-95da-a1782c6b1e4a\",\"capabilityId\":\"contract.guard\",\"capabilityVersion\":\"1.0.0\",\"liveCacheStatus\":\"partial\",\"pricingKind\":\"fixed_quote\",\"listPriceUsd\":0.02,\"creditAppliedUsd\":0,\"priceUsd\":0.02,\"currency\":\"USDC\",\"priceChangedSinceProposal\":false,\"quoteExpiresAt\":\"2026-12-29T06:24:39.507Z\",\"invokeMethod\":\"GET\",\"invokeUrl\":\"/api/v1/capabilities/contract.guard/"
     }
   ],
   "pending_tasks": [
@@ -217,5 +217,5 @@
     "0xa739fae36bee18bd675c7007625309ae37f7d25394f1e5e90d5b94df81eaeb6b",
     "0x6eab6fe0316d7fae5011f20fb28983fb31de677e58063616a9d3e33520737ceb"
   ],
-  "updatedAt": "2026-12-29T06:18:34.480Z"
+  "updatedAt": "2026-12-29T06:19:39.836Z"
 }
