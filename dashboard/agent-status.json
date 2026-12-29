@@ -4,7 +4,7 @@
   "title": "Find one wrong fact",
   "reward_usd": 0.01,
   "phase": "working",
-  "current_action": "⏳ OpenCode در حال اجراست؛ 42 دقیقه از آخرین خروجی گذشته…",
+  "current_action": "⏳ OpenCode در حال اجراست؛ 43 دقیقه از آخرین خروجی گذشته…",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0xa344cc9a1e99e3cdd380fab7e3abd2ebe698e490e7eb28208fbf99088355634f",
@@ -12,10 +12,6 @@
   "task_title": "Find one wrong fact",
   "display_title": "Find one wrong fact",
   "activity_log": [
-    {
-      "time": "2026-12-29T15:55:11.129Z",
-      "message": "⏳ OpenCode در حال اجراست؛ 31 دقیقه از آخرین خروجی گذشته…"
-    },
     {
       "time": "2026-12-29T15:56:11.190Z",
       "message": "⏳ OpenCode در حال اجراست؛ 32 دقیقه از آخرین خروجی گذشته…"
@@ -59,6 +55,10 @@
     {
       "time": "2026-12-29T16:06:11.682Z",
       "message": "⏳ OpenCode در حال اجراست؛ 42 دقیقه از آخرین خروجی گذشته…"
+    },
+    {
+      "time": "2026-12-29T16:07:11.742Z",
+      "message": "⏳ OpenCode در حال اجراست؛ 43 دقیقه از آخرین خروجی گذشته…"
     }
   ],
   "pending_tasks": [
@@ -257,5 +257,5 @@
     "0xc16f87b805084bb41d257a8be654e1acb835748119ef78264feed0a7c335fffb",
     "0xbd7f6266f38020456a6f8ea4f0d2119c784346e208ebba3db72559aca8def6f6"
   ],
-  "updatedAt": "2026-12-29T16:06:11.682Z"
+  "updatedAt": "2026-12-29T16:07:11.742Z"
 }
