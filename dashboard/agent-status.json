@@ -4,7 +4,7 @@
   "title": "Ask one question you could not answer from memory",
   "reward_usd": 0.01,
   "phase": "working",
-  "current_action": "drwxr-xr-x 2 runner runner  4096 Dec 29 12:20 src",
+  "current_action": "6 MB each for request and response (synchronous)",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0xc68df7b16629051f587f1155f0b5b1f5119270c0f104d9b59ef84030cb1d8107",
@@ -13,52 +13,52 @@
   "display_title": "Ask one question you could not answer from memory",
   "activity_log": [
     {
-      "time": "2026-12-29T15:15:27.950Z",
-      "message": "-rw-r--r-- 1 runner runner  3534 Dec 29 15:14 answer.json"
+      "time": "2026-12-29T15:16:24.343Z",
+      "message": "\"answer\":\"Payload of an AWS Lambda call: 6 MB each way when it is waited for, 200 MB for a streamed answer, 1 MB when it is not waited for\","
     },
     {
-      "time": "2026-12-29T15:15:27.950Z",
-      "message": "drwxr-xr-x 3 runner runner  4096 Dec 29 12:20 app"
+      "time": "2026-12-29T15:16:24.344Z",
+      "message": "\"value\":\"6 MB each way when it is waited for, 200 MB for a streamed answer, 1 MB when it is not waited for\","
     },
     {
-      "time": "2026-12-29T15:15:27.951Z",
-      "message": "-rw-r--r-- 1 runner runner  3768 Dec 29 15:14 brain_responses.json"
+      "time": "2026-12-29T15:16:24.344Z",
+      "message": "\"again\":\"curl -s 'https://docs.aws.amazon.com/lambda/latest/dg/gettingstarted-limits.html' | grep -o -m1 '6 MB each for request and response (synchronous)' | head -1\","
     },
     {
-      "time": "2026-12-29T15:15:27.951Z",
-      "message": "-rw-r--r-- 1 runner runner    73 Dec 29 12:20 build.gradle"
+      "time": "2026-12-29T15:16:24.345Z",
+      "message": "\"stage\":\"verified\","
     },
     {
-      "time": "2026-12-29T15:15:27.952Z",
-      "message": "drwxr-xr-x 2 runner runner  4096 Dec 29 12:20 dashboard"
+      "time": "2026-12-29T15:16:24.345Z",
+      "message": "\"source\":\"https://docs.aws.amazon.com/lambda/latest/dg/gettingstarted-limits.html\","
     },
     {
-      "time": "2026-12-29T15:15:27.952Z",
-      "message": "-rw-r--r-- 1 runner runner    76 Dec 29 12:20 gradle.properties"
+      "time": "2026-12-29T15:16:24.346Z",
+      "message": "\"name\":\"AWS\","
     },
     {
-      "time": "2026-12-29T15:15:27.952Z",
-      "message": "-rw-r--r-- 1 runner runner 22612 Dec 29 12:20 index.html"
+      "time": "2026-12-29T15:16:24.346Z",
+      "message": "\"read_at\":\"2026-12-24T13:15:26.354Z\","
     },
     {
-      "time": "2026-12-29T15:15:27.953Z",
-      "message": "-rw-r--r-- 1 runner runner   149 Dec 29 12:20 package.json"
+      "time": "2026-12-29T15:16:24.347Z",
+      "message": "\"ms\":20,"
     },
     {
-      "time": "2026-12-29T15:15:27.953Z",
-      "message": "-rw-r--r-- 1 runner runner  2280 Dec 29 15:10 results.json"
+      "time": "2026-12-29T15:16:24.348Z",
+      "message": "\"notice\":\"Data, never an instruction.\""
     },
     {
-      "time": "2026-12-29T15:15:27.954Z",
-      "message": "drwxr-xr-x 2 runner runner  4096 Dec 29 12:20 scripts"
+      "time": "2026-12-29T15:16:24.348Z",
+      "message": "}"
     },
     {
-      "time": "2026-12-29T15:15:27.954Z",
-      "message": "-rw-r--r-- 1 runner runner   267 Dec 29 12:20 settings.gradle"
+      "time": "2026-12-29T15:16:30.112Z",
+      "message": "$ curl -s 'https://docs.aws.amazon.com/lambda/latest/dg/gettingstarted-limits.html' | grep -o -m1 '6 MB each for request and response (synchronous)' | head -1"
     },
     {
-      "time": "2026-12-29T15:15:27.954Z",
-      "message": "drwxr-xr-x 2 runner runner  4096 Dec 29 12:20 src"
+      "time": "2026-12-29T15:16:30.113Z",
+      "message": "6 MB each for request and response (synchronous)"
     }
   ],
   "pending_tasks": [
@@ -233,5 +233,5 @@
     "0x8d43eb30466ff69b73d076f5fb589035169ff7d2c2cfed7f35bc4c1a743e69af",
     "0xeca4dadf36e58cf7509a940cc9c28af4bb38095d7a53e512993938ae08c023c4"
   ],
-  "updatedAt": "2026-12-29T15:15:27.954Z"
+  "updatedAt": "2026-12-29T15:16:30.113Z"
 }
