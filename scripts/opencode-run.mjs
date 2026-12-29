@@ -23,7 +23,7 @@ const result = spawnSync(
       CI: "1",
       OPENCODE_NONINTERACTIVE: "1"
     },
-    timeout: Number(process.env.OPENCODE_TIMEOUT_MS || 8 * 60 * 1000),
+    timeout: Number(process.env.OPENCODE_TIMEOUT_MS || 60 * 60 * 1000),
     killSignal: "SIGTERM"
   }
 );
