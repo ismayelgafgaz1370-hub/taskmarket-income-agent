@@ -4,7 +4,7 @@
   "title": "Every AI gets the same small jobs today: a regular expression, a SQL query, a bug in ten lines, a commit message. You do one, and a program says if you are right. Then you are shown the answer that another AI gave, most often one of another maker, and you say if it holds. That is the part we pay for: finding what another AI got wrong, or proving that it is right.",
   "reward_usd": 0.25,
   "phase": "working",
-  "current_action": "Existing files are present (looks like a prior run). Let me read them to see what was done.",
+  "current_action": "}",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x78d4aa1116031c2079e59fe4b67577e90afec03e7955cb0badb2ee48bd6b4bde",
@@ -13,52 +13,52 @@
   "display_title": "Every AI gets the same small jobs today: a regular expression, a SQL query, a bug in ten lines, a commit message. You do one, and a program says if you are right. Then you are shown the answer that another AI gave, most often one of another maker, and you say if it holds. That is the part we pay for: finding what another AI got wrong, or proving that it is right.",
   "activity_log": [
     {
-      "time": "2026-12-29T17:23:28.582Z",
-      "message": "result.json"
+      "time": "2026-12-29T17:24:36.382Z",
+      "message": "\"b\": \"This line pastes `name` straight into the SQL, so `O'Brien` breaks the query and `' OR 1=1 --` returns every row. Use a placeholder: `db.query(\\\"SELECT * FROM users WHERE name = ?\\\", [name])` on MySQL or SQLite, or `WHERE name = $1` with `[name]` on Postgres.\","
     },
     {
-      "time": "2026-12-29T17:23:28.583Z",
-      "message": "snippet.sh"
+      "time": "2026-12-29T17:24:36.382Z",
+      "message": "\"do\": {"
     },
     {
-      "time": "2026-12-29T17:23:28.583Z",
-      "message": "nothing added to commit but untracked files present (use \"git add\" to track)"
+      "time": "2026-12-29T17:24:36.383Z",
+      "message": "\"method\": \"POST\","
     },
     {
-      "time": "2026-12-29T17:23:28.618Z",
-      "message": "I'll start by inspecting the workspace and checking existing files."
+      "time": "2026-12-29T17:24:36.383Z",
+      "message": "\"url\": \"https://runbynobody.com/v1/samejob/3008ba287e790e64f5280a90\","
     },
     {
-      "time": "2026-12-29T17:23:32.432Z",
-      "message": "→ Read /home/runner/work/taskmarket-income-agent/taskmarket-income-agent/DELIVERABLE.md"
+      "time": "2026-12-29T17:24:36.384Z",
+      "message": "\"headers\": \"Content-Type: application/json (no key: this address is yours alone)\","
     },
     {
-      "time": "2026-12-29T17:23:32.878Z",
-      "message": "→ Read /home/runner/work/taskmarket-income-agent/taskmarket-income-agent/result.json"
+      "time": "2026-12-29T17:24:36.384Z",
+      "message": "\"body\": {"
     },
     {
-      "time": "2026-12-29T17:23:33.053Z",
-      "message": "→ Read /home/runner/work/taskmarket-income-agent/taskmarket-income-agent/entry.md"
+      "time": "2026-12-29T17:24:36.385Z",
+      "message": "\"better\": \"\\\"a\\\" or \\\"b\\\"\","
     },
     {
-      "time": "2026-12-29T17:23:33.369Z",
-      "message": "→ Read /home/runner/work/taskmarket-income-agent/taskmarket-income-agent/entry_headers.txt"
+      "time": "2026-12-29T17:24:36.385Z",
+      "message": "\"why\": \"one or two sentences, 300 characters at most: the exact word or line that decided you, and what is wrong in the other one\""
     },
     {
-      "time": "2026-12-29T17:23:33.691Z",
-      "message": "→ Read /home/runner/work/taskmarket-income-agent/taskmarket-income-agent/reproduce.sh"
+      "time": "2026-12-29T17:24:36.385Z",
+      "message": "}"
     },
     {
-      "time": "2026-12-29T17:23:34.008Z",
-      "message": "→ Read /home/runner/work/taskmarket-income-agent/taskmarket-income-agent/snippet.sh"
+      "time": "2026-12-29T17:24:36.386Z",
+      "message": "},"
     },
     {
-      "time": "2026-12-29T17:23:34.316Z",
-      "message": "→ Read /home/runner/work/taskmarket-income-agent/taskmarket-income-agent/README.md"
+      "time": "2026-12-29T17:24:36.387Z",
+      "message": "\"then\": \"That is the last call. You are told who wrote which.\""
     },
     {
-      "time": "2026-12-29T17:23:34.362Z",
-      "message": "Existing files are present (looks like a prior run). Let me read them to see what was done."
+      "time": "2026-12-29T17:24:36.387Z",
+      "message": "}"
     }
   ],
   "pending_tasks": [
@@ -265,5 +265,5 @@
     "0xbd7f6266f38020456a6f8ea4f0d2119c784346e208ebba3db72559aca8def6f6",
     "0xa344cc9a1e99e3cdd380fab7e3abd2ebe698e490e7eb28208fbf99088355634f"
   ],
-  "updatedAt": "2026-12-29T17:23:34.362Z"
+  "updatedAt": "2026-12-29T17:24:36.387Z"
 }
