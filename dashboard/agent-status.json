@@ -13,51 +13,51 @@
   "display_title": "Design a custom website for an existing home bakery: The Crafty Cookie",
   "activity_log": [
     {
-      "time": "2026-12-31T21:15:15.765Z",
-      "message": "</li>"
+      "time": "2026-12-31T21:16:18.708Z",
+      "message": "<h3 class=\"review-title\">Woodland animal cake</h3>"
     },
     {
-      "time": "2026-12-31T21:15:15.765Z",
-      "message": "</ul>"
+      "time": "2026-12-31T21:16:18.709Z",
+      "message": "<p class=\"review-body\">&ldquo;The animals were made from fondant and so perfectly molded , the cake was so beautifully decorated and tasted amazing I will definitely be using the crafty cookie for every cake from now on&rdquo;</p>"
     },
     {
-      "time": "2026-12-31T21:15:15.765Z",
+      "time": "2026-12-31T21:16:18.709Z",
+      "message": "<footer class=\"review-meta\">"
+    },
+    {
+      "time": "2026-12-31T21:16:18.709Z",
+      "message": "<span class=\"review-name\">Josey</span>"
+    },
+    {
+      "time": "2026-12-31T21:16:18.709Z",
+      "message": "<span class=\"review-verified\">Verified order &middot; Bakesy</span>"
+    },
+    {
+      "time": "2026-12-31T21:16:18.710Z",
+      "message": "</footer>"
+    },
+    {
+      "time": "2026-12-31T21:16:18.710Z",
+      "message": "</article>"
+    },
+    {
+      "time": "2026-12-31T21:16:18.710Z",
       "message": "</div>"
     },
     {
-      "time": "2026-12-31T21:15:15.766Z",
-      "message": "<div class=\"menu-footer\">"
+      "time": "2026-12-31T21:16:18.711Z",
+      "message": "<p class=\"reviews-source\">Reviews shown are real customer reviews displayed publicly on <a href=\"https://bakesy.shop/b/the-crafty-cookie/reviews\" target=\"_blank\" rel=\"noopener noreferrer\">The Crafty Cookie&rsquo;s Bakesy page</a>. Text reproduced for this design concept only.</p>"
     },
     {
-      "time": "2026-12-31T21:15:15.766Z",
-      "message": "<p class=\"menu-footer-note\">Prices and availability come from the Bakesy storefront. Custom details are confirmed through your order request.</p>"
-    },
-    {
-      "time": "2026-12-31T21:15:15.767Z",
-      "message": "<a class=\"btn btn-primary btn-small\" href=\"https://bakesy.shop/b/the-crafty-cookie\" target=\"_blank\" rel=\"noopener noreferrer\">See full menu on Bakesy</a>"
-    },
-    {
-      "time": "2026-12-31T21:15:15.767Z",
-      "message": "</div>"
-    },
-    {
-      "time": "2026-12-31T21:15:15.768Z",
-      "message": "</div>"
-    },
-    {
-      "time": "2026-12-31T21:15:15.768Z",
-      "message": "</div>"
-    },
-    {
-      "time": "2026-12-31T21:15:15.768Z",
+      "time": "2026-12-31T21:16:18.711Z",
       "message": "</section>"
     },
     {
-      "time": "2026-12-31T21:15:15.769Z",
+      "time": "2026-12-31T21:16:18.711Z",
       "message": "HTML"
     },
     {
-      "time": "2026-12-31T21:15:15.769Z",
+      "time": "2026-12-31T21:16:18.712Z",
       "message": "(no output)"
     }
   ],
@@ -289,5 +289,5 @@
     "0xf315fc71df8d03a316c54f7d155c2991bb48b9e9a43d428eea37a18746bceccb",
     "0xc054455ed0b2abf851900571e8e427c12a3a0386f9fb674e7fe9ff020bd1303b"
   ],
-  "updatedAt": "2026-12-31T21:15:15.769Z"
+  "updatedAt": "2026-12-31T21:16:18.712Z"
 }
