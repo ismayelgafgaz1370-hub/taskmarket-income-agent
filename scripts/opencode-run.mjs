@@ -15,7 +15,7 @@ for (const [key, value] of Object.entries(process.env)) {
 
 const result = spawnSync(
   "opencode",
-  ["run", "--model", model, task],
+  ["run", "--standalone", "--auto", "--agent", "build", "--model", model, task],
   {
     stdio: "inherit",
     env: {
