@@ -13,51 +13,51 @@
   "display_title": "Design a custom website for an existing home bakery: The Crafty Cookie",
   "activity_log": [
     {
-      "time": "2026-12-31T22:10:14.211Z",
-      "message": "print('missing slugs:', missing)"
+      "time": "2026-12-31T22:11:22.767Z",
+      "message": "gallery-9.jpg"
     },
     {
-      "time": "2026-12-31T22:10:14.211Z",
-      "message": "print('layout slugs count', len(layout_slugs))"
+      "time": "2026-12-31T22:11:22.768Z",
+      "message": "logo.jpg"
     },
     {
-      "time": "2026-12-31T22:10:14.212Z",
-      "message": "# keep all that exist"
+      "time": "2026-12-31T22:11:22.768Z",
+      "message": "product-barrel.jpg"
     },
     {
-      "time": "2026-12-31T22:10:14.212Z",
-      "message": "products = [p for p in products if p['slug'] in layout_slugs]"
+      "time": "2026-12-31T22:11:22.768Z",
+      "message": "product-cake.jpg"
     },
     {
-      "time": "2026-12-31T22:10:14.212Z",
-      "message": "print('kept', len(products))"
+      "time": "2026-12-31T22:11:22.769Z",
+      "message": "product-cakepops.jpg"
     },
     {
-      "time": "2026-12-31T22:10:14.213Z",
-      "message": "open('/tmp/products_final.json','w').write(json.dumps(products, indent=2))"
+      "time": "2026-12-31T22:11:22.769Z",
+      "message": "product-cinnamon.jpg"
     },
     {
-      "time": "2026-12-31T22:10:14.213Z",
-      "message": "PY"
+      "time": "2026-12-31T22:11:22.769Z",
+      "message": "product-cookiecake.jpg"
     },
     {
-      "time": "2026-12-31T22:10:14.213Z",
-      "message": "python3 /tmp/make_site.py"
+      "time": "2026-12-31T22:11:22.769Z",
+      "message": "product-cookies.jpg"
     },
     {
-      "time": "2026-12-31T22:10:14.214Z",
-      "message": "missing slugs: []"
+      "time": "2026-12-31T22:11:22.770Z",
+      "message": "product-cupcake.jpg"
     },
     {
-      "time": "2026-12-31T22:10:14.214Z",
-      "message": "layout slugs count 48"
+      "time": "2026-12-31T22:11:22.770Z",
+      "message": "product-heart.jpg"
     },
     {
-      "time": "2026-12-31T22:10:14.214Z",
-      "message": "kept 48"
+      "time": "2026-12-31T22:11:22.770Z",
+      "message": "product-pretzels.jpg"
     },
     {
-      "time": "2026-12-31T22:10:32.312Z",
+      "time": "2026-12-31T22:11:32.318Z",
       "message": "⏳ OpenCode در حال اجراست؛ 0 دقیقه از آخرین خروجی گذشته…"
     }
   ],
@@ -289,5 +289,5 @@
     "0xf315fc71df8d03a316c54f7d155c2991bb48b9e9a43d428eea37a18746bceccb",
     "0xc054455ed0b2abf851900571e8e427c12a3a0386f9fb674e7fe9ff020bd1303b"
   ],
-  "updatedAt": "2026-12-31T22:10:32.312Z"
+  "updatedAt": "2026-12-31T22:11:32.318Z"
 }
