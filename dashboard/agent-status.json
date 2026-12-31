@@ -4,7 +4,7 @@
   "title": "Design a custom website for an existing home bakery: The Crafty Cookie",
   "reward_usd": 1,
   "phase": "working",
-  "current_action": "⏳ OpenCode در حال اجراست؛ 0 دقیقه از آخرین خروجی گذشته…",
+  "current_action": "ok",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0xd6e0e62683a9a701dd5c06a22d569c7df3119ba1e12a579ce351fe1e4780286a",
@@ -13,52 +13,52 @@
   "display_title": "Design a custom website for an existing home bakery: The Crafty Cookie",
   "activity_log": [
     {
-      "time": "2026-12-31T21:05:39.721Z",
-      "message": "---"
+      "time": "2026-12-31T21:07:03.177Z",
+      "message": "https://static-production.bakesy.app/09ie9szzqwu5yk9jmgbcovzka14u"
     },
     {
-      "time": "2026-12-31T21:05:39.721Z",
-      "message": "UID          PID    PPID  C STIME TTY          TIME CMD"
+      "time": "2026-12-31T21:07:03.177Z",
+      "message": "https://static-production.bakesy.app/h92d0boq49aayq4zu3j8ehdf2wha"
     },
     {
-      "time": "2026-12-31T21:05:39.721Z",
-      "message": "root           1       0  0 20:33 ?        00:00:02 /sbin/init"
+      "time": "2026-12-31T21:07:03.177Z",
+      "message": "https://static-production.bakesy.app/hfminafkg84psm2c79w8bbss78ku"
     },
     {
-      "time": "2026-12-31T21:05:39.721Z",
-      "message": "root           2       0  0 20:33 ?        00:00:00 [kthreadd]"
+      "time": "2026-12-31T21:07:03.178Z",
+      "message": "https://static-production.bakesy.app/pymc45hf1j8804jyczmzv6u6evdi"
     },
     {
-      "time": "2026-12-31T21:05:39.722Z",
-      "message": "root           3       2  0 20:33 ?        00:00:00 [pool_workqueue_release]"
+      "time": "2026-12-31T21:07:03.178Z",
+      "message": "https://static-production.bakesy.app/sp1sc562q6nljamn4wcalw97avx2"
     },
     {
-      "time": "2026-12-31T21:05:39.722Z",
-      "message": "root           4       2  0 20:33 ?        00:00:00 [kworker/R-rcu_gp]"
+      "time": "2026-12-31T21:07:03.178Z",
+      "message": "https://static-production.bakesy.app/vvz4dicb3dw2kw8mvtopctvclt21"
     },
     {
-      "time": "2026-12-31T21:05:39.722Z",
-      "message": "root           5       2  0 20:33 ?        00:00:00 [kworker/R-sync_wq]"
+      "time": "2026-12-31T21:07:03.178Z",
+      "message": "https://static-production.bakesy.app/2c05wi9u7ayqgf7937xo6qm0rgfc"
     },
     {
-      "time": "2026-12-31T21:05:39.723Z",
-      "message": "root           6       2  0 20:33 ?        00:00:00 [kworker/R-kvfree_rcu_reclaim]"
+      "time": "2026-12-31T21:07:03.179Z",
+      "message": "https://static-production.bakesy.app/3c0a93ls37l58fha9zpjz5u3bi8z"
     },
     {
-      "time": "2026-12-31T21:05:39.723Z",
-      "message": "root           7       2  0 20:33 ?        00:00:00 [kworker/R-slub_flushwq]"
+      "time": "2026-12-31T21:07:03.179Z",
+      "message": "https://static-production.bakesy.app/6oa6p268i2uwsrzazqn50baxsdzg"
     },
     {
-      "time": "2026-12-31T21:05:39.723Z",
-      "message": "root           8       2  0 20:33 ?        00:00:00 [kworker/R-netns]"
+      "time": "2026-12-31T21:07:03.179Z",
+      "message": "https://static-production.bakesy.app/brmtz8t3gdbx46grsducr6b6f4z2"
     },
     {
-      "time": "2026-12-31T21:05:39.723Z",
-      "message": "root          10       2  0 20:33 ?        00:00:00 [kworker/0:0H-kblockd]"
+      "time": "2026-12-31T21:07:24.868Z",
+      "message": "$ cd /home/runner/work/taskmarket-income-agent/taskmarket-income-agent && mkdir -p crafty-cookie/images && echo ok"
     },
     {
-      "time": "2026-12-31T21:06:02.363Z",
-      "message": "⏳ OpenCode در حال اجراست؛ 0 دقیقه از آخرین خروجی گذشته…"
+      "time": "2026-12-31T21:07:24.868Z",
+      "message": "ok"
     }
   ],
   "pending_tasks": [
@@ -289,5 +289,5 @@
     "0xf315fc71df8d03a316c54f7d155c2991bb48b9e9a43d428eea37a18746bceccb",
     "0xc054455ed0b2abf851900571e8e427c12a3a0386f9fb674e7fe9ff020bd1303b"
   ],
-  "updatedAt": "2026-12-31T21:06:02.363Z"
+  "updatedAt": "2026-12-31T21:07:24.868Z"
 }
