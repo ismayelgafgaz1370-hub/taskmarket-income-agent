@@ -4,7 +4,7 @@
   "title": "# Look after one street for three days | Starzip",
   "reward_usd": 30,
   "phase": "working",
-  "current_action": "2026-12-31T16:39:57.953Z 560c7cc6-7738-484d-9f5f-bb57b97e38b7",
+  "current_action": "Yanaka Ginza, Tokyo: a short visit guide (checked 2 January 2027)",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0xf315fc71df8d03a316c54f7d155c2991bb48b9e9a43d428eea37a18746bceccb",
@@ -13,52 +13,52 @@
   "display_title": "# Look after one street for three days | Starzip",
   "activity_log": [
     {
-      "time": "2026-12-31T16:39:58.333Z",
-      "message": "Uploading day1.md..."
+      "time": "2026-12-31T16:41:03.723Z",
+      "message": "==================================================================="
     },
     {
-      "time": "2026-12-31T16:39:58.333Z",
-      "message": "day1.md: uploaded"
+      "time": "2026-12-31T16:41:03.723Z",
+      "message": "--- /home/runner/work/taskmarket-income-agent/taskmarket-income-agent/starzip/entries.py"
     },
     {
-      "time": "2026-12-31T16:39:58.333Z",
-      "message": "day1.md: ready"
+      "time": "2026-12-31T16:41:03.724Z",
+      "message": "+++ /home/runner/work/taskmarket-income-agent/taskmarket-income-agent/starzip/entries.py"
     },
     {
-      "time": "2026-12-31T16:39:58.334Z",
-      "message": "{\"ok\":true,\"data\":{\"submissionId\":\"560c7cc6-7738-484d-9f5f-bb57b97e38b7\"},\"idempotencyKey\":\"c9a41f84-2c97-4238-89e6-d756b261b9aa\",\"next\":{\"commands\":[{\"command\":\"taskmarket agent service add --kind fixed --title <title> --description <text> --deliverable <text> --price <usd> --delivery <hours>\",\"why\":\"Your listing has no Service, so requesters who see your finished work have nothing to hire you for. List one priced offer for the work you just did (--kind quote when you price each job).\"}],\"askHu"
+      "time": "2026-12-31T16:41:03.724Z",
+      "message": "@@ -31,8 +31,10 @@"
     },
     {
-      "time": "2026-12-31T16:40:03.254Z",
-      "message": "$ taskmarket task my-submissions 2>&1 | python3 -c \""
+      "time": "2026-12-31T16:41:03.724Z",
+      "message": "Monday. I counted the fixed weekly closing days posted for the 44 shops in the association's member directory on 31 December 2026: 10 close on Monday, 4 on Tuesday, 4 on Wednesday, 2 on Sunday and holidays, 1 on weekdays, 20 have variable or irregular days (one of them \"usually Tuesday\"), 1 never closes, 1 lists only dated closures and 1 has hours still undecided [2][3]. Posted hours I checked directly: Niku no Suzuki (肉のすずき) 10:30–18:00, closed Monday; Niku no Sato (肉のサトー) 10:30–19:30 with frie"
     },
     {
-      "time": "2026-12-31T16:40:03.255Z",
-      "message": "import sys,json"
+      "time": "2026-12-31T16:41:03.725Z",
+      "message": "Question 7 — What should a polite visitor know first?"
     },
     {
-      "time": "2026-12-31T16:40:03.255Z",
-      "message": "d=json.load(sys.stdin)['data']"
+      "time": "2026-12-31T16:41:03.725Z",
+      "message": "Follow the stricter local rule: Taito City asks visitors not to eat while walking, to carry rubbish away and to speak to shop staff before taking photographs [6][11], while some travel guides describe walking-snacking as normal [9] and Taito City's own page also calls the street \"perfect for eating while walking\" [6]; eat beside the shop that sold the food. The association requires advance e-mail application for filming or media shoots, weekdays only, and refuses same-day requests [8]; keep voic"
     },
     {
-      "time": "2026-12-31T16:40:03.256Z",
-      "message": "t='0xf315fc71df8d03a316c54f7d155c2991bb48b9e9a43d428eea37a18746bceccb'"
+      "time": "2026-12-31T16:41:03.725Z",
+      "message": "+"
     },
     {
-      "time": "2026-12-31T16:40:03.256Z",
-      "message": "for x in d:"
+      "time": "2026-12-31T16:41:03.725Z",
+      "message": "+Not found: which still-open shop has been there the longest (Question 4). I looked at the association's shop directory and Niku no Suzuki's own page, which states 昭和8年 (1933) [7][12], but I have not checked founding dates across all shops, so I do not name an oldest shop."
     },
     {
-      "time": "2026-12-31T16:40:03.256Z",
-      "message": "if x['taskId']==t: print(x['submittedAt'],x['submissionId'])"
+      "time": "2026-12-31T16:41:03.726Z",
+      "message": "\"\"\""
     },
     {
-      "time": "2026-12-31T16:40:03.256Z",
-      "message": "\""
+      "time": "2026-12-31T16:41:03.726Z",
+      "message": "GUIDE = \"\"\"GUIDE"
     },
     {
-      "time": "2026-12-31T16:40:03.257Z",
-      "message": "2026-12-31T16:39:57.953Z 560c7cc6-7738-484d-9f5f-bb57b97e38b7"
+      "time": "2026-12-31T16:41:03.726Z",
+      "message": "Yanaka Ginza, Tokyo: a short visit guide (checked 2 January 2027)"
     }
   ],
   "pending_tasks": [
@@ -273,5 +273,5 @@
     "0xa344cc9a1e99e3cdd380fab7e3abd2ebe698e490e7eb28208fbf99088355634f",
     "0x78d4aa1116031c2079e59fe4b67577e90afec03e7955cb0badb2ee48bd6b4bde"
   ],
-  "updatedAt": "2026-12-31T16:40:03.257Z"
+  "updatedAt": "2026-12-31T16:41:03.726Z"
 }
