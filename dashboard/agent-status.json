@@ -4,7 +4,7 @@
   "title": "🔁 Quote a Mycelium Project",
   "reward_usd": 5,
   "phase": "working",
-  "current_action": "(no output)",
+  "current_action": "⏳ OpenCode در حال اجراست؛ 0 دقیقه از آخرین خروجی گذشته…",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0xc054455ed0b2abf851900571e8e427c12a3a0386f9fb674e7fe9ff020bd1303b",
@@ -12,10 +12,6 @@
   "task_title": "🔁 Quote a Mycelium Project",
   "display_title": "🔁 Quote a Mycelium Project",
   "activity_log": [
-    {
-      "time": "2026-12-31T20:51:06.961Z",
-      "message": "\"version\": \"0.1.0\","
-    },
     {
       "time": "2026-12-31T20:51:06.961Z",
       "message": "\"scripts\": {"
@@ -59,6 +55,10 @@
     {
       "time": "2026-12-31T20:51:31.100Z",
       "message": "(no output)"
+    },
+    {
+      "time": "2026-12-31T20:52:29.998Z",
+      "message": "⏳ OpenCode در حال اجراست؛ 0 دقیقه از آخرین خروجی گذشته…"
     }
   ],
   "pending_tasks": [
@@ -281,5 +281,5 @@
     "0x78d4aa1116031c2079e59fe4b67577e90afec03e7955cb0badb2ee48bd6b4bde",
     "0xf315fc71df8d03a316c54f7d155c2991bb48b9e9a43d428eea37a18746bceccb"
   ],
-  "updatedAt": "2026-12-31T20:51:31.100Z"
+  "updatedAt": "2026-12-31T20:52:29.998Z"
 }
