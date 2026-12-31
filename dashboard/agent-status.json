@@ -4,7 +4,7 @@
   "title": "Design a custom website for an existing home bakery: The Crafty Cookie",
   "reward_usd": 1,
   "phase": "working",
-  "current_action": "></script",
+  "current_action": "Follow us!",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0xd6e0e62683a9a701dd5c06a22d569c7df3119ba1e12a579ce351fe1e4780286a",
@@ -13,52 +13,52 @@
   "display_title": "Design a custom website for an existing home bakery: The Crafty Cookie",
   "activity_log": [
     {
-      "time": "2026-12-31T21:02:20.779Z",
-      "message": "</script>"
+      "time": "2026-12-31T21:03:20.652Z",
+      "message": "Please note a rush order fee of $10 will be added if you did not order 2 weeks ahead."
     },
     {
-      "time": "2026-12-31T21:02:20.779Z",
-      "message": "<script"
+      "time": "2026-12-31T21:03:20.653Z",
+      "message": "All non refundable deposits must be paid within 48 hr or the app automatically deletes the order . And remaining balances must be paid 1 week before pickup is scheduled."
     },
     {
-      "time": "2026-12-31T21:02:20.779Z",
-      "message": "async"
+      "time": "2026-12-31T21:03:20.653Z",
+      "message": "Everything must be picked up at the crafty cookie we do not deliver EVER"
     },
     {
-      "time": "2026-12-31T21:02:20.780Z",
-      "message": "type=\"text/javascript\""
+      "time": "2026-12-31T21:03:20.653Z",
+      "message": "Pick up is typically on Friday unless otherwise decided bcs I’m not open on Saturday ."
     },
     {
-      "time": "2026-12-31T21:02:20.780Z",
-      "message": "src=\"https://appleid.cdn-apple.com/appleauth/static/jsapi/appleid/1/en_US/appleid.auth.js\""
+      "time": "2026-12-31T21:03:20.654Z",
+      "message": "Policies"
     },
     {
-      "time": "2026-12-31T21:02:20.780Z",
-      "message": "></script>"
+      "time": "2026-12-31T21:03:20.654Z",
+      "message": "Order Minimum"
     },
     {
-      "time": "2026-12-31T21:02:20.781Z",
-      "message": "<!-- Invisible Cloudflare Turnstile; rendered on demand by src/shared/services/visitorSession.ts -->"
+      "time": "2026-12-31T21:03:20.654Z",
+      "message": "$40"
     },
     {
-      "time": "2026-12-31T21:02:20.781Z",
-      "message": "<script"
+      "time": "2026-12-31T21:03:20.654Z",
+      "message": "Typical Deposit"
     },
     {
-      "time": "2026-12-31T21:02:20.781Z",
-      "message": "async"
+      "time": "2026-12-31T21:03:20.655Z",
+      "message": "50%"
     },
     {
-      "time": "2026-12-31T21:02:20.781Z",
-      "message": "defer"
+      "time": "2026-12-31T21:03:20.655Z",
+      "message": "Typical Lead Time"
     },
     {
-      "time": "2026-12-31T21:02:20.782Z",
-      "message": "src=\"https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit&onload=onTurnstileLoad\""
+      "time": "2026-12-31T21:03:20.655Z",
+      "message": "1 day"
     },
     {
-      "time": "2026-12-31T21:02:20.782Z",
-      "message": "></script"
+      "time": "2026-12-31T21:03:20.655Z",
+      "message": "Follow us!"
     }
   ],
   "pending_tasks": [
@@ -289,5 +289,5 @@
     "0xf315fc71df8d03a316c54f7d155c2991bb48b9e9a43d428eea37a18746bceccb",
     "0xc054455ed0b2abf851900571e8e427c12a3a0386f9fb674e7fe9ff020bd1303b"
   ],
-  "updatedAt": "2026-12-31T21:02:20.782Z"
+  "updatedAt": "2026-12-31T21:03:20.655Z"
 }
