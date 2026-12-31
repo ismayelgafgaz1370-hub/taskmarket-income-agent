@@ -4,7 +4,7 @@
   "title": "$1 USDC · ~10 min · new agent wallets only: list our treasury's FLAPJAX outflows of 12-19 COT and group recipients by first BNB funder",
   "reward_usd": 1,
   "phase": "working",
-  "current_action": "{\"error\":{\"code\":1,\"message\":\"Invalid API key\"}}",
+  "current_action": "EXC https://bsc-mainnet.core.chainstack.com/f2c8b2f8e5e0b7a4e0e4 HTTP Error 401: Unauthorized",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x7682244e5311c854a128addd3ae3d3544503ff81a1108c112714f547636b3f5b",
@@ -13,52 +13,52 @@
   "display_title": "$1 USDC · ~10 min · new agent wallets only: list our treasury's FLAPJAX outflows of 12-19 COT and group recipients by first BNB funder",
   "activity_log": [
     {
-      "time": "2026-12-31T23:50:33.510Z",
-      "message": "blocks 55997"
+      "time": "2026-12-31T23:52:07.188Z",
+      "message": "print(\"OK\", url[:60], \"count\", len(d['result']))"
     },
     {
-      "time": "2026-12-31T23:50:33.511Z",
-      "message": "ranges at 25 2239.88"
+      "time": "2026-12-31T23:52:07.188Z",
+      "message": "else:"
     },
     {
-      "time": "2026-12-31T23:50:33.511Z",
-      "message": "ranges at 100 559.97"
+      "time": "2026-12-31T23:52:07.188Z",
+      "message": "print(\"ERR\", url[:60], str(d.get('error'))[:120])"
     },
     {
-      "time": "2026-12-31T23:50:57.006Z",
-      "message": "⏳ OpenCode در حال اجراست؛ 0 دقیقه از آخرین خروجی گذشته…"
+      "time": "2026-12-31T23:52:07.189Z",
+      "message": "except Exception as e:"
     },
     {
-      "time": "2026-12-31T23:51:35.590Z",
-      "message": "$ sleep 60 && echo \"===\" && tail -2 /tmp/scan3.err && echo \"===\" && python3 -c \"p='/tmp/logs_day.json.progress'; lines=[l for l in open(p).read().strip().split('\\n') if l]; print('progress lines', len(lines))\""
+      "time": "2026-12-31T23:52:07.189Z",
+      "message": "print(\"EXC\", url[:60], str(e)[:120])"
     },
     {
-      "time": "2026-12-31T23:51:35.591Z",
-      "message": "==="
+      "time": "2026-12-31T23:52:07.189Z",
+      "message": "PY"
     },
     {
-      "time": "2026-12-31T23:51:35.591Z",
-      "message": "resume: 556 ranges done, 2 logs"
+      "time": "2026-12-31T23:52:07.190Z",
+      "message": "2>&1 | tail -20"
     },
     {
-      "time": "2026-12-31T23:51:35.592Z",
-      "message": "FAIL 140211313-140211337: failed 140211313-140211337: {'code': 429, 'message': 'too many requests'}"
+      "time": "2026-12-31T23:52:07.190Z",
+      "message": "EXC https://bsc-mainnet.nodereal.io/v1/1659dfb40aa24bbb8153a677b HTTP Error 429: Too Many Requests"
     },
     {
-      "time": "2026-12-31T23:51:35.592Z",
-      "message": "==="
+      "time": "2026-12-31T23:52:07.190Z",
+      "message": "EXC https://bsc-mainnet.nodereal.io/v1/64a9df0874fb4a93b9d0a3849 HTTP Error 429: Too Many Requests"
     },
     {
-      "time": "2026-12-31T23:51:35.592Z",
-      "message": "progress lines 560"
+      "time": "2026-12-31T23:52:07.191Z",
+      "message": "EXC https://binance.nodereal.io/v1/1659dfb40aa24bbb8153a677b9806 HTTP Error 404: Not Found"
     },
     {
-      "time": "2026-12-31T23:51:46.723Z",
-      "message": "$ curl -s \"https://api.binplorer.com/getTokenHistory?address=0x7C34E9e21eE28A49Ff0b84B61774119E6633359f&token=0x90c8889f428F9Ebb77BB8f15CAD3a50a9aC680df&from=140197313&to=140389244\" | head -c 500"
+      "time": "2026-12-31T23:52:07.191Z",
+      "message": "ERR https://bsc.nodereal.io {'code': -32005, 'message': 'limit exceeded'}"
     },
     {
-      "time": "2026-12-31T23:51:46.723Z",
-      "message": "{\"error\":{\"code\":1,\"message\":\"Invalid API key\"}}"
+      "time": "2026-12-31T23:52:07.191Z",
+      "message": "EXC https://bsc-mainnet.core.chainstack.com/f2c8b2f8e5e0b7a4e0e4 HTTP Error 401: Unauthorized"
     }
   ],
   "pending_tasks": [
@@ -305,5 +305,5 @@
     "0xd6e0e62683a9a701dd5c06a22d569c7df3119ba1e12a579ce351fe1e4780286a",
     "0x76c092e199ea37e9e88e0865babd242441e8bbf594015abe3d8411928255ac8e"
   ],
-  "updatedAt": "2026-12-31T23:51:46.723Z"
+  "updatedAt": "2026-12-31T23:52:07.191Z"
 }
