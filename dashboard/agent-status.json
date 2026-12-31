@@ -4,7 +4,7 @@
   "title": "Design a custom website for an existing home bakery: The Crafty Cookie",
   "reward_usd": 1,
   "phase": "working",
-  "current_action": "https://static-production.bakesy.app/h9ocr6hh8xxm8dnuafeuzzegf2w5",
+  "current_action": "[]",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0xd6e0e62683a9a701dd5c06a22d569c7df3119ba1e12a579ce351fe1e4780286a",
@@ -13,52 +13,52 @@
   "display_title": "Design a custom website for an existing home bakery: The Crafty Cookie",
   "activity_log": [
     {
-      "time": "2026-12-31T22:06:33.103Z",
-      "message": "== party-items"
+      "time": "2026-12-31T22:07:38.830Z",
+      "message": "// find elements containing availability"
     },
     {
-      "time": "2026-12-31T22:06:33.104Z",
-      "message": "https://static-production.bakesy.app/bi7ynuwbpw3x0j2fsz9i65q765md"
+      "time": "2026-12-31T22:07:38.830Z",
+      "message": "const all = Array.from(document.querySelectorAll('*'));"
     },
     {
-      "time": "2026-12-31T22:06:33.104Z",
-      "message": "https://static-production.bakesy.app/bi7ynuwbpw3x0j2fsz9i65q765md"
+      "time": "2026-12-31T22:07:38.830Z",
+      "message": "const matches = all.filter(x=> x.children.length===0 && /availability|order request/i.test(x.textContent.trim()) && x.textContent.trim().length < 40)"
     },
     {
-      "time": "2026-12-31T22:06:33.104Z",
-      "message": "https://static-production.bakesy.app/wu9io6wtino9sc78ylimt21t1e8u"
+      "time": "2026-12-31T22:07:38.831Z",
+      "message": ".map(x=>{ let el=x; const chain=[]; for(let i=0;i<4&&el;i++){ chain.push({tag:el.tagName, href:el.href||null, role:el.getAttribute('role'), cls:(el.className&&el.className.toString().slice(0,40))||''}); el=el.parentElement; } return {text:x.textContent.trim(), chain}; });"
     },
     {
-      "time": "2026-12-31T22:06:33.105Z",
-      "message": "https://static-production.bakesy.app/vn0wb40sxponrjyq7l6cfrzanawo"
+      "time": "2026-12-31T22:07:38.831Z",
+      "message": "return matches.slice(0,10);"
     },
     {
-      "time": "2026-12-31T22:06:33.105Z",
-      "message": "https://static-production.bakesy.app/32t21bq5jk2y4ot17n7oympyx9tn"
+      "time": "2026-12-31T22:07:38.831Z",
+      "message": "});"
     },
     {
-      "time": "2026-12-31T22:06:33.105Z",
-      "message": "== offerings"
+      "time": "2026-12-31T22:07:38.832Z",
+      "message": "console.log(JSON.stringify(info, null, 2));"
     },
     {
-      "time": "2026-12-31T22:06:33.105Z",
-      "message": "https://static-production.bakesy.app/bi7ynuwbpw3x0j2fsz9i65q765md"
+      "time": "2026-12-31T22:07:38.832Z",
+      "message": "await browser.close();"
     },
     {
-      "time": "2026-12-31T22:06:33.106Z",
-      "message": "https://static-production.bakesy.app/bi7ynuwbpw3x0j2fsz9i65q765md"
+      "time": "2026-12-31T22:07:38.832Z",
+      "message": "})();"
     },
     {
-      "time": "2026-12-31T22:06:33.106Z",
-      "message": "https://static-production.bakesy.app/d4d2hog2kc9c760k28qb0p56n6kj"
+      "time": "2026-12-31T22:07:38.833Z",
+      "message": "JS"
     },
     {
-      "time": "2026-12-31T22:06:33.106Z",
-      "message": "https://static-production.bakesy.app/ph3s9edq7hx708ye9br6a7ekkycg"
+      "time": "2026-12-31T22:07:38.833Z",
+      "message": "NODE_PATH=/opt/hostedtoolcache/node/22.21.0/x64/lib/node_modules node /tmp/check_links3.js 2>&1 | tail -60"
     },
     {
-      "time": "2026-12-31T22:06:33.106Z",
-      "message": "https://static-production.bakesy.app/h9ocr6hh8xxm8dnuafeuzzegf2w5"
+      "time": "2026-12-31T22:07:38.833Z",
+      "message": "[]"
     }
   ],
   "pending_tasks": [
@@ -289,5 +289,5 @@
     "0xf315fc71df8d03a316c54f7d155c2991bb48b9e9a43d428eea37a18746bceccb",
     "0xc054455ed0b2abf851900571e8e427c12a3a0386f9fb674e7fe9ff020bd1303b"
   ],
-  "updatedAt": "2026-12-31T22:06:33.106Z"
+  "updatedAt": "2026-12-31T22:07:38.833Z"
 }
