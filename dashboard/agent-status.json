@@ -4,7 +4,7 @@
   "title": "# Look after one street for three days | Starzip",
   "reward_usd": 30,
   "phase": "working",
-  "current_action": "@@@ します。 ■メンテナンス... 学芸大学店からのお知らせ 2026.11.30 定休日の１２月１０日（木）、１２月３０日（水）は通常営業いたします。 カード決済復旧のお知らせ 2026.11.16 平素より弊社オンラインショップをご利用いただき誠にありがとうございます。 一時的にご利用頂けない状況となっておりましたオンラインショップのカード決... カード決済不具合のお知らせ 2026.11.14",
+  "current_action": "/bin/bash: -c: line 11: ` | head -60'",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0xf315fc71df8d03a316c54f7d155c2991bb48b9e9a43d428eea37a18746bceccb",
@@ -13,52 +13,52 @@
   "display_title": "# Look after one street for three days | Starzip",
   "activity_log": [
     {
-      "time": "2026-12-31T20:37:28.927Z",
-      "message": "h=sys.stdin.read()"
+      "time": "2026-12-31T20:38:25.448Z",
+      "message": "0000000015 00000 n"
     },
     {
-      "time": "2026-12-31T20:37:28.928Z",
-      "message": "text=re.sub('<script[^>]*>.*?</script>',' ',h,flags=re.S|re.I)"
+      "time": "2026-12-31T20:38:25.448Z",
+      "message": "0000000416 00000 n"
     },
     {
-      "time": "2026-12-31T20:37:28.928Z",
-      "message": "text=re.sub('<style[^>]*>.*?</style>',' ',text,flags=re.S|re.I)"
+      "time": "2026-12-31T20:38:25.448Z",
+      "message": "0000012273 00000 n"
     },
     {
-      "time": "2026-12-31T20:37:28.928Z",
-      "message": "text=re.sub('<[^>]+>',' ',text)"
+      "time": "2026-12-31T20:38:25.449Z",
+      "message": "0000011311 00000 n"
     },
     {
-      "time": "2026-12-31T20:37:28.929Z",
-      "message": "text=html.unescape(re.sub(r'\\s+',' ',text)).strip()"
+      "time": "2026-12-31T20:38:25.449Z",
+      "message": "0000011556 00000 n"
     },
     {
-      "time": "2026-12-31T20:37:28.929Z",
-      "message": "for needle in ['Yanaka Coffee','谷中コーヒー','7-3-8','定休日','営業時間','10:00','18:00','closed','Monday','holiday']:"
+      "time": "2026-12-31T20:38:25.449Z",
+      "message": "0000011890 00000 n"
     },
     {
-      "time": "2026-12-31T20:37:28.929Z",
-      "message": "i=text.lower().find(needle.lower())"
+      "time": "2026-12-31T20:38:25.450Z",
+      "message": "0000012416 00000 n"
     },
     {
-      "time": "2026-12-31T20:37:28.929Z",
-      "message": "if i!=-1:"
+      "time": "2026-12-31T20:38:25.450Z",
+      "message": "<</Size 19"
     },
     {
-      "time": "2026-12-31T20:37:28.930Z",
-      "message": "print('@@@', text[max(0,i-40):i+160])"
+      "time": "2026-12-31T20:38:25.450Z",
+      "message": "/Root 10 0 R"
     },
     {
-      "time": "2026-12-31T20:37:28.930Z",
-      "message": "\" | head -20"
+      "time": "2026-12-31T20:38:25.450Z",
+      "message": "/Info 1 0 R>>"
     },
     {
-      "time": "2026-12-31T20:37:28.930Z",
-      "message": "@@@ 屋ステーションモール店がグランドオープンいたします。 オープン記念といたしましてYANAKA COFFEE柏高島屋ステーショ... お知らせ一覧 > 15ヵ国30種類の コーヒー豆から選ぶ Choose from 30 types of coffee beans from 15 countries. ご注文ごとに 生豆から焙煎 Roast from raw beans for each order"
+      "time": "2026-12-31T20:38:25.451Z",
+      "message": "/bin/bash: -c: line 11: syntax error near unexpected token `|'"
     },
     {
-      "time": "2026-12-31T20:37:28.930Z",
-      "message": "@@@ します。 ■メンテナンス... 学芸大学店からのお知らせ 2026.11.30 定休日の１２月１０日（木）、１２月３０日（水）は通常営業いたします。 カード決済復旧のお知らせ 2026.11.16 平素より弊社オンラインショップをご利用いただき誠にありがとうございます。 一時的にご利用頂けない状況となっておりましたオンラインショップのカード決... カード決済不具合のお知らせ 2026.11.14"
+      "time": "2026-12-31T20:38:25.451Z",
+      "message": "/bin/bash: -c: line 11: ` | head -60'"
     }
   ],
   "pending_tasks": [
@@ -273,5 +273,5 @@
     "0xa344cc9a1e99e3cdd380fab7e3abd2ebe698e490e7eb28208fbf99088355634f",
     "0x78d4aa1116031c2079e59fe4b67577e90afec03e7955cb0badb2ee48bd6b4bde"
   ],
-  "updatedAt": "2026-12-31T20:37:28.930Z"
+  "updatedAt": "2026-12-31T20:38:25.451Z"
 }
