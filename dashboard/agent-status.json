@@ -4,7 +4,7 @@
   "title": "# Look after one street for three days | Starzip",
   "reward_usd": 30,
   "phase": "working",
-  "current_action": "生活用品他",
+  "current_action": "process.exit(result.status ?? 1);",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0xf315fc71df8d03a316c54f7d155c2991bb48b9e9a43d428eea37a18746bceccb",
@@ -13,52 +13,52 @@
   "display_title": "# Look after one street for three days | Starzip",
   "activity_log": [
     {
-      "time": "2026-12-31T16:35:59.278Z",
-      "message": "9:00～19:00"
+      "time": "2026-12-31T16:36:53.415Z",
+      "message": "CI: \"1\","
     },
     {
-      "time": "2026-12-31T16:35:59.279Z",
-      "message": "定休日：日曜日・祝祭日"
+      "time": "2026-12-31T16:36:53.416Z",
+      "message": "OPENCODE_NONINTERACTIVE: \"1\""
     },
     {
-      "time": "2026-12-31T16:35:59.280Z",
-      "message": "03-3828-7147"
+      "time": "2026-12-31T16:36:53.417Z",
+      "message": "},"
     },
     {
-      "time": "2026-12-31T16:35:59.280Z",
-      "message": "せんちゃんスタンプ加盟店"
+      "time": "2026-12-31T16:36:53.417Z",
+      "message": "timeout: Number(process.env.OPENCODE_TIMEOUT_MS || 60 * 60 * 1000),"
     },
     {
-      "time": "2026-12-31T16:35:59.281Z",
-      "message": "詳しくはこちら"
+      "time": "2026-12-31T16:36:53.418Z",
+      "message": "killSignal: \"SIGTERM\""
     },
     {
-      "time": "2026-12-31T16:35:59.282Z",
-      "message": "Things."
+      "time": "2026-12-31T16:36:53.419Z",
+      "message": "}"
     },
     {
-      "time": "2026-12-31T16:35:59.282Z",
-      "message": "（複合店舗）"
+      "time": "2026-12-31T16:36:53.419Z",
+      "message": ");"
     },
     {
-      "time": "2026-12-31T16:35:59.283Z",
-      "message": "10:00～18:00"
+      "time": "2026-12-31T16:36:53.420Z",
+      "message": "if (result.error) {"
     },
     {
-      "time": "2026-12-31T16:35:59.284Z",
-      "message": "定休日：月曜日"
+      "time": "2026-12-31T16:36:53.420Z",
+      "message": "console.error(result.error);"
     },
     {
-      "time": "2026-12-31T16:35:59.285Z",
-      "message": "03-5685-2201"
+      "time": "2026-12-31T16:36:53.421Z",
+      "message": "process.exit(1);"
     },
     {
-      "time": "2026-12-31T16:35:59.285Z",
-      "message": "詳しくはこちら"
+      "time": "2026-12-31T16:36:53.422Z",
+      "message": "}"
     },
     {
-      "time": "2026-12-31T16:35:59.286Z",
-      "message": "生活用品他"
+      "time": "2026-12-31T16:36:53.422Z",
+      "message": "process.exit(result.status ?? 1);"
     }
   ],
   "pending_tasks": [
@@ -273,5 +273,5 @@
     "0xa344cc9a1e99e3cdd380fab7e3abd2ebe698e490e7eb28208fbf99088355634f",
     "0x78d4aa1116031c2079e59fe4b67577e90afec03e7955cb0badb2ee48bd6b4bde"
   ],
-  "updatedAt": "2026-12-31T16:35:59.286Z"
+  "updatedAt": "2026-12-31T16:36:53.422Z"
 }
