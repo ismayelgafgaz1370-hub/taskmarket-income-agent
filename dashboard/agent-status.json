@@ -13,51 +13,51 @@
   "display_title": "Design a custom website for an existing home bakery: The Crafty Cookie",
   "activity_log": [
     {
-      "time": "2026-12-31T22:08:12.547Z",
-      "message": "==="
+      "time": "2026-12-31T22:10:14.211Z",
+      "message": "print('missing slugs:', missing)"
     },
     {
-      "time": "2026-12-31T22:08:12.547Z",
-      "message": "HTTP/2 200"
+      "time": "2026-12-31T22:10:14.211Z",
+      "message": "print('layout slugs count', len(layout_slugs))"
     },
     {
-      "time": "2026-12-31T22:08:12.548Z",
-      "message": "accept-ranges: bytes"
+      "time": "2026-12-31T22:10:14.212Z",
+      "message": "# keep all that exist"
     },
     {
-      "time": "2026-12-31T22:08:12.548Z",
-      "message": "age: 0"
+      "time": "2026-12-31T22:10:14.212Z",
+      "message": "products = [p for p in products if p['slug'] in layout_slugs]"
     },
     {
-      "time": "2026-12-31T22:08:12.549Z",
-      "message": "cache-control: public,max-age=0,must-revalidate"
+      "time": "2026-12-31T22:10:14.212Z",
+      "message": "print('kept', len(products))"
     },
     {
-      "time": "2026-12-31T22:08:12.549Z",
-      "message": "cache-status: \"Netlify Edge\"; fwd=miss; fwd-status=200; stored"
+      "time": "2026-12-31T22:10:14.213Z",
+      "message": "open('/tmp/products_final.json','w').write(json.dumps(products, indent=2))"
     },
     {
-      "time": "2026-12-31T22:08:32.259Z",
-      "message": "⏳ OpenCode در حال اجراست؛ 0 دقیقه از آخرین خروجی گذشته…"
-    },
-    {
-      "time": "2026-12-31T22:08:34.936Z",
-      "message": "$ cd /home/runner/work/taskmarket-income-agent/taskmarket-income-agent && cat > /tmp/build_site.py << 'PY'"
-    },
-    {
-      "time": "2026-12-31T22:08:34.936Z",
-      "message": "pass"
-    },
-    {
-      "time": "2026-12-31T22:08:34.936Z",
+      "time": "2026-12-31T22:10:14.213Z",
       "message": "PY"
     },
     {
-      "time": "2026-12-31T22:08:34.937Z",
-      "message": "(no output)"
+      "time": "2026-12-31T22:10:14.213Z",
+      "message": "python3 /tmp/make_site.py"
     },
     {
-      "time": "2026-12-31T22:09:32.311Z",
+      "time": "2026-12-31T22:10:14.214Z",
+      "message": "missing slugs: []"
+    },
+    {
+      "time": "2026-12-31T22:10:14.214Z",
+      "message": "layout slugs count 48"
+    },
+    {
+      "time": "2026-12-31T22:10:14.214Z",
+      "message": "kept 48"
+    },
+    {
+      "time": "2026-12-31T22:10:32.312Z",
       "message": "⏳ OpenCode در حال اجراست؛ 0 دقیقه از آخرین خروجی گذشته…"
     }
   ],
@@ -289,5 +289,5 @@
     "0xf315fc71df8d03a316c54f7d155c2991bb48b9e9a43d428eea37a18746bceccb",
     "0xc054455ed0b2abf851900571e8e427c12a3a0386f9fb674e7fe9ff020bd1303b"
   ],
-  "updatedAt": "2026-12-31T22:09:32.311Z"
+  "updatedAt": "2026-12-31T22:10:32.312Z"
 }
