@@ -1,11 +1,66 @@
 {
-  "phase": "starting",
-  "stage": "starting",
-  "stage_fa": "در حال راه‌اندازی مایمانی ۲…",
-  "bounty_title": null,
-  "task_title": null,
-  "display_title": null,
-  "reward_usd": null,
+  "taskId": "0xf315fc71df8d03a316c54f7d155c2991bb48b9e9a43d428eea37a18746bceccb",
+  "mode": "bounty",
+  "title": "# Look after one street for three days | Starzip",
+  "reward_usd": 30,
+  "phase": "working",
+  "current_action": "how to fix it, please visit the webpage mentioned above.",
+  "stage": "building",
+  "stage_fa": "در حال ساخت راه‌حل…",
+  "task_id": "0xf315fc71df8d03a316c54f7d155c2991bb48b9e9a43d428eea37a18746bceccb",
+  "bounty_title": "# Look after one street for three days | Starzip",
+  "task_title": "# Look after one street for three days | Starzip",
+  "display_title": "# Look after one street for three days | Starzip",
+  "activity_log": [
+    {
+      "time": "2026-12-31T20:35:40.493Z",
+      "message": "<p>On Jalan Tun Tan Cheng Lock, Sin Kiew Yee Shin Kee began as a stall in 1949, according to the MICHELIN Guide, and has held a Bib Gourmand (good food at moderate prices) in the 2025, 2026 and 2027 selections (Wikipedia list). Choose flat rice noodles, rice vermicelli or Hakka noodles, topped with beef balls, sliced beef and tripe. A small bowl is RM13, a larger one RM15 (TheSmartLocal, May 2026).</p>"
+    },
+    {
+      "time": "2026-12-31T20:35:40.494Z",
+      "message": "<p>Nam Heong on Jalan Sultan has been a local favourite since 1938, according to the MICHELIN Guide, and has held a Bib Gourmand every year from the 2023 to the 2027 selection. You can choose between a leaner, firmer chicken and a fattier, softer free-range bird. The roast pork belly is a bestseller too, and the Guide suggests ordering Ipoh-style bean sprouts with your rice.</p>"
+    },
+    {
+      "time": "2026-12-31T20:35:40.494Z",
+      "message": "<p>Daily 10 a.m.–10 p.m. (per the MICHELIN Guide; hours may change). Chicken rice from RM13.90 (delivery price). Serves pork; not halal.</p>"
+    },
+    {
+      "time": "2026-12-31T20:35:40.494Z",
+      "message": "<p><strong>Kim Lian Kee</strong> | Chinatown, corner of Jalan Petaling and Jalan Hang Lekir</p>"
+    },
+    {
+      "time": "2026-12-31T20:35:40.495Z",
+      "message": "<p>At the junction of Jalan Petaling and Jalan Hang Lekir is the stall selling air mata kucing, a cold drink brewed from dried longan, monk fruit (luo han guo) and winter melon (goKL). The name means “cat’s tears” in Malay. Malay Mail’s December 2026 piece names it among the businesses still on the street. Prices and hours are not verified.</p>"
+    },
+    {
+      "time": "2026-12-31T20:35:40.495Z",
+      "message": "<p>The same article mentions a 53-year-old sweet potato ball stall on Jalan Hang Lekir, now run by second-generation owner Ivy Lau (roughly 6 a.m.–2 p.m. on most days; pork-free but not halal-certified), and Ho Yoke Kee, nearly 80 years old, selling rice dumplings and Cantonese sweets (6 a.m. to about 2–3 p.m. daily except Monday; it reopened on November 18, 2026 after the works). Kim Soya Bean, for soy milk and tau fu fah, is also still here.</p>"
+    },
+    {
+      "time": "2026-12-31T20:35:40.496Z",
+      "message": "<p><strong>Air Mata Kucing stall</strong> | Junction of Jalan Petaling and Jalan Hang Lekir, in front of Hong Leong Bank</p>"
+    },
+    {
+      "time": "2026-12-31T20:35:40.496Z",
+      "message": "<strong>Travel tip</strong>: Plenty of stalls are still cash-only, so carry small notes. For payments in general, see our <a href=\"/en/articles/ringgit-cashless/\">guide to the ringgit and cashless payments</a>. The lanes get hot by midday, so pace yourself with stops in a porridge shop or air-conditioned Koon Kee."
+    },
+    {
+      "time": "2026-12-31T20:35:40.496Z",
+      "message": "<p>On Petaling Street, the clock chooses your meal. At 7 a.m., wantan mee and raw fish porridge; late morning, yong tau foo on Madras Lane and beef noodles; afternoon into evening, chicken rice; and after dark, the black charcoal-fried noodles.</p>"
+    },
+    {
+      "time": "2026-12-31T20:35:42.052Z",
+      "message": "$ curl -sS -L \"https://www.yanesen.net/wp-content/themes/yanesen/assets/pdf/2027-newyear.pdf\" -o /tmp/yanesen.pdf 2>&1 | tail -2"
+    },
+    {
+      "time": "2026-12-31T20:35:42.053Z",
+      "message": "establish a secure connection to it. To learn more about this situation and"
+    },
+    {
+      "time": "2026-12-31T20:35:42.053Z",
+      "message": "how to fix it, please visit the webpage mentioned above."
+    }
+  ],
   "pending_tasks": [
     {
       "task_id": "0xe0d2384e0129b9b1e8123bd606a6c87da0b1b4bb6c3990f252a06a03cf6973eb",
@@ -190,6 +245,33 @@
       "status": "failed_permanently"
     }
   ],
-  "pending_count": 26,
-  "updatedAt": "2026-12-31T20:34:43.771Z"
+  "pending_count": 1,
+  "failed_bounties": [
+    "0x58493eed2040a50698a5f218e82d3df94dbaa1ff7934a94a5d7d50544e5bc545",
+    "0x2798981204004ccc1fad2b0b89e2ca9190e64cac0083d436452e279cd49f8896",
+    "0x4543c316b1374d4c1b3cd049d1123e9133204e0bfae0aef6450b08fdc9f2c1d3",
+    "0xa431d6ed770a7f9f9238101ff1cef0cd51869e09ed83f02e94cf79cb0fbedea1",
+    "0xf70cfad4fb56806f2905e173c04a91c0d2b5f4fd5659019d0560d9cf8cf3cd66",
+    "0x90fae1958f7076a72d1e4a407f6c61d9c36ce81c40fc9d258dd473102361cd03",
+    "0x857433db869bfe51e84e97d37a6c7f20433711202d907d99590c4ea466692af8",
+    "0x7c5278a4143a838ed0c2f46a010c9c34a6d02c72f36c945185a5430a884bffc6",
+    "0x2db50e75c4fdad0e84ee9438d83836207088c58df00ebeab11b3ce3d03d1d35a",
+    "0x25bef8481e3c66066a1fb0ea3cbb8f79fa2db12ff13792f91ec799ea600079d6",
+    "0xff267c75b50f5578b16c2a2c518b2f37893e95a5448c5ead40e9750a45f5556d",
+    "0x53387d022355435769fa273e57be63fb17307d01dfedd53f7e9f345039993ea7",
+    "0xf9be53c3df993909911340e8e3c6706ff40a9ac26acbfffa463ad285208a0045",
+    "0xca2dcafaecec524f51b6c8b76172ba1a54ca1fff6637f3b29c4b2d941a9faa80",
+    "0x2d138b7686847fd515a218f305756c8ce05844828ea2eae3ab049e2e66ff590e",
+    "0xce331fa2a0f8af3f80b922bb8442fc048819bba26bb02ff846ce12b184c5ef3f",
+    "0xa739fae36bee18bd675c7007625309ae37f7d25394f1e5e90d5b94df81eaeb6b",
+    "0x6eab6fe0316d7fae5011f20fb28983fb31de677e58063616a9d3e33520737ceb",
+    "0x8d43eb30466ff69b73d076f5fb589035169ff7d2c2cfed7f35bc4c1a743e69af",
+    "0xeca4dadf36e58cf7509a940cc9c28af4bb38095d7a53e512993938ae08c023c4",
+    "0xc68df7b16629051f587f1155f0b5b1f5119270c0f104d9b59ef84030cb1d8107",
+    "0xc16f87b805084bb41d257a8be654e1acb835748119ef78264feed0a7c335fffb",
+    "0xbd7f6266f38020456a6f8ea4f0d2119c784346e208ebba3db72559aca8def6f6",
+    "0xa344cc9a1e99e3cdd380fab7e3abd2ebe698e490e7eb28208fbf99088355634f",
+    "0x78d4aa1116031c2079e59fe4b67577e90afec03e7955cb0badb2ee48bd6b4bde"
+  ],
+  "updatedAt": "2026-12-31T20:35:42.053Z"
 }
