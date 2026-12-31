@@ -4,7 +4,7 @@
   "title": "Design the art for an original card game: cards and metal tin",
   "reward_usd": 1,
   "phase": "working",
-  "current_action": "⏳ OpenCode در حال اجراست؛ 0 دقیقه از آخرین خروجی گذشته…",
+  "current_action": "draw.rounded_rectangle([cx-s*0.95, cy+s*0.15, cx-s*0.45, cy+s*0.45], radius=20, fill=WHITE, outline=INK, width=5)",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x76c092e199ea37e9e88e0865babd242441e8bbf594015abe3d8411928255ac8e",
@@ -13,52 +13,52 @@
   "display_title": "Design the art for an original card game: cards and metal tin",
   "activity_log": [
     {
-      "time": "2026-12-31T23:23:07.593Z",
-      "message": "<li><strong>Originalidad/IA:</strong> arte original creado por composición vectorial programada (Python/Pillow). No se usaron imágenes de terceros ni IA generativa como entrada/referencia de estilo.</li>"
+      "time": "2026-12-31T23:24:07.980Z",
+      "message": "def draw_chef(draw, cx, cy, size):"
     },
     {
-      "time": "2026-12-31T23:23:07.593Z",
-      "message": "</ul>"
+      "time": "2026-12-31T23:24:07.980Z",
+      "message": "s=size"
     },
     {
-      "time": "2026-12-31T23:23:07.594Z",
-      "message": "</div>"
+      "time": "2026-12-31T23:24:07.981Z",
+      "message": "# body/coat"
     },
     {
-      "time": "2026-12-31T23:23:07.594Z",
-      "message": "</main>"
+      "time": "2026-12-31T23:24:07.981Z",
+      "message": "draw.rounded_rectangle([cx-s*0.55, cy+s*0.05, cx+s*0.55, cy+s*1.05], radius=30, fill=WHITE, outline=INK, width=5)"
     },
     {
-      "time": "2026-12-31T23:23:07.594Z",
-      "message": "<footer>"
+      "time": "2026-12-31T23:24:07.981Z",
+      "message": "# coat buttons"
     },
     {
-      "time": "2026-12-31T23:23:07.594Z",
-      "message": "¡SE QUEMÓ! — Concepto visual de diseño de juego de cartas. Entrega para evaluación de Taskmarket."
+      "time": "2026-12-31T23:24:07.982Z",
+      "message": "for i in range(3):"
     },
     {
-      "time": "2026-12-31T23:23:07.595Z",
-      "message": "</footer>"
+      "time": "2026-12-31T23:24:07.982Z",
+      "message": "by = cy+s*0.35 + i*s*0.2"
     },
     {
-      "time": "2026-12-31T23:23:07.595Z",
-      "message": "</body>"
+      "time": "2026-12-31T23:24:07.982Z",
+      "message": "draw.ellipse([cx-10,by-10,cx+10,by+10], fill=YELLOW, outline=INK, width=2)"
     },
     {
-      "time": "2026-12-31T23:23:07.595Z",
-      "message": "</html>"
+      "time": "2026-12-31T23:24:07.982Z",
+      "message": "# collar"
     },
     {
-      "time": "2026-12-31T23:23:07.595Z",
-      "message": "HTML"
+      "time": "2026-12-31T23:24:07.983Z",
+      "message": "draw.polygon([(cx-s*0.25,cy+s*0.05),(cx,cy+s*0.35),(cx+s*0.25,cy+s*0.05)], fill=(235,235,235), outline=INK)"
     },
     {
-      "time": "2026-12-31T23:23:07.596Z",
-      "message": "(no output)"
+      "time": "2026-12-31T23:24:07.983Z",
+      "message": "# arms"
     },
     {
-      "time": "2026-12-31T23:23:11.896Z",
-      "message": "⏳ OpenCode در حال اجراست؛ 0 دقیقه از آخرین خروجی گذشته…"
+      "time": "2026-12-31T23:24:07.983Z",
+      "message": "draw.rounded_rectangle([cx-s*0.95, cy+s*0.15, cx-s*0.45, cy+s*0.45], radius=20, fill=WHITE, outline=INK, width=5)"
     }
   ],
   "pending_tasks": [
@@ -297,5 +297,5 @@
     "0xc054455ed0b2abf851900571e8e427c12a3a0386f9fb674e7fe9ff020bd1303b",
     "0xd6e0e62683a9a701dd5c06a22d569c7df3119ba1e12a579ce351fe1e4780286a"
   ],
-  "updatedAt": "2026-12-31T23:23:11.897Z"
+  "updatedAt": "2026-12-31T23:24:07.983Z"
 }
