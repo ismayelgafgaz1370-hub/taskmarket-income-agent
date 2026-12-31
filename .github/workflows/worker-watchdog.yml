@@ -4,6 +4,9 @@ on:
   workflow_run:
     workflows: ["Maymani 2 - Continuous Worker"]
     types: [completed]
+  schedule:
+    - cron: "*/10 * * * *"
+  workflow_dispatch:
   push:
     branches: [main]
     paths:
@@ -22,7 +25,7 @@ permissions:
 
 jobs:
   reconcile:
-    if: ${{ github.event_name == 'push' || github.event.workflow_run.conclusion != 'success' }}
+    if: ${{ github.event_name == 'schedule' || github.event_name == 'workflow_dispatch' || github.event_name == 'push' || github.event.workflow_run.conclusion != 'success' }}
     runs-on: ubuntu-latest
     steps:
       - name: Reconcile worker with latest main
