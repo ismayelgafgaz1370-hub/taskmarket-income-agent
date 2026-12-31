@@ -4,7 +4,7 @@
   "title": "Design a custom website for an existing home bakery: The Crafty Cookie",
   "reward_usd": 1,
   "phase": "working",
-  "current_action": "(no output)",
+  "current_action": "1382:        notes.push('<li><strong>Too soon:</strong> This date is today or earlier. The posted lead time is 1 day &mdash; please pick a later date and confirm availability.</li>');",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0xd6e0e62683a9a701dd5c06a22d569c7df3119ba1e12a579ce351fe1e4780286a",
@@ -13,52 +13,52 @@
   "display_title": "Design a custom website for an existing home bakery: The Crafty Cookie",
   "activity_log": [
     {
-      "time": "2026-12-31T22:29:03.046Z",
-      "message": "- Bakesy name/brand is property of Bakesy (links used for ordering only)."
+      "time": "2026-12-31T22:30:05.550Z",
+      "message": "ok"
     },
     {
-      "time": "2026-12-31T22:29:03.046Z",
-      "message": "- Google Fonts (Lilita One, DM Sans, Caveat) — SIL Open Font License (verify license terms before commercial use; generally permissive)."
+      "time": "2026-12-31T22:30:07.290Z",
+      "message": "$ cd /home/runner/work/taskmarket-income-agent/taskmarket-income-agent && grep -n \"availability\" site/index.html | head"
     },
     {
-      "time": "2026-12-31T22:29:03.047Z",
-      "message": "## What could not be verified / limitations"
+      "time": "2026-12-31T22:30:07.290Z",
+      "message": "448:            <a class=\"btn btn-primary\" href=\"https://bakesy.shop/b/the-crafty-cookie/availability\" target=\"_blank\" rel=\"noopener\">Check Availability on Bakesy</a>"
     },
     {
-      "time": "2026-12-31T22:29:03.047Z",
-      "message": "- Full Bakesy storefront content is JS-rendered and the page uses a browser-check/prerender flow; I did not bypass it. Menu items/prices were taken from the visible Bakesy product data already present in the workspace context and public Bakesy product URLs; the live shop remains the source of truth."
+      "time": "2026-12-31T22:30:07.290Z",
+      "message": "460:      <p class=\"section-lead\">Real items and real prices from The Crafty Cookie's Bakesy shop. Every \"Order on Bakesy\" button goes to the matching Bakesy page for that item. Ordering and availability are handled by the baker on Bakesy.</p>"
     },
     {
-      "time": "2026-12-31T22:29:03.047Z",
-      "message": "- No verified Instagram/Facebook URL for this specific Mount Nebo \"The Crafty Cookie\" was confirmed (name collisions exist). Omitted by design."
+      "time": "2026-12-31T22:30:07.291Z",
+      "message": "1107:        <strong>Note on accuracy:</strong> This menu shows a selection of items and prices visible on The Crafty Cookie's Bakesy shop. The live Bakesy shop is the source of truth for current availability, options, and final pricing. Some items list $0.00 because pricing/options are selected on Bakesy. For the full 48-item menu, <a href=\"https://bakesy.shop/b/the-crafty-cookie\" target=\"_blank\" rel=\"noopener\" style=\"color:var(--hot);font-weight:700;\">browse the full shop on Bakesy</a>."
     },
     {
-      "time": "2026-12-31T22:29:03.047Z",
-      "message": "- No public phone/email/address beyond \"Mount Nebo, WV\" was reliably confirmed from accessible sources."
+      "time": "2026-12-31T22:30:07.291Z",
+      "message": "1205:          <p>Orders are placed through Bakesy, where you can browse the full menu, pick options, and check availability directly with the baker.</p>"
     },
     {
-      "time": "2026-12-31T22:29:03.048Z",
-      "message": "- Individual review text not reproduced; only the public rating/review count summary is referenced."
+      "time": "2026-12-31T22:30:07.291Z",
+      "message": "1233:              <div class=\"answer\">Browse the menu here, then click <strong>Order on Bakesy</strong> for the item you want. Ordering, options, and availability are handled through The Crafty Cookie's Bakesy shop: <a href=\"https://bakesy.shop/b/the-crafty-cookie\" target=\"_blank\" rel=\"noopener\" style=\"color:var(--hot);\">bakesy.shop/b/the-crafty-cookie</a>.</div>"
     },
     {
-      "time": "2026-12-31T22:29:03.048Z",
-      "message": "- Availability calendar is linked to Bakesy (no separate calendar URL was extracted)."
+      "time": "2026-12-31T22:30:07.291Z",
+      "message": "1249:              <div class=\"answer\">The posted typical lead time is 1 day, but availability depends on the baker's schedule. For custom sugar cookies, rush orders (less than 2 weeks out) add $10/dozen. Use the Pickup Planner above for a quick timeline and confirm availability on Bakesy.</div>"
     },
     {
-      "time": "2026-12-31T22:29:03.048Z",
-      "message": "## How to run"
+      "time": "2026-12-31T22:30:07.292Z",
+      "message": "1264:          <p>For orders, custom requests, and availability, Bakesy is the best place to reach The Crafty Cookie.</p>"
     },
     {
-      "time": "2026-12-31T22:29:03.048Z",
-      "message": "Open `site/index.html` in a browser (or serve the `site/` folder with any static server)."
+      "time": "2026-12-31T22:30:07.292Z",
+      "message": "1276:            <div class=\"v\"><a href=\"https://bakesy.shop/b/the-crafty-cookie/availability\" target=\"_blank\" rel=\"noopener\">Check the Bakesy availability calendar</a></div>"
     },
     {
-      "time": "2026-12-31T22:29:03.049Z",
-      "message": "MD"
+      "time": "2026-12-31T22:30:07.292Z",
+      "message": "1368:      notes.push('<li><strong>Order by:</strong> ' + fmt(orderBy) + ' <span style=\"color:#7a6a67\">(posted lead time: 1 day; confirm availability)</span></li>');"
     },
     {
-      "time": "2026-12-31T22:29:03.049Z",
-      "message": "(no output)"
+      "time": "2026-12-31T22:30:07.293Z",
+      "message": "1382:        notes.push('<li><strong>Too soon:</strong> This date is today or earlier. The posted lead time is 1 day &mdash; please pick a later date and confirm availability.</li>');"
     }
   ],
   "pending_tasks": [
@@ -289,5 +289,5 @@
     "0xf315fc71df8d03a316c54f7d155c2991bb48b9e9a43d428eea37a18746bceccb",
     "0xc054455ed0b2abf851900571e8e427c12a3a0386f9fb674e7fe9ff020bd1303b"
   ],
-  "updatedAt": "2026-12-31T22:29:03.049Z"
+  "updatedAt": "2026-12-31T22:30:07.293Z"
 }
