@@ -4,7 +4,7 @@
   "title": "$1 USDC · ~10 min · new agent wallets only: list our treasury's FLAPJAX outflows of 12-19 COT and group recipients by first BNB funder",
   "reward_usd": 1,
   "phase": "working",
-  "current_action": "<script>(function(c){var P=c.primary,F=c.fallbacks,found,probes={},checks={},down,reported;window.__mintAssets=P;function owned(el){return !el.closest('#root')&&!el.hasAttribute('data-precedence')}function type(r){return (r.headers.get('content-type')||'').toLowerCase()}function fits(r,rest){",
+  "current_action": "(no output)",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x7682244e5311c854a128addd3ae3d3544503ff81a1108c112714f547636b3f5b",
@@ -13,52 +13,52 @@
   "display_title": "$1 USDC · ~10 min · new agent wallets only: list our treasury's FLAPJAX outflows of 12-19 COT and group recipients by first BNB funder",
   "activity_log": [
     {
-      "time": "2026-12-31T23:34:23.535Z",
-      "message": "<html"
+      "time": "2026-12-31T23:35:17.579Z",
+      "message": "except Exception as e:"
     },
     {
-      "time": "2026-12-31T23:34:23.536Z",
-      "message": "class=\"dark\""
+      "time": "2026-12-31T23:35:17.580Z",
+      "message": "print(\"EXC\", url, str(e)[:150])"
     },
     {
-      "time": "2026-12-31T23:34:23.536Z",
-      "message": "data-banner-state=\"visible\""
+      "time": "2026-12-31T23:35:17.580Z",
+      "message": "PY"
     },
     {
-      "time": "2026-12-31T23:34:23.536Z",
-      "message": "data-assistant-state=\"closed\""
+      "time": "2026-12-31T23:35:17.580Z",
+      "message": "2>&1 | tail -30"
     },
     {
-      "time": "2026-12-31T23:34:23.537Z",
-      "message": "data-page-mode=\"none\""
+      "time": "2026-12-31T23:35:17.580Z",
+      "message": "ERR https://bsc-dataseed.bnbchain.org {'code': -32005, 'message': 'limit exceeded'}"
     },
     {
-      "time": "2026-12-31T23:34:23.537Z",
-      "message": "data-current-path=\"/\" lang=\"en\">"
+      "time": "2026-12-31T23:35:17.581Z",
+      "message": "ERR https://rpc-bsc.48.club {'code': -32602, 'message': 'only the latest 250 blocks are served: fromBlock must be >= 142648222'}"
     },
     {
-      "time": "2026-12-31T23:34:23.538Z",
-      "message": "<head>"
+      "time": "2026-12-31T23:35:17.581Z",
+      "message": "EXC https://bscrpc.com HTTP Error 401: Unauthorized"
     },
     {
-      "time": "2026-12-31T23:34:23.538Z",
-      "message": "<!-- AI agents: this page is available as Markdown at /v2-migration.md. Request it directly or send \"Accept: text/markdown\". The site index is at /llms.txt. -->"
+      "time": "2026-12-31T23:35:17.581Z",
+      "message": "EXC https://bsc-rpc.publicnode.com HTTP Error 403: Forbidden"
     },
     {
-      "time": "2026-12-31T23:34:23.538Z",
-      "message": "<meta charset=\"utf-8\" />"
+      "time": "2026-12-31T23:35:17.581Z",
+      "message": "EXC https://binance.nodereal.io/v1/64a9df0874fb4a93b9d0a3849de012d3 HTTP Error 404: Not Found"
     },
     {
-      "time": "2026-12-31T23:34:23.539Z",
-      "message": "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1, viewport-fit=cover\" />"
+      "time": "2026-12-31T23:35:17.582Z",
+      "message": "EXC https://bsc-mainnet.nodereal.io/v1/64a9df0874fb4a93b9d0a3849de012d3 HTTP Error 429: Too Many Requests"
     },
     {
-      "time": "2026-12-31T23:34:23.539Z",
-      "message": "<title>Migrate from V1 - Etherscan</title>"
+      "time": "2026-12-31T23:35:27.188Z",
+      "message": "$ curl -s -L \"https://bscscan.com/tokentxns?a=0x7C34E9e21eE28A49Ff0b84B61774119E6633359f&p=1\" | grep -o 'href=\"[^\"]*\"' | head -20"
     },
     {
-      "time": "2026-12-31T23:34:23.539Z",
-      "message": "<script>(function(c){var P=c.primary,F=c.fallbacks,found,probes={},checks={},down,reported;window.__mintAssets=P;function owned(el){return !el.closest('#root')&&!el.hasAttribute('data-precedence')}function type(r){return (r.headers.get('content-type')||'').toLowerCase()}function fits(r,rest){"
+      "time": "2026-12-31T23:35:27.189Z",
+      "message": "(no output)"
     }
   ],
   "pending_tasks": [
@@ -305,5 +305,5 @@
     "0xd6e0e62683a9a701dd5c06a22d569c7df3119ba1e12a579ce351fe1e4780286a",
     "0x76c092e199ea37e9e88e0865babd242441e8bbf594015abe3d8411928255ac8e"
   ],
-  "updatedAt": "2026-12-31T23:34:23.539Z"
+  "updatedAt": "2026-12-31T23:35:27.189Z"
 }
