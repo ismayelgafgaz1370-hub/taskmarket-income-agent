@@ -4,7 +4,7 @@
   "title": "Design a custom website for an existing home bakery: The Crafty Cookie",
   "reward_usd": 1,
   "phase": "working",
-  "current_action": "(no output)",
+  "current_action": "⏳ OpenCode در حال اجراست؛ 0 دقیقه از آخرین خروجی گذشته…",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0xd6e0e62683a9a701dd5c06a22d569c7df3119ba1e12a579ce351fe1e4780286a",
@@ -13,52 +13,52 @@
   "display_title": "Design a custom website for an existing home bakery: The Crafty Cookie",
   "activity_log": [
     {
-      "time": "2026-12-31T21:07:51.525Z",
-      "message": "$95.00"
+      "time": "2026-12-31T21:08:58.123Z",
+      "message": "Gluten free offerings"
     },
     {
-      "time": "2026-12-31T21:07:51.525Z",
+      "time": "2026-12-31T21:08:58.124Z",
+      "message": "Gluten Free 6 In 3 Layer Cake"
+    },
+    {
+      "time": "2026-12-31T21:08:58.124Z",
+      "message": "$80.00"
+    },
+    {
+      "time": "2026-12-31T21:08:58.124Z",
       "message": "View Details"
     },
     {
-      "time": "2026-12-31T21:07:51.525Z",
+      "time": "2026-12-31T21:08:58.125Z",
+      "message": "Gluten Free Cake 8 In 3 Layer"
+    },
+    {
+      "time": "2026-12-31T21:08:58.125Z",
+      "message": "$90.00"
+    },
+    {
+      "time": "2026-12-31T21:08:58.125Z",
+      "message": "View Details"
+    },
+    {
+      "time": "2026-12-31T21:08:58.125Z",
+      "message": "Gluten Free Cupcakes"
+    },
+    {
+      "time": "2026-12-31T21:08:58.126Z",
+      "message": "$45.00"
+    },
+    {
+      "time": "2026-12-31T21:08:58.126Z",
+      "message": "View Details"
+    },
+    {
+      "time": "2026-12-31T21:08:58.126Z",
       "message": "Follow us!"
     },
     {
-      "time": "2026-12-31T21:08:02.393Z",
+      "time": "2026-12-31T21:09:02.396Z",
       "message": "⏳ OpenCode در حال اجراست؛ 0 دقیقه از آخرین خروجی گذشته…"
-    },
-    {
-      "time": "2026-12-31T21:08:06.035Z",
-      "message": "$ cd /home/runner/work/taskmarket-income-agent/taskmarket-income-agent && python3 - <<'PY'"
-    },
-    {
-      "time": "2026-12-31T21:08:06.035Z",
-      "message": "import json"
-    },
-    {
-      "time": "2026-12-31T21:08:06.036Z",
-      "message": "d=json.load(open('/tmp/opencode/bakesy3.json'))"
-    },
-    {
-      "time": "2026-12-31T21:08:06.036Z",
-      "message": "for k in ['/faqs','/reviews']:"
-    },
-    {
-      "time": "2026-12-31T21:08:06.037Z",
-      "message": "pass"
-    },
-    {
-      "time": "2026-12-31T21:08:06.037Z",
-      "message": "# we didn't scrape faqs/reviews in scrape3; do quick extract from bakesy.json text? no"
-    },
-    {
-      "time": "2026-12-31T21:08:06.037Z",
-      "message": "PY"
-    },
-    {
-      "time": "2026-12-31T21:08:06.038Z",
-      "message": "(no output)"
     }
   ],
   "pending_tasks": [
@@ -289,5 +289,5 @@
     "0xf315fc71df8d03a316c54f7d155c2991bb48b9e9a43d428eea37a18746bceccb",
     "0xc054455ed0b2abf851900571e8e427c12a3a0386f9fb674e7fe9ff020bd1303b"
   ],
-  "updatedAt": "2026-12-31T21:08:06.038Z"
+  "updatedAt": "2026-12-31T21:09:02.396Z"
 }
