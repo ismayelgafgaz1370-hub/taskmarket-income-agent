@@ -4,7 +4,7 @@
   "title": "# Look after one street for three days | Starzip",
   "reward_usd": 30,
   "phase": "working",
-  "current_action": "定休日",
+  "current_action": "Something cultural for a rainy day in Kyoto",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0xf315fc71df8d03a316c54f7d155c2991bb48b9e9a43d428eea37a18746bceccb",
@@ -13,52 +13,52 @@
   "display_title": "# Look after one street for three days | Starzip",
   "activity_log": [
     {
-      "time": "2026-12-31T16:38:00.517Z",
-      "message": "谷中銀座商店街は昭和20年頃に自然発生的に生まれました。その後、様々な商流の変化を乗り越え、近隣型の商店街として発展。平成に入り、谷中・根津・千駄木の界隈が「谷根千」と呼ばれ注目が集まり、下町散策の中心地として、広域、遠方、海外からもお客様が訪れるようになりました。平成11年には商店街外観整備、13年にホームページ開設、18年には日よけの統一や袖看板の設置、20年には木彫り猫の設置、28年には商店街の公式キャラクター「せんちゃん」の誕生など、商店街全体のイメージ作りに力を注いで参りました。平成30年の調査(閑散期）では平日約１万人、週末約1万４千人のお客様が訪れています。平成３年調査時は平日、"
+      "time": "2026-12-31T16:39:03.718Z",
+      "message": "if any(k.lower() in l.lower() for k in ['arcade roof','snacking as you walk','rainy day','ask before photograph','working shopping street','open street with no']):"
     },
     {
-      "time": "2026-12-31T16:38:00.517Z",
-      "message": "平成28年に新旧理事の大きな世代交代が行われました。これまで「谷中ぎんざ」の発展の礎を築いてきた理事の方々が次世代にバトンを託したのです。40代の理事長を中心に、理事の多くは30〜40代、20代の理事も選出。新理事には古くからこの地で商売を営む二代目、三代目の若旦那、この谷中の地で新たに商いを始めたばかりの若々しいメンバーも多数加わりました。長年続けてきたイベントやお祭りを見直し、今では、企画、デザイン、設営までを、外部の力を一切借りずに全て自分達の手で行っています。また、商店街の枠に捉われず、近隣の商店街や店舗を営んでいる方々と協力し「一歩会」という新たな枠組みを作り、地域全体を盛り上げる取"
+      "time": "2026-12-31T16:39:03.719Z",
+      "message": "print(l[:350])"
     },
     {
-      "time": "2026-12-31T16:38:00.518Z",
-      "message": "=== https://www.yanakaginza.com/%E8%B0%B7%E4%B8%AD%E3%81%8E%E3%82%93%E3%81%96%E5%BA%97%E8%88%97%E4%B8%80%E8%A6%A7/%E8%82%89%E3%81%AE%E3%81%99%E3%81%9A%E3%81%8D"
+      "time": "2026-12-31T16:39:03.752Z",
+      "message": "except Exception as e: print('===',url,'ERR',e)"
     },
     {
-      "time": "2026-12-31T16:38:00.518Z",
-      "message": "元気いっぱい！元気メンチカツ！"
+      "time": "2026-12-31T16:39:03.753Z",
+      "message": "PY"
     },
     {
-      "time": "2026-12-31T16:38:00.518Z",
-      "message": "昭和８年創業、今の３代目社長が和牛専門の精肉店から手作り惣菜を中心にした店に転進！"
+      "time": "2026-12-31T16:39:03.753Z",
+      "message": "=== https://www.triptojapan.com/blog/yanaka-ginza-a-charming-slice-of-old-tokyo"
     },
     {
-      "time": "2026-12-31T16:38:00.519Z",
-      "message": "「元気いっぱい！ 元気メンチカツ」は、時代と共に、お肉のブレンドや調味料の配合を考え、揚げ油は一日に３回交換し、常に新しくしておりますので、胃にもたれません。"
+      "time": "2026-12-31T16:39:03.753Z",
+      "message": "Avoid Mondays, and avoid rain, since this is an open street with no arcade roof."
     },
     {
-      "time": "2026-12-31T16:38:00.519Z",
-      "message": "美味しさを一番にと、日々反省・改善しながら営業しております。"
+      "time": "2026-12-31T16:39:03.754Z",
+      "message": "=== https://japan-trails.com/media/yanaka-nezu-guide"
     },
     {
-      "time": "2026-12-31T16:38:00.519Z",
-      "message": "時季によりましては、「元気メンチカツ」をお求めのお客様をお待たせすることがございますが、全て手造りのためどうか御理解下さいませ。"
+      "time": "2026-12-31T16:39:03.754Z",
+      "message": "Snacking as you walk is normal here. Look for menchi-katsu (deep-fried minced meat cutlets), croquettes, grilled skewers, rice crackers, Japanese sweets and fish-shaped taiyaki . Each shop sets its own hours and days off, so a few stalls will be closed on any given day, and most of the street winds down in the early evening."
     },
     {
-      "time": "2026-12-31T16:38:00.519Z",
-      "message": "「元気いっぱい！ 元気メンチカツ」"
+      "time": "2026-12-31T16:39:03.755Z",
+      "message": "=== https://www.thejapanpro.com/blog/yanaka-ginza"
     },
     {
-      "time": "2026-12-31T16:38:00.520Z",
-      "message": "つけこみ・煮込み・仕上げ創業以来秘伝の三種類のタレを使い、４時間かけて製造しております。冷蔵庫に入れても固くならず、４～５日美味しく召し上がれます。口の中で柔かいお肉のとろける感じをお楽しみ下さい。"
+      "time": "2026-12-31T16:39:03.755Z",
+      "message": "Rainy day"
     },
     {
-      "time": "2026-12-31T16:38:00.520Z",
-      "message": "営業時間"
+      "time": "2026-12-31T16:39:03.756Z",
+      "message": "Yanaka Ginza is a working shopping street: keep to the side, and ask before photographing shopkeepers. Photo: PJH / Unsplash"
     },
     {
-      "time": "2026-12-31T16:38:00.520Z",
-      "message": "定休日"
+      "time": "2026-12-31T16:39:03.756Z",
+      "message": "Something cultural for a rainy day in Kyoto"
     }
   ],
   "pending_tasks": [
@@ -273,5 +273,5 @@
     "0xa344cc9a1e99e3cdd380fab7e3abd2ebe698e490e7eb28208fbf99088355634f",
     "0x78d4aa1116031c2079e59fe4b67577e90afec03e7955cb0badb2ee48bd6b4bde"
   ],
-  "updatedAt": "2026-12-31T16:38:00.520Z"
+  "updatedAt": "2026-12-31T16:39:03.756Z"
 }
