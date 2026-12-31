@@ -4,7 +4,7 @@
   "title": "Design the art for an original card game: cards and metal tin",
   "reward_usd": 1,
   "phase": "working",
-  "current_action": "draw.rounded_rectangle([cx-s*0.95, cy+s*0.15, cx-s*0.45, cy+s*0.45], radius=20, fill=WHITE, outline=INK, width=5)",
+  "current_action": "total correct (815, 1110) (1559, 1110) (1760, 1276) (1760, 602) (1276, 602)",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x76c092e199ea37e9e88e0865babd242441e8bbf594015abe3d8411928255ac8e",
@@ -13,52 +13,52 @@
   "display_title": "Design the art for an original card game: cards and metal tin",
   "activity_log": [
     {
-      "time": "2026-12-31T23:24:07.980Z",
-      "message": "def draw_chef(draw, cx, cy, size):"
+      "time": "2026-12-31T23:25:15.958Z",
+      "message": "print(\"BLEED\", BLEED)"
     },
     {
-      "time": "2026-12-31T23:24:07.980Z",
-      "message": "s=size"
+      "time": "2026-12-31T23:25:15.958Z",
+      "message": "print(\"CARD_W\", MM(63), \"CARD_H\", MM(88), \"total\", MM(63)+2*BLEED, MM(88)+2*BLEED)"
     },
     {
-      "time": "2026-12-31T23:24:07.981Z",
-      "message": "# body/coat"
+      "time": "2026-12-31T23:25:15.958Z",
+      "message": "# expected from spec: (63+6)*300/25.4 = 814.96 -> 815 ; (88+6)*300/25.4=1110.23 -> 1110"
     },
     {
-      "time": "2026-12-31T23:24:07.981Z",
-      "message": "draw.rounded_rectangle([cx-s*0.55, cy+s*0.05, cx+s*0.55, cy+s*1.05], radius=30, fill=WHITE, outline=INK, width=5)"
+      "time": "2026-12-31T23:25:15.959Z",
+      "message": "# but also could be interpreted as 69mm*300/25.4 = 815"
     },
     {
-      "time": "2026-12-31T23:24:07.981Z",
-      "message": "# coat buttons"
+      "time": "2026-12-31T23:25:15.959Z",
+      "message": "# better use total size rounding"
     },
     {
-      "time": "2026-12-31T23:24:07.982Z",
-      "message": "for i in range(3):"
+      "time": "2026-12-31T23:25:15.960Z",
+      "message": "def total(w,h,bleed=3):"
     },
     {
-      "time": "2026-12-31T23:24:07.982Z",
-      "message": "by = cy+s*0.35 + i*s*0.2"
+      "time": "2026-12-31T23:25:15.960Z",
+      "message": "return (round((w+2*bleed)/25.4*300), round((h+2*bleed)/25.4*300))"
     },
     {
-      "time": "2026-12-31T23:24:07.982Z",
-      "message": "draw.ellipse([cx-10,by-10,cx+10,by+10], fill=YELLOW, outline=INK, width=2)"
+      "time": "2026-12-31T23:25:15.960Z",
+      "message": "print(\"total correct\", total(63,88), total(126,88), total(143,102), total(143,45), total(102,45))"
     },
     {
-      "time": "2026-12-31T23:24:07.982Z",
-      "message": "# collar"
+      "time": "2026-12-31T23:25:15.960Z",
+      "message": "PY"
     },
     {
-      "time": "2026-12-31T23:24:07.983Z",
-      "message": "draw.polygon([(cx-s*0.25,cy+s*0.05),(cx,cy+s*0.35),(cx+s*0.25,cy+s*0.05)], fill=(235,235,235), outline=INK)"
+      "time": "2026-12-31T23:25:15.961Z",
+      "message": "BLEED 35"
     },
     {
-      "time": "2026-12-31T23:24:07.983Z",
-      "message": "# arms"
+      "time": "2026-12-31T23:25:15.961Z",
+      "message": "CARD_W 744 CARD_H 1039 total 814 1109"
     },
     {
-      "time": "2026-12-31T23:24:07.983Z",
-      "message": "draw.rounded_rectangle([cx-s*0.95, cy+s*0.15, cx-s*0.45, cy+s*0.45], radius=20, fill=WHITE, outline=INK, width=5)"
+      "time": "2026-12-31T23:25:15.961Z",
+      "message": "total correct (815, 1110) (1559, 1110) (1760, 1276) (1760, 602) (1276, 602)"
     }
   ],
   "pending_tasks": [
@@ -297,5 +297,5 @@
     "0xc054455ed0b2abf851900571e8e427c12a3a0386f9fb674e7fe9ff020bd1303b",
     "0xd6e0e62683a9a701dd5c06a22d569c7df3119ba1e12a579ce351fe1e4780286a"
   ],
-  "updatedAt": "2026-12-31T23:24:07.983Z"
+  "updatedAt": "2026-12-31T23:25:15.961Z"
 }
