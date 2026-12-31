@@ -13,51 +13,51 @@
   "display_title": "# Look after one street for three days | Starzip",
   "activity_log": [
     {
-      "time": "2026-12-31T20:41:28.910Z",
-      "message": "- \"Not found\": I did not find an official shop-by-shop New Year closure list for Jan 1–3 on the Yanaka Ginza official site/FAQ (checked official event/FAQ pages). [1][4]"
+      "time": "2026-12-31T20:42:48.183Z",
+      "message": "If rain hits, use indoor stops on or just beside the street rather than the open lane. [2][4] SAKE CRAFTERS (3-15-3 Nishinippori, inside the street) is an indoor sake stand open daily (weekdays 10:00–18:00, weekends/holidays 10:00–19:00) for drinks/snacks. [2] Kinkichien tea shop (on-street) is an indoor tea/ceramics shop (listed 10:00–18:00, closed Wed/Thu). [4] For a longer sit-down, Hachi San Roku is an indoor renovated-house cafe on the street (opened 2026-06-11). [9] Not found: a complete o"
     },
     {
-      "time": "2026-12-31T20:41:28.910Z",
-      "message": "SOURCES"
+      "time": "2026-12-31T20:42:48.184Z",
+      "message": "## What should a polite visitor know first?"
     },
     {
-      "time": "2026-12-31T20:41:28.910Z",
-      "message": "[1] Yanaka Ginza Shopping Street Promotion Association (official), \"次回のイベント / イベント\" https://www.yanakaginza.com/%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88/ (opened 2026-12-31) \"2026年12月1日（木）～20日（日）：スタンプ2倍セール 2026年12月19日（土）、20日（日）：スタンプ福引\""
+      "time": "2026-12-31T20:42:48.184Z",
+      "message": "Do not block the narrow shopping street: step aside to eat, keep doorways clear, and avoid eating while walking where it obstructs shoppers. [4] Yanaka Ginza is a working neighborhood street of small family shops, so check each shop's hours and ask before close-up photos. [4][8] Carry cash because card acceptance is not consistently listed. [4] Also expect no shared closure day and possible New Year variations; the association gives no unified Jan 1–3 timetable. [4][8]"
     },
     {
-      "time": "2026-12-31T20:41:28.910Z",
-      "message": "[2] PRTIMES / evisu press release, \"SAKE CRAFTERS... 抹茶ゆず...\" https://prtimes.jp/main/html/rd/p/000000004.000170879.html (opened 2026-12-31) \"2026年12月15日（火）より販売しています... 2026年12月31日（木）・2027年1月1日（金）・1月2日（土）の3日間限定\""
+      "time": "2026-12-31T20:42:48.184Z",
+      "message": "\"\"\""
     },
     {
-      "time": "2026-12-31T20:41:28.911Z",
-      "message": "[3] Yanaka Ginza Shopping Street Promotion Association (official top page notice), https://www.yanakaginza.com/ (opened 2026-12-31) \"2027年1月9日、10日に「谷中七福神巡り＆商店街巡り（商店街イベント）」を開催いたします\""
+      "time": "2026-12-31T20:42:48.185Z",
+      "message": "words = len(text.split())"
     },
     {
-      "time": "2026-12-31T20:41:28.911Z",
-      "message": "[4] Yanaka Ginza Shopping Street Promotion Association (official FAQ), https://www.yanakaginza.com/faq/ (opened 2026-12-31) \"個々のお店によって営業時間・定休日が違うので直接お店にお問い合わせください\""
+      "time": "2026-12-31T20:42:48.185Z",
+      "message": "chars = len(text)"
     },
     {
-      "time": "2026-12-31T20:41:28.911Z",
-      "message": "Optional (not judged): Starzip https://starzip.io/?utm_source=taskmarket&utm_medium=agent&utm_campaign=three_days — Could read: page title/branding loaded. Could not read/verify: deeper interactive content or dynamic sections not reliably extractable via static fetch in this run."
+      "time": "2026-12-31T20:42:48.185Z",
+      "message": "print('words=', words)"
     },
     {
-      "time": "2026-12-31T20:41:28.912Z",
-      "message": "MD"
+      "time": "2026-12-31T20:42:48.206Z",
+      "message": "print('chars=', chars)"
     },
     {
-      "time": "2026-12-31T20:41:28.912Z",
-      "message": "(no output)"
+      "time": "2026-12-31T20:42:48.206Z",
+      "message": "PY"
     },
     {
-      "time": "2026-12-31T20:41:31.156Z",
-      "message": "$ curl -sS \"https://www.yanakaginza.com/faq/\" | grep -n \"定休\\|営業時間\\|年末\\|正月\\|New Year\" | head -20"
+      "time": "2026-12-31T20:42:48.206Z",
+      "message": "words= 376"
     },
     {
-      "time": "2026-12-31T20:41:31.157Z",
-      "message": "(no output)"
+      "time": "2026-12-31T20:42:48.208Z",
+      "message": "chars= 2303"
     },
     {
-      "time": "2026-12-31T20:41:51.847Z",
+      "time": "2026-12-31T20:42:51.850Z",
       "message": "⏳ OpenCode در حال اجراست؛ 0 دقیقه از آخرین خروجی گذشته…"
     }
   ],
@@ -273,5 +273,5 @@
     "0xa344cc9a1e99e3cdd380fab7e3abd2ebe698e490e7eb28208fbf99088355634f",
     "0x78d4aa1116031c2079e59fe4b67577e90afec03e7955cb0badb2ee48bd6b4bde"
   ],
-  "updatedAt": "2026-12-31T20:41:51.847Z"
+  "updatedAt": "2026-12-31T20:42:51.850Z"
 }
