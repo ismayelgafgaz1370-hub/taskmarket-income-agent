@@ -4,7 +4,7 @@
   "title": "Design a custom website for an existing home bakery: The Crafty Cookie",
   "reward_usd": 1,
   "phase": "working",
-  "current_action": "⏳ OpenCode در حال اجراست؛ 0 دقیقه از آخرین خروجی گذشته…",
+  "current_action": "- navigating to \"http://localhost:8765/index.html\", waiting until \"load\"",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0xd6e0e62683a9a701dd5c06a22d569c7df3119ba1e12a579ce351fe1e4780286a",
@@ -13,52 +13,52 @@
   "display_title": "Design a custom website for an existing home bakery: The Crafty Cookie",
   "activity_log": [
     {
-      "time": "2026-12-31T22:21:54.321Z",
-      "message": "$ cd /home/runner/work/taskmarket-income-agent/taskmarket-income-agent && npx --yes playwright --version 2>&1 | tail -5"
-    },
-    {
-      "time": "2026-12-31T22:21:54.321Z",
-      "message": "Version 1.66.1"
-    },
-    {
-      "time": "2026-12-31T22:22:38.388Z",
-      "message": "⏳ OpenCode در حال اجراست؛ 0 دقیقه از آخرین خروجی گذشته…"
-    },
-    {
-      "time": "2026-12-31T22:23:38.435Z",
+      "time": "2026-12-31T22:25:38.538Z",
       "message": "⏳ OpenCode در حال اجراست؛ 1 دقیقه از آخرین خروجی گذشته…"
     },
     {
-      "time": "2026-12-31T22:23:53.403Z",
-      "message": "$ cd /home/runner/work/taskmarket-income-agent/taskmarket-income-agent && python3 -m http.server 8765 --directory site >/tmp/http.log 2>&1 & echo started"
+      "time": "2026-12-31T22:25:57.681Z",
+      "message": "$ cd /home/runner/work/taskmarket-income-agent/taskmarket-income-agent && python3 -m http.server 8765 --directory site >/tmp/http.log 2>&1 & echo PID=$! && sleep 1 && curl -s -o /dev/null -w \"%{http_code}\" http://localhost:8765/index.html"
     },
     {
-      "time": "2026-12-31T22:23:53.403Z",
-      "message": "started"
+      "time": "2026-12-31T22:25:57.681Z",
+      "message": "PID=8050"
     },
     {
-      "time": "2026-12-31T22:23:53.403Z",
+      "time": "2026-12-31T22:25:57.682Z",
+      "message": "200"
+    },
+    {
+      "time": "2026-12-31T22:25:57.682Z",
       "message": "<shell_metadata>"
     },
     {
-      "time": "2026-12-31T22:23:53.404Z",
+      "time": "2026-12-31T22:25:57.682Z",
       "message": "shell tool terminated command after exceeding timeout 120000 ms. If this command is expected to take longer and is not waiting for interactive input, retry with a larger timeout value in milliseconds."
     },
     {
-      "time": "2026-12-31T22:23:53.404Z",
+      "time": "2026-12-31T22:25:57.682Z",
       "message": "</shell_metadata>"
     },
     {
-      "time": "2026-12-31T22:23:55.637Z",
-      "message": "$ cd /home/runner/work/taskmarket-income-agent/taskmarket-income-agent && curl -s -o /dev/null -w \"%{http_code}\" http://localhost:8765/index.html"
+      "time": "2026-12-31T22:26:01.197Z",
+      "message": "$ cd /home/runner/work/taskmarket-income-agent/taskmarket-income-agent && npx --yes playwright screenshot --wait-for-timeout 1500 --viewport-size \"1400,900\" http://localhost:8765/index.html /tmp/site-desktop.png 2>&1 | tail -10"
     },
     {
-      "time": "2026-12-31T22:23:55.637Z",
-      "message": "000"
+      "time": "2026-12-31T22:26:01.197Z",
+      "message": "Navigating to http://localhost:8765/index.html"
     },
     {
-      "time": "2026-12-31T22:24:38.478Z",
-      "message": "⏳ OpenCode در حال اجراست؛ 0 دقیقه از آخرین خروجی گذشته…"
+      "time": "2026-12-31T22:26:01.197Z",
+      "message": "Error: net::ERR_CONNECTION_REFUSED at http://localhost:8765/index.html"
+    },
+    {
+      "time": "2026-12-31T22:26:01.198Z",
+      "message": "Call log:"
+    },
+    {
+      "time": "2026-12-31T22:26:01.198Z",
+      "message": "- navigating to \"http://localhost:8765/index.html\", waiting until \"load\""
     }
   ],
   "pending_tasks": [
@@ -289,5 +289,5 @@
     "0xf315fc71df8d03a316c54f7d155c2991bb48b9e9a43d428eea37a18746bceccb",
     "0xc054455ed0b2abf851900571e8e427c12a3a0386f9fb674e7fe9ff020bd1303b"
   ],
-  "updatedAt": "2026-12-31T22:24:38.478Z"
+  "updatedAt": "2026-12-31T22:26:01.198Z"
 }
