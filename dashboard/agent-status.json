@@ -13,51 +13,51 @@
   "display_title": "Design a custom website for an existing home bakery: The Crafty Cookie",
   "activity_log": [
     {
-      "time": "2026-12-31T22:02:03.109Z",
-      "message": "https://static-production.bakesy.app/ro5k3zgjkk04jps44ryrjqdu9v5d"
+      "time": "2026-12-31T22:03:31.198Z",
+      "message": "Save $5 if yo"
     },
     {
-      "time": "2026-12-31T22:02:03.109Z",
-      "message": "https://static-production.bakesy.app/khto5gepatdcltal7buj9ljh9rjw"
+      "time": "2026-12-31T22:03:31.199Z",
+      "message": "futureBlockMonths : None"
     },
     {
-      "time": "2026-12-31T22:02:03.110Z",
-      "message": "https://static-production.bakesy.app/09ie9szzqwu5yk9jmgbcovzka14u"
+      "time": "2026-12-31T22:03:31.199Z",
+      "message": "leadTimeBlockEnabled : True"
     },
     {
-      "time": "2026-12-31T22:02:03.110Z",
-      "message": "https://static-production.bakesy.app/aupmscjvljbbr97zlou1c4kzty8y"
+      "time": "2026-12-31T22:03:31.199Z",
+      "message": "leadTimeUnit : days"
     },
     {
-      "time": "2026-12-31T22:02:03.110Z",
-      "message": "https://static-production.bakesy.app/njhiwnhudkxww3xuvc01csxj5mcp"
+      "time": "2026-12-31T22:03:31.199Z",
+      "message": "leadTimeValue : 1"
     },
     {
-      "time": "2026-12-31T22:02:03.116Z",
-      "message": "https://static-production.bakesy.app/u2p9e6fijo91zoa5m8xixzn29ge6"
+      "time": "2026-12-31T22:03:31.200Z",
+      "message": "minimumOrderInCents : 4000"
     },
     {
-      "time": "2026-12-31T22:02:03.116Z",
-      "message": "https://static-production.bakesy.app/91j4750q63zm01bt8rp7vz2xkrid"
+      "time": "2026-12-31T22:03:31.200Z",
+      "message": "ordersPaused : False"
     },
     {
-      "time": "2026-12-31T22:02:03.116Z",
-      "message": "https://static-production.bakesy.app/0ue5e5pw97n4gksnikq1dyn7aljo"
+      "time": "2026-12-31T22:03:31.200Z",
+      "message": "requiredDepositPercentage : 50"
     },
     {
-      "time": "2026-12-31T22:02:03.117Z",
-      "message": "https://static-production.bakesy.app/bm033jctm6wrr2xxfcve6jejq9ic"
+      "time": "2026-12-31T22:03:31.201Z",
+      "message": "__typename : Bakery"
     },
     {
-      "time": "2026-12-31T22:02:03.117Z",
-      "message": "https://static-production.bakesy.app/rwfgbvp53r1nwf0ljnouek88ehpv"
+      "time": "2026-12-31T22:03:31.201Z",
+      "message": "--- keys ---"
     },
     {
-      "time": "2026-12-31T22:02:03.117Z",
-      "message": "https://static-production.bakesy.app/6cbpqk60xyozj686l71ojb8e4517"
+      "time": "2026-12-31T22:03:31.201Z",
+      "message": "['id', 'availableProducts', 'bio', 'blockedDates', 'blockTimeUnit', 'blockTimeValue', 'cakeFlavors', 'capabilitiesAndPricing', 'cookieFlavors', 'currency', 'customSections', 'featuredCategories', 'featuredOfferings', 'futureBlockMonths', 'galleryImage', 'leadTimeBlockEnabled', 'leadTimeUnit', 'leadTimeValue', 'location', 'minimumOrderInCents', 'ordersPaused', 'requiredDepositPercentage', '__typename']"
     },
     {
-      "time": "2026-12-31T22:02:32.175Z",
+      "time": "2026-12-31T22:03:32.177Z",
       "message": "⏳ OpenCode در حال اجراست؛ 0 دقیقه از آخرین خروجی گذشته…"
     }
   ],
@@ -289,5 +289,5 @@
     "0xf315fc71df8d03a316c54f7d155c2991bb48b9e9a43d428eea37a18746bceccb",
     "0xc054455ed0b2abf851900571e8e427c12a3a0386f9fb674e7fe9ff020bd1303b"
   ],
-  "updatedAt": "2026-12-31T22:02:32.175Z"
+  "updatedAt": "2026-12-31T22:03:32.177Z"
 }
