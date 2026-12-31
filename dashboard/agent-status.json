@@ -4,7 +4,7 @@
   "title": "# Look after one street for three days | Starzip",
   "reward_usd": 30,
   "phase": "working",
-  "current_action": "how to fix it, please visit the webpage mentioned above.",
+  "current_action": "ページが見つかりません - 【谷中ぎんざ公式HP】",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0xf315fc71df8d03a316c54f7d155c2991bb48b9e9a43d428eea37a18746bceccb",
@@ -13,52 +13,52 @@
   "display_title": "# Look after one street for three days | Starzip",
   "activity_log": [
     {
-      "time": "2026-12-31T20:35:40.493Z",
-      "message": "<p>On Jalan Tun Tan Cheng Lock, Sin Kiew Yee Shin Kee began as a stall in 1949, according to the MICHELIN Guide, and has held a Bib Gourmand (good food at moderate prices) in the 2025, 2026 and 2027 selections (Wikipedia list). Choose flat rice noodles, rice vermicelli or Hakka noodles, topped with beef balls, sliced beef and tripe. A small bowl is RM13, a larger one RM15 (TheSmartLocal, May 2026).</p>"
+      "time": "2026-12-31T20:36:36.426Z",
+      "message": "snippet=html[start:end].replace('\\n',' ')"
     },
     {
-      "time": "2026-12-31T20:35:40.494Z",
-      "message": "<p>Nam Heong on Jalan Sultan has been a local favourite since 1938, according to the MICHELIN Guide, and has held a Bib Gourmand every year from the 2023 to the 2027 selection. You can choose between a leaner, firmer chicken and a fattier, softer free-range bird. The roast pork belly is a bestseller too, and the Guide suggests ordering Ipoh-style bean sprouts with your rice.</p>"
+      "time": "2026-12-31T20:36:36.426Z",
+      "message": "print('---')"
     },
     {
-      "time": "2026-12-31T20:35:40.494Z",
-      "message": "<p>Daily 10 a.m.–10 p.m. (per the MICHELIN Guide; hours may change). Chicken rice from RM13.90 (delivery price). Serves pork; not halal.</p>"
+      "time": "2026-12-31T20:36:36.426Z",
+      "message": "print(snippet[:200])"
     },
     {
-      "time": "2026-12-31T20:35:40.494Z",
-      "message": "<p><strong>Kim Lian Kee</strong> | Chinatown, corner of Jalan Petaling and Jalan Hang Lekir</p>"
+      "time": "2026-12-31T20:36:36.427Z",
+      "message": "break"
     },
     {
-      "time": "2026-12-31T20:35:40.495Z",
-      "message": "<p>At the junction of Jalan Petaling and Jalan Hang Lekir is the stall selling air mata kucing, a cold drink brewed from dried longan, monk fruit (luo han guo) and winter melon (goKL). The name means “cat’s tears” in Malay. Malay Mail’s December 2026 piece names it among the businesses still on the street. Prices and hours are not verified.</p>"
+      "time": "2026-12-31T20:36:36.427Z",
+      "message": "# also look for shop names"
     },
     {
-      "time": "2026-12-31T20:35:40.495Z",
-      "message": "<p>The same article mentions a 53-year-old sweet potato ball stall on Jalan Hang Lekir, now run by second-generation owner Ivy Lau (roughly 6 a.m.–2 p.m. on most days; pork-free but not halal-certified), and Ho Yoke Kee, nearly 80 years old, selling rice dumplings and Cantonese sweets (6 a.m. to about 2–3 p.m. daily except Monday; it reopened on November 18, 2026 after the works). Kim Soya Bean, for soy milk and tau fu fah, is also still here.</p>"
+      "time": "2026-12-31T20:36:36.427Z",
+      "message": "idx=html.lower().find('shop')"
     },
     {
-      "time": "2026-12-31T20:35:40.496Z",
-      "message": "<p><strong>Air Mata Kucing stall</strong> | Junction of Jalan Petaling and Jalan Hang Lekir, in front of Hong Leong Bank</p>"
+      "time": "2026-12-31T20:36:36.428Z",
+      "message": "print('idx',idx)"
     },
     {
-      "time": "2026-12-31T20:35:40.496Z",
-      "message": "<strong>Travel tip</strong>: Plenty of stalls are still cash-only, so carry small notes. For payments in general, see our <a href=\"/en/articles/ringgit-cashless/\">guide to the ringgit and cashless payments</a>. The lanes get hot by midday, so pace yourself with stops in a porridge shop or air-conditioned Koon Kee."
+      "time": "2026-12-31T20:36:36.428Z",
+      "message": "PY"
     },
     {
-      "time": "2026-12-31T20:35:40.496Z",
-      "message": "<p>On Petaling Street, the clock chooses your meal. At 7 a.m., wantan mee and raw fish porridge; late morning, yong tau foo on Madras Lane and beef noodles; afternoon into evening, chicken rice; and after dark, the black charcoal-fried noodles.</p>"
+      "time": "2026-12-31T20:36:36.428Z",
+      "message": "idx 4904"
     },
     {
-      "time": "2026-12-31T20:35:42.052Z",
-      "message": "$ curl -sS -L \"https://www.yanesen.net/wp-content/themes/yanesen/assets/pdf/2027-newyear.pdf\" -o /tmp/yanesen.pdf 2>&1 | tail -2"
+      "time": "2026-12-31T20:36:38.150Z",
+      "message": "$ curl -sS -L \"https://www.yanakaginza.com/shops\" -o /tmp/shops.html && wc -c /tmp/shops.html && grep -oP '(?<=<title>).*?(?=</title>)' /tmp/shops.html | head -1"
     },
     {
-      "time": "2026-12-31T20:35:42.053Z",
-      "message": "establish a secure connection to it. To learn more about this situation and"
+      "time": "2026-12-31T20:36:38.150Z",
+      "message": "30623 /tmp/shops.html"
     },
     {
-      "time": "2026-12-31T20:35:42.053Z",
-      "message": "how to fix it, please visit the webpage mentioned above."
+      "time": "2026-12-31T20:36:38.151Z",
+      "message": "ページが見つかりません - 【谷中ぎんざ公式HP】"
     }
   ],
   "pending_tasks": [
@@ -273,5 +273,5 @@
     "0xa344cc9a1e99e3cdd380fab7e3abd2ebe698e490e7eb28208fbf99088355634f",
     "0x78d4aa1116031c2079e59fe4b67577e90afec03e7955cb0badb2ee48bd6b4bde"
   ],
-  "updatedAt": "2026-12-31T20:35:42.053Z"
+  "updatedAt": "2026-12-31T20:36:38.151Z"
 }
