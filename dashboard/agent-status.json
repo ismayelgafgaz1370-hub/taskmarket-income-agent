@@ -1,64 +1,64 @@
 {
-  "taskId": "0xd6e0e62683a9a701dd5c06a22d569c7df3119ba1e12a579ce351fe1e4780286a",
+  "taskId": "0x76c092e199ea37e9e88e0865babd242441e8bbf594015abe3d8411928255ac8e",
   "mode": "bounty",
-  "title": "Design a custom website for an existing home bakery: The Crafty Cookie",
+  "title": "Design the art for an original card game: cards and metal tin",
   "reward_usd": 1,
   "phase": "working",
-  "current_action": "adding: DELIVERABLE.md (deflated 45%)",
+  "current_action": "-rw-r--r--  1 runner runner     2 Dec 31 22:05 wedding-cake.jpg",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
-  "task_id": "0xd6e0e62683a9a701dd5c06a22d569c7df3119ba1e12a579ce351fe1e4780286a",
-  "bounty_title": "Design a custom website for an existing home bakery: The Crafty Cookie",
-  "task_title": "Design a custom website for an existing home bakery: The Crafty Cookie",
-  "display_title": "Design a custom website for an existing home bakery: The Crafty Cookie",
+  "task_id": "0x76c092e199ea37e9e88e0865babd242441e8bbf594015abe3d8411928255ac8e",
+  "bounty_title": "Design the art for an original card game: cards and metal tin",
+  "task_title": "Design the art for an original card game: cards and metal tin",
+  "display_title": "Design the art for an original card game: cards and metal tin",
   "activity_log": [
     {
-      "time": "2026-12-31T22:30:53.848Z",
-      "message": "(no output)"
+      "time": "2026-12-31T22:32:05.943Z",
+      "message": "-rw-r--r--  1 runner runner 28104 Dec 31 22:06 product-cake.jpg"
     },
     {
-      "time": "2026-12-31T22:30:55.757Z",
-      "message": "$ cd /home/runner/work/taskmarket-income-agent/taskmarket-income-agent && rm -f /home/runner/work/taskmarket-income-agent/taskmarket-income-agent/site-crafty-cookie-concept.zip && zip -r /home/runner/work/taskmarket-income-agent/taskmarket-income-agent/site-crafty-cookie-concept.zip site NOTES.md DELIVERABLE.md | tail -10"
+      "time": "2026-12-31T22:32:05.943Z",
+      "message": "-rw-r--r--  1 runner runner 25596 Dec 31 22:06 product-cakepops.jpg"
     },
     {
-      "time": "2026-12-31T22:30:55.757Z",
-      "message": "adding: site/images/logo.jpg (deflated 1%)"
+      "time": "2026-12-31T22:32:05.943Z",
+      "message": "-rw-r--r--  1 runner runner 44401 Dec 31 22:06 product-cinnamon.jpg"
     },
     {
-      "time": "2026-12-31T22:30:55.758Z",
-      "message": "adding: site/images/gallery-1.jpg (deflated 0%)"
+      "time": "2026-12-31T22:32:05.944Z",
+      "message": "-rw-r--r--  1 runner runner 40869 Dec 31 22:06 product-cookiecake.jpg"
     },
     {
-      "time": "2026-12-31T22:30:55.758Z",
-      "message": "adding: site/images/gallery-8.jpg (deflated 0%)"
+      "time": "2026-12-31T22:32:05.944Z",
+      "message": "-rw-r--r--  1 runner runner 55535 Dec 31 22:06 product-cookies.jpg"
     },
     {
-      "time": "2026-12-31T22:30:55.758Z",
-      "message": "adding: site/images/product-cakepops.jpg (deflated 0%)"
+      "time": "2026-12-31T22:32:05.944Z",
+      "message": "-rw-r--r--  1 runner runner 23479 Dec 31 22:06 product-cupcake.jpg"
     },
     {
-      "time": "2026-12-31T22:30:55.759Z",
-      "message": "adding: site/images/gallery-7.jpg (deflated 0%)"
+      "time": "2026-12-31T22:32:05.945Z",
+      "message": "-rw-r--r--  1 runner runner 31915 Dec 31 22:06 product-heart.jpg"
     },
     {
-      "time": "2026-12-31T22:30:55.769Z",
-      "message": "adding: site/images/gallery-2.jpg (deflated 0%)"
+      "time": "2026-12-31T22:32:05.945Z",
+      "message": "-rw-r--r--  1 runner runner 36486 Dec 31 22:06 product-pretzels.jpg"
     },
     {
-      "time": "2026-12-31T22:30:55.769Z",
-      "message": "adding: site/images/gallery-11.jpg (deflated 0%)"
+      "time": "2026-12-31T22:32:05.945Z",
+      "message": "-rw-r--r--  1 runner runner 89721 Dec 31 22:06 storefront.jpg"
     },
     {
-      "time": "2026-12-31T22:30:55.770Z",
-      "message": "adding: site/images/gallery-5.jpg (deflated 0%)"
+      "time": "2026-12-31T22:32:05.946Z",
+      "message": "-rw-r--r--  1 runner runner     2 Dec 31 22:05 strawberry-cupcakes.jpg"
     },
     {
-      "time": "2026-12-31T22:30:55.770Z",
-      "message": "adding: NOTES.md (deflated 59%)"
+      "time": "2026-12-31T22:32:05.946Z",
+      "message": "-rw-r--r--  1 runner runner     2 Dec 31 22:05 vintage-heart.jpg"
     },
     {
-      "time": "2026-12-31T22:30:55.770Z",
-      "message": "adding: DELIVERABLE.md (deflated 45%)"
+      "time": "2026-12-31T22:32:05.946Z",
+      "message": "-rw-r--r--  1 runner runner     2 Dec 31 22:05 wedding-cake.jpg"
     }
   ],
   "pending_tasks": [
@@ -257,6 +257,13 @@
       "title": null,
       "reward_usd": 0,
       "status": "failed_permanently"
+    },
+    {
+      "task_id": "0xd6e0e62683a9a701dd5c06a22d569c7df3119ba1e12a579ce351fe1e4780286a",
+      "mode": "bounty",
+      "title": null,
+      "reward_usd": 0,
+      "status": "failed_permanently"
     }
   ],
   "pending_count": 1,
@@ -287,7 +294,8 @@
     "0xa344cc9a1e99e3cdd380fab7e3abd2ebe698e490e7eb28208fbf99088355634f",
     "0x78d4aa1116031c2079e59fe4b67577e90afec03e7955cb0badb2ee48bd6b4bde",
     "0xf315fc71df8d03a316c54f7d155c2991bb48b9e9a43d428eea37a18746bceccb",
-    "0xc054455ed0b2abf851900571e8e427c12a3a0386f9fb674e7fe9ff020bd1303b"
+    "0xc054455ed0b2abf851900571e8e427c12a3a0386f9fb674e7fe9ff020bd1303b",
+    "0xd6e0e62683a9a701dd5c06a22d569c7df3119ba1e12a579ce351fe1e4780286a"
   ],
-  "updatedAt": "2026-12-31T22:30:55.770Z"
+  "updatedAt": "2026-12-31T22:32:05.946Z"
 }
