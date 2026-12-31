@@ -4,7 +4,7 @@
   "title": "Design a custom website for an existing home bakery: The Crafty Cookie",
   "reward_usd": 1,
   "phase": "working",
-  "current_action": "{}",
+  "current_action": "⏳ OpenCode در حال اجراست؛ 0 دقیقه از آخرین خروجی گذشته…",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0xd6e0e62683a9a701dd5c06a22d569c7df3119ba1e12a579ce351fe1e4780286a",
@@ -13,52 +13,52 @@
   "display_title": "Design a custom website for an existing home bakery: The Crafty Cookie",
   "activity_log": [
     {
-      "time": "2026-12-31T22:14:46.383Z",
-      "message": "src=\"https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit&onload=onTurnstileLoad\""
+      "time": "2026-12-31T22:15:14.381Z",
+      "message": "product-cakepops.jpg (400, 400) JPEG"
     },
     {
-      "time": "2026-12-31T22:14:46.383Z",
-      "message": "></script>"
+      "time": "2026-12-31T22:15:14.381Z",
+      "message": "product-cinnamon.jpg (400, 400) JPEG"
     },
     {
-      "time": "2026-12-31T22:14:46.383Z",
-      "message": "<title>Bakesy</title>"
+      "time": "2026-12-31T22:15:14.382Z",
+      "message": "product-cookiecake.jpg (400, 400) JPEG"
     },
     {
-      "time": "2026-12-31T22:14:46.384Z",
-      "message": "<link rel=\"icon\" href=\"/favicon.ico\"><script defer src=\"/static/js/lib-react.3484a1c96c.js\"></script><script defer src=\"/static/js/lib-router.e310163650.js\"></script><script defer src=\"/static/js/lib-polyfill.a3f7c298b3.js\"></script><script defer src=\"/static/js/v.bf21aab886.js\"></script><script defer src=\"/static/js/index.33fcade00a.js\"></script><link href=\"/static/css/index.94befa6647.css\" rel=\"stylesheet\"></head>"
+      "time": "2026-12-31T22:15:14.382Z",
+      "message": "product-cookies.jpg (400, 400) JPEG"
     },
     {
-      "time": "2026-12-31T22:14:46.386Z",
-      "message": "<body>"
+      "time": "2026-12-31T22:15:14.382Z",
+      "message": "product-cupcake.jpg (400, 400) JPEG"
     },
     {
-      "time": "2026-12-31T22:14:46.391Z",
-      "message": "<noscript>You need to enable JavaScript to run this app.</noscript>"
+      "time": "2026-12-31T22:15:14.382Z",
+      "message": "product-heart.jpg (400, 400) JPEG"
     },
     {
-      "time": "2026-12-31T22:14:46.391Z",
-      "message": "<div id=\"app\"></div>"
+      "time": "2026-12-31T22:15:14.383Z",
+      "message": "product-pretzels.jpg (400, 400) JPEG"
     },
     {
-      "time": "2026-12-31T22:14:46.391Z",
-      "message": "</body>"
+      "time": "2026-12-31T22:15:30.947Z",
+      "message": "$ cd /home/runner/work/taskmarket-income-agent/taskmarket-income-agent && curl -s \"https://bakesy.shop/b/the-crafty-cookie\" -H \"Accept: text/html\" | grep -o 'bakesy[^\"]*' | head -20"
     },
     {
-      "time": "2026-12-31T22:14:46.392Z",
-      "message": "</html>"
+      "time": "2026-12-31T22:15:30.948Z",
+      "message": "(no output)"
     },
     {
-      "time": "2026-12-31T22:14:46.392Z",
-      "message": "<script async id=\"netlify-rum-container\" src=\"/.netlify/scripts/rum\" data-netlify-rum-site-id=\"41036679-abc2-4979-8941-8460b9424385\" data-netlify-deploy-branch=\"production\" data-netlify-deploy-context=\"production\" data-netlify"
+      "time": "2026-12-31T22:15:31.621Z",
+      "message": "$ cd /home/runner/work/taskmarket-income-agent/taskmarket-income-agent && curl -s \"https://api.bakesy.app/api/v1/bakers/the-crafty-cookie\" | head -c 1000"
     },
     {
-      "time": "2026-12-31T22:14:47.105Z",
-      "message": "$ cd /home/runner/work/taskmarket-income-agent/taskmarket-income-agent && curl -s \"https://api.bakesy.app/baker/the-crafty-cookie\" | head -c 2000"
-    },
-    {
-      "time": "2026-12-31T22:14:47.105Z",
+      "time": "2026-12-31T22:15:31.621Z",
       "message": "{}"
+    },
+    {
+      "time": "2026-12-31T22:15:38.251Z",
+      "message": "⏳ OpenCode در حال اجراست؛ 0 دقیقه از آخرین خروجی گذشته…"
     }
   ],
   "pending_tasks": [
@@ -289,5 +289,5 @@
     "0xf315fc71df8d03a316c54f7d155c2991bb48b9e9a43d428eea37a18746bceccb",
     "0xc054455ed0b2abf851900571e8e427c12a3a0386f9fb674e7fe9ff020bd1303b"
   ],
-  "updatedAt": "2026-12-31T22:14:47.105Z"
+  "updatedAt": "2026-12-31T22:15:38.251Z"
 }
