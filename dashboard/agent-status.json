@@ -4,7 +4,7 @@
   "title": "Design a custom website for an existing home bakery: The Crafty Cookie",
   "reward_usd": 1,
   "phase": "working",
-  "current_action": "⏳ OpenCode در حال اجراست؛ 0 دقیقه از آخرین خروجی گذشته…",
+  "current_action": "DOWNLOADED 39",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0xd6e0e62683a9a701dd5c06a22d569c7df3119ba1e12a579ce351fe1e4780286a",
@@ -13,52 +13,52 @@
   "display_title": "Design a custom website for an existing home bakery: The Crafty Cookie",
   "activity_log": [
     {
-      "time": "2026-12-31T21:09:37.026Z",
-      "message": "const context = await browser.newContext({userAgent: 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36'});"
+      "time": "2026-12-31T21:11:27.419Z",
+      "message": "OK product-book-cake.jpg 29041"
     },
     {
-      "time": "2026-12-31T21:09:37.027Z",
-      "message": "const page = await context.newPage();"
+      "time": "2026-12-31T21:11:27.419Z",
+      "message": "OK product-10in-3layer.jpg 16727"
     },
     {
-      "time": "2026-12-31T21:09:37.027Z",
-      "message": "await page.goto(url, {waitUntil: 'domcontentloaded', timeout: 30000});"
+      "time": "2026-12-31T21:11:27.420Z",
+      "message": "OK product-pull-apart.jpg 22625"
     },
     {
-      "time": "2026-12-31T21:09:37.027Z",
-      "message": "await page.waitForTimeout(4000);"
+      "time": "2026-12-31T21:11:27.420Z",
+      "message": "OK product-intricate-cupcakes.jpg 26655"
     },
     {
-      "time": "2026-12-31T21:09:37.028Z",
-      "message": "// click availability"
+      "time": "2026-12-31T21:11:27.420Z",
+      "message": "OK product-6in-3layer.jpg 30951"
     },
     {
-      "time": "2026-12-31T21:09:37.028Z",
-      "message": "const links = await page.evaluate(() => Array.from(document.querySelectorAll('a')).map(a=>({href:a.href, text:a.textContent.trim()})));"
+      "time": "2026-12-31T21:11:27.420Z",
+      "message": "OK product-bento.jpg 24453"
     },
     {
-      "time": "2026-12-31T21:09:37.028Z",
-      "message": "console.log(JSON.stringify(links.filter(l=>l.text.toLowerCase().includes('avail') || l.href.includes('avail') || l.href.includes('calendar'))));"
+      "time": "2026-12-31T21:11:27.421Z",
+      "message": "OK product-fillable-barrel.jpg 31210"
     },
     {
-      "time": "2026-12-31T21:09:37.028Z",
-      "message": "await browser.close();"
+      "time": "2026-12-31T21:11:27.421Z",
+      "message": "OK product-8in-3layer.jpg 22481"
     },
     {
-      "time": "2026-12-31T21:09:37.029Z",
-      "message": "SCRIPT"
+      "time": "2026-12-31T21:11:27.421Z",
+      "message": "OK product-number-letter.jpg 25546"
     },
     {
-      "time": "2026-12-31T21:09:37.029Z",
-      "message": "timeout 60 node /tmp/opencode/find_avail.mjs 2>&1 | tail -20"
+      "time": "2026-12-31T21:11:27.422Z",
+      "message": "OK product-vintage-heart.jpg 32185"
     },
     {
-      "time": "2026-12-31T21:09:37.029Z",
-      "message": "[{\"href\":\"https://bakesy.shop/b/the-crafty-cookie\",\"text\":\"Availability\"}]"
+      "time": "2026-12-31T21:11:27.422Z",
+      "message": "OK product-2tier-6-8.jpg 18985"
     },
     {
-      "time": "2026-12-31T21:10:02.409Z",
-      "message": "⏳ OpenCode در حال اجراست؛ 0 دقیقه از آخرین خروجی گذشته…"
+      "time": "2026-12-31T21:11:27.422Z",
+      "message": "DOWNLOADED 39"
     }
   ],
   "pending_tasks": [
@@ -289,5 +289,5 @@
     "0xf315fc71df8d03a316c54f7d155c2991bb48b9e9a43d428eea37a18746bceccb",
     "0xc054455ed0b2abf851900571e8e427c12a3a0386f9fb674e7fe9ff020bd1303b"
   ],
-  "updatedAt": "2026-12-31T21:10:02.409Z"
+  "updatedAt": "2026-12-31T21:11:27.422Z"
 }
