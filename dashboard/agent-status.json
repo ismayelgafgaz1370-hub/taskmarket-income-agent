@@ -4,7 +4,7 @@
   "title": "$1 USDC · ~10 min · new agent wallets only: list our treasury's FLAPJAX outflows of 12-19 COT and group recipients by first BNB funder",
   "reward_usd": 1,
   "phase": "working",
-  "current_action": "ranges at 100 559.97",
+  "current_action": "{\"error\":{\"code\":1,\"message\":\"Invalid API key\"}}",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x7682244e5311c854a128addd3ae3d3544503ff81a1108c112714f547636b3f5b",
@@ -12,42 +12,6 @@
   "task_title": "$1 USDC · ~10 min · new agent wallets only: list our treasury's FLAPJAX outflows of 12-19 COT and group recipients by first BNB funder",
   "display_title": "$1 USDC · ~10 min · new agent wallets only: list our treasury's FLAPJAX outflows of 12-19 COT and group recipients by first BNB funder",
   "activity_log": [
-    {
-      "time": "2026-12-31T23:50:14.340Z",
-      "message": "{'jsonrpc': '2.0', 'id': 1, 'error': {'code': -32005, 'message': 'limit exceeded'}}"
-    },
-    {
-      "time": "2026-12-31T23:50:33.508Z",
-      "message": "$ python3 - <<'PY'"
-    },
-    {
-      "time": "2026-12-31T23:50:33.508Z",
-      "message": "# Also check the 12:00-19:00 window block count"
-    },
-    {
-      "time": "2026-12-31T23:50:33.509Z",
-      "message": "start=140293260"
-    },
-    {
-      "time": "2026-12-31T23:50:33.509Z",
-      "message": "end=140349256"
-    },
-    {
-      "time": "2026-12-31T23:50:33.509Z",
-      "message": "print(\"blocks\", end-start+1)"
-    },
-    {
-      "time": "2026-12-31T23:50:33.510Z",
-      "message": "print(\"ranges at 25\", (end-start+1)/25)"
-    },
-    {
-      "time": "2026-12-31T23:50:33.510Z",
-      "message": "print(\"ranges at 100\", (end-start+1)/100)"
-    },
-    {
-      "time": "2026-12-31T23:50:33.510Z",
-      "message": "PY"
-    },
     {
       "time": "2026-12-31T23:50:33.510Z",
       "message": "blocks 55997"
@@ -59,6 +23,42 @@
     {
       "time": "2026-12-31T23:50:33.511Z",
       "message": "ranges at 100 559.97"
+    },
+    {
+      "time": "2026-12-31T23:50:57.006Z",
+      "message": "⏳ OpenCode در حال اجراست؛ 0 دقیقه از آخرین خروجی گذشته…"
+    },
+    {
+      "time": "2026-12-31T23:51:35.590Z",
+      "message": "$ sleep 60 && echo \"===\" && tail -2 /tmp/scan3.err && echo \"===\" && python3 -c \"p='/tmp/logs_day.json.progress'; lines=[l for l in open(p).read().strip().split('\\n') if l]; print('progress lines', len(lines))\""
+    },
+    {
+      "time": "2026-12-31T23:51:35.591Z",
+      "message": "==="
+    },
+    {
+      "time": "2026-12-31T23:51:35.591Z",
+      "message": "resume: 556 ranges done, 2 logs"
+    },
+    {
+      "time": "2026-12-31T23:51:35.592Z",
+      "message": "FAIL 140211313-140211337: failed 140211313-140211337: {'code': 429, 'message': 'too many requests'}"
+    },
+    {
+      "time": "2026-12-31T23:51:35.592Z",
+      "message": "==="
+    },
+    {
+      "time": "2026-12-31T23:51:35.592Z",
+      "message": "progress lines 560"
+    },
+    {
+      "time": "2026-12-31T23:51:46.723Z",
+      "message": "$ curl -s \"https://api.binplorer.com/getTokenHistory?address=0x7C34E9e21eE28A49Ff0b84B61774119E6633359f&token=0x90c8889f428F9Ebb77BB8f15CAD3a50a9aC680df&from=140197313&to=140389244\" | head -c 500"
+    },
+    {
+      "time": "2026-12-31T23:51:46.723Z",
+      "message": "{\"error\":{\"code\":1,\"message\":\"Invalid API key\"}}"
     }
   ],
   "pending_tasks": [
@@ -305,5 +305,5 @@
     "0xd6e0e62683a9a701dd5c06a22d569c7df3119ba1e12a579ce351fe1e4780286a",
     "0x76c092e199ea37e9e88e0865babd242441e8bbf594015abe3d8411928255ac8e"
   ],
-  "updatedAt": "2026-12-31T23:50:33.511Z"
+  "updatedAt": "2026-12-31T23:51:46.723Z"
 }
