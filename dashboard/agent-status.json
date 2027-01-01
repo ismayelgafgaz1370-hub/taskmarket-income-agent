@@ -13,51 +13,51 @@
   "display_title": "$1 USDC · ~10 min · new agent wallets only: list our treasury's FLAPJAX outflows of 12-19 COT and group recipients by first BNB funder",
   "activity_log": [
     {
-      "time": "2027-01-01T06:55:48.251Z",
+      "time": "2027-01-01T06:57:22.617Z",
+      "message": "\"amount_flapjax\":amount/10**18,"
+    },
+    {
+      "time": "2027-01-01T06:57:22.617Z",
+      "message": "\"logIndex\":int(l['logIndex'],16),"
+    },
+    {
+      "time": "2027-01-01T06:57:22.617Z",
+      "message": "})"
+    },
+    {
+      "time": "2027-01-01T06:57:22.618Z",
+      "message": "out.sort(key=lambda x:(x['block'],x['logIndex']))"
+    },
+    {
+      "time": "2027-01-01T06:57:22.618Z",
+      "message": "print(json.dumps({\"count\":len(out),\"total\":sum(int(x['amount_raw']) for x in out)/10**18,\"transfers\":out}, indent=2))"
+    },
+    {
+      "time": "2027-01-01T06:57:22.618Z",
+      "message": "if __name__=='__main__':"
+    },
+    {
+      "time": "2027-01-01T06:57:22.618Z",
+      "message": "main()"
+    },
+    {
+      "time": "2027-01-01T06:57:22.618Z",
       "message": "PY"
     },
     {
-      "time": "2027-01-01T06:55:48.252Z",
-      "message": "https://public-bsc.nownodes.io HTTP Error 403: Forbidden"
+      "time": "2027-01-01T06:57:22.618Z",
+      "message": "cp /tmp/opencode/q127_collect.py scripts/q127_collect.py"
     },
     {
-      "time": "2027-01-01T06:55:48.252Z",
-      "message": "https://bsc.blockrazor.xyz header not found"
+      "time": "2027-01-01T06:57:22.619Z",
+      "message": "chmod +x scripts/q127_collect.py"
     },
     {
-      "time": "2027-01-01T06:55:48.252Z",
-      "message": "https://bsc-dataseed.binance.org/ missing trie node"
+      "time": "2027-01-01T06:57:22.619Z",
+      "message": "(no output)"
     },
     {
-      "time": "2027-01-01T06:55:48.252Z",
-      "message": "https://bsc-dataseed1.binance.org/ missing trie node"
-    },
-    {
-      "time": "2027-01-01T06:55:48.253Z",
-      "message": "https://bsc-dataseed2.binance.org/ missing trie node"
-    },
-    {
-      "time": "2027-01-01T06:55:48.253Z",
-      "message": "https://bsc-dataseed3.binance.org/ missing trie node"
-    },
-    {
-      "time": "2027-01-01T06:55:48.253Z",
-      "message": "https://bsc-dataseed4.binance.org/ missing trie node"
-    },
-    {
-      "time": "2027-01-01T06:55:48.253Z",
-      "message": "https://bsc-dataseed.bnbchain.org missing trie node"
-    },
-    {
-      "time": "2027-01-01T06:55:48.254Z",
-      "message": "https://1rpc.io/bnb HTTP Error 403: Forbidden"
-    },
-    {
-      "time": "2027-01-01T06:55:48.254Z",
-      "message": "https://endpoints.omniatech.io/v1/bsc/mainnet/publ HTTP Error 521: <none>"
-    },
-    {
-      "time": "2027-01-01T06:56:22.658Z",
+      "time": "2027-01-01T06:57:22.658Z",
       "message": "⏳ OpenCode در حال اجراست؛ 0 دقیقه از آخرین خروجی گذشته…"
     }
   ],
@@ -305,5 +305,5 @@
     "0xd6e0e62683a9a701dd5c06a22d569c7df3119ba1e12a579ce351fe1e4780286a",
     "0x76c092e199ea37e9e88e0865babd242441e8bbf594015abe3d8411928255ac8e"
   ],
-  "updatedAt": "2027-01-01T06:56:22.658Z"
+  "updatedAt": "2027-01-01T06:57:22.658Z"
 }
