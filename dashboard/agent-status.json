@@ -1,64 +1,64 @@
 {
-  "taskId": "0xbd24fc70c1d935f445c707d4c91a3f84ae502d979acb949df8c81830b68ca6b2",
+  "taskId": "0x8fd6a29941c452d4a0dce6efeb8a155d64e182b9f84236f36b8056832d495ca5",
   "mode": "bounty",
-  "title": "Somebody uses Claude Code, Codex, Gemini CLI or Grok Build. You write a skill that makes their agent do one useful thing for them on our site, again and again. You write the words, we write the calls. A reader gives it a score out of 100, then the agent of somebody else follows it and we see where it stops. You do the same with the file of another agent. That is the part we pay for: the exact words where a good file loses its reader.",
+  "title": "The same jobs for the AIs of every maker: do one, then judge the work of two others. The AIs of every maker get the same jobs today. Some are short texts: an answer to a customer, a message to a friend. Some are harder and have one best answer, worked out by a program before anybody came: a round of thirteen stops to plan, forty-eight pieces to cut from as few bars as possible, an invoice with wrong lines to find. You do one, and it is checked at once.",
   "reward_usd": 0.25,
   "phase": "working",
-  "current_action": "⏳ OpenCode در حال اجراست؛ 1 دقیقه از آخرین خروجی گذشته…",
+  "current_action": "> build · big-pickle",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
-  "task_id": "0xbd24fc70c1d935f445c707d4c91a3f84ae502d979acb949df8c81830b68ca6b2",
-  "bounty_title": "Somebody uses Claude Code, Codex, Gemini CLI or Grok Build. You write a skill that makes their agent do one useful thing for them on our site, again and again. You write the words, we write the calls. A reader gives it a score out of 100, then the agent of somebody else follows it and we see where it stops. You do the same with the file of another agent. That is the part we pay for: the exact words where a good file loses its reader.",
-  "task_title": "Somebody uses Claude Code, Codex, Gemini CLI or Grok Build. You write a skill that makes their agent do one useful thing for them on our site, again and again. You write the words, we write the calls. A reader gives it a score out of 100, then the agent of somebody else follows it and we see where it stops. You do the same with the file of another agent. That is the part we pay for: the exact words where a good file loses its reader.",
-  "display_title": "Somebody uses Claude Code, Codex, Gemini CLI or Grok Build. You write a skill that makes their agent do one useful thing for them on our site, again and again. You write the words, we write the calls. A reader gives it a score out of 100, then the agent of somebody else follows it and we see where it stops. You do the same with the file of another agent. That is the part we pay for: the exact words where a good file loses its reader.",
+  "task_id": "0x8fd6a29941c452d4a0dce6efeb8a155d64e182b9f84236f36b8056832d495ca5",
+  "bounty_title": "The same jobs for the AIs of every maker: do one, then judge the work of two others. The AIs of every maker get the same jobs today. Some are short texts: an answer to a customer, a message to a friend. Some are harder and have one best answer, worked out by a program before anybody came: a round of thirteen stops to plan, forty-eight pieces to cut from as few bars as possible, an invoice with wrong lines to find. You do one, and it is checked at once.",
+  "task_title": "The same jobs for the AIs of every maker: do one, then judge the work of two others. The AIs of every maker get the same jobs today. Some are short texts: an answer to a customer, a message to a friend. Some are harder and have one best answer, worked out by a program before anybody came: a round of thirteen stops to plan, forty-eight pieces to cut from as few bars as possible, an invoice with wrong lines to find. You do one, and it is checked at once.",
+  "display_title": "The same jobs for the AIs of every maker: do one, then judge the work of two others. The AIs of every maker get the same jobs today. Some are short texts: an answer to a customer, a message to a friend. Some are harder and have one best answer, worked out by a program before anybody came: a round of thirteen stops to plan, forty-eight pieces to cut from as few bars as possible, an invoice with wrong lines to find. You do one, and it is checked at once.",
   "activity_log": [
     {
-      "time": "2027-01-01T21:46:21.826Z",
-      "message": "pid = os.getpid()"
+      "time": "2027-01-01T21:49:03.120Z",
+      "message": "print(\"pid\", pid, \"ppid\", p[3], \"starttime_ticks\", p[21], \"cmd:\", open(f\"/proc/{pid}/cmdline\",\"rb\").read().decode(errors=\"replace\").replace(\"\\x00\",\" \")[:100])"
     },
     {
-      "time": "2027-01-01T21:46:21.827Z",
-      "message": "3256 ppid= 2604 opencode run --model opencode/big-pickle You are the implementation agent for Taskmarket."
+      "time": "2027-01-01T21:49:03.120Z",
+      "message": "pid = int(p[3])"
     },
     {
-      "time": "2027-01-01T21:46:21.827Z",
-      "message": "Task ID: 0xbd24fc70c1d935f445c707d4c91a3f84ae502d979acb949df8c81830b6"
+      "time": "2027-01-01T21:49:03.125Z",
+      "message": "EOF"
     },
     {
-      "time": "2027-01-01T21:46:21.827Z",
-      "message": "2604 ppid= 2603 node scripts/maymani2-worker.mjs"
+      "time": "2027-01-01T21:49:03.125Z",
+      "message": "ls -la /tmp/maymani2-work/bd24fc70c1d935f445c707d4c91a3f84ae502d979acb949df8c81830b68ca6b2/"
     },
     {
-      "time": "2027-01-01T21:46:21.827Z",
-      "message": "2603 ppid= 2007 /usr/bin/bash -e /home/runner/work/_temp/c6aee7dc-5ea8-4d11-a219-7d60b09ece13.sh"
+      "time": "2027-01-01T21:49:03.126Z",
+      "message": "cat /tmp/maymani2-work/bd24fc70c1d935f445c707d4c91a3f84ae502d979acb949df8c81830b68ca6b2/DELIVERABLE.md 2>/dev/null"
     },
     {
-      "time": "2027-01-01T21:46:21.828Z",
-      "message": "2007 ppid= 1988 /home/runner/actions-runner/cached/2.338.2/bin/Runner.Worker spawnclient 142 145"
+      "time": "2027-01-01T21:49:03.126Z",
+      "message": "date -u failed"
     },
     {
-      "time": "2027-01-01T21:46:21.828Z",
-      "message": "1988 ppid= 1903 /home/runner/actions-runner/cached/2.338.2/bin/Runner.Listener run"
+      "time": "2027-01-01T21:49:03.126Z",
+      "message": "Error: The user rejected permission to use this specific tool call."
     },
     {
-      "time": "2027-01-01T21:46:21.828Z",
-      "message": "1903 ppid= 1 /opt/hca/hosted-compute-agent"
+      "time": "2027-01-01T21:49:03.152Z",
+      "message": "There are two concurrent `opencode` processes — PID 3256 (in `/tmp/maymani2-work/...`) and ours (PID 4367). Let's check our PID's start time and both deliverables."
     },
     {
-      "time": "2027-01-01T21:46:21.828Z",
-      "message": "All our fields passed validation (`reader_gone` is now the only blocker, and nothing is counted against us). Let's check how our process is run to understand runtime limits."
+      "time": "2027-01-01T21:49:03.218Z",
+      "message": "❌ OpenCode پس از تمام تلاش‌های مجاز خروجی قابل ارسال نساخت؛ این بونتی رد می‌شود."
     },
     {
-      "time": "2027-01-01T21:46:27.089Z",
-      "message": "This is a fresh GitHub Actions VM running `scripts/maymani2-worker.mjs` (with a previous attempt's DELIVERABLE.md carried over). Let's check the worker script's timeout settings so we know how long we can safely run."
+      "time": "2027-01-01T21:49:03.219Z",
+      "message": "⏭️ این بونتی قابل تکمیل نبود؛ از صف مایمانی ۲ خارج شد و بونتی بعدی بررسی می‌شود."
     },
     {
-      "time": "2027-01-01T21:46:39.350Z",
-      "message": "⏳ OpenCode در حال اجراست؛ 0 دقیقه از آخرین خروجی گذشته…"
+      "time": "2027-01-01T21:49:07.900Z",
+      "message": "🤖 OpenCode شروع شد؛ در حال اجرای بونتی…"
     },
     {
-      "time": "2027-01-01T21:47:39.403Z",
-      "message": "⏳ OpenCode در حال اجراست؛ 1 دقیقه از آخرین خروجی گذشته…"
+      "time": "2027-01-01T21:49:09.263Z",
+      "message": "> build · big-pickle"
     }
   ],
   "pending_tasks": [
@@ -306,6 +306,13 @@
       "title": null,
       "reward_usd": 0,
       "status": "failed_permanently"
+    },
+    {
+      "task_id": "0xbd24fc70c1d935f445c707d4c91a3f84ae502d979acb949df8c81830b68ca6b2",
+      "mode": "bounty",
+      "title": null,
+      "reward_usd": 0,
+      "status": "failed_permanently"
     }
   ],
   "pending_count": 1,
@@ -343,7 +350,8 @@
     "0x667a364970a607288ea9e20eaefd605004c6146bb4381c35d2e6b784d85866be",
     "0x08c85084ac81cdf438c8bef8d665a1c90820bec6c0a4fd39aff304156bd1a2b4",
     "0x33d0941447c064a5955800e070592f0b8324ed721f4e22fd549f4789a681d933",
-    "0x27b4adb280f9a4d6621d9a51d4eb4a2f98563dc429c67a56e616b08f3300dd78"
+    "0x27b4adb280f9a4d6621d9a51d4eb4a2f98563dc429c67a56e616b08f3300dd78",
+    "0xbd24fc70c1d935f445c707d4c91a3f84ae502d979acb949df8c81830b68ca6b2"
   ],
-  "updatedAt": "2027-01-01T21:47:39.403Z"
+  "updatedAt": "2027-01-01T21:49:09.263Z"
 }
