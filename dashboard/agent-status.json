@@ -4,7 +4,7 @@
   "title": "$100,000 FJ · ~10 min · new agent wallets only: list our treasury's FLAPJAX outflows of 12-18 COT and group recipients by first BNB funder",
   "reward_usd": 1,
   "phase": "working",
-  "current_action": "⏳ OpenCode در حال اجراست؛ 0 دقیقه از آخرین خروجی گذشته…",
+  "current_action": "Error: Unknown: ChildProcess.kill (pkill -9 -f q126_robust.py 2>/dev/null; pkill -9 -f q126_resume.py 2>/dev/null; pkill -9 -f q126_collect2.py 2>/dev/null; echo ok )",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x08c85084ac81cdf438c8bef8d665a1c90820bec6c0a4fd39aff304156bd1a2b4",
@@ -12,18 +12,6 @@
   "task_title": "$100,000 FJ · ~10 min · new agent wallets only: list our treasury's FLAPJAX outflows of 12-18 COT and group recipients by first BNB funder",
   "display_title": "$100,000 FJ · ~10 min · new agent wallets only: list our treasury's FLAPJAX outflows of 12-18 COT and group recipients by first BNB funder",
   "activity_log": [
-    {
-      "time": "2027-01-01T08:58:53.123Z",
-      "message": "<!DOCTYPE html><html lang=\"en-US\"><head><title>Just a moment...</title><meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\"><meta http-equiv=\"X-UA-Compatible\" content=\"IE=Edge\"><meta name=\"robots\" content=\"noindex,nofollow\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><meta http-equiv=\"content-security-policy\" content=\"default-src &#39;none&#39;; script-src &#39;nonce-T2jpwHV0xvv6FWcp9cYYlf&#39; &#39;unsafe-eval&#39; https://challenges.cloudflare.com; script-s"
-    },
-    {
-      "time": "2027-01-01T08:58:58.786Z",
-      "message": "⏳ OpenCode در حال اجراست؛ 0 دقیقه از آخرین خروجی گذشته…"
-    },
-    {
-      "time": "2027-01-01T08:59:07.567Z",
-      "message": "$ for u in https://bsc.meowrpc.com https://bsc-rpc.publicnode.com https://endpoints.omniatech.io/v1/bsc/mainnet/public https://binance.nodereal.io; do echo \"=== $u\"; curl -s -m 15 -X POST \"$u\" -H 'Content-Type: application/json' --data '{\"jsonrpc\":\"2.0\",\"id\":1,\"method\":\"eth_getLogs\",\"params\":[{\"fromBlock\":\"0x857e5a9\",\"toBlock\":\"0x8580000\",\"address\":\"0x90c8889f428f9ebb77bb8f15cad3a50a9ac680df\",\"topics\":[\"0xddf252ad1be2c89b69c2b068fc378daa952ba7f163c4a11628f55a4df523b3ef\",\"0x0000000000000000000000"
-    },
     {
       "time": "2027-01-01T08:59:07.568Z",
       "message": "=== https://bsc.meowrpc.com"
@@ -59,6 +47,18 @@
     {
       "time": "2027-01-01T08:59:58.825Z",
       "message": "⏳ OpenCode در حال اجراست؛ 0 دقیقه از آخرین خروجی گذشته…"
+    },
+    {
+      "time": "2027-01-01T09:00:58.876Z",
+      "message": "⏳ OpenCode در حال اجراست؛ 1 دقیقه از آخرین خروجی گذشته…"
+    },
+    {
+      "time": "2027-01-01T09:01:20.383Z",
+      "message": "✗ pkill -9 -f q126_robust.py 2>/dev/null; pkill -9 -f q126_resume.py 2>/dev/null; pkill -9 -f q126_collect2.py 2>/dev/null; echo ok failed"
+    },
+    {
+      "time": "2027-01-01T09:01:20.384Z",
+      "message": "Error: Unknown: ChildProcess.kill (pkill -9 -f q126_robust.py 2>/dev/null; pkill -9 -f q126_resume.py 2>/dev/null; pkill -9 -f q126_collect2.py 2>/dev/null; echo ok )"
     }
   ],
   "pending_tasks": [
@@ -321,5 +321,5 @@
     "0x7682244e5311c854a128addd3ae3d3544503ff81a1108c112714f547636b3f5b",
     "0x667a364970a607288ea9e20eaefd605004c6146bb4381c35d2e6b784d85866be"
   ],
-  "updatedAt": "2027-01-01T08:59:58.825Z"
+  "updatedAt": "2027-01-01T09:01:20.384Z"
 }
