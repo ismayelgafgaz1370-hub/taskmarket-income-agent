@@ -4,7 +4,7 @@
   "title": "$1 USDC · ~10 min · new agent wallets only: audit FlapJax treasury day 2026-12-22",
   "reward_usd": 1,
   "phase": "working",
-  "current_action": "Just a moment",
+  "current_action": "{\"status\":\"0\",\"message\":\"NOTOK\",\"result\":\"Free API access is not supported for this chain. Please upgrade your api plan for full chain coverage. https://etherscan.io/apis\"}",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x667a364970a607288ea9e20eaefd605004c6146bb4381c35d2e6b784d85866be",
@@ -13,52 +13,52 @@
   "display_title": "$1 USDC · ~10 min · new agent wallets only: audit FlapJax treasury day 2026-12-22",
   "activity_log": [
     {
-      "time": "2027-01-01T08:21:14.798Z",
+      "time": "2027-01-01T08:21:37.592Z",
       "message": "d=json.loads(r.read())"
     },
     {
-      "time": "2027-01-01T08:21:14.798Z",
-      "message": "print(i, 'ok' if 'result' in d else d.get('error'))"
+      "time": "2027-01-01T08:21:37.592Z",
+      "message": "print(str(d)[:500])"
     },
     {
-      "time": "2027-01-01T08:21:14.798Z",
+      "time": "2027-01-01T08:21:37.592Z",
       "message": "except Exception as e:"
     },
     {
-      "time": "2027-01-01T08:21:14.799Z",
-      "message": "print(i, e)"
+      "time": "2027-01-01T08:21:37.592Z",
+      "message": "print(e)"
     },
     {
-      "time": "2027-01-01T08:21:14.799Z",
-      "message": "time.sleep(1)"
-    },
-    {
-      "time": "2027-01-01T08:21:14.799Z",
+      "time": "2027-01-01T08:21:37.593Z",
       "message": "PY"
     },
     {
-      "time": "2027-01-01T08:21:14.799Z",
-      "message": "0 {'code': -32005, 'message': 'limit exceeded'}"
+      "time": "2027-01-01T08:21:37.593Z",
+      "message": "{'jsonrpc': '2.0', 'error': {'code': -32000, 'message': 'Unauthorized: You must authenticate your request with an API key. Create an account on https://www.ankr.com/rpc/ and generate your personal API key for free.'}, 'id': None}"
     },
     {
-      "time": "2027-01-01T08:21:14.799Z",
-      "message": "1 {'code': -32005, 'message': 'limit exceeded'}"
+      "time": "2027-01-01T08:21:52.445Z",
+      "message": "✗ WebFetch https://bscscan.com/token/0x90c8889f428F9Ebb77BB8f15CAD3a50a9aC680df?a=0x7C34E9e21eE28A49Ff0b84B61774119E6633359f failed"
     },
     {
-      "time": "2027-01-01T08:21:14.800Z",
-      "message": "2 {'code': -32005, 'message': 'limit exceeded'}"
+      "time": "2027-01-01T08:21:52.445Z",
+      "message": "Error: StatusCode: non 2xx status code (403 GET https://bscscan.com/token/0x90c8889f428F9Ebb77BB8f15CAD3a50a9aC680df?a=0x7C34E9e21eE28A49Ff0b84B61774119E6633359f)"
     },
     {
-      "time": "2027-01-01T08:21:23.743Z",
-      "message": "$ curl -sL -H \"User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36\" \"https://bscscan.com/tokentxns?a=0x7C34E9e21eE28A49Ff0b84B61774119E6633359f&p=1\" -o /tmp/bsc.html && echo \"size=$(wc -c < /tmp/bsc.html)\" && grep -o \"Just a moment\" /tmp/bsc.html | head -1"
+      "time": "2027-01-01T08:22:01.660Z",
+      "message": "$ curl -s \"https://api.routescan.io/v2/network/mainnet/evm/56/etherscan/api?module=account&action=tokentx&contractaddress=0x90c8889f428F9Ebb77BB8f15CAD3a50a9aC680df&address=0x7C34E9e21eE28A49Ff0b84B61774119E6633359f&page=1&offset=10&startblock=140773067&endblock=140965002&sort=asc\" | head -c 1500"
     },
     {
-      "time": "2027-01-01T08:21:23.744Z",
-      "message": "size=5305"
+      "time": "2027-01-01T08:22:01.660Z",
+      "message": "{\"status\":\"0\",\"message\":\"chain not supported\",\"result\":null}"
     },
     {
-      "time": "2027-01-01T08:21:23.744Z",
-      "message": "Just a moment"
+      "time": "2027-01-01T08:22:20.326Z",
+      "message": "$ curl -s \"https://api.etherscan.io/v2/api?chainid=56&module=logs&action=getLogs&fromBlock=140773067&toBlock=140773567&address=0x90c8889f428F9Ebb77BB8f15CAD3a50a9aC680df&topic0=0xddf252ad1be2c89b69c2b068fc378daa952ba7f163c4a11628f55a4df523b3ef&topic0_1_opr=and&topic1=0x0000000000000000000000007c34e9e21ee28a49ff0b84b61774119e6633359f&page=1&offset=10\" | head -c 800"
+    },
+    {
+      "time": "2027-01-01T08:22:20.326Z",
+      "message": "{\"status\":\"0\",\"message\":\"NOTOK\",\"result\":\"Free API access is not supported for this chain. Please upgrade your api plan for full chain coverage. https://etherscan.io/apis\"}"
     }
   ],
   "pending_tasks": [
@@ -313,5 +313,5 @@
     "0x76c092e199ea37e9e88e0865babd242441e8bbf594015abe3d8411928255ac8e",
     "0x7682244e5311c854a128addd3ae3d3544503ff81a1108c112714f547636b3f5b"
   ],
-  "updatedAt": "2027-01-01T08:21:23.744Z"
+  "updatedAt": "2027-01-01T08:22:20.327Z"
 }
