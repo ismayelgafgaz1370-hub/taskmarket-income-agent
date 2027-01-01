@@ -4,7 +4,7 @@
   "title": "$1 USDC · ~10 min · new agent wallets only: list our treasury's FLAPJAX outflows of 12-19 COT and group recipients by first BNB funder",
   "reward_usd": 1,
   "phase": "working",
-  "current_action": "(no output)",
+  "current_action": "0x63b3b134 status 0x1 block 140259094 logs 1",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x7682244e5311c854a128addd3ae3d3544503ff81a1108c112714f547636b3f5b",
@@ -13,52 +13,52 @@
   "display_title": "$1 USDC · ~10 min · new agent wallets only: list our treasury's FLAPJAX outflows of 12-19 COT and group recipients by first BNB funder",
   "activity_log": [
     {
-      "time": "2027-01-01T07:04:10.492Z",
-      "message": "total_raw= 170000000000000000000000"
+      "time": "2027-01-01T07:05:33.126Z",
+      "message": "r=rpc('eth_getTransactionReceipt',[txh])"
     },
     {
-      "time": "2027-01-01T07:04:10.493Z",
-      "message": "total_flapjax= 170000.0"
+      "time": "2027-01-01T07:05:33.126Z",
+      "message": "print(txh[:10], 'status', r['status'], 'block', int(r['blockNumber'],16), 'logs', len(r['logs']))"
     },
     {
-      "time": "2027-01-01T07:04:10.493Z",
-      "message": "distinct= 5"
+      "time": "2027-01-01T07:05:33.126Z",
+      "message": "PY"
     },
     {
-      "time": "2027-01-01T07:04:10.493Z",
-      "message": "0x3193da46 140210573 0xdb93a0eb1c994ac5679ada5cbfd76a32f424f5ae 20000.0"
+      "time": "2027-01-01T07:05:33.127Z",
+      "message": "140197312 0x1e9b1bd38b5636d541ccf02ffd6a457a5606f10b05d3e68753903bec104ad79c 1797656399"
     },
     {
-      "time": "2027-01-01T07:04:10.494Z",
-      "message": "0x4b47cd52 140210584 0x74dd9fdbf1e6a71d2c427a572950d4f05cf78a3e 20000.0"
+      "time": "2027-01-01T07:05:33.127Z",
+      "message": "140197313 0xe0b8532d8dcf091d6ef4ed9b3a74df3c3dd1dfb35ef0f88aff3c1762d75bbd66 1797656400"
     },
     {
-      "time": "2027-01-01T07:04:10.494Z",
-      "message": "0xa40990e5 140212084 0xfb39efca08ec9c19667b729fdebb4231a9de5984 15000.0"
+      "time": "2027-01-01T07:05:33.127Z",
+      "message": "140389244 0x80a6635ff9f21cd21518f29e92faf7b5880602456939518650f37cb15553c954 1797742799"
     },
     {
-      "time": "2027-01-01T07:04:10.494Z",
-      "message": "0xe87f6bf3 140259070 0xc403d0b9ec35407e61d862b5abc702375158c3b1 100000.0"
+      "time": "2027-01-01T07:05:33.127Z",
+      "message": "140389245 0xc230be515075396a5edc3cde2db0383a2b3c45a6797703d841976fa3fe51d72a 1797742800"
     },
     {
-      "time": "2027-01-01T07:04:10.494Z",
-      "message": "0x63b3b134 140259094 0xa586a075308c9d314403a529378f6ba8dadabbb7 15000.0"
+      "time": "2027-01-01T07:05:33.128Z",
+      "message": "0x3193da46 status 0x1 block 140210573 logs 1"
     },
     {
-      "time": "2027-01-01T07:04:23.856Z",
-      "message": "$ curl -s \"https://www.oklink.com/api/v5/explorer/address/address-summary?chainShortName=bsc&address=0xdb93a0eb1c994ac5679ada5cbfd76a32f424f5ae\" | head -c 400"
+      "time": "2027-01-01T07:05:33.128Z",
+      "message": "0x4b47cd52 status 0x1 block 140210584 logs 1"
     },
     {
-      "time": "2027-01-01T07:04:23.856Z",
-      "message": "{\"msg\":\"Request header OK-ACCESS-KEY can not be blank.\",\"code\":401}"
+      "time": "2027-01-01T07:05:33.128Z",
+      "message": "0xa40990e5 status 0x1 block 140212084 logs 1"
     },
     {
-      "time": "2027-01-01T07:04:23.901Z",
-      "message": "$ curl -s \"https://open-api.oklink.com/api/v5/explorer/address/transaction-list?chainShortName=bsc&address=0xdb93a0eb1c994ac5679ada5cbfd76a32f424f5ae&limit=5\" -H \"Ok-Access-Key: \" | head -c 400"
+      "time": "2027-01-01T07:05:33.129Z",
+      "message": "0xe87f6bf3 status 0x1 block 140259070 logs 1"
     },
     {
-      "time": "2027-01-01T07:04:23.901Z",
-      "message": "(no output)"
+      "time": "2027-01-01T07:05:33.129Z",
+      "message": "0x63b3b134 status 0x1 block 140259094 logs 1"
     }
   ],
   "pending_tasks": [
@@ -305,5 +305,5 @@
     "0xd6e0e62683a9a701dd5c06a22d569c7df3119ba1e12a579ce351fe1e4780286a",
     "0x76c092e199ea37e9e88e0865babd242441e8bbf594015abe3d8411928255ac8e"
   ],
-  "updatedAt": "2027-01-01T07:04:23.901Z"
+  "updatedAt": "2027-01-01T07:05:33.129Z"
 }
