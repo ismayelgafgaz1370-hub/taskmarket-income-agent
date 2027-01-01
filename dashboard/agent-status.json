@@ -4,7 +4,7 @@
   "title": "$100,000 FJ · ~10 min · new agent wallets only: list our treasury's FLAPJAX outflows of 12-18 COT and group recipients by first BNB funder",
   "reward_usd": 1,
   "phase": "working",
-  "current_action": "Error: Unknown: ChildProcess.kill (pkill -9 -f q126_nownodes.py 2>/dev/null; echo killed; sleep 1; tail -2 /tmp/q126_nownodes.out )",
+  "current_action": "⏳ OpenCode در حال اجراست؛ 0 دقیقه از آخرین خروجی گذشته…",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x08c85084ac81cdf438c8bef8d665a1c90820bec6c0a4fd39aff304156bd1a2b4",
@@ -12,10 +12,6 @@
   "task_title": "$100,000 FJ · ~10 min · new agent wallets only: list our treasury's FLAPJAX outflows of 12-18 COT and group recipients by first BNB funder",
   "display_title": "$100,000 FJ · ~10 min · new agent wallets only: list our treasury's FLAPJAX outflows of 12-18 COT and group recipients by first BNB funder",
   "activity_log": [
-    {
-      "time": "2027-01-01T09:10:08.850Z",
-      "message": "HIT 140039417-140040416 +1 total=3"
-    },
     {
       "time": "2027-01-01T09:10:08.851Z",
       "message": "prog 40/192 b=140044417 logs=3"
@@ -59,6 +55,10 @@
     {
       "time": "2027-01-01T09:13:06.323Z",
       "message": "Error: Unknown: ChildProcess.kill (pkill -9 -f q126_nownodes.py 2>/dev/null; echo killed; sleep 1; tail -2 /tmp/q126_nownodes.out )"
+    },
+    {
+      "time": "2027-01-01T09:13:59.147Z",
+      "message": "⏳ OpenCode در حال اجراست؛ 0 دقیقه از آخرین خروجی گذشته…"
     }
   ],
   "pending_tasks": [
@@ -321,5 +321,5 @@
     "0x7682244e5311c854a128addd3ae3d3544503ff81a1108c112714f547636b3f5b",
     "0x667a364970a607288ea9e20eaefd605004c6146bb4381c35d2e6b784d85866be"
   ],
-  "updatedAt": "2027-01-01T09:13:06.323Z"
+  "updatedAt": "2027-01-01T09:13:59.147Z"
 }
