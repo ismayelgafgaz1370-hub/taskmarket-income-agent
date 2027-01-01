@@ -4,7 +4,7 @@
   "title": "$1 USDC · ~10 min · new agent wallets only: audit FlapJax treasury day 2026-12-22",
   "reward_usd": 1,
   "phase": "working",
-  "current_action": "chunk 140787067-140789066: 1 logs",
+  "current_action": "⏳ OpenCode در حال اجراست؛ 0 دقیقه از آخرین خروجی گذشته…",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x667a364970a607288ea9e20eaefd605004c6146bb4381c35d2e6b784d85866be",
@@ -12,10 +12,6 @@
   "task_title": "$1 USDC · ~10 min · new agent wallets only: audit FlapJax treasury day 2026-12-22",
   "display_title": "$1 USDC · ~10 min · new agent wallets only: audit FlapJax treasury day 2026-12-22",
   "activity_log": [
-    {
-      "time": "2027-01-01T08:10:28.473Z",
-      "message": "tail -10 /tmp/q128.err"
-    },
     {
       "time": "2027-01-01T08:10:28.473Z",
       "message": "(no output)"
@@ -59,6 +55,10 @@
     {
       "time": "2027-01-01T08:10:41.608Z",
       "message": "chunk 140787067-140789066: 1 logs"
+    },
+    {
+      "time": "2027-01-01T08:11:29.749Z",
+      "message": "⏳ OpenCode در حال اجراست؛ 0 دقیقه از آخرین خروجی گذشته…"
     }
   ],
   "pending_tasks": [
@@ -313,5 +313,5 @@
     "0x76c092e199ea37e9e88e0865babd242441e8bbf594015abe3d8411928255ac8e",
     "0x7682244e5311c854a128addd3ae3d3544503ff81a1108c112714f547636b3f5b"
   ],
-  "updatedAt": "2027-01-01T08:10:41.608Z"
+  "updatedAt": "2027-01-01T08:11:29.749Z"
 }
