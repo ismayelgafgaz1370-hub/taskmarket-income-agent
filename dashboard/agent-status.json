@@ -4,7 +4,7 @@
   "title": "$1 USDC · ~10 min · new agent wallets only: audit FlapJax treasury day 2026-12-22",
   "reward_usd": 1,
   "phase": "working",
-  "current_action": "at 140787067 processed=200 remaining~7117 found=0",
+  "current_action": "{\"jsonrpc\":\"2.0\",\"id\":1,\"error\":{\"code\":-32005,\"message\":\"limit exceeded\"}}",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x667a364970a607288ea9e20eaefd605004c6146bb4381c35d2e6b784d85866be",
@@ -12,26 +12,6 @@
   "task_title": "$1 USDC · ~10 min · new agent wallets only: audit FlapJax treasury day 2026-12-22",
   "display_title": "$1 USDC · ~10 min · new agent wallets only: audit FlapJax treasury day 2026-12-22",
   "activity_log": [
-    {
-      "time": "2027-01-01T07:25:48.347Z",
-      "message": "main()"
-    },
-    {
-      "time": "2027-01-01T07:25:48.348Z",
-      "message": "PY"
-    },
-    {
-      "time": "2027-01-01T07:25:48.348Z",
-      "message": "timeout 60 python3 /tmp/q128_scan_fast.py 2>&1 | tail -10"
-    },
-    {
-      "time": "2027-01-01T07:25:48.348Z",
-      "message": "(no output)"
-    },
-    {
-      "time": "2027-01-01T07:26:05.426Z",
-      "message": "$ ps -p 11833 -o etime,pid,pcpu,pmem 2>&1 | tail -2; echo \"===\"; wc -l /tmp/q128_prog2.txt /tmp/q128_logs.jsonl 2>&1 | tail -3; echo \"===\"; tail -1 /tmp/q128_scan.out 2>&1 | tail -1"
-    },
     {
       "time": "2027-01-01T07:26:05.427Z",
       "message": "ELAPSED     PID %CPU %MEM"
@@ -59,6 +39,26 @@
     {
       "time": "2027-01-01T07:26:05.428Z",
       "message": "at 140787067 processed=200 remaining~7117 found=0"
+    },
+    {
+      "time": "2027-01-01T07:26:27.392Z",
+      "message": "⏳ OpenCode در حال اجراست؛ 0 دقیقه از آخرین خروجی گذشته…"
+    },
+    {
+      "time": "2027-01-01T07:26:53.464Z",
+      "message": "$ curl -s --max-time 30 -X POST https://public-bsc.nownodes.io -H 'Content-Type: application/json' -d '{\"jsonrpc\":\"2.0\",\"id\":1,\"method\":\"eth_getLogs\",\"params\":[{\"fromBlock\":\"0x863e4cb\",\"toBlock\":\"0x863f852\",\"address\":\"0x90c8889f428f9ebb77bb8f15cad3a50a9ac680df\",\"topics\":[\"0xddf252ad1be2c89b69c2b068fc378daa952ba7f163c4a11628f55a4df523b3ef\",\"0x0000000000000000000000007c34e9e21ee28a49ff0b84b61774119e6633359f\"]}]}' | head -c 500"
+    },
+    {
+      "time": "2027-01-01T07:26:53.464Z",
+      "message": "(no output)"
+    },
+    {
+      "time": "2027-01-01T07:27:05.708Z",
+      "message": "$ curl -s -X POST https://bsc-dataseed.binance.org -H 'Content-Type: application/json' -d '{\"jsonrpc\":\"2.0\",\"id\":1,\"method\":\"eth_getLogs\",\"params\":[{\"fromBlock\":\"0x863e4cb\",\"toBlock\":\"0x863e4cb\",\"address\":\"0x90c8889f428f9ebb77bb8f15cad3a50a9ac680df\",\"topics\":[\"0xddf252ad1be2c89b69c2b068fc378daa952ba7f163c4a11628f55a4df523b3ef\"]}]}' | head -c 300"
+    },
+    {
+      "time": "2027-01-01T07:27:05.708Z",
+      "message": "{\"jsonrpc\":\"2.0\",\"id\":1,\"error\":{\"code\":-32005,\"message\":\"limit exceeded\"}}"
     }
   ],
   "pending_tasks": [
@@ -313,5 +313,5 @@
     "0x76c092e199ea37e9e88e0865babd242441e8bbf594015abe3d8411928255ac8e",
     "0x7682244e5311c854a128addd3ae3d3544503ff81a1108c112714f547636b3f5b"
   ],
-  "updatedAt": "2027-01-01T07:26:05.428Z"
+  "updatedAt": "2027-01-01T07:27:05.708Z"
 }
