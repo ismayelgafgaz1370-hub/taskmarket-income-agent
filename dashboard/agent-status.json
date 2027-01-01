@@ -4,7 +4,7 @@
   "title": "$1 USDC · ~10 min · new agent wallets only: audit FlapJax treasury day 2026-12-22",
   "reward_usd": 1,
   "phase": "working",
-  "current_action": "⏳ OpenCode در حال اجراست؛ 1 دقیقه از آخرین خروجی گذشته…",
+  "current_action": "1 /tmp/q128_logsP.jsonl",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x667a364970a607288ea9e20eaefd605004c6146bb4381c35d2e6b784d85866be",
@@ -13,52 +13,52 @@
   "display_title": "$1 USDC · ~10 min · new agent wallets only: audit FlapJax treasury day 2026-12-22",
   "activity_log": [
     {
-      "time": "2027-01-01T07:35:03.522Z",
-      "message": "if __name__=='__main__':"
-    },
-    {
-      "time": "2027-01-01T07:35:03.523Z",
-      "message": "main()"
-    },
-    {
-      "time": "2027-01-01T07:35:03.523Z",
-      "message": "PY"
-    },
-    {
-      "time": "2027-01-01T07:35:03.523Z",
-      "message": "timeout 150 python3 /tmp/q128_scan_parallel.py 2>&1 | tail -15"
-    },
-    {
-      "time": "2027-01-01T07:35:03.523Z",
+      "time": "2027-01-01T07:38:09.449Z",
       "message": "(no output)"
     },
     {
-      "time": "2027-01-01T07:35:03.524Z",
-      "message": "<shell_metadata>"
+      "time": "2027-01-01T07:38:11.673Z",
+      "message": "$ curl -s \"https://www.oklink.com/api/v5/explorer/bsc/address/token-transaction-list?chainShortName=bsc&address=0x7C34E9e21eE28A49Ff0b84B61774119E6633359f&tokenContractAddress=0x90c8889f428f9ebb77bb8f15cad3a50a9ac680df&limit=50\" | head -c 500"
     },
     {
-      "time": "2027-01-01T07:35:03.524Z",
-      "message": "shell tool terminated command after exceeding timeout 120000 ms. If this command is expected to take longer and is not waiting for interactive input, retry with a larger timeout value in milliseconds."
+      "time": "2027-01-01T07:38:11.673Z",
+      "message": "{\"code\":\"50404\",\"data\":[],\"msg\":\"URL not found.\"}"
     },
     {
-      "time": "2027-01-01T07:35:03.525Z",
-      "message": "</shell_metadata>"
+      "time": "2027-01-01T07:38:25.147Z",
+      "message": "$ ps -p 13011 -o etime,pid,pcpu,pmem 2>&1 | tail -2; echo \"===\"; wc -l /tmp/q128_progP.txt 2>&1; echo \"===\"; tail -2 /tmp/q128_scanP.out 2>&1; echo \"===\"; wc -l /tmp/q128_logsP.jsonl 2>&1"
     },
     {
-      "time": "2027-01-01T07:35:19.409Z",
-      "message": "$ curl -s \"https://bscscan.com/tokentxns?a=0x7C34E9e21eE28A49Ff0b84B61774119E6633359f&ps=100&p=1\" -H \"User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64)\" -H \"Accept: text/html,application/xhtml+xml\" | grep -oE '0x[a-f0-9]{64}' | head -10"
+      "time": "2027-01-01T07:38:25.148Z",
+      "message": "ELAPSED     PID %CPU %MEM"
     },
     {
-      "time": "2027-01-01T07:35:19.410Z",
-      "message": "(no output)"
+      "time": "2027-01-01T07:38:25.148Z",
+      "message": "==="
     },
     {
-      "time": "2027-01-01T07:35:27.637Z",
-      "message": "⏳ OpenCode در حال اجراست؛ 0 دقیقه از آخرین خروجی گذشته…"
+      "time": "2027-01-01T07:38:25.148Z",
+      "message": "746 /tmp/q128_progP.txt"
     },
     {
-      "time": "2027-01-01T07:36:27.698Z",
-      "message": "⏳ OpenCode در حال اجراست؛ 1 دقیقه از آخرین خروجی گذشته…"
+      "time": "2027-01-01T07:38:25.149Z",
+      "message": "==="
+    },
+    {
+      "time": "2027-01-01T07:38:25.149Z",
+      "message": "FAIL 140787667-140787691: {'code': 429, 'message': 'too many requests'}"
+    },
+    {
+      "time": "2027-01-01T07:38:25.149Z",
+      "message": "FAIL 140790617-140790641: {'code': 429, 'message': 'too many requests'}"
+    },
+    {
+      "time": "2027-01-01T07:38:25.149Z",
+      "message": "==="
+    },
+    {
+      "time": "2027-01-01T07:38:25.149Z",
+      "message": "1 /tmp/q128_logsP.jsonl"
     }
   ],
   "pending_tasks": [
@@ -313,5 +313,5 @@
     "0x76c092e199ea37e9e88e0865babd242441e8bbf594015abe3d8411928255ac8e",
     "0x7682244e5311c854a128addd3ae3d3544503ff81a1108c112714f547636b3f5b"
   ],
-  "updatedAt": "2027-01-01T07:36:27.698Z"
+  "updatedAt": "2027-01-01T07:38:25.149Z"
 }
