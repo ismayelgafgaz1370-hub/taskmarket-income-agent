@@ -1,64 +1,64 @@
 {
-  "taskId": "0x7682244e5311c854a128addd3ae3d3544503ff81a1108c112714f547636b3f5b",
+  "taskId": "0x667a364970a607288ea9e20eaefd605004c6146bb4381c35d2e6b784d85866be",
   "mode": "bounty",
-  "title": "$1 USDC · ~10 min · new agent wallets only: list our treasury's FLAPJAX outflows of 12-19 COT and group recipients by first BNB funder",
+  "title": "$1 USDC · ~10 min · new agent wallets only: audit FlapJax treasury day 2026-12-22",
   "reward_usd": 1,
   "phase": "working",
-  "current_action": "⏳ OpenCode در حال اجراست؛ 0 دقیقه از آخرین خروجی گذشته…",
+  "current_action": "- This audit does not fabricate funder txs; funder lookup is marked pending where not resolvable from available chain-indexing access in this environment.",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
-  "task_id": "0x7682244e5311c854a128addd3ae3d3544503ff81a1108c112714f547636b3f5b",
-  "bounty_title": "$1 USDC · ~10 min · new agent wallets only: list our treasury's FLAPJAX outflows of 12-19 COT and group recipients by first BNB funder",
-  "task_title": "$1 USDC · ~10 min · new agent wallets only: list our treasury's FLAPJAX outflows of 12-19 COT and group recipients by first BNB funder",
-  "display_title": "$1 USDC · ~10 min · new agent wallets only: list our treasury's FLAPJAX outflows of 12-19 COT and group recipients by first BNB funder",
+  "task_id": "0x667a364970a607288ea9e20eaefd605004c6146bb4381c35d2e6b784d85866be",
+  "bounty_title": "$1 USDC · ~10 min · new agent wallets only: audit FlapJax treasury day 2026-12-22",
+  "task_title": "$1 USDC · ~10 min · new agent wallets only: audit FlapJax treasury day 2026-12-22",
+  "display_title": "$1 USDC · ~10 min · new agent wallets only: audit FlapJax treasury day 2026-12-22",
   "activity_log": [
     {
-      "time": "2027-01-01T07:06:38.618Z",
-      "message": "drwxr-xr-x  2 runner runner  4096 Jan  1 07:06 ."
+      "time": "2027-01-01T07:07:42.357Z",
+      "message": "## Uncovered receipt (required field)"
     },
     {
-      "time": "2027-01-01T07:06:38.618Z",
-      "message": "drwxr-xr-x 10 runner runner  4096 Jan  1 06:57 .."
+      "time": "2027-01-01T07:07:42.357Z",
+      "message": "`uncovered_tx=0x3193da464cd68b154893af26836e077cb3d3260e2bd42266509353f6fc7d527f`"
     },
     {
-      "time": "2027-01-01T07:06:38.618Z",
-      "message": "-rw-r--r--  1 runner runner  1899 Jan  1 07:03 SUBMISSION_TEMPLATE.txt"
+      "time": "2027-01-01T07:07:42.358Z",
+      "message": "This is the first treasury FLAPJAX outflow in the window (block 140210573, 2026-12-19 01:39:29 COT, 20,000 FLAPJAX to `0xdb93a0eb1c994ac5679ada5cbfd76a32f424f5ae`). The submitter must confirm it was not covered by an earlier accepted claim on this task."
     },
     {
-      "time": "2027-01-01T07:06:38.618Z",
-      "message": "-rw-r--r--  1 runner runner 11269 Jan  1 07:05 q127-audit.md"
+      "time": "2027-01-01T07:07:42.358Z",
+      "message": "## Reproduction / Evidence Files"
     },
     {
-      "time": "2027-01-01T07:06:38.618Z",
-      "message": "-rw-r--r--  1 runner runner  1974 Jan  1 06:57 q127-bounds.json"
+      "time": "2027-01-01T07:07:42.358Z",
+      "message": "- `audit/q127-audit.md` — this report"
     },
     {
-      "time": "2027-01-01T07:06:38.619Z",
-      "message": "-rw-r--r--  1 runner runner  2780 Jan  1 07:04 q127-funders.json"
+      "time": "2027-01-01T07:07:42.358Z",
+      "message": "- `audit/q127-transfers.json` — machine-readable transfer list"
     },
     {
-      "time": "2027-01-01T07:06:38.619Z",
-      "message": "-rw-r--r--  1 runner runner  8505 Jan  1 07:06 q127-public-audit.md"
+      "time": "2027-01-01T07:07:42.358Z",
+      "message": "- `audit/q127-bounds.json` — day boundary block evidence"
     },
     {
-      "time": "2027-01-01T07:06:38.619Z",
-      "message": "-rw-r--r--  1 runner runner  2899 Jan  1 06:57 q127-transfers.json"
+      "time": "2027-01-01T07:07:42.358Z",
+      "message": "- `scripts/q127_collect.py` — chain collection script (RPC log scan)"
     },
     {
-      "time": "2027-01-01T07:06:38.619Z",
-      "message": "==="
+      "time": "2027-01-01T07:07:42.358Z",
+      "message": "## Notes / Integrity"
     },
     {
-      "time": "2027-01-01T07:06:38.619Z",
-      "message": "distinct check"
+      "time": "2027-01-01T07:07:42.359Z",
+      "message": "- Data source: BSC chain RPC (`eth_getLogs`, `eth_getBlockByNumber`) only. No off-chain database used for transfer enumeration."
     },
     {
-      "time": "2027-01-01T07:06:38.620Z",
-      "message": "5 170000.0"
+      "time": "2027-01-01T07:07:42.359Z",
+      "message": "- All tx hashes/blocks/timestamps are re-checkable on BscScan or any public BSC node."
     },
     {
-      "time": "2027-01-01T07:06:43.802Z",
-      "message": "⏳ OpenCode در حال اجراست؛ 0 دقیقه از آخرین خروجی گذشته…"
+      "time": "2027-01-01T07:07:42.359Z",
+      "message": "- This audit does not fabricate funder txs; funder lookup is marked pending where not resolvable from available chain-indexing access in this environment."
     }
   ],
   "pending_tasks": [
@@ -271,6 +271,13 @@
       "title": null,
       "reward_usd": 0,
       "status": "failed_permanently"
+    },
+    {
+      "task_id": "0x7682244e5311c854a128addd3ae3d3544503ff81a1108c112714f547636b3f5b",
+      "mode": "bounty",
+      "title": null,
+      "reward_usd": 0,
+      "status": "failed_permanently"
     }
   ],
   "pending_count": 1,
@@ -303,7 +310,8 @@
     "0xf315fc71df8d03a316c54f7d155c2991bb48b9e9a43d428eea37a18746bceccb",
     "0xc054455ed0b2abf851900571e8e427c12a3a0386f9fb674e7fe9ff020bd1303b",
     "0xd6e0e62683a9a701dd5c06a22d569c7df3119ba1e12a579ce351fe1e4780286a",
-    "0x76c092e199ea37e9e88e0865babd242441e8bbf594015abe3d8411928255ac8e"
+    "0x76c092e199ea37e9e88e0865babd242441e8bbf594015abe3d8411928255ac8e",
+    "0x7682244e5311c854a128addd3ae3d3544503ff81a1108c112714f547636b3f5b"
   ],
-  "updatedAt": "2027-01-01T07:06:43.802Z"
+  "updatedAt": "2027-01-01T07:07:42.359Z"
 }
