@@ -4,7 +4,7 @@
   "title": "$1 USDC · ~10 min · new agent wallets only: audit FlapJax treasury day 2026-12-22",
   "reward_usd": 1,
   "phase": "working",
-  "current_action": "TypeError: 'int' object is not subscriptable",
+  "current_action": "default backend - 404",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x667a364970a607288ea9e20eaefd605004c6146bb4381c35d2e6b784d85866be",
@@ -13,52 +13,52 @@
   "display_title": "$1 USDC · ~10 min · new agent wallets only: audit FlapJax treasury day 2026-12-22",
   "activity_log": [
     {
-      "time": "2027-01-01T07:41:12.101Z",
-      "message": "raise RuntimeError(str(last))"
+      "time": "2027-01-01T07:42:15.993Z",
+      "message": "data-page-mode=\"none\""
     },
     {
-      "time": "2027-01-01T07:41:12.101Z",
-      "message": "RuntimeError: HTTP Error 403: Forbidden"
+      "time": "2027-01-01T07:42:15.993Z",
+      "message": "data-current-path=\"/\" lang=\"en\">"
     },
     {
-      "time": "2027-01-01T07:41:15.596Z",
-      "message": "$ kill 13295 13011 2>/dev/null; echo killed; sleep 1; ps -p 13295,13011 2>&1 | tail -5"
+      "time": "2027-01-01T07:42:15.993Z",
+      "message": "<head>"
     },
     {
-      "time": "2027-01-01T07:41:15.597Z",
-      "message": "killed"
+      "time": "2027-01-01T07:42:15.994Z",
+      "message": "<!-- AI agents: this page is available as Markdown at /v2-migration.md. Request it directly or send \"Accept: text/markdown\". The site index is at /llms.txt. -->"
     },
     {
-      "time": "2027-01-01T07:41:15.597Z",
-      "message": "PID TTY          TIME CMD"
+      "time": "2027-01-01T07:42:15.994Z",
+      "message": "<meta charset=\"utf-8\" />"
     },
     {
-      "time": "2027-01-01T07:41:27.810Z",
+      "time": "2027-01-01T07:42:15.994Z",
+      "message": "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1, viewport-fit=cover\" />"
+    },
+    {
+      "time": "2027-01-01T07:42:15.995Z",
+      "message": "<title>Migrate from V1 - Etherscan</titl"
+    },
+    {
+      "time": "2027-01-01T07:42:17.567Z",
+      "message": "$ curl -s \"https://bsc.blockscout.com/api?module=account&action=tokentx&address=0x7C34E9e21eE28A49Ff0b84B61774119E6633359f&contractaddress=0x90c8889f428F9Ebb77BB8f15CAD3a50a9aC680df&startblock=140773067&endblock=140965002&sort=asc\" | head -c 500"
+    },
+    {
+      "time": "2027-01-01T07:42:17.568Z",
+      "message": "default backend - 404"
+    },
+    {
+      "time": "2027-01-01T07:42:27.817Z",
       "message": "⏳ OpenCode در حال اجراست؛ 0 دقیقه از آخرین خروجی گذشته…"
     },
     {
-      "time": "2027-01-01T07:41:31.361Z",
-      "message": "$ curl -s -X POST https://bsc-dataseed.binance.org -H 'Content-Type: application/json' -d '{\"jsonrpc\":\"2.0\",\"id\":1,\"method\":\"eth_getLogs\",\"params\":[{\"fromBlock\":\"0x863e4cb\",\"toBlock\":\"0x863e4cb\",\"address\":\"0x90c8889f428f9ebb77bb8f15cad3a50a9ac680df\",\"topics\":[\"0xddf252ad1be2c89b69c2b068fc378daa952ba7f163c4a11628f55a4df523b3ef\"]}]}' | python3 -c \"import sys,json; d=json.load(sys.stdin); print('err' in d, len(str(d))[:100])\" 2>&1 | tail -5"
+      "time": "2027-01-01T07:42:30.121Z",
+      "message": "$ curl -s \"https://bsc.blockscout.com/api/v2/addresses/0x7C34E9e21eE28A49Ff0b84B61774119E6633359f/token-transfers?token=0x90c8889f428F9Ebb77BB8f15CAD3a50a9aC680df&type=ERC-20&filter=from\" | head -c 1000"
     },
     {
-      "time": "2027-01-01T07:41:31.361Z",
-      "message": "Traceback (most recent call last):"
-    },
-    {
-      "time": "2027-01-01T07:41:31.362Z",
-      "message": "File \"<string>\", line 1, in <module>"
-    },
-    {
-      "time": "2027-01-01T07:41:31.363Z",
-      "message": "import sys,json; d=json.load(sys.stdin); print('err' in d, len(str(d))[:100])"
-    },
-    {
-      "time": "2027-01-01T07:41:31.363Z",
-      "message": "~~~~~~~~~~~^^^^^^"
-    },
-    {
-      "time": "2027-01-01T07:41:31.363Z",
-      "message": "TypeError: 'int' object is not subscriptable"
+      "time": "2027-01-01T07:42:30.121Z",
+      "message": "default backend - 404"
     }
   ],
   "pending_tasks": [
@@ -313,5 +313,5 @@
     "0x76c092e199ea37e9e88e0865babd242441e8bbf594015abe3d8411928255ac8e",
     "0x7682244e5311c854a128addd3ae3d3544503ff81a1108c112714f547636b3f5b"
   ],
-  "updatedAt": "2027-01-01T07:41:31.363Z"
+  "updatedAt": "2027-01-01T07:42:30.121Z"
 }
