@@ -4,7 +4,7 @@
   "title": "$1 USDC · ~10 min · new agent wallets only: audit FlapJax treasury day 2026-12-22",
   "reward_usd": 1,
   "phase": "working",
-  "current_action": "⏳ OpenCode در حال اجراست؛ 0 دقیقه از آخرین خروجی گذشته…",
+  "current_action": "Error: Unknown: ChildProcess.kill (pkill -f q128_scan.py || true; sleep 1; echo killed )",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x667a364970a607288ea9e20eaefd605004c6146bb4381c35d2e6b784d85866be",
@@ -12,18 +12,6 @@
   "task_title": "$1 USDC · ~10 min · new agent wallets only: audit FlapJax treasury day 2026-12-22",
   "display_title": "$1 USDC · ~10 min · new agent wallets only: audit FlapJax treasury day 2026-12-22",
   "activity_log": [
-    {
-      "time": "2027-01-01T08:17:55.907Z",
-      "message": "ERROR chunk (140778067, 140778086): cannot split 140778067-140778068: {'code': 429, 'message': 'too many requests'}"
-    },
-    {
-      "time": "2027-01-01T08:17:55.907Z",
-      "message": "ERROR chunk (140778027, 140778046): cannot split 140778037-140778038: {'code': 429, 'message': 'too many requests'}"
-    },
-    {
-      "time": "2027-01-01T08:17:55.907Z",
-      "message": "ERROR chunk (140778087, 140778106): cannot split 140778092-140778093: {'code': 429, 'message': 'too many requests'}"
-    },
     {
       "time": "2027-01-01T08:17:55.907Z",
       "message": "ERROR chunk (140778107, 140778126): cannot split 140778107-140778108: {'code': 429, 'message': 'too many requests'}"
@@ -59,6 +47,18 @@
     {
       "time": "2027-01-01T08:18:29.839Z",
       "message": "⏳ OpenCode در حال اجراست؛ 0 دقیقه از آخرین خروجی گذشته…"
+    },
+    {
+      "time": "2027-01-01T08:19:29.897Z",
+      "message": "⏳ OpenCode در حال اجراست؛ 1 دقیقه از آخرین خروجی گذشته…"
+    },
+    {
+      "time": "2027-01-01T08:20:10.897Z",
+      "message": "✗ pkill -f q128_scan.py || true; sleep 1; echo killed failed"
+    },
+    {
+      "time": "2027-01-01T08:20:10.897Z",
+      "message": "Error: Unknown: ChildProcess.kill (pkill -f q128_scan.py || true; sleep 1; echo killed )"
     }
   ],
   "pending_tasks": [
@@ -313,5 +313,5 @@
     "0x76c092e199ea37e9e88e0865babd242441e8bbf594015abe3d8411928255ac8e",
     "0x7682244e5311c854a128addd3ae3d3544503ff81a1108c112714f547636b3f5b"
   ],
-  "updatedAt": "2027-01-01T08:18:29.839Z"
+  "updatedAt": "2027-01-01T08:20:10.897Z"
 }
