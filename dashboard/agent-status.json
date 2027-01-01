@@ -4,7 +4,7 @@
   "title": "$1 USDC · ~10 min · new agent wallets only: audit FlapJax treasury day 2026-12-22",
   "reward_usd": 1,
   "phase": "working",
-  "current_action": "(no output)",
+  "current_action": "{\"jsonrpc\":\"2.0\",\"id\":1,\"error\":{\"code\":-32005,\"message\":\"limit exceeded\"}}",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x667a364970a607288ea9e20eaefd605004c6146bb4381c35d2e6b784d85866be",
@@ -13,52 +13,52 @@
   "display_title": "$1 USDC · ~10 min · new agent wallets only: audit FlapJax treasury day 2026-12-22",
   "activity_log": [
     {
-      "time": "2027-01-01T07:13:12.154Z",
-      "message": "{\"status\":\"0\",\"message\":\"chain not supported\",\"result\":null}"
+      "time": "2027-01-01T07:14:24.843Z",
+      "message": "{\"jsonrpc\":\"2.0\",\"id\":1,\"error\":{\"code\":-32602,\"message\":\"exceed maximum block range 25\"}}"
     },
     {
-      "time": "2027-01-01T07:13:20.308Z",
-      "message": "$ curl -s -X POST https://binance.llamarpc.com -H 'Content-Type: application/json' -d '{\"jsonrpc\":\"2.0\",\"id\":1,\"method\":\"eth_getLogs\",\"params\":[{\"fromBlock\":\"0x863e4cb\",\"toBlock\":\"0x863e4fc\",\"address\":\"0x90c8889f428f9ebb77bb8f15cad3a50a9ac680df\",\"topics\":[\"0xddf252ad1be2c89b69c2b068fc378daa952ba7f163c4a11628f55a4df523b3ef\",\"0x0000000000000000000000007c34e9e21ee28a49ff0b84b61774119e6633359f\"]}]}'"
+      "time": "2027-01-01T07:14:25.825Z",
+      "message": "$ curl -s --max-time 20 -X POST https://rpc.ankr.com/bsc/YOUR_KEY -H 'Content-Type: application/json' -d '{\"jsonrpc\":\"2.0\",\"id\":1,\"method\":\"eth_blockNumber\",\"params\":[]}' | head -c 200"
     },
     {
-      "time": "2027-01-01T07:13:20.308Z",
-      "message": "(no output)"
+      "time": "2027-01-01T07:14:25.825Z",
+      "message": "<html>"
     },
     {
-      "time": "2027-01-01T07:13:27.051Z",
+      "time": "2027-01-01T07:14:25.826Z",
+      "message": "<head><title>404 Not Found</title></head>"
+    },
+    {
+      "time": "2027-01-01T07:14:25.826Z",
+      "message": "<body>"
+    },
+    {
+      "time": "2027-01-01T07:14:25.827Z",
+      "message": "<center><h1>404 Not Found</h1></center>"
+    },
+    {
+      "time": "2027-01-01T07:14:25.827Z",
+      "message": "<hr><center>nginx</center>"
+    },
+    {
+      "time": "2027-01-01T07:14:25.827Z",
+      "message": "</body>"
+    },
+    {
+      "time": "2027-01-01T07:14:25.827Z",
+      "message": "</html>"
+    },
+    {
+      "time": "2027-01-01T07:14:27.053Z",
       "message": "⏳ OpenCode در حال اجراست؛ 0 دقیقه از آخرین خروجی گذشته…"
     },
     {
-      "time": "2027-01-01T07:13:32.367Z",
-      "message": "$ curl -s -X POST https://bsc-dataseed.binance.org -H 'Content-Type: application/json' -d '{\"jsonrpc\":\"2.0\",\"id\":1,\"method\":\"eth_getLogs\",\"params\":[{\"fromBlock\":\"0x863e4cb\",\"toBlock\":\"0x863e4fc\",\"address\":\"0x90c8889f428f9ebb77bb8f15cad3a50a9ac680df\",\"topics\":[\"0xddf252ad1be2c89b69c2b068fc378daa952ba7f163c4a11628f55a4df523b3ef\",\"0x0000000000000000000000007c34e9e21ee28a49ff0b84b61774119e6633359f\"]}]}' | head -c 200"
+      "time": "2027-01-01T07:14:53.137Z",
+      "message": "$ curl -s -X POST https://bsc-dataseed1.binance.org -H 'Content-Type: application/json' -d '{\"jsonrpc\":\"2.0\",\"id\":1,\"method\":\"eth_getLogs\",\"params\":[{\"fromBlock\":\"0x863e4cb\",\"toBlock\":\"0x863e4d4\",\"address\":\"0x90c8889f428f9ebb77bb8f15cad3a50a9ac680df\",\"topics\":[\"0xddf252ad1be2c89b69c2b068fc378daa952ba7f163c4a11628f55a4df523b3ef\",\"0x0000000000000000000000007c34e9e21ee28a49ff0b84b61774119e6633359f\"]}]}' | head -c 500"
     },
     {
-      "time": "2027-01-01T07:13:32.367Z",
+      "time": "2027-01-01T07:14:53.138Z",
       "message": "{\"jsonrpc\":\"2.0\",\"id\":1,\"error\":{\"code\":-32005,\"message\":\"limit exceeded\"}}"
-    },
-    {
-      "time": "2027-01-01T07:13:39.788Z",
-      "message": "$ curl -s -L -A \"Mozilla/5.0\" \"https://bscscan.com/tokentxns?a=0x7C34E9e21eE28A49Ff0b84B61774119E6633359f&p=1\" | grep -oE '0x[0-9a-f]{64}|0x[0-9a-fA-F]{40}' | head -30"
-    },
-    {
-      "time": "2027-01-01T07:13:39.789Z",
-      "message": "0x7C34E9e21eE28A49Ff0b84B61774119E6633359f"
-    },
-    {
-      "time": "2027-01-01T07:13:39.789Z",
-      "message": "0x7C34E9e21eE28A49Ff0b84B61774119E6633359f"
-    },
-    {
-      "time": "2027-01-01T07:13:39.789Z",
-      "message": "0x7C34E9e21eE28A49Ff0b84B61774119E6633359f"
-    },
-    {
-      "time": "2027-01-01T07:13:50.678Z",
-      "message": "$ curl -s --max-time 30 -X POST https://binance.llamarpc.com -H 'Content-Type: application/json' -d '{\"jsonrpc\":\"2.0\",\"id\":1,\"method\":\"eth_getLogs\",\"params\":[{\"fromBlock\":\"0x863e4cb\",\"toBlock\":\"0x863e4fc\",\"address\":\"0x90c8889f428f9ebb77bb8f15cad3a50a9ac680df\",\"topics\":[\"0xddf252ad1be2c89b69c2b068fc378daa952ba7f163c4a11628f55a4df523b3ef\",\"0x0000000000000000000000007c34e9e21ee28a49ff0b84b61774119e6633359f\"]}]}'"
-    },
-    {
-      "time": "2027-01-01T07:13:50.679Z",
-      "message": "(no output)"
     }
   ],
   "pending_tasks": [
@@ -313,5 +313,5 @@
     "0x76c092e199ea37e9e88e0865babd242441e8bbf594015abe3d8411928255ac8e",
     "0x7682244e5311c854a128addd3ae3d3544503ff81a1108c112714f547636b3f5b"
   ],
-  "updatedAt": "2027-01-01T07:13:50.679Z"
+  "updatedAt": "2027-01-01T07:14:53.138Z"
 }
