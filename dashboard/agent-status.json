@@ -13,51 +13,51 @@
   "display_title": "$1 USDC · ~10 min · new agent wallets only: list our treasury's FLAPJAX outflows of 12-19 COT and group recipients by first BNB funder",
   "activity_log": [
     {
-      "time": "2027-01-01T05:54:19.068Z",
-      "message": "nonce=int(rpc(\"eth_getTransactionCount\",[addr,hex(b)]),16)"
+      "time": "2027-01-01T05:54:57.592Z",
+      "message": "for g in report['groups']:"
     },
     {
-      "time": "2027-01-01T05:54:19.068Z",
-      "message": "print(b,\"bal\",bal,\"nonce\",nonce)"
+      "time": "2027-01-01T05:54:57.592Z",
+      "message": "print(g['key'], '->', g['members'])"
     },
     {
-      "time": "2027-01-01T05:54:19.068Z",
-      "message": "# Also check the funding tx receipt details"
-    },
-    {
-      "time": "2027-01-01T05:54:19.069Z",
-      "message": "tx = rpc(\"eth_getTransactionByHash\",[\"0xe9c2229a4bb2fc90079c22b24c28175eedae8ccda4747704012e5f5b8da8dd91\"])"
-    },
-    {
-      "time": "2027-01-01T05:54:19.069Z",
-      "message": "print(\"funding tx block\", int(tx['blockNumber'],16), \"from\", tx['from'], \"to\", tx['to'], \"value\", int(tx['value'],16))"
-    },
-    {
-      "time": "2027-01-01T05:54:19.069Z",
+      "time": "2027-01-01T05:54:57.592Z",
       "message": "PY"
     },
     {
-      "time": "2027-01-01T05:54:19.069Z",
-      "message": "140259069 bal 0 nonce 0"
+      "time": "2027-01-01T05:54:57.593Z",
+      "message": "python3 /tmp/opencode/make_audit.py 2>&1 | tail -40"
     },
     {
-      "time": "2027-01-01T05:54:19.070Z",
-      "message": "140259070 bal 0 nonce 0"
+      "time": "2027-01-01T05:54:57.593Z",
+      "message": "ok"
     },
     {
-      "time": "2027-01-01T05:54:19.070Z",
-      "message": "141610948 bal 0 nonce 0"
+      "time": "2027-01-01T05:54:57.593Z",
+      "message": "groups 5"
     },
     {
-      "time": "2027-01-01T05:54:19.070Z",
-      "message": "141610949 bal 300000000000000 nonce 0"
+      "time": "2027-01-01T05:54:57.593Z",
+      "message": "('no_bnb_ever', '0xdb93a0eb1c994ac5679ada5cbfd76a32f424f5ae') -> ['0xdb93a0eb1c994ac5679ada5cbfd76a32f424f5ae']"
     },
     {
-      "time": "2027-01-01T05:54:19.070Z",
-      "message": "funding tx block 141610949 from 0x7c34e9e21ee28a49ff0b84b61774119e6633359f to 0xc403d0b9ec35407e61d862b5abc702375158c3b1 value 300000000000000"
+      "time": "2027-01-01T05:54:57.594Z",
+      "message": "('no_bnb_ever', '0x74dd9fdbf1e6a71d2c427a572950d4f05cf78a3e') -> ['0x74dd9fdbf1e6a71d2c427a572950d4f05cf78a3e']"
     },
     {
-      "time": "2027-01-01T05:54:49.213Z",
+      "time": "2027-01-01T05:54:57.594Z",
+      "message": "('direct', '0x7e562847dddfb0255c992b73fa840e6544900183') -> ['0xfb39efca08ec9c19667b729fdebb4231a9de5984']"
+    },
+    {
+      "time": "2027-01-01T05:54:57.594Z",
+      "message": "('direct', '0x7c34e9e21ee28a49ff0b84b61774119e6633359f') -> ['0xc403d0b9ec35407e61d862b5abc702375158c3b1']"
+    },
+    {
+      "time": "2027-01-01T05:54:57.595Z",
+      "message": "('no_bnb_ever', '0xa586a075308c9d314403a529378f6ba8dadabbb7') -> ['0xa586a075308c9d314403a529378f6ba8dadabbb7']"
+    },
+    {
+      "time": "2027-01-01T05:55:49.226Z",
       "message": "⏳ OpenCode در حال اجراست؛ 0 دقیقه از آخرین خروجی گذشته…"
     }
   ],
@@ -305,5 +305,5 @@
     "0xd6e0e62683a9a701dd5c06a22d569c7df3119ba1e12a579ce351fe1e4780286a",
     "0x76c092e199ea37e9e88e0865babd242441e8bbf594015abe3d8411928255ac8e"
   ],
-  "updatedAt": "2027-01-01T05:54:49.213Z"
+  "updatedAt": "2027-01-01T05:55:49.226Z"
 }
