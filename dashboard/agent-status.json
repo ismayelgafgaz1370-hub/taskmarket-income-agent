@@ -4,7 +4,7 @@
   "title": "$1 USDC · ~10 min · new agent wallets only: list our treasury's FLAPJAX outflows of 12-19 COT and group recipients by first BNB funder",
   "reward_usd": 1,
   "phase": "working",
-  "current_action": "e9a36765eb8a ERR HTTP Error 429: Too Many Requests",
+  "current_action": "(no output)",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x7682244e5311c854a128addd3ae3d3544503ff81a1108c112714f547636b3f5b",
@@ -13,52 +13,52 @@
   "display_title": "$1 USDC · ~10 min · new agent wallets only: list our treasury's FLAPJAX outflows of 12-19 COT and group recipients by first BNB funder",
   "activity_log": [
     {
-      "time": "2027-01-01T07:03:14.854Z",
-      "message": "for k in keys:"
+      "time": "2027-01-01T07:04:10.492Z",
+      "message": "total_raw= 170000000000000000000000"
     },
     {
-      "time": "2027-01-01T07:03:14.854Z",
-      "message": "url=f\"https://bsc-mainnet.nodereal.io/v1/{k}\""
+      "time": "2027-01-01T07:04:10.493Z",
+      "message": "total_flapjax= 170000.0"
     },
     {
-      "time": "2027-01-01T07:03:14.855Z",
-      "message": "try:"
+      "time": "2027-01-01T07:04:10.493Z",
+      "message": "distinct= 5"
     },
     {
-      "time": "2027-01-01T07:03:14.855Z",
-      "message": "req=urllib.request.Request(url,data=json.dumps({\"jsonrpc\":\"2.0\",\"id\":1,\"method\":\"eth_getBalance\",\"params\":[addr,\"0x8556C01\"]}).encode(), headers={\"Content-Type\":\"application/json\"})"
+      "time": "2027-01-01T07:04:10.493Z",
+      "message": "0x3193da46 140210573 0xdb93a0eb1c994ac5679ada5cbfd76a32f424f5ae 20000.0"
     },
     {
-      "time": "2027-01-01T07:03:14.855Z",
-      "message": "r=json.loads(urllib.request.urlopen(req,timeout=10).read())"
+      "time": "2027-01-01T07:04:10.494Z",
+      "message": "0x4b47cd52 140210584 0x74dd9fdbf1e6a71d2c427a572950d4f05cf78a3e 20000.0"
     },
     {
-      "time": "2027-01-01T07:03:14.856Z",
-      "message": "print(k[:12], '->', str(r)[:140])"
+      "time": "2027-01-01T07:04:10.494Z",
+      "message": "0xa40990e5 140212084 0xfb39efca08ec9c19667b729fdebb4231a9de5984 15000.0"
     },
     {
-      "time": "2027-01-01T07:03:14.856Z",
-      "message": "except Exception as e:"
+      "time": "2027-01-01T07:04:10.494Z",
+      "message": "0xe87f6bf3 140259070 0xc403d0b9ec35407e61d862b5abc702375158c3b1 100000.0"
     },
     {
-      "time": "2027-01-01T07:03:14.856Z",
-      "message": "print(k[:12], 'ERR', str(e)[:100])"
+      "time": "2027-01-01T07:04:10.494Z",
+      "message": "0x63b3b134 140259094 0xa586a075308c9d314403a529378f6ba8dadabbb7 15000.0"
     },
     {
-      "time": "2027-01-01T07:03:14.856Z",
-      "message": "PY"
+      "time": "2027-01-01T07:04:23.856Z",
+      "message": "$ curl -s \"https://www.oklink.com/api/v5/explorer/address/address-summary?chainShortName=bsc&address=0xdb93a0eb1c994ac5679ada5cbfd76a32f424f5ae\" | head -c 400"
     },
     {
-      "time": "2027-01-01T07:03:14.857Z",
-      "message": "64a9df0874fb ERR HTTP Error 429: Too Many Requests"
+      "time": "2027-01-01T07:04:23.856Z",
+      "message": "{\"msg\":\"Request header OK-ACCESS-KEY can not be blank.\",\"code\":401}"
     },
     {
-      "time": "2027-01-01T07:03:14.857Z",
-      "message": "1659dfb40aa2 ERR HTTP Error 429: Too Many Requests"
+      "time": "2027-01-01T07:04:23.901Z",
+      "message": "$ curl -s \"https://open-api.oklink.com/api/v5/explorer/address/transaction-list?chainShortName=bsc&address=0xdb93a0eb1c994ac5679ada5cbfd76a32f424f5ae&limit=5\" -H \"Ok-Access-Key: \" | head -c 400"
     },
     {
-      "time": "2027-01-01T07:03:14.857Z",
-      "message": "e9a36765eb8a ERR HTTP Error 429: Too Many Requests"
+      "time": "2027-01-01T07:04:23.901Z",
+      "message": "(no output)"
     }
   ],
   "pending_tasks": [
@@ -305,5 +305,5 @@
     "0xd6e0e62683a9a701dd5c06a22d569c7df3119ba1e12a579ce351fe1e4780286a",
     "0x76c092e199ea37e9e88e0865babd242441e8bbf594015abe3d8411928255ac8e"
   ],
-  "updatedAt": "2027-01-01T07:03:14.857Z"
+  "updatedAt": "2027-01-01T07:04:23.901Z"
 }
