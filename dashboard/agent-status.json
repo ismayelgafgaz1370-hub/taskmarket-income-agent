@@ -13,51 +13,51 @@
   "display_title": "$1 USDC · ~10 min · new agent wallets only: audit FlapJax treasury day 2026-12-22",
   "activity_log": [
     {
-      "time": "2027-01-01T07:44:23.804Z",
-      "message": "PY"
+      "time": "2027-01-01T07:45:24.573Z",
+      "message": "data-assistant-state=\"closed\""
     },
     {
-      "time": "2027-01-01T07:44:23.805Z",
-      "message": "timeout 180 python3 /tmp/q128_nownodes2.py 2>&1 | tail -60"
+      "time": "2027-01-01T07:45:24.573Z",
+      "message": "data-page-mode=\"none\""
     },
     {
-      "time": "2027-01-01T07:44:23.805Z",
-      "message": "Traceback (most recent call last):"
+      "time": "2027-01-01T07:45:24.573Z",
+      "message": "data-current-path=\"/\" lang=\"en\">"
     },
     {
-      "time": "2027-01-01T07:44:23.805Z",
-      "message": "File \"/tmp/q128_nownodes2.py\", line 78, in <module>"
+      "time": "2027-01-01T07:45:24.573Z",
+      "message": "<head>"
     },
     {
-      "time": "2027-01-01T07:44:23.805Z",
-      "message": "main()"
+      "time": "2027-01-01T07:45:24.573Z",
+      "message": "<!-- AI agents: this page is available as Markdown at /v2-migration.md. Request it directly or send \"Accept: text/markdown\". The site index is at /llms.txt. -->"
     },
     {
-      "time": "2027-01-01T07:44:23.806Z",
-      "message": "~~~~^^"
+      "time": "2027-01-01T07:45:24.574Z",
+      "message": "<meta charset=\"utf-8\" />"
     },
     {
-      "time": "2027-01-01T07:44:23.806Z",
-      "message": "File \"/tmp/q128_nownodes2.py\", line 37, in main"
+      "time": "2027-01-01T07:45:24.574Z",
+      "message": "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1, viewport-fit=cover\" />"
     },
     {
-      "time": "2027-01-01T07:44:23.806Z",
-      "message": "res=rpc(\"eth_getLogs\",[{\"fromBlock\":hex(b),\"toBlock\":hex(to),\"address\":TOKEN,\"topics\":[TOPIC_TRANSFER,topic1]}])"
+      "time": "2027-01-01T07:45:24.574Z",
+      "message": "<title>Migrate from V1 - Etherscan</title>"
     },
     {
-      "time": "2027-01-01T07:44:23.806Z",
-      "message": "File \"/tmp/q128_nownodes2.py\", line 30, in rpc"
+      "time": "2027-01-01T07:45:24.574Z",
+      "message": "<script>(function(c){var P=c.primary,F=c.fallbacks,found,probes={},checks={},down,reported;window.__mintAssets=P;function owned(el){return !el.closest('#root')&&!el.hasAttribute('data-precedence')}function type(r){return (r.headers.get('content-type')||'').toLowerCase()}function fits(r,rest){"
     },
     {
-      "time": "2027-01-01T07:44:23.807Z",
-      "message": "raise RuntimeError(str(last))"
+      "time": "2027-01-01T07:45:26.247Z",
+      "message": "$ curl -sL \"https://api.etherscan.io/v2/api?chainid=56&module=account&action=tokentx&address=0x7C34E9e21eE28A49Ff0b84B61774119E6633359f&contractaddress=0x90c8889f428F9Ebb77BB8f15CAD3a50a9aC680df&startblock=140773067&endblock=140965002&page=1&offset=100&sort=asc&apikey=YourApiKeyToken\" | head -c 800"
     },
     {
-      "time": "2027-01-01T07:44:23.807Z",
-      "message": "RuntimeError: HTTP Error 403: Forbidden"
+      "time": "2027-01-01T07:45:26.248Z",
+      "message": "{\"status\":\"0\",\"message\":\"NOTOK\",\"result\":\"Free API access is not supported for this chain. Please upgrade your api plan for full chain coverage. https://etherscan.io/apis\"}"
     },
     {
-      "time": "2027-01-01T07:44:27.835Z",
+      "time": "2027-01-01T07:45:27.838Z",
       "message": "⏳ OpenCode در حال اجراست؛ 0 دقیقه از آخرین خروجی گذشته…"
     }
   ],
@@ -313,5 +313,5 @@
     "0x76c092e199ea37e9e88e0865babd242441e8bbf594015abe3d8411928255ac8e",
     "0x7682244e5311c854a128addd3ae3d3544503ff81a1108c112714f547636b3f5b"
   ],
-  "updatedAt": "2027-01-01T07:44:27.835Z"
+  "updatedAt": "2027-01-01T07:45:27.838Z"
 }
