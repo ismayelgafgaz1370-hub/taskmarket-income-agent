@@ -13,51 +13,51 @@
   "display_title": "$1 USDC · ~10 min · new agent wallets only: list our treasury's FLAPJAX outflows of 12-19 COT and group recipients by first BNB funder",
   "activity_log": [
     {
-      "time": "2027-01-01T06:52:48.434Z",
-      "message": "req=urllib.request.Request(url, headers={\"User-Agent\":\"Mozilla/5.0\"})"
+      "time": "2027-01-01T06:54:21.550Z",
+      "message": "ts=info.get('timestamp')"
     },
     {
-      "time": "2027-01-01T06:52:48.435Z",
-      "message": "r=urllib.request.urlopen(req,timeout=15)"
+      "time": "2027-01-01T06:54:21.550Z",
+      "message": "if ts:"
     },
     {
-      "time": "2027-01-01T06:52:48.435Z",
-      "message": "print(r.status, len(r.read()))"
+      "time": "2027-01-01T06:54:21.550Z",
+      "message": "info['time_utc']=datetime.fromtimestamp(ts,tz=timezone.utc).strftime('%Y-%m-%d %H:%M:%S UTC')"
     },
     {
-      "time": "2027-01-01T06:52:48.435Z",
-      "message": "except Exception as e:"
+      "time": "2027-01-01T06:54:21.550Z",
+      "message": "info['time_cot']=datetime.fromtimestamp(ts,tz=timezone.utc).astimezone(COT).strftime('%Y-%m-%d %H:%M:%S %Z (UTC-5)')"
     },
     {
-      "time": "2027-01-01T06:52:48.436Z",
-      "message": "print(e)"
+      "time": "2027-01-01T06:54:21.551Z",
+      "message": "out[a]=info"
     },
     {
-      "time": "2027-01-01T06:52:48.436Z",
+      "time": "2027-01-01T06:54:21.551Z",
+      "message": "print(' ', json.dumps(info), flush=True)"
+    },
+    {
+      "time": "2027-01-01T06:54:21.551Z",
+      "message": "open('/tmp/opencode/funders.json','w').write(json.dumps(out,indent=2))"
+    },
+    {
+      "time": "2027-01-01T06:54:21.551Z",
+      "message": "open('/tmp/opencode/funders.json','w').write(json.dumps(out,indent=2))"
+    },
+    {
+      "time": "2027-01-01T06:54:21.551Z",
+      "message": "print('DONE')"
+    },
+    {
+      "time": "2027-01-01T06:54:21.552Z",
       "message": "PY"
     },
     {
-      "time": "2027-01-01T06:52:48.436Z",
-      "message": "HTTP Error 403: Forbidden"
+      "time": "2027-01-01T06:54:21.552Z",
+      "message": "(no output)"
     },
     {
-      "time": "2027-01-01T06:52:57.456Z",
-      "message": "$ curl -s \"https://api.etherscan.io/v2/api?chainid=56&module=account&action=txlist&address=0xdb93a0eb1c994ac5679ada5cbfd76a32f424f5ae&startblock=0&endblock=99999999&page=1&offset=10&sort=asc&apikey=Freekey\" | head -c 500"
-    },
-    {
-      "time": "2027-01-01T06:52:57.457Z",
-      "message": "{\"status\":\"0\",\"message\":\"NOTOK\",\"result\":\"Free API access is not supported for this chain. Please upgrade your api plan for full chain coverage. https://etherscan.io/apis\"}"
-    },
-    {
-      "time": "2027-01-01T06:53:11.857Z",
-      "message": "$ curl -s \"https://explorer.bnbchain.org/api/v1/txs?address=0xdb93a0eb1c994ac5679ada5cbfd76a32f424f5ae&page=1&rows=10\" | head -c 500"
-    },
-    {
-      "time": "2027-01-01T06:53:11.858Z",
-      "message": "{\"txNums\":0,\"txArray\":null}"
-    },
-    {
-      "time": "2027-01-01T06:53:22.618Z",
+      "time": "2027-01-01T06:54:22.619Z",
       "message": "⏳ OpenCode در حال اجراست؛ 0 دقیقه از آخرین خروجی گذشته…"
     }
   ],
@@ -305,5 +305,5 @@
     "0xd6e0e62683a9a701dd5c06a22d569c7df3119ba1e12a579ce351fe1e4780286a",
     "0x76c092e199ea37e9e88e0865babd242441e8bbf594015abe3d8411928255ac8e"
   ],
-  "updatedAt": "2027-01-01T06:53:22.618Z"
+  "updatedAt": "2027-01-01T06:54:22.619Z"
 }
