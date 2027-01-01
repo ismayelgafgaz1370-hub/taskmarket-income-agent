@@ -4,7 +4,7 @@
   "title": "$1 USDC · ~10 min · new agent wallets only: audit FlapJax treasury day 2026-12-22",
   "reward_usd": 1,
   "phase": "working",
-  "current_action": "{\"msg\":\"Request header OK-ACCESS-KEY can not be blank.\",\"code\":401}",
+  "current_action": "progress 140780996/140965002 done=500 found=0 rate=3.0ch/s eta=51.1m",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x667a364970a607288ea9e20eaefd605004c6146bb4381c35d2e6b784d85866be",
@@ -13,52 +13,52 @@
   "display_title": "$1 USDC · ~10 min · new agent wallets only: audit FlapJax treasury day 2026-12-22",
   "activity_log": [
     {
-      "time": "2027-01-01T08:34:24.842Z",
-      "message": "req=urllib.request.Request(url,data=data,headers={\"Content-Type\":\"application/json\"})"
+      "time": "2027-01-01T08:34:39.797Z",
+      "message": "{\"msg\":\"Request header OK-ACCESS-KEY can not be blank.\",\"code\":401}"
     },
     {
-      "time": "2027-01-01T08:34:24.842Z",
-      "message": "try:"
+      "time": "2027-01-01T08:34:49.907Z",
+      "message": "$ tail -30 /tmp/q128.err"
     },
     {
-      "time": "2027-01-01T08:34:24.842Z",
-      "message": "with urllib.request.urlopen(req,timeout=15) as r:"
+      "time": "2027-01-01T08:34:49.908Z",
+      "message": "already found 0"
     },
     {
-      "time": "2027-01-01T08:34:24.843Z",
-      "message": "d=json.loads(r.read())"
+      "time": "2027-01-01T08:35:07.522Z",
+      "message": "$ which cast forge anvil chisel foundryup 2>&1 | tail -10"
     },
     {
-      "time": "2027-01-01T08:34:24.843Z",
-      "message": "print(str(d)[:200])"
+      "time": "2027-01-01T08:35:07.522Z",
+      "message": "(no output)"
     },
     {
-      "time": "2027-01-01T08:34:24.843Z",
-      "message": "except Exception as e:"
+      "time": "2027-01-01T08:35:14.987Z",
+      "message": "$ ps -ef | grep python3 | grep q128 | head -10"
     },
     {
-      "time": "2027-01-01T08:34:24.843Z",
-      "message": "print(e)"
+      "time": "2027-01-01T08:35:14.987Z",
+      "message": "runner     18794       1  1 08:32 ?        00:00:02 python3 /tmp/q128_scan2.py"
     },
     {
-      "time": "2027-01-01T08:34:24.844Z",
-      "message": "PY"
+      "time": "2027-01-01T08:35:14.988Z",
+      "message": "runner     19261   15881  0 08:35 ?        00:00:00 /bin/bash -c ps -ef | grep python3 | grep q128 | head -10"
     },
     {
-      "time": "2027-01-01T08:34:24.844Z",
-      "message": "{'jsonrpc': '2.0', 'id': 1, 'error': {'code': -32005, 'message': 'limit exceeded'}}"
-    },
-    {
-      "time": "2027-01-01T08:34:30.288Z",
+      "time": "2027-01-01T08:35:30.303Z",
       "message": "⏳ OpenCode در حال اجراست؛ 0 دقیقه از آخرین خروجی گذشته…"
     },
     {
-      "time": "2027-01-01T08:34:39.797Z",
-      "message": "$ curl -s \"https://www.oklink.com/api/v5/explorer/address/transaction-list?chainShortName=bsc&address=0x7C34E9e21eE28A49Ff0b84B61774119E6633359f&tokenContractAddress=0x90c8889f428F9Ebb77BB8f15CAD3a50a9aC680df&protocolType=token_20&page=1&limit=10\" | head -c 800"
+      "time": "2027-01-01T08:35:44.817Z",
+      "message": "$ sleep 20; tail -10 /tmp/q128.err"
     },
     {
-      "time": "2027-01-01T08:34:39.797Z",
-      "message": "{\"msg\":\"Request header OK-ACCESS-KEY can not be blank.\",\"code\":401}"
+      "time": "2027-01-01T08:35:44.817Z",
+      "message": "already found 0"
+    },
+    {
+      "time": "2027-01-01T08:35:44.817Z",
+      "message": "progress 140780996/140965002 done=500 found=0 rate=3.0ch/s eta=51.1m"
     }
   ],
   "pending_tasks": [
@@ -313,5 +313,5 @@
     "0x76c092e199ea37e9e88e0865babd242441e8bbf594015abe3d8411928255ac8e",
     "0x7682244e5311c854a128addd3ae3d3544503ff81a1108c112714f547636b3f5b"
   ],
-  "updatedAt": "2027-01-01T08:34:39.797Z"
+  "updatedAt": "2027-01-01T08:35:44.817Z"
 }
