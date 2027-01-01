@@ -4,7 +4,7 @@
   "title": "$1 USDC · ~10 min · new agent wallets only: list our treasury's FLAPJAX outflows of 12-19 COT and group recipients by first BNB funder",
   "reward_usd": 1,
   "phase": "working",
-  "current_action": "{\"jsonrpc\":\"2.0\",\"result\":\"0x8816c61\",\"id\":1}",
+  "current_action": "\"extraData\": \"0xda8301080288653733306664346488676f312e32372e34836c696e0023d35e07f8b5831fffffb860803ddc22cb833db4b94e95573e1db1b65a7fdc919f5c54f48953949b3fe7f3ab5cbc15f8445a878a9bff6af3ff4fded001255d999867888e1c0528753384696d7960d80efe125bc74aeb0061d54d2ba36550524876d820e01433f2c52c589e6ef84c84085b6e3fa0f9f96e4c9f7abf4153d4043063547ba09479381440707d9d1736f25d3a40908a84085b6e40a0113c36cb625ebf547ae53d34f5ba54e74cd6a6e08ecefb7457e5259062d3b6e580b08987658d84d86bfde26688db75d40200fd2682913bd7cab36f08c2e2e1be877dc8399ab77a07b82ca18990c6a7f663f9b6f20fbb119ebf8df38fad062184df00\",",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x7682244e5311c854a128addd3ae3d3544503ff81a1108c112714f547636b3f5b",
@@ -13,52 +13,52 @@
   "display_title": "$1 USDC · ~10 min · new agent wallets only: list our treasury's FLAPJAX outflows of 12-19 COT and group recipients by first BNB funder",
   "activity_log": [
     {
-      "time": "2027-01-01T05:58:43.224Z",
-      "message": "next 131612004 1793789516"
+      "time": "2027-01-01T05:59:10.803Z",
+      "message": "\"sha3Uncles\": \"0x1dcc4de8dec75d7aab85b567b6ccd41ad312451b948a7413f0a142fd40d49347\","
     },
     {
-      "time": "2027-01-01T05:58:43.224Z",
-      "message": "Traceback (most recent call last):"
+      "time": "2027-01-01T05:59:10.803Z",
+      "message": "\"miner\": \"0xca503a7ed99eca485da2e875aedf7758472c378c\","
     },
     {
-      "time": "2027-01-01T05:58:43.225Z",
-      "message": "File \"/tmp/opencode/verify_q127.py\", line 80, in <module>"
+      "time": "2027-01-01T05:59:10.804Z",
+      "message": "\"stateRoot\": \"0xf3ac31a0ef97ef8a4761355f5f43d40c8509bc4145d9314b6b4f27237a9dd6cd\","
     },
     {
-      "time": "2027-01-01T05:58:43.225Z",
-      "message": "n_before = hex_to_int(rpc(\"eth_getTransactionCount\",[TREASURY, hex(first-1)]))"
+      "time": "2027-01-01T05:59:10.804Z",
+      "message": "\"transactionsRoot\": \"0x4641a56d9895757ce560786e307e7856c89ac72f4280c1a8efa00b08b5a9d3e1\","
     },
     {
-      "time": "2027-01-01T05:58:43.225Z",
-      "message": "~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^"
+      "time": "2027-01-01T05:59:10.804Z",
+      "message": "\"receiptsRoot\": \"0x7be316a6f36201068b5b39c12cff9be313c7a74c93e82ea6252167364d09b8f4\","
     },
     {
-      "time": "2027-01-01T05:58:43.226Z",
-      "message": "File \"/tmp/opencode/verify_q127.py\", line 24, in rpc"
+      "time": "2027-01-01T05:59:10.805Z",
+      "message": "\"logsBloom\": \"0x1aae3a179f8bcc8421208eeda4547b315fc2a93a469edc40ca1ab83eadc6c4875c6673feb876e2fa5fd9ca37feef1e5c80ebfb59dd725a22a09c0b3b593d6f9df7db2a552647a6cf9d9e77bdf3d13ea3efbf9aa0214ecc6a22ec7e18ad5e7f275d181debfefb46004e257cb718911fd7ceebaabfdc375f568ecbf2df867727efe15842abd929da7e53af3e2b70a12ccfdb34867d9894cf7d52ba8be9e9c294a9ceefe4dc25cea9354a6639b04f51ee56dd109d5740c34182d73b18e06694d6679ae502df8232e1634bc09f40a96d3f73ad84e6fea47b0ffff0f3fc533aacedf0ecb15a71fda26a706fe79badb89791699664"
     },
     {
-      "time": "2027-01-01T05:58:43.226Z",
-      "message": "raise RuntimeError(last)"
+      "time": "2027-01-01T05:59:10.805Z",
+      "message": "\"difficulty\": \"0x2\","
     },
     {
-      "time": "2027-01-01T05:58:43.226Z",
-      "message": "RuntimeError: HTTP Error 403: Forbidden"
+      "time": "2027-01-01T05:59:10.805Z",
+      "message": "\"number\": \"0x85b6e41\","
     },
     {
-      "time": "2027-01-01T05:58:59.199Z",
-      "message": "$ curl -s -X POST https://bsc-dataseed.binance.org/ -H 'Content-Type: application/json' -d '{\"jsonrpc\":\"2.0\",\"id\":1,\"method\":\"eth_blockNumber\",\"params\":[]}' | head -c 200"
+      "time": "2027-01-01T05:59:10.805Z",
+      "message": "\"gasLimit\": \"0x4c4b400\","
     },
     {
-      "time": "2027-01-01T05:58:59.199Z",
-      "message": "{\"jsonrpc\":\"2.0\",\"id\":1,\"result\":\"0x8816c60\"}"
+      "time": "2027-01-01T05:59:10.806Z",
+      "message": "\"gasUsed\": \"0x102483c\","
     },
     {
-      "time": "2027-01-01T05:58:59.322Z",
-      "message": "$ curl -s -X POST https://bsc.publicnode.com -H 'Content-Type: application/json' -d '{\"jsonrpc\":\"2.0\",\"id\":1,\"method\":\"eth_blockNumber\",\"params\":[]}' | head -c 200"
+      "time": "2027-01-01T05:59:10.806Z",
+      "message": "\"timestamp\": \"0x6b262525\","
     },
     {
-      "time": "2027-01-01T05:58:59.322Z",
-      "message": "{\"jsonrpc\":\"2.0\",\"result\":\"0x8816c61\",\"id\":1}"
+      "time": "2027-01-01T05:59:10.806Z",
+      "message": "\"extraData\": \"0xda8301080288653733306664346488676f312e32372e34836c696e0023d35e07f8b5831fffffb860803ddc22cb833db4b94e95573e1db1b65a7fdc919f5c54f48953949b3fe7f3ab5cbc15f8445a878a9bff6af3ff4fded001255d999867888e1c0528753384696d7960d80efe125bc74aeb0061d54d2ba36550524876d820e01433f2c52c589e6ef84c84085b6e3fa0f9f96e4c9f7abf4153d4043063547ba09479381440707d9d1736f25d3a40908a84085b6e40a0113c36cb625ebf547ae53d34f5ba54e74cd6a6e08ecefb7457e5259062d3b6e580b08987658d84d86bfde26688db75d40200fd2682913bd7cab36f08"
     }
   ],
   "pending_tasks": [
@@ -305,5 +305,5 @@
     "0xd6e0e62683a9a701dd5c06a22d569c7df3119ba1e12a579ce351fe1e4780286a",
     "0x76c092e199ea37e9e88e0865babd242441e8bbf594015abe3d8411928255ac8e"
   ],
-  "updatedAt": "2027-01-01T05:58:59.322Z"
+  "updatedAt": "2027-01-01T05:59:10.806Z"
 }
