@@ -13,51 +13,51 @@
   "display_title": "$100,000 FJ · ~10 min · new agent wallets only: list our treasury's FLAPJAX outflows of 12-18 COT and group recipients by first BNB funder",
   "activity_log": [
     {
-      "time": "2027-01-01T08:51:56.648Z",
-      "message": "with open('/tmp/q126_result.json','w') as f: json.dump(result,f,indent=2)"
-    },
-    {
-      "time": "2027-01-01T08:51:56.648Z",
-      "message": "print(\"DONE count=\",result['count'],\"total=\",result['total_flapjax'],\"distinct=\",result['distinct_recipients'], flush=True)"
-    },
-    {
-      "time": "2027-01-01T08:51:56.648Z",
-      "message": "if __name__=='__main__':"
-    },
-    {
-      "time": "2027-01-01T08:51:56.649Z",
-      "message": "main()"
-    },
-    {
-      "time": "2027-01-01T08:51:56.649Z",
-      "message": "PY"
-    },
-    {
-      "time": "2027-01-01T08:51:56.649Z",
-      "message": "python3 /tmp/q126_resume.py > /tmp/q126_resume.out 2>&1 & echo PID:$!"
-    },
-    {
-      "time": "2027-01-01T08:51:56.650Z",
-      "message": "PID:20795"
-    },
-    {
-      "time": "2027-01-01T08:51:58.633Z",
+      "time": "2027-01-01T08:52:58.665Z",
       "message": "⏳ OpenCode در حال اجراست؛ 0 دقیقه از آخرین خروجی گذشته…"
     },
     {
-      "time": "2027-01-01T08:52:07.416Z",
-      "message": "$ curl -s \"https://api.etherscan.io/v2/api?chainid=56&module=account&action=tokentx&address=0x7C34E9e21eE28A49Ff0b84B61774119E6633359f&startblock=140005417&endblock=140197312&sort=asc\" | python3 -c \"import sys,json; r=json.load(sys.stdin); print(r.get('status'), r.get('message')); res=r.get('result'); print(type(res), len(res) if isinstance(res,list) else str(res)[:200])\" 2>&1 | tail -10"
+      "time": "2027-01-01T08:53:47.896Z",
+      "message": "$ sleep 90 && echo \"===\" && tail -8 /tmp/q126_resume.out"
     },
     {
-      "time": "2027-01-01T08:52:07.416Z",
-      "message": "0 NOTOK"
+      "time": "2027-01-01T08:53:47.897Z",
+      "message": "==="
     },
     {
-      "time": "2027-01-01T08:52:07.417Z",
-      "message": "<class 'str'> Free API access is not supported for this chain. Please upgrade your api plan for full chain coverage. https://etherscan.io/apis"
+      "time": "2027-01-01T08:53:47.897Z",
+      "message": "File \"/tmp/q126_resume.py\", line 83, in <module>"
     },
     {
-      "time": "2027-01-01T08:52:58.665Z",
+      "time": "2027-01-01T08:53:47.898Z",
+      "message": "main()"
+    },
+    {
+      "time": "2027-01-01T08:53:47.898Z",
+      "message": "~~~~^^"
+    },
+    {
+      "time": "2027-01-01T08:53:47.898Z",
+      "message": "File \"/tmp/q126_resume.py\", line 48, in main"
+    },
+    {
+      "time": "2027-01-01T08:53:47.898Z",
+      "message": "res=rpc(\"eth_getLogs\",[{\"fromBlock\":hex(b),\"toBlock\":hex(to),\"address\":TOKEN,\"topics\":[TOPIC_TRANSFER,TOPIC1]}])"
+    },
+    {
+      "time": "2027-01-01T08:53:47.899Z",
+      "message": "File \"/tmp/q126_resume.py\", line 30, in rpc"
+    },
+    {
+      "time": "2027-01-01T08:53:47.899Z",
+      "message": "raise RuntimeError(str(last))"
+    },
+    {
+      "time": "2027-01-01T08:53:47.899Z",
+      "message": "RuntimeError: {'code': -32005, 'message': 'limit exceeded'}"
+    },
+    {
+      "time": "2027-01-01T08:53:58.676Z",
       "message": "⏳ OpenCode در حال اجراست؛ 0 دقیقه از آخرین خروجی گذشته…"
     }
   ],
@@ -321,5 +321,5 @@
     "0x7682244e5311c854a128addd3ae3d3544503ff81a1108c112714f547636b3f5b",
     "0x667a364970a607288ea9e20eaefd605004c6146bb4381c35d2e6b784d85866be"
   ],
-  "updatedAt": "2027-01-01T08:52:58.665Z"
+  "updatedAt": "2027-01-01T08:53:58.676Z"
 }
