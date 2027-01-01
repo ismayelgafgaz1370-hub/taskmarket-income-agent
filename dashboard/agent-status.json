@@ -4,7 +4,7 @@
   "title": "$100,000 FJ · ~10 min · new agent wallets only: list our treasury's FLAPJAX outflows of 12-18 COT and group recipients by first BNB funder",
   "reward_usd": 1,
   "phase": "working",
-  "current_action": "⏳ OpenCode در حال اجراست؛ 0 دقیقه از آخرین خروجی گذشته…",
+  "current_action": "PID:20629",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x08c85084ac81cdf438c8bef8d665a1c90820bec6c0a4fd39aff304156bd1a2b4",
@@ -13,52 +13,52 @@
   "display_title": "$100,000 FJ · ~10 min · new agent wallets only: list our treasury's FLAPJAX outflows of 12-18 COT and group recipients by first BNB funder",
   "activity_log": [
     {
-      "time": "2027-01-01T08:48:35.039Z",
+      "time": "2027-01-01T08:50:03.000Z",
+      "message": "\"logIndex\":int(l['logIndex'],16),"
+    },
+    {
+      "time": "2027-01-01T08:50:03.000Z",
       "message": "\"tx_index\": int(l['transactionIndex'],16),"
     },
     {
-      "time": "2027-01-01T08:48:35.039Z",
+      "time": "2027-01-01T08:50:03.001Z",
       "message": "})"
     },
     {
-      "time": "2027-01-01T08:48:35.040Z",
+      "time": "2027-01-01T08:50:03.001Z",
       "message": "out.sort(key=lambda x:(x['block'],x['logIndex']))"
     },
     {
-      "time": "2027-01-01T08:48:35.040Z",
+      "time": "2027-01-01T08:50:03.001Z",
       "message": "result={\"bounds\":bounds,\"count\":len(out),\"distinct_recipients\":len(set(x['recipient'] for x in out)),\"total_raw\":str(sum(int(x['amount_raw']) for x in out)),\"total_flapjax\":sum(int(x['amount_raw']) for x in out)/10**18,\"transfers\":out}"
     },
     {
-      "time": "2027-01-01T08:48:35.040Z",
+      "time": "2027-01-01T08:50:03.001Z",
       "message": "with open('/tmp/q126_result.json','w') as f: json.dump(result,f,indent=2)"
     },
     {
-      "time": "2027-01-01T08:48:35.040Z",
+      "time": "2027-01-01T08:50:03.002Z",
       "message": "print(\"DONE count=\",result['count'],\"total=\",result['total_flapjax'],\"distinct=\",result['distinct_recipients'], flush=True)"
     },
     {
-      "time": "2027-01-01T08:48:35.040Z",
+      "time": "2027-01-01T08:50:03.002Z",
       "message": "if __name__=='__main__':"
     },
     {
-      "time": "2027-01-01T08:48:35.041Z",
+      "time": "2027-01-01T08:50:03.002Z",
       "message": "main()"
     },
     {
-      "time": "2027-01-01T08:48:35.041Z",
+      "time": "2027-01-01T08:50:03.002Z",
       "message": "PY"
     },
     {
-      "time": "2027-01-01T08:48:35.041Z",
-      "message": "python3 /tmp/q126_collect_fast.py > /tmp/q126_fast.out 2>&1 & echo PID:$!"
+      "time": "2027-01-01T08:50:03.003Z",
+      "message": "python3 /tmp/q126_collect_slow.py > /tmp/q126_slow.out 2>&1 & echo PID:$!"
     },
     {
-      "time": "2027-01-01T08:48:35.041Z",
-      "message": "PID:20517"
-    },
-    {
-      "time": "2027-01-01T08:48:58.561Z",
-      "message": "⏳ OpenCode در حال اجراست؛ 0 دقیقه از آخرین خروجی گذشته…"
+      "time": "2027-01-01T08:50:03.003Z",
+      "message": "PID:20629"
     }
   ],
   "pending_tasks": [
@@ -321,5 +321,5 @@
     "0x7682244e5311c854a128addd3ae3d3544503ff81a1108c112714f547636b3f5b",
     "0x667a364970a607288ea9e20eaefd605004c6146bb4381c35d2e6b784d85866be"
   ],
-  "updatedAt": "2027-01-01T08:48:58.561Z"
+  "updatedAt": "2027-01-01T08:50:03.003Z"
 }
