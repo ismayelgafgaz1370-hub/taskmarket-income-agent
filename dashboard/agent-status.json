@@ -4,7 +4,7 @@
   "title": "$1 USDC · ~10 min · new agent wallets only: list our treasury's FLAPJAX outflows of 12-19 COT and group recipients by first BNB funder",
   "reward_usd": 1,
   "phase": "working",
-  "current_action": "⏳ OpenCode در حال اجراست؛ 0 دقیقه از آخرین خروجی گذشته…",
+  "current_action": "alt-svc: h3=\":443\"; ma=86400",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x7682244e5311c854a128addd3ae3d3544503ff81a1108c112714f547636b3f5b",
@@ -13,52 +13,52 @@
   "display_title": "$1 USDC · ~10 min · new agent wallets only: list our treasury's FLAPJAX outflows of 12-19 COT and group recipients by first BNB funder",
   "activity_log": [
     {
-      "time": "2027-01-01T06:54:21.550Z",
-      "message": "ts=info.get('timestamp')"
+      "time": "2027-01-01T06:55:12.435Z",
+      "message": "RuntimeError: {'code': -32000, 'message': 'missing trie node'}"
     },
     {
-      "time": "2027-01-01T06:54:21.550Z",
-      "message": "if ts:"
-    },
-    {
-      "time": "2027-01-01T06:54:21.550Z",
-      "message": "info['time_utc']=datetime.fromtimestamp(ts,tz=timezone.utc).strftime('%Y-%m-%d %H:%M:%S UTC')"
-    },
-    {
-      "time": "2027-01-01T06:54:21.550Z",
-      "message": "info['time_cot']=datetime.fromtimestamp(ts,tz=timezone.utc).astimezone(COT).strftime('%Y-%m-%d %H:%M:%S %Z (UTC-5)')"
-    },
-    {
-      "time": "2027-01-01T06:54:21.551Z",
-      "message": "out[a]=info"
-    },
-    {
-      "time": "2027-01-01T06:54:21.551Z",
-      "message": "print(' ', json.dumps(info), flush=True)"
-    },
-    {
-      "time": "2027-01-01T06:54:21.551Z",
-      "message": "open('/tmp/opencode/funders.json','w').write(json.dumps(out,indent=2))"
-    },
-    {
-      "time": "2027-01-01T06:54:21.551Z",
-      "message": "open('/tmp/opencode/funders.json','w').write(json.dumps(out,indent=2))"
-    },
-    {
-      "time": "2027-01-01T06:54:21.551Z",
-      "message": "print('DONE')"
-    },
-    {
-      "time": "2027-01-01T06:54:21.552Z",
-      "message": "PY"
-    },
-    {
-      "time": "2027-01-01T06:54:21.552Z",
-      "message": "(no output)"
-    },
-    {
-      "time": "2027-01-01T06:54:22.619Z",
+      "time": "2027-01-01T06:55:22.623Z",
       "message": "⏳ OpenCode در حال اجراست؛ 0 دقیقه از آخرین خروجی گذشته…"
+    },
+    {
+      "time": "2027-01-01T06:55:25.980Z",
+      "message": "$ curl -sI \"https://api.bscscan.com/api?module=proxy&action=eth_blockNumber&apikey=YourApiKeyToken\" | head -10"
+    },
+    {
+      "time": "2027-01-01T06:55:25.981Z",
+      "message": "HTTP/2 301"
+    },
+    {
+      "time": "2027-01-01T06:55:25.981Z",
+      "message": "date: Fri, 01 Jan 2027 06:55:25 GMT"
+    },
+    {
+      "time": "2027-01-01T06:55:25.981Z",
+      "message": "content-type: text/html; charset=UTF-8"
+    },
+    {
+      "time": "2027-01-01T06:55:25.982Z",
+      "message": "location: https://docs.etherscan.io/v2-migration"
+    },
+    {
+      "time": "2027-01-01T06:55:25.982Z",
+      "message": "report-to: {\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=twE00KphAMMXV6MF0RCplX%2B0ZfojU6bjadffg1IIaJc2CCo8uC6o%2FR4ea2qjQoxEBkLgXzMsFK8gTWWs4t1DDScSMreCjTHhmnw3miZoZzESSgj41%2BX8hT5CAsx7MzYvtA%3D%3D\"}]}"
+    },
+    {
+      "time": "2027-01-01T06:55:25.982Z",
+      "message": "nel: {\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}"
+    },
+    {
+      "time": "2027-01-01T06:55:25.982Z",
+      "message": "server: cloudflare"
+    },
+    {
+      "time": "2027-01-01T06:55:25.983Z",
+      "message": "cf-ray: a72f9e4b48ff46a1-DFW"
+    },
+    {
+      "time": "2027-01-01T06:55:25.983Z",
+      "message": "alt-svc: h3=\":443\"; ma=86400"
     }
   ],
   "pending_tasks": [
@@ -305,5 +305,5 @@
     "0xd6e0e62683a9a701dd5c06a22d569c7df3119ba1e12a579ce351fe1e4780286a",
     "0x76c092e199ea37e9e88e0865babd242441e8bbf594015abe3d8411928255ac8e"
   ],
-  "updatedAt": "2027-01-01T06:54:22.619Z"
+  "updatedAt": "2027-01-01T06:55:25.983Z"
 }
