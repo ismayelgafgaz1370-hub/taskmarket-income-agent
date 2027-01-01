@@ -13,30 +13,6 @@
   "display_title": "$100,000 FJ · ~10 min · new agent wallets only: list our treasury's FLAPJAX outflows of 12-18 COT and group recipients by first BNB funder",
   "activity_log": [
     {
-      "time": "2027-01-01T09:01:50.061Z",
-      "message": "with open('/tmp/q126_result.json','w') as f: json.dump(result,f,indent=2)"
-    },
-    {
-      "time": "2027-01-01T09:01:50.061Z",
-      "message": "print(\"DONE count=\",result['count'],\"total=\",result['total_flapjax'],\"distinct=\",result['distinct_recipients'], flush=True)"
-    },
-    {
-      "time": "2027-01-01T09:01:50.061Z",
-      "message": "if __name__=='__main__':"
-    },
-    {
-      "time": "2027-01-01T09:01:50.062Z",
-      "message": "main()"
-    },
-    {
-      "time": "2027-01-01T09:01:50.062Z",
-      "message": "PY"
-    },
-    {
-      "time": "2027-01-01T09:01:50.062Z",
-      "message": "python3 /tmp/q126_nownodes.py > /tmp/q126_nownodes.out 2>&1 & echo PID:$!"
-    },
-    {
       "time": "2027-01-01T09:01:50.062Z",
       "message": "PID:21600"
     },
@@ -58,6 +34,30 @@
     },
     {
       "time": "2027-01-01T09:03:58.945Z",
+      "message": "⏳ OpenCode در حال اجراست؛ 0 دقیقه از آخرین خروجی گذشته…"
+    },
+    {
+      "time": "2027-01-01T09:04:56.865Z",
+      "message": "$ sleep 90 && echo \"===\" && wc -l /tmp/q126_nownodes.out && tail -10 /tmp/q126_nownodes.out"
+    },
+    {
+      "time": "2027-01-01T09:04:56.866Z",
+      "message": "==="
+    },
+    {
+      "time": "2027-01-01T09:04:56.866Z",
+      "message": "2 /tmp/q126_nownodes.out"
+    },
+    {
+      "time": "2027-01-01T09:04:56.866Z",
+      "message": "HIT 140019417-140020416 +2 total=2"
+    },
+    {
+      "time": "2027-01-01T09:04:56.867Z",
+      "message": "prog 20/192 b=140024417 logs=2"
+    },
+    {
+      "time": "2027-01-01T09:04:58.947Z",
       "message": "⏳ OpenCode در حال اجراست؛ 0 دقیقه از آخرین خروجی گذشته…"
     }
   ],
@@ -321,5 +321,5 @@
     "0x7682244e5311c854a128addd3ae3d3544503ff81a1108c112714f547636b3f5b",
     "0x667a364970a607288ea9e20eaefd605004c6146bb4381c35d2e6b784d85866be"
   ],
-  "updatedAt": "2027-01-01T09:03:58.945Z"
+  "updatedAt": "2027-01-01T09:04:58.947Z"
 }
