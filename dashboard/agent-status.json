@@ -4,7 +4,7 @@
   "title": "$1 USDC · ~10 min · new agent wallets only: audit FlapJax treasury day 2026-12-22",
   "reward_usd": 1,
   "phase": "working",
-  "current_action": "⏳ OpenCode در حال اجراست؛ 0 دقیقه از آخرین خروجی گذشته…",
+  "current_action": "bad https://koge-rpc-bsc.48.club <urlopen error [Errno -5] No address associated with hostname>",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x667a364970a607288ea9e20eaefd605004c6146bb4381c35d2e6b784d85866be",
@@ -13,52 +13,52 @@
   "display_title": "$1 USDC · ~10 min · new agent wallets only: audit FlapJax treasury day 2026-12-22",
   "activity_log": [
     {
-      "time": "2027-01-01T08:12:58.521Z",
-      "message": "d=json.loads(r.read())"
-    },
-    {
-      "time": "2027-01-01T08:12:58.521Z",
+      "time": "2027-01-01T08:15:06.384Z",
       "message": "print('ok',u,d.get('result'))"
     },
     {
-      "time": "2027-01-01T08:12:58.522Z",
+      "time": "2027-01-01T08:15:06.384Z",
       "message": "except Exception as e:"
     },
     {
-      "time": "2027-01-01T08:12:58.522Z",
-      "message": "print('bad',u,str(e)[:80])"
+      "time": "2027-01-01T08:15:06.384Z",
+      "message": "print('bad',u,str(e)[:100])"
     },
     {
-      "time": "2027-01-01T08:12:58.523Z",
+      "time": "2027-01-01T08:15:06.385Z",
       "message": "PY"
     },
     {
-      "time": "2027-01-01T08:12:58.523Z",
-      "message": "ok https://bsc-dataseed.binance.org 0x881b21d"
+      "time": "2027-01-01T08:15:06.385Z",
+      "message": "ok https://bsc.meowrpc.com 0x881b337"
     },
     {
-      "time": "2027-01-01T08:12:58.523Z",
-      "message": "ok https://bsc.publicnode.com 0x881b21d"
+      "time": "2027-01-01T08:15:06.385Z",
+      "message": "bad https://endpoints.omniatech.io/v1/bsc/mainnet/public HTTP Error 521: <none>"
     },
     {
-      "time": "2027-01-01T08:12:58.524Z",
-      "message": "bad https://binance.llamarpc.com <urlopen error [Errno -2] Name or service not known>"
+      "time": "2027-01-01T08:15:06.385Z",
+      "message": "ok https://binance.nodereal.io 0x881b338"
     },
     {
-      "time": "2027-01-01T08:12:58.524Z",
-      "message": "ok https://rpc.ankr.com/bsc None"
+      "time": "2027-01-01T08:15:06.386Z",
+      "message": "ok https://bsc-rpc.publicnode.com 0x881b339"
     },
     {
-      "time": "2027-01-01T08:12:58.524Z",
-      "message": "ok https://1rpc.io/bnb 0x881b21d"
+      "time": "2027-01-01T08:15:06.386Z",
+      "message": "bad https://bscrpc.com HTTP Error 401: Unauthorized"
     },
     {
-      "time": "2027-01-01T08:12:58.525Z",
-      "message": "ok https://bsc-dataseed.bnbchain.org 0x881b21f"
+      "time": "2027-01-01T08:15:06.386Z",
+      "message": "ok https://bsc.blockrazor.xyz 0x881b33b"
     },
     {
-      "time": "2027-01-01T08:13:29.788Z",
-      "message": "⏳ OpenCode در حال اجراست؛ 0 دقیقه از آخرین خروجی گذشته…"
+      "time": "2027-01-01T08:15:06.386Z",
+      "message": "ok https://rpc-bsc.48.club 0x881b33b"
+    },
+    {
+      "time": "2027-01-01T08:15:06.386Z",
+      "message": "bad https://koge-rpc-bsc.48.club <urlopen error [Errno -5] No address associated with hostname>"
     }
   ],
   "pending_tasks": [
@@ -313,5 +313,5 @@
     "0x76c092e199ea37e9e88e0865babd242441e8bbf594015abe3d8411928255ac8e",
     "0x7682244e5311c854a128addd3ae3d3544503ff81a1108c112714f547636b3f5b"
   ],
-  "updatedAt": "2027-01-01T08:13:29.788Z"
+  "updatedAt": "2027-01-01T08:15:06.386Z"
 }
