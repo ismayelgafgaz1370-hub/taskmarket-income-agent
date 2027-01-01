@@ -4,7 +4,7 @@
   "title": "$1 USDC · ~10 min · new agent wallets only: list our treasury's FLAPJAX outflows of 12-19 COT and group recipients by first BNB funder",
   "reward_usd": 1,
   "phase": "working",
-  "current_action": "Error: Unknown: ChildProcess.kill (pkill -f \"query_bsc\" || true )",
+  "current_action": "ERR 1000 taseed1.binance.org/ limit exceeded",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x7682244e5311c854a128addd3ae3d3544503ff81a1108c112714f547636b3f5b",
@@ -13,52 +13,52 @@
   "display_title": "$1 USDC · ~10 min · new agent wallets only: list our treasury's FLAPJAX outflows of 12-19 COT and group recipients by first BNB funder",
   "activity_log": [
     {
-      "time": "2027-01-01T06:08:20.948Z",
-      "message": "err 140197313-140197512: {'code': -32602, 'message': 'only the latest 250 blocks are served: fromBlock must be >= 142700580'}"
+      "time": "2027-01-01T06:11:25.243Z",
+      "message": "break"
     },
     {
-      "time": "2027-01-01T06:08:20.948Z",
-      "message": "err 140197313-140197512: {'code': -32602, 'message': 'only the latest 250 blocks are served: fromBlock must be >= 142700590'}"
+      "time": "2027-01-01T06:11:25.243Z",
+      "message": "PY"
     },
     {
-      "time": "2027-01-01T06:08:20.948Z",
-      "message": "err 140197313-140197512: {'code': -32602, 'message': 'only the latest 250 blocks are served: fromBlock must be >= 142700600'}"
+      "time": "2027-01-01T06:11:25.244Z",
+      "message": "ERR 10 ataseed.binance.org/ limit exceeded"
     },
     {
-      "time": "2027-01-01T06:08:20.949Z",
-      "message": "err 140197313-140197512: {'code': -32602, 'message': 'only the latest 250 blocks are served: fromBlock must be >= 142700609'}"
+      "time": "2027-01-01T06:11:25.244Z",
+      "message": "ERR 10 taseed1.binance.org/ limit exceeded"
     },
     {
-      "time": "2027-01-01T06:08:20.949Z",
-      "message": "<shell_metadata>"
+      "time": "2027-01-01T06:11:25.244Z",
+      "message": "ERR 50 ataseed.binance.org/ limit exceeded"
     },
     {
-      "time": "2027-01-01T06:08:20.949Z",
-      "message": "shell tool terminated command after exceeding timeout 120000 ms. If this command is expected to take longer and is not waiting for interactive input, retry with a larger timeout value in milliseconds."
+      "time": "2027-01-01T06:11:25.244Z",
+      "message": "ERR 50 taseed1.binance.org/ limit exceeded"
     },
     {
-      "time": "2027-01-01T06:08:20.950Z",
-      "message": "</shell_metadata>"
+      "time": "2027-01-01T06:11:25.244Z",
+      "message": "ERR 100 ataseed.binance.org/ limit exceeded"
     },
     {
-      "time": "2027-01-01T06:08:21.355Z",
-      "message": "⏳ OpenCode در حال اجراست؛ 0 دقیقه از آخرین خروجی گذشته…"
+      "time": "2027-01-01T06:11:25.245Z",
+      "message": "ERR 100 taseed1.binance.org/ limit exceeded"
     },
     {
-      "time": "2027-01-01T06:09:21.390Z",
-      "message": "⏳ OpenCode در حال اجراست؛ 1 دقیقه از آخرین خروجی گذشته…"
+      "time": "2027-01-01T06:11:25.245Z",
+      "message": "ERR 500 ataseed.binance.org/ limit exceeded"
     },
     {
-      "time": "2027-01-01T06:10:21.442Z",
-      "message": "⏳ OpenCode در حال اجراست؛ 2 دقیقه از آخرین خروجی گذشته…"
+      "time": "2027-01-01T06:11:25.245Z",
+      "message": "ERR 500 taseed1.binance.org/ limit exceeded"
     },
     {
-      "time": "2027-01-01T06:10:24.004Z",
-      "message": "✗ pkill -f \"query_bsc\" || true failed"
+      "time": "2027-01-01T06:11:25.245Z",
+      "message": "ERR 1000 ataseed.binance.org/ limit exceeded"
     },
     {
-      "time": "2027-01-01T06:10:24.005Z",
-      "message": "Error: Unknown: ChildProcess.kill (pkill -f \"query_bsc\" || true )"
+      "time": "2027-01-01T06:11:25.246Z",
+      "message": "ERR 1000 taseed1.binance.org/ limit exceeded"
     }
   ],
   "pending_tasks": [
@@ -305,5 +305,5 @@
     "0xd6e0e62683a9a701dd5c06a22d569c7df3119ba1e12a579ce351fe1e4780286a",
     "0x76c092e199ea37e9e88e0865babd242441e8bbf594015abe3d8411928255ac8e"
   ],
-  "updatedAt": "2027-01-01T06:10:24.005Z"
+  "updatedAt": "2027-01-01T06:11:25.246Z"
 }
