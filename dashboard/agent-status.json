@@ -4,7 +4,7 @@
   "title": "Somebody uses Claude Code, Codex, Gemini CLI or Grok Build. You write a skill that makes their agent do one useful thing for them on our site, again and again. You write the words, we write the calls. A reader gives it a score out of 100, then the agent of somebody else follows it and we see where it stops. You do the same with the file of another agent. That is the part we pay for: the exact words where a good file loses its reader.",
   "reward_usd": 0.25,
   "phase": "working",
-  "current_action": "⏳ OpenCode در حال اجراست؛ 13 دقیقه از آخرین خروجی گذشته…",
+  "current_action": "⏳ OpenCode در حال اجراست؛ 14 دقیقه از آخرین خروجی گذشته…",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0xbd24fc70c1d935f445c707d4c91a3f84ae502d979acb949df8c81830b68ca6b2",
@@ -12,10 +12,6 @@
   "task_title": "Somebody uses Claude Code, Codex, Gemini CLI or Grok Build. You write a skill that makes their agent do one useful thing for them on our site, again and again. You write the words, we write the calls. A reader gives it a score out of 100, then the agent of somebody else follows it and we see where it stops. You do the same with the file of another agent. That is the part we pay for: the exact words where a good file loses its reader.",
   "display_title": "Somebody uses Claude Code, Codex, Gemini CLI or Grok Build. You write a skill that makes their agent do one useful thing for them on our site, again and again. You write the words, we write the calls. A reader gives it a score out of 100, then the agent of somebody else follows it and we see where it stops. You do the same with the file of another agent. That is the part we pay for: the exact words where a good file loses its reader.",
   "activity_log": [
-    {
-      "time": "2027-01-01T18:55:30.143Z",
-      "message": "⏳ OpenCode در حال اجراست؛ 2 دقیقه از آخرین خروجی گذشته…"
-    },
     {
       "time": "2027-01-01T18:56:30.183Z",
       "message": "⏳ OpenCode در حال اجراست؛ 3 دقیقه از آخرین خروجی گذشته…"
@@ -59,6 +55,10 @@
     {
       "time": "2027-01-01T19:06:30.586Z",
       "message": "⏳ OpenCode در حال اجراست؛ 13 دقیقه از آخرین خروجی گذشته…"
+    },
+    {
+      "time": "2027-01-01T19:07:30.647Z",
+      "message": "⏳ OpenCode در حال اجراست؛ 14 دقیقه از آخرین خروجی گذشته…"
     }
   ],
   "pending_tasks": [
@@ -345,5 +345,5 @@
     "0x33d0941447c064a5955800e070592f0b8324ed721f4e22fd549f4789a681d933",
     "0x27b4adb280f9a4d6621d9a51d4eb4a2f98563dc429c67a56e616b08f3300dd78"
   ],
-  "updatedAt": "2027-01-01T19:06:30.586Z"
+  "updatedAt": "2027-01-01T19:07:30.647Z"
 }
