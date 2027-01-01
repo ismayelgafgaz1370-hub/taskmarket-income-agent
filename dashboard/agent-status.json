@@ -13,51 +13,51 @@
   "display_title": "$1 USDC · ~10 min · new agent wallets only: list our treasury's FLAPJAX outflows of 12-19 COT and group recipients by first BNB funder",
   "activity_log": [
     {
-      "time": "2027-01-01T06:13:47.184Z",
-      "message": "ERR https://rpc-bsc.48.club {'code': -32602, 'message': 'only the latest 250 blocks are served: fromBlock must be >= 1"
+      "time": "2027-01-01T06:15:14.313Z",
+      "message": "json.dump(state, open(state_file,'w'))"
     },
     {
-      "time": "2027-01-01T06:13:47.185Z",
-      "message": "ERR https://bsc-dataseed.bnbchain.org {'code': -32005, 'message': 'limit exceeded'}"
+      "time": "2027-01-01T06:15:14.314Z",
+      "message": "print(f\"prog {b}/{end_block} logs={len(all_logs)} step={step}\", flush=True)"
     },
     {
-      "time": "2027-01-01T06:13:47.185Z",
-      "message": "ERR https://binance.nodereal.io {'code': -32005, 'message': 'limit exceeded'}"
+      "time": "2027-01-01T06:15:14.314Z",
+      "message": "last_save = time.time()"
     },
     {
-      "time": "2027-01-01T06:13:47.185Z",
-      "message": "BAD https://bsc.rpc.blxrbdn.com HTTP Error 403: Forbidden"
+      "time": "2027-01-01T06:15:14.315Z",
+      "message": "if b % 5000 < step:"
     },
     {
-      "time": "2027-01-01T06:13:47.185Z",
-      "message": "BAD https://lb.drpc.org/ogrpc?network=bsc&dkey=Ak7652A0A7A9 HTTP Error 403: Forbidden"
+      "time": "2027-01-01T06:15:14.315Z",
+      "message": "print(f\"prog {b}/{end_block} logs={len(all_logs)}\", flush=True)"
     },
     {
-      "time": "2027-01-01T06:13:47.186Z",
-      "message": "BAD https://lb.drpc.live/bsc/Ak7652A0A7A9A7A9A7A9A7A9A7A9A7 HTTP Error 403: Forbidden"
+      "time": "2027-01-01T06:15:14.315Z",
+      "message": "state[\"next\"]=b; state[\"logs\"]=all_logs"
     },
     {
-      "time": "2027-01-01T06:13:47.186Z",
-      "message": "BAD https://bsc-mainnet.core.chainstack.com/4e5d5c2d9b8a7f6 HTTP Error 401: Unauthorized"
+      "time": "2027-01-01T06:15:14.315Z",
+      "message": "json.dump(state, open(state_file,'w'))"
     },
     {
-      "time": "2027-01-01T06:13:47.186Z",
-      "message": "BAD https://bsc.publicnode.com HTTP Error 403: Forbidden"
+      "time": "2027-01-01T06:15:14.316Z",
+      "message": "print(\"DONE logs=\", len(all_logs))"
     },
     {
-      "time": "2027-01-01T06:13:47.186Z",
-      "message": "ERR https://1rpc.io/bnb {'code': -32000, 'message': 'header not found'}"
+      "time": "2027-01-01T06:15:14.316Z",
+      "message": "PY"
     },
     {
-      "time": "2027-01-01T06:13:58.713Z",
-      "message": "$ env | grep -i \"SCAN\\|RPC\\|BSC\\|ETHERSCAN\\|MORALIS\\|ANKR\\|INFURA\\|ALCHEMY\\|API_KEY\" | sed 's/=.*/=***/' | head -20"
+      "time": "2027-01-01T06:15:14.316Z",
+      "message": "cd /home/runner/work/taskmarket-income-agent/taskmarket-income-agent && timeout 240 python3 /tmp/opencode/crawl.py 2>&1 | tail -20"
     },
     {
-      "time": "2027-01-01T06:13:58.713Z",
-      "message": "(no output)"
+      "time": "2027-01-01T06:15:14.316Z",
+      "message": "STUCK 140197313 errors 63"
     },
     {
-      "time": "2027-01-01T06:14:21.473Z",
+      "time": "2027-01-01T06:15:21.480Z",
       "message": "⏳ OpenCode در حال اجراست؛ 0 دقیقه از آخرین خروجی گذشته…"
     }
   ],
@@ -305,5 +305,5 @@
     "0xd6e0e62683a9a701dd5c06a22d569c7df3119ba1e12a579ce351fe1e4780286a",
     "0x76c092e199ea37e9e88e0865babd242441e8bbf594015abe3d8411928255ac8e"
   ],
-  "updatedAt": "2027-01-01T06:14:21.473Z"
+  "updatedAt": "2027-01-01T06:15:21.480Z"
 }
