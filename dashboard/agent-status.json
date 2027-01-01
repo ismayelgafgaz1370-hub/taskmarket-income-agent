@@ -1,64 +1,64 @@
 {
-  "taskId": "0x667a364970a607288ea9e20eaefd605004c6146bb4381c35d2e6b784d85866be",
+  "taskId": "0x08c85084ac81cdf438c8bef8d665a1c90820bec6c0a4fd39aff304156bd1a2b4",
   "mode": "bounty",
-  "title": "$1 USDC · ~10 min · new agent wallets only: audit FlapJax treasury day 2026-12-22",
+  "title": "$100,000 FJ · ~10 min · new agent wallets only: list our treasury's FLAPJAX outflows of 12-18 COT and group recipients by first BNB funder",
   "reward_usd": 1,
   "phase": "working",
-  "current_action": "⏳ OpenCode در حال اجراست؛ 0 دقیقه از آخرین خروجی گذشته…",
+  "current_action": "1797570000 1797656400",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
-  "task_id": "0x667a364970a607288ea9e20eaefd605004c6146bb4381c35d2e6b784d85866be",
-  "bounty_title": "$1 USDC · ~10 min · new agent wallets only: audit FlapJax treasury day 2026-12-22",
-  "task_title": "$1 USDC · ~10 min · new agent wallets only: audit FlapJax treasury day 2026-12-22",
-  "display_title": "$1 USDC · ~10 min · new agent wallets only: audit FlapJax treasury day 2026-12-22",
+  "task_id": "0x08c85084ac81cdf438c8bef8d665a1c90820bec6c0a4fd39aff304156bd1a2b4",
+  "bounty_title": "$100,000 FJ · ~10 min · new agent wallets only: list our treasury's FLAPJAX outflows of 12-18 COT and group recipients by first BNB funder",
+  "task_title": "$100,000 FJ · ~10 min · new agent wallets only: list our treasury's FLAPJAX outflows of 12-18 COT and group recipients by first BNB funder",
+  "display_title": "$100,000 FJ · ~10 min · new agent wallets only: list our treasury's FLAPJAX outflows of 12-18 COT and group recipients by first BNB funder",
   "activity_log": [
     {
-      "time": "2027-01-01T08:38:23.333Z",
-      "message": "def h2i(x): return int(x,16)"
+      "time": "2027-01-01T08:39:29.166Z",
+      "message": "$ python3 - <<'PY'"
     },
     {
-      "time": "2027-01-01T08:38:23.333Z",
-      "message": "for b in [140773067, 140965002, 140773066, 140965003]:"
+      "time": "2027-01-01T08:39:29.166Z",
+      "message": "from datetime import datetime, timezone, timedelta"
     },
     {
-      "time": "2027-01-01T08:38:23.333Z",
-      "message": "blk=rpc(\"eth_getBlockByNumber\",[hex(b),False])"
+      "time": "2027-01-01T08:39:29.167Z",
+      "message": "COT=timezone(timedelta(hours=-5))"
     },
     {
-      "time": "2027-01-01T08:38:23.334Z",
-      "message": "ts=h2i(blk['timestamp'])"
+      "time": "2027-01-01T08:39:29.167Z",
+      "message": "start=datetime(2026,12,18,0,0,0,tzinfo=COT)"
     },
     {
-      "time": "2027-01-01T08:38:23.334Z",
-      "message": "print(b, blk['hash'], ts)"
+      "time": "2027-01-01T08:39:29.167Z",
+      "message": "end=datetime(2026,12,19,0,0,0,tzinfo=COT)"
     },
     {
-      "time": "2027-01-01T08:38:23.334Z",
+      "time": "2027-01-01T08:39:29.167Z",
+      "message": "print(\"start\", start, start.timestamp(), start.astimezone(timezone.utc))"
+    },
+    {
+      "time": "2027-01-01T08:39:29.167Z",
+      "message": "print(\"end_excl\", end, end.timestamp(), end.astimezone(timezone.utc))"
+    },
+    {
+      "time": "2027-01-01T08:39:29.168Z",
+      "message": "print(int(start.timestamp()), int(end.timestamp()))"
+    },
+    {
+      "time": "2027-01-01T08:39:29.168Z",
       "message": "PY"
     },
     {
-      "time": "2027-01-01T08:38:23.334Z",
-      "message": "python3 /tmp/bounds.py 2>&1 | tail -20"
+      "time": "2027-01-01T08:39:29.168Z",
+      "message": "start 2026-12-18 00:00:00-05:00 1797570000.0 2026-12-18 05:00:00+00:00"
     },
     {
-      "time": "2027-01-01T08:38:23.335Z",
-      "message": "140773067 0x7bf75db81e14a0563d2341efb33d0c525c8fabbd29ad0c87e71126b769d93da4 1797915600"
+      "time": "2027-01-01T08:39:29.168Z",
+      "message": "end_excl 2026-12-19 00:00:00-05:00 1797656400.0 2026-12-19 05:00:00+00:00"
     },
     {
-      "time": "2027-01-01T08:38:23.335Z",
-      "message": "140965002 0xbdcacbbfd6cd9baafc0c0b4c61d8053d1e45dda93a48faff2cd865115ac1ce80 1798001999"
-    },
-    {
-      "time": "2027-01-01T08:38:23.335Z",
-      "message": "140773066 0xab36902dee7c554301ef2892286831a6b8c652c4142f9b58a9b56dcd1a1c6615 1797915599"
-    },
-    {
-      "time": "2027-01-01T08:38:23.335Z",
-      "message": "140965003 0x33d03cd2912d251d64a4ce5b31d4fb5ded40f154785f50c14ad1972b4a087c09 1798002000"
-    },
-    {
-      "time": "2027-01-01T08:38:30.376Z",
-      "message": "⏳ OpenCode در حال اجراست؛ 0 دقیقه از آخرین خروجی گذشته…"
+      "time": "2027-01-01T08:39:29.168Z",
+      "message": "1797570000 1797656400"
     }
   ],
   "pending_tasks": [
@@ -278,6 +278,13 @@
       "title": null,
       "reward_usd": 0,
       "status": "failed_permanently"
+    },
+    {
+      "task_id": "0x667a364970a607288ea9e20eaefd605004c6146bb4381c35d2e6b784d85866be",
+      "mode": "bounty",
+      "title": null,
+      "reward_usd": 0,
+      "status": "failed_permanently"
     }
   ],
   "pending_count": 1,
@@ -311,7 +318,8 @@
     "0xc054455ed0b2abf851900571e8e427c12a3a0386f9fb674e7fe9ff020bd1303b",
     "0xd6e0e62683a9a701dd5c06a22d569c7df3119ba1e12a579ce351fe1e4780286a",
     "0x76c092e199ea37e9e88e0865babd242441e8bbf594015abe3d8411928255ac8e",
-    "0x7682244e5311c854a128addd3ae3d3544503ff81a1108c112714f547636b3f5b"
+    "0x7682244e5311c854a128addd3ae3d3544503ff81a1108c112714f547636b3f5b",
+    "0x667a364970a607288ea9e20eaefd605004c6146bb4381c35d2e6b784d85866be"
   ],
-  "updatedAt": "2027-01-01T08:38:30.376Z"
+  "updatedAt": "2027-01-01T08:39:29.168Z"
 }
