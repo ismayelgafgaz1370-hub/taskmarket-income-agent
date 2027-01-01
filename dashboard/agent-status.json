@@ -13,51 +13,51 @@
   "display_title": "$100,000 FJ · ~10 min · new agent wallets only: list our treasury's FLAPJAX outflows of 12-18 COT and group recipients by first BNB funder",
   "activity_log": [
     {
-      "time": "2027-01-01T08:47:55.958Z",
-      "message": "req=urllib.request.Request(RPC,data=json.dumps({\"jsonrpc\":\"2.0\",\"id\":1,\"method\":\"eth_getLogs\",\"params\":[{\"fromBlock\":hex(140005417),\"toBlock\":hex(140197312),\"address\":TOKEN,\"topics\":[TOPIC_TRANSFER,TOPIC1]}]}).encode(), headers={\"Content-Type\":\"application/json\"})"
+      "time": "2027-01-01T08:48:35.039Z",
+      "message": "\"tx_index\": int(l['transactionIndex'],16),"
     },
     {
-      "time": "2027-01-01T08:47:55.958Z",
-      "message": "try:"
+      "time": "2027-01-01T08:48:35.039Z",
+      "message": "})"
     },
     {
-      "time": "2027-01-01T08:47:55.959Z",
-      "message": "r=json.loads(urllib.request.urlopen(req,timeout=60).read())"
+      "time": "2027-01-01T08:48:35.040Z",
+      "message": "out.sort(key=lambda x:(x['block'],x['logIndex']))"
     },
     {
-      "time": "2027-01-01T08:47:55.959Z",
-      "message": "if 'error' in r:"
+      "time": "2027-01-01T08:48:35.040Z",
+      "message": "result={\"bounds\":bounds,\"count\":len(out),\"distinct_recipients\":len(set(x['recipient'] for x in out)),\"total_raw\":str(sum(int(x['amount_raw']) for x in out)),\"total_flapjax\":sum(int(x['amount_raw']) for x in out)/10**18,\"transfers\":out}"
     },
     {
-      "time": "2027-01-01T08:47:55.959Z",
-      "message": "print('error', r['error'])"
+      "time": "2027-01-01T08:48:35.040Z",
+      "message": "with open('/tmp/q126_result.json','w') as f: json.dump(result,f,indent=2)"
     },
     {
-      "time": "2027-01-01T08:47:55.960Z",
-      "message": "else:"
+      "time": "2027-01-01T08:48:35.040Z",
+      "message": "print(\"DONE count=\",result['count'],\"total=\",result['total_flapjax'],\"distinct=\",result['distinct_recipients'], flush=True)"
     },
     {
-      "time": "2027-01-01T08:47:55.960Z",
-      "message": "print('ok', len(r['result']))"
+      "time": "2027-01-01T08:48:35.040Z",
+      "message": "if __name__=='__main__':"
     },
     {
-      "time": "2027-01-01T08:47:55.960Z",
-      "message": "except Exception as e:"
+      "time": "2027-01-01T08:48:35.041Z",
+      "message": "main()"
     },
     {
-      "time": "2027-01-01T08:47:55.960Z",
-      "message": "print('exc', e)"
-    },
-    {
-      "time": "2027-01-01T08:47:55.960Z",
+      "time": "2027-01-01T08:48:35.041Z",
       "message": "PY"
     },
     {
-      "time": "2027-01-01T08:47:55.961Z",
-      "message": "exc HTTP Error 403: Forbidden"
+      "time": "2027-01-01T08:48:35.041Z",
+      "message": "python3 /tmp/q126_collect_fast.py > /tmp/q126_fast.out 2>&1 & echo PID:$!"
     },
     {
-      "time": "2027-01-01T08:47:58.540Z",
+      "time": "2027-01-01T08:48:35.041Z",
+      "message": "PID:20517"
+    },
+    {
+      "time": "2027-01-01T08:48:58.561Z",
       "message": "⏳ OpenCode در حال اجراست؛ 0 دقیقه از آخرین خروجی گذشته…"
     }
   ],
@@ -321,5 +321,5 @@
     "0x7682244e5311c854a128addd3ae3d3544503ff81a1108c112714f547636b3f5b",
     "0x667a364970a607288ea9e20eaefd605004c6146bb4381c35d2e6b784d85866be"
   ],
-  "updatedAt": "2027-01-01T08:47:58.540Z"
+  "updatedAt": "2027-01-01T08:48:58.561Z"
 }
