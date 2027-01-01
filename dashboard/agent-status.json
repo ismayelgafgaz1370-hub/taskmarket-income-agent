@@ -4,7 +4,7 @@
   "title": "$100,000 FJ · ~10 min · new agent wallets only: list our treasury's FLAPJAX outflows of 12-18 COT and group recipients by first BNB funder",
   "reward_usd": 1,
   "phase": "working",
-  "current_action": "⏳ OpenCode در حال اجراست؛ 0 دقیقه از آخرین خروجی گذشته…",
+  "current_action": "<class 'str'> Free API access is not supported for this chain. Please upgrade your api plan for full chain coverage. https://etherscan.io/apis",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x08c85084ac81cdf438c8bef8d665a1c90820bec6c0a4fd39aff304156bd1a2b4",
@@ -13,52 +13,52 @@
   "display_title": "$100,000 FJ · ~10 min · new agent wallets only: list our treasury's FLAPJAX outflows of 12-18 COT and group recipients by first BNB funder",
   "activity_log": [
     {
-      "time": "2027-01-01T08:50:03.000Z",
-      "message": "\"tx_index\": int(l['transactionIndex'],16),"
-    },
-    {
-      "time": "2027-01-01T08:50:03.001Z",
-      "message": "})"
-    },
-    {
-      "time": "2027-01-01T08:50:03.001Z",
-      "message": "out.sort(key=lambda x:(x['block'],x['logIndex']))"
-    },
-    {
-      "time": "2027-01-01T08:50:03.001Z",
+      "time": "2027-01-01T08:51:56.648Z",
       "message": "result={\"bounds\":bounds,\"count\":len(out),\"distinct_recipients\":len(set(x['recipient'] for x in out)),\"total_raw\":str(sum(int(x['amount_raw']) for x in out)),\"total_flapjax\":sum(int(x['amount_raw']) for x in out)/10**18,\"transfers\":out}"
     },
     {
-      "time": "2027-01-01T08:50:03.001Z",
+      "time": "2027-01-01T08:51:56.648Z",
       "message": "with open('/tmp/q126_result.json','w') as f: json.dump(result,f,indent=2)"
     },
     {
-      "time": "2027-01-01T08:50:03.002Z",
+      "time": "2027-01-01T08:51:56.648Z",
       "message": "print(\"DONE count=\",result['count'],\"total=\",result['total_flapjax'],\"distinct=\",result['distinct_recipients'], flush=True)"
     },
     {
-      "time": "2027-01-01T08:50:03.002Z",
+      "time": "2027-01-01T08:51:56.648Z",
       "message": "if __name__=='__main__':"
     },
     {
-      "time": "2027-01-01T08:50:03.002Z",
+      "time": "2027-01-01T08:51:56.649Z",
       "message": "main()"
     },
     {
-      "time": "2027-01-01T08:50:03.002Z",
+      "time": "2027-01-01T08:51:56.649Z",
       "message": "PY"
     },
     {
-      "time": "2027-01-01T08:50:03.003Z",
-      "message": "python3 /tmp/q126_collect_slow.py > /tmp/q126_slow.out 2>&1 & echo PID:$!"
+      "time": "2027-01-01T08:51:56.649Z",
+      "message": "python3 /tmp/q126_resume.py > /tmp/q126_resume.out 2>&1 & echo PID:$!"
     },
     {
-      "time": "2027-01-01T08:50:03.003Z",
-      "message": "PID:20629"
+      "time": "2027-01-01T08:51:56.650Z",
+      "message": "PID:20795"
     },
     {
-      "time": "2027-01-01T08:50:58.632Z",
+      "time": "2027-01-01T08:51:58.633Z",
       "message": "⏳ OpenCode در حال اجراست؛ 0 دقیقه از آخرین خروجی گذشته…"
+    },
+    {
+      "time": "2027-01-01T08:52:07.416Z",
+      "message": "$ curl -s \"https://api.etherscan.io/v2/api?chainid=56&module=account&action=tokentx&address=0x7C34E9e21eE28A49Ff0b84B61774119E6633359f&startblock=140005417&endblock=140197312&sort=asc\" | python3 -c \"import sys,json; r=json.load(sys.stdin); print(r.get('status'), r.get('message')); res=r.get('result'); print(type(res), len(res) if isinstance(res,list) else str(res)[:200])\" 2>&1 | tail -10"
+    },
+    {
+      "time": "2027-01-01T08:52:07.416Z",
+      "message": "0 NOTOK"
+    },
+    {
+      "time": "2027-01-01T08:52:07.417Z",
+      "message": "<class 'str'> Free API access is not supported for this chain. Please upgrade your api plan for full chain coverage. https://etherscan.io/apis"
     }
   ],
   "pending_tasks": [
@@ -321,5 +321,5 @@
     "0x7682244e5311c854a128addd3ae3d3544503ff81a1108c112714f547636b3f5b",
     "0x667a364970a607288ea9e20eaefd605004c6146bb4381c35d2e6b784d85866be"
   ],
-  "updatedAt": "2027-01-01T08:50:58.632Z"
+  "updatedAt": "2027-01-01T08:52:07.417Z"
 }
