@@ -13,51 +13,51 @@
   "display_title": "$1 USDC · ~10 min · new agent wallets only: list our treasury's FLAPJAX outflows of 12-19 COT and group recipients by first BNB funder",
   "activity_log": [
     {
-      "time": "2027-01-01T05:54:57.592Z",
-      "message": "for g in report['groups']:"
-    },
-    {
-      "time": "2027-01-01T05:54:57.592Z",
-      "message": "print(g['key'], '->', g['members'])"
-    },
-    {
-      "time": "2027-01-01T05:54:57.592Z",
+      "time": "2027-01-01T05:56:31.862Z",
       "message": "PY"
     },
     {
-      "time": "2027-01-01T05:54:57.593Z",
-      "message": "python3 /tmp/opencode/make_audit.py 2>&1 | tail -40"
+      "time": "2027-01-01T05:56:31.862Z",
+      "message": "python3 /tmp/opencode/build.py 2>&1 | tail -10"
     },
     {
-      "time": "2027-01-01T05:54:57.593Z",
-      "message": "ok"
+      "time": "2027-01-01T05:56:31.862Z",
+      "message": "/tmp/opencode/build.py:88: DeprecationWarning: datetime.datetime.utcfromtimestamp() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.fromtimestamp(timestamp, datetime.UTC)."
     },
     {
-      "time": "2027-01-01T05:54:57.593Z",
-      "message": "groups 5"
+      "time": "2027-01-01T05:56:31.862Z",
+      "message": "<tr><td>Block before window</td><td>{bounds['before_block']}</td><td>{datetime.datetime.utcfromtimestamp(bounds['before_ts']).strftime('%Y-%m-%d %H:%M:%S')} UTC</td><td>{(datetime.datetime.utcfromtimestamp(bounds['before_ts'])-datetime.timedelta(hours=5)).strftime('%Y-%m-%d %H:%M:%S')} COT</td><td>Before 00:00:00 COT</td></tr>"
     },
     {
-      "time": "2027-01-01T05:54:57.593Z",
-      "message": "('no_bnb_ever', '0xdb93a0eb1c994ac5679ada5cbfd76a32f424f5ae') -> ['0xdb93a0eb1c994ac5679ada5cbfd76a32f424f5ae']"
+      "time": "2027-01-01T05:56:31.863Z",
+      "message": "/tmp/opencode/build.py:89: DeprecationWarning: datetime.datetime.utcfromtimestamp() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.fromtimestamp(timestamp, datetime.UTC)."
     },
     {
-      "time": "2027-01-01T05:54:57.594Z",
-      "message": "('no_bnb_ever', '0x74dd9fdbf1e6a71d2c427a572950d4f05cf78a3e') -> ['0x74dd9fdbf1e6a71d2c427a572950d4f05cf78a3e']"
+      "time": "2027-01-01T05:56:31.863Z",
+      "message": "<tr><td><strong>First block of day</strong></td><td><strong>{bounds['first_block']}</strong></td><td>{datetime.datetime.utcfromtimestamp(bounds['first_ts']).strftime('%Y-%m-%d %H:%M:%S')} UTC</td><td>{(datetime.datetime.utcfromtimestamp(bounds['first_ts'])-datetime.timedelta(hours=5)).strftime('%Y-%m-%d %H:%M:%S')} COT</td><td class=\"ok\">= 00:00:00 COT</td></tr>"
     },
     {
-      "time": "2027-01-01T05:54:57.594Z",
-      "message": "('direct', '0x7e562847dddfb0255c992b73fa840e6544900183') -> ['0xfb39efca08ec9c19667b729fdebb4231a9de5984']"
+      "time": "2027-01-01T05:56:31.863Z",
+      "message": "/tmp/opencode/build.py:90: DeprecationWarning: datetime.datetime.utcfromtimestamp() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.fromtimestamp(timestamp, datetime.UTC)."
     },
     {
-      "time": "2027-01-01T05:54:57.594Z",
-      "message": "('direct', '0x7c34e9e21ee28a49ff0b84b61774119e6633359f') -> ['0xc403d0b9ec35407e61d862b5abc702375158c3b1']"
+      "time": "2027-01-01T05:56:31.863Z",
+      "message": "<tr><td><strong>Last block of day</strong></td><td><strong>{bounds['last_block']}</strong></td><td>{datetime.datetime.utcfromtimestamp(bounds['last_ts']).strftime('%Y-%m-%d %H:%M:%S')} UTC</td><td>{(datetime.datetime.utcfromtimestamp(bounds['last_ts'])-datetime.timedelta(hours=5)).strftime('%Y-%m-%d %H:%M:%S')} COT</td><td class=\"ok\">= 23:59:59 COT</td></tr>"
     },
     {
-      "time": "2027-01-01T05:54:57.595Z",
-      "message": "('no_bnb_ever', '0xa586a075308c9d314403a529378f6ba8dadabbb7') -> ['0xa586a075308c9d314403a529378f6ba8dadabbb7']"
+      "time": "2027-01-01T05:56:31.864Z",
+      "message": "/tmp/opencode/build.py:91: DeprecationWarning: datetime.datetime.utcfromtimestamp() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.fromtimestamp(timestamp, datetime.UTC)."
     },
     {
-      "time": "2027-01-01T05:55:49.226Z",
+      "time": "2027-01-01T05:56:31.864Z",
+      "message": "<tr><td>Block after window</td><td>{bounds['after_block']}</td><td>{datetime.datetime.utcfromtimestamp(bounds['after_ts']).strftime('%Y-%m-%d %H:%M:%S')} UTC</td><td>{(datetime.datetime.utcfromtimestamp(bounds['after_ts'])-datetime.timedelta(hours=5)).strftime('%Y-%m-%d %H:%M:%S')} COT</td><td>Next day 00:00:00 COT</td></tr>"
+    },
+    {
+      "time": "2027-01-01T05:56:31.864Z",
+      "message": "wrote index.html"
+    },
+    {
+      "time": "2027-01-01T05:56:49.239Z",
       "message": "⏳ OpenCode در حال اجراست؛ 0 دقیقه از آخرین خروجی گذشته…"
     }
   ],
@@ -305,5 +305,5 @@
     "0xd6e0e62683a9a701dd5c06a22d569c7df3119ba1e12a579ce351fe1e4780286a",
     "0x76c092e199ea37e9e88e0865babd242441e8bbf594015abe3d8411928255ac8e"
   ],
-  "updatedAt": "2027-01-01T05:55:49.226Z"
+  "updatedAt": "2027-01-01T05:56:49.239Z"
 }
