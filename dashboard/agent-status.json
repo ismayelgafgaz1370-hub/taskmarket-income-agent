@@ -4,7 +4,7 @@
   "title": "$100,000 FJ · ~10 min · new agent wallets only: list our treasury's FLAPJAX outflows of 12-18 COT and group recipients by first BNB funder",
   "reward_usd": 1,
   "phase": "working",
-  "current_action": "⏳ OpenCode در حال اجراست؛ 2 دقیقه از آخرین خروجی گذشته…",
+  "current_action": "⏳ OpenCode در حال اجراست؛ 3 دقیقه از آخرین خروجی گذشته…",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x08c85084ac81cdf438c8bef8d665a1c90820bec6c0a4fd39aff304156bd1a2b4",
@@ -12,10 +12,6 @@
   "task_title": "$100,000 FJ · ~10 min · new agent wallets only: list our treasury's FLAPJAX outflows of 12-18 COT and group recipients by first BNB funder",
   "display_title": "$100,000 FJ · ~10 min · new agent wallets only: list our treasury's FLAPJAX outflows of 12-18 COT and group recipients by first BNB funder",
   "activity_log": [
-    {
-      "time": "2027-01-01T09:10:48.089Z",
-      "message": "$ curl -s -X POST https://public-bsc.nownodes.io -H 'Content-Type: application/json' --data '{\"jsonrpc\":\"2.0\",\"id\":1,\"method\":\"eth_getLogs\",\"params\":[{\"fromBlock\":\"0x857e5a9\",\"toBlock\":\"0x857ed78\",\"address\":\"0x90c8889f428f9ebb77bb8f15cad3a50a9ac680df\",\"topics\":[\"0xddf252ad1be2c89b69c2b068fc378daa952ba7f163c4a11628f55a4df523b3ef\",\"0x0000000000000000000000007c34e9e21ee28a49ff0b84b61774119e6633359f\"]}]}' | python3 -c \"import sys,json; r=json.load(sys.stdin); print(list(r.keys()), r.get('error') or "
-    },
     {
       "time": "2027-01-01T09:10:48.089Z",
       "message": "['jsonrpc', 'id', 'result'] 0"
@@ -59,6 +55,10 @@
     {
       "time": "2027-01-01T09:15:59.247Z",
       "message": "⏳ OpenCode در حال اجراست؛ 2 دقیقه از آخرین خروجی گذشته…"
+    },
+    {
+      "time": "2027-01-01T09:16:59.284Z",
+      "message": "⏳ OpenCode در حال اجراست؛ 3 دقیقه از آخرین خروجی گذشته…"
     }
   ],
   "pending_tasks": [
@@ -321,5 +321,5 @@
     "0x7682244e5311c854a128addd3ae3d3544503ff81a1108c112714f547636b3f5b",
     "0x667a364970a607288ea9e20eaefd605004c6146bb4381c35d2e6b784d85866be"
   ],
-  "updatedAt": "2027-01-01T09:15:59.247Z"
+  "updatedAt": "2027-01-01T09:16:59.284Z"
 }
