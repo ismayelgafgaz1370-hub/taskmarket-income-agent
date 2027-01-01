@@ -4,7 +4,7 @@
   "title": "$1 USDC · ~10 min · new agent wallets only: list our treasury's FLAPJAX outflows of 12-19 COT and group recipients by first BNB funder",
   "reward_usd": 1,
   "phase": "working",
-  "current_action": "⏳ OpenCode در حال اجراست؛ 1 دقیقه از آخرین خروجی گذشته…",
+  "current_action": "PID=6725",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x7682244e5311c854a128addd3ae3d3544503ff81a1108c112714f547636b3f5b",
@@ -13,52 +13,52 @@
   "display_title": "$1 USDC · ~10 min · new agent wallets only: list our treasury's FLAPJAX outflows of 12-19 COT and group recipients by first BNB funder",
   "activity_log": [
     {
-      "time": "2027-01-01T06:29:34.667Z",
+      "time": "2027-01-01T06:32:33.985Z",
+      "message": "to=min(b+step-1, end_block)"
+    },
+    {
+      "time": "2027-01-01T06:32:33.985Z",
+      "message": "logs=rpc([{\"fromBlock\":hex(b),\"toBlock\":hex(to),\"address\":TOKEN,\"topics\":[TOPIC_TRANSFER,topic1]}])"
+    },
+    {
+      "time": "2027-01-01T06:32:33.985Z",
+      "message": "all_logs.extend(logs)"
+    },
+    {
+      "time": "2027-01-01T06:32:33.986Z",
       "message": "b=to+1"
     },
     {
-      "time": "2027-01-01T06:29:34.668Z",
-      "message": "if len(logs)>0 or (b-start_block)%50000 < step:"
+      "time": "2027-01-01T06:32:33.986Z",
+      "message": "with open(state_path,'w') as f: json.dump({'next':b,'logs':all_logs}, f)"
     },
     {
-      "time": "2027-01-01T06:29:34.668Z",
-      "message": "print(f\"to={to} total={len(all_logs)}\", flush=True)"
+      "time": "2027-01-01T06:32:33.986Z",
+      "message": "with open('/tmp/opencode/scan_progress.txt','w') as f: f.write(f\"to={to} +{len(logs)} total={len(all_logs)} next={b}\\n\")"
     },
     {
-      "time": "2027-01-01T06:29:34.668Z",
-      "message": "json.dump({'next':b,'logs':all_logs}, open(state_path,'w'))"
-    },
-    {
-      "time": "2027-01-01T06:29:34.668Z",
+      "time": "2027-01-01T06:32:33.986Z",
       "message": "with open('/tmp/opencode/logs.json','w') as f: json.dump(all_logs,f)"
     },
     {
-      "time": "2027-01-01T06:29:34.668Z",
+      "time": "2027-01-01T06:32:33.987Z",
+      "message": "with open('/tmp/opencode/scan_progress.txt','w') as f: f.write(f\"DONE total={len(all_logs)}\\n\")"
+    },
+    {
+      "time": "2027-01-01T06:32:33.987Z",
       "message": "print(\"TOTAL\", len(all_logs))"
     },
     {
-      "time": "2027-01-01T06:29:34.669Z",
+      "time": "2027-01-01T06:32:33.987Z",
       "message": "PY"
     },
     {
-      "time": "2027-01-01T06:29:34.669Z",
-      "message": ")"
+      "time": "2027-01-01T06:32:33.987Z",
+      "message": "nohup python3 /tmp/opencode/scan.py > /tmp/opencode/scan.out 2>&1 & echo PID=$!"
     },
     {
-      "time": "2027-01-01T06:29:47.706Z",
-      "message": "$ curl -s \"https://api.routescan.io/v2/network/mainnet/evm/56/etherscan/api?module=logs&action=getLogs&address=0x90c8889f428F9Ebb77BB8f15CAD3a50a9aC680df&fromBlock=140197313&toBlock=140197813&topic0=0xddf252ad1be2c89b69c2b068fc378daa952ba7f163c4a11628f55a4df523b3ef&topic0_1_opr=and&topic1=0x0000000000000000000000007c34e9e21ee28a49ff0b84b61774119e6633359f&page=1&offset=10\" | head -c 600"
-    },
-    {
-      "time": "2027-01-01T06:29:47.706Z",
-      "message": "{\"status\":\"0\",\"message\":\"chain not supported\",\"result\":null}"
-    },
-    {
-      "time": "2027-01-01T06:30:21.953Z",
-      "message": "⏳ OpenCode در حال اجراست؛ 0 دقیقه از آخرین خروجی گذشته…"
-    },
-    {
-      "time": "2027-01-01T06:31:22.014Z",
-      "message": "⏳ OpenCode در حال اجراست؛ 1 دقیقه از آخرین خروجی گذشته…"
+      "time": "2027-01-01T06:32:33.988Z",
+      "message": "PID=6725"
     }
   ],
   "pending_tasks": [
@@ -305,5 +305,5 @@
     "0xd6e0e62683a9a701dd5c06a22d569c7df3119ba1e12a579ce351fe1e4780286a",
     "0x76c092e199ea37e9e88e0865babd242441e8bbf594015abe3d8411928255ac8e"
   ],
-  "updatedAt": "2027-01-01T06:31:22.014Z"
+  "updatedAt": "2027-01-01T06:32:33.988Z"
 }
