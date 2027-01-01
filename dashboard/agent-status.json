@@ -13,18 +13,6 @@
   "display_title": "$1 USDC · ~10 min · new agent wallets only: audit FlapJax treasury day 2026-12-22",
   "activity_log": [
     {
-      "time": "2027-01-01T07:45:53.143Z",
-      "message": "{\"message\":\"Missing api key.\"}"
-    },
-    {
-      "time": "2027-01-01T07:46:12.315Z",
-      "message": "$ curl -s -A \"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36\" -H \"Accept: text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8\" -H \"Accept-Language: en-US,en;q=0.5\" \"https://bscscan.com/token/0x90c8889f428F9Ebb77BB8f15CAD3a50a9aC680df?a=0x7C34E9e21eE28A49Ff0b84B61774119E6633359f\" | wc -c && echo \"---\" && curl -s -A \"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36\" \"https://bscs"
-    },
-    {
-      "time": "2027-01-01T07:46:12.315Z",
-      "message": "5606"
-    },
-    {
       "time": "2027-01-01T07:46:12.315Z",
       "message": "---"
     },
@@ -58,6 +46,18 @@
     },
     {
       "time": "2027-01-01T07:46:27.840Z",
+      "message": "⏳ OpenCode در حال اجراست؛ 0 دقیقه از آخرین خروجی گذشته…"
+    },
+    {
+      "time": "2027-01-01T07:46:42.148Z",
+      "message": "$ curl -s -X POST https://bsc-dataseed.binance.org -H 'Content-Type: application/json' -d '{\"jsonrpc\":\"2.0\",\"id\":1,\"method\":\"eth_getLogs\",\"params\":[{\"fromBlock\":\"0x863e4cb\",\"toBlock\":\"0x863e4cb\",\"address\":\"0x90c8889f428f9ebb77bb8f15cad3a50a9ac680df\",\"topics\":[\"0xddf252ad1be2c89b69c2b068fc378daa952ba7f163c4a11628f55a4df523b3ef\",\"0x0000000000000000000000007c34e9e21ee28a49ff0b84b61774119e6633359f\"]}]}' | head -c 200"
+    },
+    {
+      "time": "2027-01-01T07:46:42.148Z",
+      "message": "{\"jsonrpc\":\"2.0\",\"id\":1,\"error\":{\"code\":-32005,\"message\":\"limit exceeded\"}}"
+    },
+    {
+      "time": "2027-01-01T07:47:27.849Z",
       "message": "⏳ OpenCode در حال اجراست؛ 0 دقیقه از آخرین خروجی گذشته…"
     }
   ],
@@ -313,5 +313,5 @@
     "0x76c092e199ea37e9e88e0865babd242441e8bbf594015abe3d8411928255ac8e",
     "0x7682244e5311c854a128addd3ae3d3544503ff81a1108c112714f547636b3f5b"
   ],
-  "updatedAt": "2027-01-01T07:46:27.840Z"
+  "updatedAt": "2027-01-01T07:47:27.849Z"
 }
