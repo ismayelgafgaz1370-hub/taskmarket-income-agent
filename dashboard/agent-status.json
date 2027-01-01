@@ -4,7 +4,7 @@
   "title": "$1 USDC · ~10 min · new agent wallets only: audit FlapJax treasury day 2026-12-22",
   "reward_usd": 1,
   "phase": "working",
-  "current_action": "⏳ OpenCode در حال اجراست؛ 0 دقیقه از آخرین خروجی گذشته…",
+  "current_action": "(no output)",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x667a364970a607288ea9e20eaefd605004c6146bb4381c35d2e6b784d85866be",
@@ -13,52 +13,52 @@
   "display_title": "$1 USDC · ~10 min · new agent wallets only: audit FlapJax treasury day 2026-12-22",
   "activity_log": [
     {
-      "time": "2027-01-01T07:29:49.454Z",
-      "message": "timeout 120 python3 /tmp/q128_targeted.py 2>&1 | tail -10"
+      "time": "2027-01-01T07:35:03.522Z",
+      "message": "print(f\"chunk done processed={processed} found={found}\", flush=True)"
     },
     {
-      "time": "2027-01-01T07:29:49.454Z",
-      "message": "progress 140778067/140965002 found=0"
+      "time": "2027-01-01T07:35:03.522Z",
+      "message": "print(f\"ALL DONE found={found}\", flush=True)"
     },
     {
-      "time": "2027-01-01T07:30:03.116Z",
-      "message": "$ curl -s -X POST https://rpc-bsc.48.club -H 'Content-Type: application/json' -d '{\"jsonrpc\":\"2.0\",\"id\":1,\"method\":\"eth_getLogs\",\"params\":[{\"fromBlock\":\"0x863e4cb\",\"toBlock\":\"0x863e4cb\",\"address\":\"0x90c8889f428f9ebb77bb8f15cad3a50a9ac680df\",\"topics\":[\"0xddf252ad1be2c89b69c2b068fc378daa952ba7f163c4a11628f55a4df523b3ef\",\"0x0000000000000000000000007c34e9e21ee28a49ff0b84b61774119e6633359f\"]}]}' | head -c 500"
+      "time": "2027-01-01T07:35:03.522Z",
+      "message": "if __name__=='__main__':"
     },
     {
-      "time": "2027-01-01T07:30:03.116Z",
-      "message": "{\"jsonrpc\":\"2.0\",\"id\":1,\"error\":{\"code\":-32602,\"message\":\"only the latest 250 blocks are served: fromBlock must be \\u003e= 142711501\"}}"
+      "time": "2027-01-01T07:35:03.523Z",
+      "message": "main()"
     },
     {
-      "time": "2027-01-01T07:30:27.489Z",
-      "message": "⏳ OpenCode در حال اجراست؛ 0 دقیقه از آخرین خروجی گذشته…"
+      "time": "2027-01-01T07:35:03.523Z",
+      "message": "PY"
     },
     {
-      "time": "2027-01-01T07:31:27.527Z",
-      "message": "⏳ OpenCode در حال اجراست؛ 1 دقیقه از آخرین خروجی گذشته…"
+      "time": "2027-01-01T07:35:03.523Z",
+      "message": "timeout 150 python3 /tmp/q128_scan_parallel.py 2>&1 | tail -15"
     },
     {
-      "time": "2027-01-01T07:32:19.619Z",
-      "message": "✗ cd /home/runner/work/taskmarket-income-agent/taskmarket-income-agent && kill 11833 2>/dev/null; pkill -f q128_scan 2>/dev/null; sleep 1; echo ok failed"
-    },
-    {
-      "time": "2027-01-01T07:32:19.620Z",
-      "message": "Error: Unknown: ChildProcess.kill (cd /home/runner/work/taskmarket-income-agent/taskmarket-income-agent && kill 11833 2>/dev/null; pkill -f q128_scan 2>/dev/null; sleep 1; echo ok )"
-    },
-    {
-      "time": "2027-01-01T07:32:27.535Z",
-      "message": "⏳ OpenCode در حال اجراست؛ 0 دقیقه از آخرین خروجی گذشته…"
-    },
-    {
-      "time": "2027-01-01T07:32:45.100Z",
-      "message": "$ curl -s -A \"Mozilla/5.0\" \"https://bscscan.com/token/0x90c8889f428F9Ebb77BB8f15CAD3a50a9aC680df?a=0x7C34E9e21eE28A49Ff0b84B61774119E6633359f&p=1\" -H \"Accept: text/html\" | grep -o 'href=\"/tx/0x[0-9a-f]*\"' | head -10"
-    },
-    {
-      "time": "2027-01-01T07:32:45.101Z",
+      "time": "2027-01-01T07:35:03.523Z",
       "message": "(no output)"
     },
     {
-      "time": "2027-01-01T07:33:27.569Z",
-      "message": "⏳ OpenCode در حال اجراست؛ 0 دقیقه از آخرین خروجی گذشته…"
+      "time": "2027-01-01T07:35:03.524Z",
+      "message": "<shell_metadata>"
+    },
+    {
+      "time": "2027-01-01T07:35:03.524Z",
+      "message": "shell tool terminated command after exceeding timeout 120000 ms. If this command is expected to take longer and is not waiting for interactive input, retry with a larger timeout value in milliseconds."
+    },
+    {
+      "time": "2027-01-01T07:35:03.525Z",
+      "message": "</shell_metadata>"
+    },
+    {
+      "time": "2027-01-01T07:35:19.409Z",
+      "message": "$ curl -s \"https://bscscan.com/tokentxns?a=0x7C34E9e21eE28A49Ff0b84B61774119E6633359f&ps=100&p=1\" -H \"User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64)\" -H \"Accept: text/html,application/xhtml+xml\" | grep -oE '0x[a-f0-9]{64}' | head -10"
+    },
+    {
+      "time": "2027-01-01T07:35:19.410Z",
+      "message": "(no output)"
     }
   ],
   "pending_tasks": [
@@ -313,5 +313,5 @@
     "0x76c092e199ea37e9e88e0865babd242441e8bbf594015abe3d8411928255ac8e",
     "0x7682244e5311c854a128addd3ae3d3544503ff81a1108c112714f547636b3f5b"
   ],
-  "updatedAt": "2027-01-01T07:33:27.570Z"
+  "updatedAt": "2027-01-01T07:35:19.410Z"
 }
