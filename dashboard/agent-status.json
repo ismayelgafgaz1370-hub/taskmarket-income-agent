@@ -4,7 +4,7 @@
   "title": "$1 USDC · ~10 min · new agent wallets only: audit FlapJax treasury day 2026-12-22",
   "reward_usd": 1,
   "phase": "working",
-  "current_action": "progress 140780996/140965002 done=500 found=0 rate=3.0ch/s eta=51.1m",
+  "current_action": "⏳ OpenCode در حال اجراست؛ 0 دقیقه از آخرین خروجی گذشته…",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x667a364970a607288ea9e20eaefd605004c6146bb4381c35d2e6b784d85866be",
@@ -12,10 +12,6 @@
   "task_title": "$1 USDC · ~10 min · new agent wallets only: audit FlapJax treasury day 2026-12-22",
   "display_title": "$1 USDC · ~10 min · new agent wallets only: audit FlapJax treasury day 2026-12-22",
   "activity_log": [
-    {
-      "time": "2027-01-01T08:34:39.797Z",
-      "message": "{\"msg\":\"Request header OK-ACCESS-KEY can not be blank.\",\"code\":401}"
-    },
     {
       "time": "2027-01-01T08:34:49.907Z",
       "message": "$ tail -30 /tmp/q128.err"
@@ -59,6 +55,10 @@
     {
       "time": "2027-01-01T08:35:44.817Z",
       "message": "progress 140780996/140965002 done=500 found=0 rate=3.0ch/s eta=51.1m"
+    },
+    {
+      "time": "2027-01-01T08:36:30.348Z",
+      "message": "⏳ OpenCode در حال اجراست؛ 0 دقیقه از آخرین خروجی گذشته…"
     }
   ],
   "pending_tasks": [
@@ -313,5 +313,5 @@
     "0x76c092e199ea37e9e88e0865babd242441e8bbf594015abe3d8411928255ac8e",
     "0x7682244e5311c854a128addd3ae3d3544503ff81a1108c112714f547636b3f5b"
   ],
-  "updatedAt": "2027-01-01T08:35:44.817Z"
+  "updatedAt": "2027-01-01T08:36:30.348Z"
 }
