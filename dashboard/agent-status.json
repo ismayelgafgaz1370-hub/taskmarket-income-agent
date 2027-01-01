@@ -13,51 +13,51 @@
   "display_title": "$1 USDC · ~10 min · new agent wallets only: audit FlapJax treasury day 2026-12-22",
   "activity_log": [
     {
-      "time": "2027-01-01T07:45:24.573Z",
-      "message": "data-assistant-state=\"closed\""
+      "time": "2027-01-01T07:45:53.143Z",
+      "message": "{\"message\":\"Missing api key.\"}"
     },
     {
-      "time": "2027-01-01T07:45:24.573Z",
-      "message": "data-page-mode=\"none\""
+      "time": "2027-01-01T07:46:12.315Z",
+      "message": "$ curl -s -A \"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36\" -H \"Accept: text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8\" -H \"Accept-Language: en-US,en;q=0.5\" \"https://bscscan.com/token/0x90c8889f428F9Ebb77BB8f15CAD3a50a9aC680df?a=0x7C34E9e21eE28A49Ff0b84B61774119E6633359f\" | wc -c && echo \"---\" && curl -s -A \"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36\" \"https://bscs"
     },
     {
-      "time": "2027-01-01T07:45:24.573Z",
-      "message": "data-current-path=\"/\" lang=\"en\">"
+      "time": "2027-01-01T07:46:12.315Z",
+      "message": "5606"
     },
     {
-      "time": "2027-01-01T07:45:24.573Z",
-      "message": "<head>"
+      "time": "2027-01-01T07:46:12.315Z",
+      "message": "---"
     },
     {
-      "time": "2027-01-01T07:45:24.573Z",
-      "message": "<!-- AI agents: this page is available as Markdown at /v2-migration.md. Request it directly or send \"Accept: text/markdown\". The site index is at /llms.txt. -->"
+      "time": "2027-01-01T07:46:12.315Z",
+      "message": "Just a moment"
     },
     {
-      "time": "2027-01-01T07:45:24.574Z",
-      "message": "<meta charset=\"utf-8\" />"
+      "time": "2027-01-01T07:46:23.841Z",
+      "message": "$ curl -s --max-time 30 -X POST https://binance.llamarpc.com -H 'Content-Type: application/json' -d '{\"jsonrpc\":\"2.0\",\"id\":1,\"method\":\"eth_getLogs\",\"params\":[{\"fromBlock\":\"0x863e4cb\",\"toBlock\":\"0x863e8b2\",\"address\":\"0x90c8889f428f9ebb77bb8f15cad3a50a9ac680df\",\"topics\":[\"0xddf252ad1be2c89b69c2b068fc378daa952ba7f163c4a11628f55a4df523b3ef\",\"0x0000000000000000000000007c34e9e21ee28a49ff0b84b61774119e6633359f\"]}]}' | python3 -c \"import sys,json; d=json.load(sys.stdin); print(len(d.get('result',[])),'e"
     },
     {
-      "time": "2027-01-01T07:45:24.574Z",
-      "message": "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1, viewport-fit=cover\" />"
+      "time": "2027-01-01T07:46:23.842Z",
+      "message": "obj, end = self.raw_decode(s, idx=_w(s, 0).end())"
     },
     {
-      "time": "2027-01-01T07:45:24.574Z",
-      "message": "<title>Migrate from V1 - Etherscan</title>"
+      "time": "2027-01-01T07:46:23.842Z",
+      "message": "~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^"
     },
     {
-      "time": "2027-01-01T07:45:24.574Z",
-      "message": "<script>(function(c){var P=c.primary,F=c.fallbacks,found,probes={},checks={},down,reported;window.__mintAssets=P;function owned(el){return !el.closest('#root')&&!el.hasAttribute('data-precedence')}function type(r){return (r.headers.get('content-type')||'').toLowerCase()}function fits(r,rest){"
+      "time": "2027-01-01T07:46:23.842Z",
+      "message": "File \"/usr/lib/python3.14/json/decoder.py\", line 363, in raw_decode"
     },
     {
-      "time": "2027-01-01T07:45:26.247Z",
-      "message": "$ curl -sL \"https://api.etherscan.io/v2/api?chainid=56&module=account&action=tokentx&address=0x7C34E9e21eE28A49Ff0b84B61774119E6633359f&contractaddress=0x90c8889f428F9Ebb77BB8f15CAD3a50a9aC680df&startblock=140773067&endblock=140965002&page=1&offset=100&sort=asc&apikey=YourApiKeyToken\" | head -c 800"
+      "time": "2027-01-01T07:46:23.843Z",
+      "message": "raise JSONDecodeError(\"Expecting value\", s, err.value) from None"
     },
     {
-      "time": "2027-01-01T07:45:26.248Z",
-      "message": "{\"status\":\"0\",\"message\":\"NOTOK\",\"result\":\"Free API access is not supported for this chain. Please upgrade your api plan for full chain coverage. https://etherscan.io/apis\"}"
+      "time": "2027-01-01T07:46:23.843Z",
+      "message": "json.decoder.JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
     },
     {
-      "time": "2027-01-01T07:45:27.838Z",
+      "time": "2027-01-01T07:46:27.840Z",
       "message": "⏳ OpenCode در حال اجراست؛ 0 دقیقه از آخرین خروجی گذشته…"
     }
   ],
@@ -313,5 +313,5 @@
     "0x76c092e199ea37e9e88e0865babd242441e8bbf594015abe3d8411928255ac8e",
     "0x7682244e5311c854a128addd3ae3d3544503ff81a1108c112714f547636b3f5b"
   ],
-  "updatedAt": "2027-01-01T07:45:27.838Z"
+  "updatedAt": "2027-01-01T07:46:27.840Z"
 }
