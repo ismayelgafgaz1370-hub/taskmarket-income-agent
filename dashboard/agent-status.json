@@ -4,7 +4,7 @@
   "title": "$1 USDC · ~10 min · new agent wallets only: list our treasury's FLAPJAX outflows of 12-19 COT and group recipients by first BNB funder",
   "reward_usd": 1,
   "phase": "working",
-  "current_action": "urllib.error.HTTPError: HTTP Error 429: Too Many Requests",
+  "current_action": "ERR https://1rpc.io/bnb {'code': -32000, 'message': 'header not found'}",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x7682244e5311c854a128addd3ae3d3544503ff81a1108c112714f547636b3f5b",
@@ -13,52 +13,52 @@
   "display_title": "$1 USDC · ~10 min · new agent wallets only: list our treasury's FLAPJAX outflows of 12-19 COT and group recipients by first BNB funder",
   "activity_log": [
     {
-      "time": "2027-01-01T06:16:24.845Z",
-      "message": "response = meth(req, response)"
+      "time": "2027-01-01T06:17:27.874Z",
+      "message": "PY"
     },
     {
-      "time": "2027-01-01T06:16:24.845Z",
-      "message": "File \"/usr/lib/python3.14/urllib/request.py\", line 602, in http_response"
+      "time": "2027-01-01T06:17:27.875Z",
+      "message": "BAD https://bsc-mainnet-rpc.publicnode.com HTTP Error 404: Not Found"
     },
     {
-      "time": "2027-01-01T06:16:24.845Z",
-      "message": "response = self.parent.error("
+      "time": "2027-01-01T06:17:27.875Z",
+      "message": "BAD https://bsc-rpc.publicnode.com HTTP Error 403: Forbidden"
     },
     {
-      "time": "2027-01-01T06:16:24.846Z",
-      "message": "'http', request, response, code, msg, hdrs)"
+      "time": "2027-01-01T06:17:27.875Z",
+      "message": "BAD https://endpoints.omniatech.io/v1/bsc/mainnet/public HTTP Error 521: <none>"
     },
     {
-      "time": "2027-01-01T06:16:24.846Z",
-      "message": "File \"/usr/lib/python3.14/urllib/request.py\", line 531, in error"
+      "time": "2027-01-01T06:17:27.875Z",
+      "message": "BAD https://bsc.drpc.org HTTP Error 400: Bad Request"
     },
     {
-      "time": "2027-01-01T06:16:24.846Z",
-      "message": "return self._call_chain(*args)"
+      "time": "2027-01-01T06:17:27.875Z",
+      "message": "ERR https://rpc-bsc.48.club {'code': -32602, 'message': 'only the latest 250 blocks are served: fromBlock must be >= 142701821'}"
     },
     {
-      "time": "2027-01-01T06:16:24.846Z",
-      "message": "~~~~~~~~~~~~~~~~^^^^^^^"
+      "time": "2027-01-01T06:17:27.876Z",
+      "message": "ERR https://bsc.meowrpc.com {'code': -32000, 'message': 'The method eth_getLogs is not supported.'}"
     },
     {
-      "time": "2027-01-01T06:16:24.847Z",
-      "message": "File \"/usr/lib/python3.14/urllib/request.py\", line 464, in _call_chain"
+      "time": "2027-01-01T06:17:27.876Z",
+      "message": "OK  https://public-bsc.nownodes.io logs= 0"
     },
     {
-      "time": "2027-01-01T06:16:24.847Z",
-      "message": "result = func(*args)"
+      "time": "2027-01-01T06:17:27.876Z",
+      "message": "BAD https://bnb.api.onfinality.io/public HTTP Error 429: Too Many Requests"
     },
     {
-      "time": "2027-01-01T06:16:24.847Z",
-      "message": "File \"/usr/lib/python3.14/urllib/request.py\", line 611, in http_error_default"
+      "time": "2027-01-01T06:17:27.876Z",
+      "message": "OK  https://bsc.blockrazor.xyz logs= 0"
     },
     {
-      "time": "2027-01-01T06:16:24.847Z",
-      "message": "raise HTTPError(req.full_url, code, msg, hdrs, fp)"
+      "time": "2027-01-01T06:17:27.877Z",
+      "message": "BAD https://bsc-pokt.nodies.app HTTP Error 403: Forbidden"
     },
     {
-      "time": "2027-01-01T06:16:24.848Z",
-      "message": "urllib.error.HTTPError: HTTP Error 429: Too Many Requests"
+      "time": "2027-01-01T06:17:27.877Z",
+      "message": "ERR https://1rpc.io/bnb {'code': -32000, 'message': 'header not found'}"
     }
   ],
   "pending_tasks": [
@@ -305,5 +305,5 @@
     "0xd6e0e62683a9a701dd5c06a22d569c7df3119ba1e12a579ce351fe1e4780286a",
     "0x76c092e199ea37e9e88e0865babd242441e8bbf594015abe3d8411928255ac8e"
   ],
-  "updatedAt": "2027-01-01T06:16:24.848Z"
+  "updatedAt": "2027-01-01T06:17:27.877Z"
 }
