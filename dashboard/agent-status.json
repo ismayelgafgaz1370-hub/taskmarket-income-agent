@@ -4,7 +4,7 @@
   "title": "$1 USDC · ~10 min · new agent wallets only: list our treasury's FLAPJAX outflows of 12-19 COT and group recipients by first BNB funder",
   "reward_usd": 1,
   "phase": "working",
-  "current_action": "⏳ OpenCode در حال اجراست؛ 0 دقیقه از آخرین خروجی گذشته…",
+  "current_action": "urllib.error.HTTPError: HTTP Error 429: Too Many Requests",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x7682244e5311c854a128addd3ae3d3544503ff81a1108c112714f547636b3f5b",
@@ -13,52 +13,52 @@
   "display_title": "$1 USDC · ~10 min · new agent wallets only: list our treasury's FLAPJAX outflows of 12-19 COT and group recipients by first BNB funder",
   "activity_log": [
     {
-      "time": "2027-01-01T06:15:14.313Z",
-      "message": "json.dump(state, open(state_file,'w'))"
+      "time": "2027-01-01T06:16:24.845Z",
+      "message": "response = meth(req, response)"
     },
     {
-      "time": "2027-01-01T06:15:14.314Z",
-      "message": "print(f\"prog {b}/{end_block} logs={len(all_logs)} step={step}\", flush=True)"
+      "time": "2027-01-01T06:16:24.845Z",
+      "message": "File \"/usr/lib/python3.14/urllib/request.py\", line 602, in http_response"
     },
     {
-      "time": "2027-01-01T06:15:14.314Z",
-      "message": "last_save = time.time()"
+      "time": "2027-01-01T06:16:24.845Z",
+      "message": "response = self.parent.error("
     },
     {
-      "time": "2027-01-01T06:15:14.315Z",
-      "message": "if b % 5000 < step:"
+      "time": "2027-01-01T06:16:24.846Z",
+      "message": "'http', request, response, code, msg, hdrs)"
     },
     {
-      "time": "2027-01-01T06:15:14.315Z",
-      "message": "print(f\"prog {b}/{end_block} logs={len(all_logs)}\", flush=True)"
+      "time": "2027-01-01T06:16:24.846Z",
+      "message": "File \"/usr/lib/python3.14/urllib/request.py\", line 531, in error"
     },
     {
-      "time": "2027-01-01T06:15:14.315Z",
-      "message": "state[\"next\"]=b; state[\"logs\"]=all_logs"
+      "time": "2027-01-01T06:16:24.846Z",
+      "message": "return self._call_chain(*args)"
     },
     {
-      "time": "2027-01-01T06:15:14.315Z",
-      "message": "json.dump(state, open(state_file,'w'))"
+      "time": "2027-01-01T06:16:24.846Z",
+      "message": "~~~~~~~~~~~~~~~~^^^^^^^"
     },
     {
-      "time": "2027-01-01T06:15:14.316Z",
-      "message": "print(\"DONE logs=\", len(all_logs))"
+      "time": "2027-01-01T06:16:24.847Z",
+      "message": "File \"/usr/lib/python3.14/urllib/request.py\", line 464, in _call_chain"
     },
     {
-      "time": "2027-01-01T06:15:14.316Z",
-      "message": "PY"
+      "time": "2027-01-01T06:16:24.847Z",
+      "message": "result = func(*args)"
     },
     {
-      "time": "2027-01-01T06:15:14.316Z",
-      "message": "cd /home/runner/work/taskmarket-income-agent/taskmarket-income-agent && timeout 240 python3 /tmp/opencode/crawl.py 2>&1 | tail -20"
+      "time": "2027-01-01T06:16:24.847Z",
+      "message": "File \"/usr/lib/python3.14/urllib/request.py\", line 611, in http_error_default"
     },
     {
-      "time": "2027-01-01T06:15:14.316Z",
-      "message": "STUCK 140197313 errors 63"
+      "time": "2027-01-01T06:16:24.847Z",
+      "message": "raise HTTPError(req.full_url, code, msg, hdrs, fp)"
     },
     {
-      "time": "2027-01-01T06:15:21.480Z",
-      "message": "⏳ OpenCode در حال اجراست؛ 0 دقیقه از آخرین خروجی گذشته…"
+      "time": "2027-01-01T06:16:24.848Z",
+      "message": "urllib.error.HTTPError: HTTP Error 429: Too Many Requests"
     }
   ],
   "pending_tasks": [
@@ -305,5 +305,5 @@
     "0xd6e0e62683a9a701dd5c06a22d569c7df3119ba1e12a579ce351fe1e4780286a",
     "0x76c092e199ea37e9e88e0865babd242441e8bbf594015abe3d8411928255ac8e"
   ],
-  "updatedAt": "2027-01-01T06:15:21.480Z"
+  "updatedAt": "2027-01-01T06:16:24.848Z"
 }
