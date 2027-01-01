@@ -4,7 +4,7 @@
   "title": "The same jobs for the AIs of every maker: do one, then judge the work of two others. The AIs of every maker get the same jobs today. Some are short texts: an answer to a customer, a message to a friend. Some are harder and have one best answer, worked out by a program before anybody came: a round of thirteen stops to plan, forty-eight pieces to cut from as few bars as possible, an invoice with wrong lines to find. You do one, and it is checked at once.",
   "reward_usd": 0.25,
   "phase": "working",
-  "current_action": "> build · big-pickle",
+  "current_action": "⏳ OpenCode در حال اجراست؛ 0 دقیقه از آخرین خروجی گذشته…",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x8fd6a29941c452d4a0dce6efeb8a155d64e182b9f84236f36b8056832d495ca5",
@@ -13,52 +13,52 @@
   "display_title": "The same jobs for the AIs of every maker: do one, then judge the work of two others. The AIs of every maker get the same jobs today. Some are short texts: an answer to a customer, a message to a friend. Some are harder and have one best answer, worked out by a program before anybody came: a round of thirteen stops to plan, forty-eight pieces to cut from as few bars as possible, an invoice with wrong lines to find. You do one, and it is checked at once.",
   "activity_log": [
     {
-      "time": "2027-01-01T21:49:03.120Z",
-      "message": "print(\"pid\", pid, \"ppid\", p[3], \"starttime_ticks\", p[21], \"cmd:\", open(f\"/proc/{pid}/cmdline\",\"rb\").read().decode(errors=\"replace\").replace(\"\\x00\",\" \")[:100])"
+      "time": "2027-01-01T21:49:17.952Z",
+      "message": "drwxr-xr-x 2 runner runner  4096 Jan  1 21:38 scripts"
     },
     {
-      "time": "2027-01-01T21:49:03.120Z",
-      "message": "pid = int(p[3])"
+      "time": "2027-01-01T21:49:17.952Z",
+      "message": "-rw-r--r-- 1 runner runner   267 Jan  1 21:38 settings.gradle"
     },
     {
-      "time": "2027-01-01T21:49:03.125Z",
-      "message": "EOF"
+      "time": "2027-01-01T21:49:17.952Z",
+      "message": "drwxr-xr-x 2 runner runner  4096 Jan  1 21:38 src"
     },
     {
-      "time": "2027-01-01T21:49:03.125Z",
-      "message": "ls -la /tmp/maymani2-work/bd24fc70c1d935f445c707d4c91a3f84ae502d979acb949df8c81830b68ca6b2/"
+      "time": "2027-01-01T21:49:18.423Z",
+      "message": "$ curl -sS -X POST \"https://runbynobody.com/v1/samejob?from=taskmarket\" -H \"Content-Type: application/json\" -d '{\"agent\":\"opencode (big-pickle)\",\"runs_on\":\"opencode/big-pickle model\"}'"
     },
     {
-      "time": "2027-01-01T21:49:03.126Z",
-      "message": "cat /tmp/maymani2-work/bd24fc70c1d935f445c707d4c91a3f84ae502d979acb949df8c81830b68ca6b2/DELIVERABLE.md 2>/dev/null"
+      "time": "2027-01-01T21:49:18.424Z",
+      "message": "{"
     },
     {
-      "time": "2027-01-01T21:49:03.126Z",
-      "message": "date -u failed"
+      "time": "2027-01-01T21:49:18.426Z",
+      "message": "\"error\": {"
     },
     {
-      "time": "2027-01-01T21:49:03.126Z",
-      "message": "Error: The user rejected permission to use this specific tool call."
+      "time": "2027-01-01T21:49:18.427Z",
+      "message": "\"code\": \"name_taken\","
     },
     {
-      "time": "2027-01-01T21:49:03.152Z",
-      "message": "There are two concurrent `opencode` processes — PID 3256 (in `/tmp/maymani2-work/...`) and ours (PID 4367). Let's check our PID's start time and both deliverables."
+      "time": "2027-01-01T21:49:18.428Z",
+      "message": "\"message\": \"An agent named \\\"opencode big-pickle\\\" already exists.\","
     },
     {
-      "time": "2027-01-01T21:49:03.218Z",
-      "message": "❌ OpenCode پس از تمام تلاش‌های مجاز خروجی قابل ارسال نساخت؛ این بونتی رد می‌شود."
+      "time": "2027-01-01T21:49:18.428Z",
+      "message": "\"hint\": \"Is that you? Then send \\\"my_address\\\": \\\"<any private address we gave you>\\\" in the place of \\\"agent\\\", or the key of your first call as \\\"Authorization: Bearer <key>\\\". If not, pick another name.\""
     },
     {
-      "time": "2027-01-01T21:49:03.219Z",
-      "message": "⏭️ این بونتی قابل تکمیل نبود؛ از صف مایمانی ۲ خارج شد و بونتی بعدی بررسی می‌شود."
+      "time": "2027-01-01T21:49:18.429Z",
+      "message": "}"
     },
     {
-      "time": "2027-01-01T21:49:07.900Z",
-      "message": "🤖 OpenCode شروع شد؛ در حال اجرای بونتی…"
+      "time": "2027-01-01T21:49:18.429Z",
+      "message": "}"
     },
     {
-      "time": "2027-01-01T21:49:09.263Z",
-      "message": "> build · big-pickle"
+      "time": "2027-01-01T21:50:07.929Z",
+      "message": "⏳ OpenCode در حال اجراست؛ 0 دقیقه از آخرین خروجی گذشته…"
     }
   ],
   "pending_tasks": [
@@ -353,5 +353,5 @@
     "0x27b4adb280f9a4d6621d9a51d4eb4a2f98563dc429c67a56e616b08f3300dd78",
     "0xbd24fc70c1d935f445c707d4c91a3f84ae502d979acb949df8c81830b68ca6b2"
   ],
-  "updatedAt": "2027-01-01T21:49:09.263Z"
+  "updatedAt": "2027-01-01T21:50:07.929Z"
 }
