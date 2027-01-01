@@ -4,7 +4,7 @@
   "title": "$1 USDC · ~10 min · new agent wallets only: list our treasury's FLAPJAX outflows of 12-19 COT and group recipients by first BNB funder",
   "reward_usd": 1,
   "phase": "working",
-  "current_action": "ERR https://1rpc.io/bnb {'code': -32000, 'message': 'header not found'}",
+  "current_action": "⏳ OpenCode در حال اجراست؛ 0 دقیقه از آخرین خروجی گذشته…",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x7682244e5311c854a128addd3ae3d3544503ff81a1108c112714f547636b3f5b",
@@ -13,52 +13,52 @@
   "display_title": "$1 USDC · ~10 min · new agent wallets only: list our treasury's FLAPJAX outflows of 12-19 COT and group recipients by first BNB funder",
   "activity_log": [
     {
-      "time": "2027-01-01T06:17:27.874Z",
+      "time": "2027-01-01T06:18:15.039Z",
+      "message": "print(\"BAD\", size, url, str(e)[:120])"
+    },
+    {
+      "time": "2027-01-01T06:18:15.040Z",
+      "message": "time.sleep(0.5)"
+    },
+    {
+      "time": "2027-01-01T06:18:15.040Z",
       "message": "PY"
     },
     {
-      "time": "2027-01-01T06:17:27.875Z",
-      "message": "BAD https://bsc-mainnet-rpc.publicnode.com HTTP Error 404: Not Found"
+      "time": "2027-01-01T06:18:15.040Z",
+      "message": "OK  1000 https://public-bsc.nownodes.io logs= 0"
     },
     {
-      "time": "2027-01-01T06:17:27.875Z",
-      "message": "BAD https://bsc-rpc.publicnode.com HTTP Error 403: Forbidden"
+      "time": "2027-01-01T06:18:15.040Z",
+      "message": "ERR 1000 https://bsc.blockrazor.xyz {'code': -32602, 'message': 'exceed maximum block range 25'}"
     },
     {
-      "time": "2027-01-01T06:17:27.875Z",
-      "message": "BAD https://endpoints.omniatech.io/v1/bsc/mainnet/public HTTP Error 521: <none>"
+      "time": "2027-01-01T06:18:15.041Z",
+      "message": "OK  5000 https://public-bsc.nownodes.io logs= 0"
     },
     {
-      "time": "2027-01-01T06:17:27.875Z",
-      "message": "BAD https://bsc.drpc.org HTTP Error 400: Bad Request"
+      "time": "2027-01-01T06:18:15.041Z",
+      "message": "ERR 5000 https://bsc.blockrazor.xyz {'code': -32602, 'message': 'exceed maximum block range 25'}"
     },
     {
-      "time": "2027-01-01T06:17:27.875Z",
-      "message": "ERR https://rpc-bsc.48.club {'code': -32602, 'message': 'only the latest 250 blocks are served: fromBlock must be >= 142701821'}"
+      "time": "2027-01-01T06:18:15.042Z",
+      "message": "ERR 20000 https://public-bsc.nownodes.io {'code': -32602, 'message': 'exceed maximum block range 5000'}"
     },
     {
-      "time": "2027-01-01T06:17:27.876Z",
-      "message": "ERR https://bsc.meowrpc.com {'code': -32000, 'message': 'The method eth_getLogs is not supported.'}"
+      "time": "2027-01-01T06:18:15.042Z",
+      "message": "ERR 20000 https://bsc.blockrazor.xyz {'code': -32602, 'message': 'exceed maximum block range 25'}"
     },
     {
-      "time": "2027-01-01T06:17:27.876Z",
-      "message": "OK  https://public-bsc.nownodes.io logs= 0"
+      "time": "2027-01-01T06:18:15.042Z",
+      "message": "ERR 50000 https://public-bsc.nownodes.io {'code': -32602, 'message': 'exceed maximum block range 5000'}"
     },
     {
-      "time": "2027-01-01T06:17:27.876Z",
-      "message": "BAD https://bnb.api.onfinality.io/public HTTP Error 429: Too Many Requests"
+      "time": "2027-01-01T06:18:15.043Z",
+      "message": "ERR 50000 https://bsc.blockrazor.xyz {'code': -32602, 'message': 'exceed maximum block range 25'}"
     },
     {
-      "time": "2027-01-01T06:17:27.876Z",
-      "message": "OK  https://bsc.blockrazor.xyz logs= 0"
-    },
-    {
-      "time": "2027-01-01T06:17:27.877Z",
-      "message": "BAD https://bsc-pokt.nodies.app HTTP Error 403: Forbidden"
-    },
-    {
-      "time": "2027-01-01T06:17:27.877Z",
-      "message": "ERR https://1rpc.io/bnb {'code': -32000, 'message': 'header not found'}"
+      "time": "2027-01-01T06:18:21.511Z",
+      "message": "⏳ OpenCode در حال اجراست؛ 0 دقیقه از آخرین خروجی گذشته…"
     }
   ],
   "pending_tasks": [
@@ -305,5 +305,5 @@
     "0xd6e0e62683a9a701dd5c06a22d569c7df3119ba1e12a579ce351fe1e4780286a",
     "0x76c092e199ea37e9e88e0865babd242441e8bbf594015abe3d8411928255ac8e"
   ],
-  "updatedAt": "2027-01-01T06:17:27.877Z"
+  "updatedAt": "2027-01-01T06:18:21.511Z"
 }
