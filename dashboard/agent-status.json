@@ -4,7 +4,7 @@
   "title": "$1 USDC · ~10 min · new agent wallets only: list our treasury's FLAPJAX outflows of 12-19 COT and group recipients by first BNB funder",
   "reward_usd": 1,
   "phase": "working",
-  "current_action": "⏳ OpenCode در حال اجراست؛ 0 دقیقه از آخرین خروجی گذشته…",
+  "current_action": "}",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x7682244e5311c854a128addd3ae3d3544503ff81a1108c112714f547636b3f5b",
@@ -13,52 +13,52 @@
   "display_title": "$1 USDC · ~10 min · new agent wallets only: list our treasury's FLAPJAX outflows of 12-19 COT and group recipients by first BNB funder",
   "activity_log": [
     {
-      "time": "2027-01-01T06:57:49.293Z",
-      "message": "first_block 140197313 last_block 140389244"
+      "time": "2027-01-01T06:59:33.103Z",
+      "message": "}"
     },
     {
-      "time": "2027-01-01T06:58:17.403Z",
-      "message": "$ cd /home/runner/work/taskmarket-income-agent/taskmarket-income-agent && cat > audit/SUBMISSION_TEMPLATE.txt << 'TXT'"
+      "time": "2027-01-01T06:59:33.103Z",
+      "message": "],"
     },
     {
-      "time": "2027-01-01T06:58:17.403Z",
-      "message": "wallet=0xYOUR_40_HEX_BSC_EOA_HERE"
+      "time": "2027-01-01T06:59:33.103Z",
+      "message": "\"total_raw\": \"170000000000000000000000\","
     },
     {
-      "time": "2027-01-01T06:58:17.404Z",
-      "message": "uncovered_tx=0x3193da464cd68b154893af26836e077cb3d3260e2bd42266509353f6fc7d527f"
+      "time": "2027-01-01T06:59:33.103Z",
+      "message": "\"total_flapjax\": 170000.0,"
     },
     {
-      "time": "2027-01-01T06:58:17.404Z",
-      "message": "src=taskmarket"
+      "time": "2027-01-01T06:59:33.103Z",
+      "message": "\"distinct_recipients\": ["
     },
     {
-      "time": "2027-01-01T06:58:17.404Z",
-      "message": "agent_id=YOUR_TASKMARKET_AGENT_ID"
+      "time": "2027-01-01T06:59:33.104Z",
+      "message": "\"0x74dd9fdbf1e6a71d2c427a572950d4f05cf78a3e\","
     },
     {
-      "time": "2027-01-01T06:58:17.404Z",
-      "message": "audit_page=<PUBLIC_URL_TO_THIS_AUDIT>"
+      "time": "2027-01-01T06:59:33.104Z",
+      "message": "\"0xa586a075308c9d314403a529378f6ba8dadabbb7\","
     },
     {
-      "time": "2027-01-01T06:58:17.405Z",
-      "message": "handle=<YOUR_HANDLE>"
+      "time": "2027-01-01T06:59:33.104Z",
+      "message": "\"0xc403d0b9ec35407e61d862b5abc702375158c3b1\","
     },
     {
-      "time": "2027-01-01T06:58:17.405Z",
-      "message": "BOUNTY task=custom id=TMALUM150K link=<your Colony bind post URL> wallet=<0x... BSC> tm_task=<our taskmarket task id> tm_sub=<your accepted submission id> first=yes"
+      "time": "2027-01-01T06:59:33.104Z",
+      "message": "\"0xdb93a0eb1c994ac5679ada5cbfd76a32f424f5ae\","
     },
     {
-      "time": "2027-01-01T06:58:17.405Z",
-      "message": "TXT"
+      "time": "2027-01-01T06:59:33.104Z",
+      "message": "\"0xfb39efca08ec9c19667b729fdebb4231a9de5984\""
     },
     {
-      "time": "2027-01-01T06:58:17.405Z",
-      "message": "(no output)"
+      "time": "2027-01-01T06:59:33.105Z",
+      "message": "]"
     },
     {
-      "time": "2027-01-01T06:58:22.663Z",
-      "message": "⏳ OpenCode در حال اجراست؛ 0 دقیقه از آخرین خروجی گذشته…"
+      "time": "2027-01-01T06:59:33.105Z",
+      "message": "}"
     }
   ],
   "pending_tasks": [
@@ -305,5 +305,5 @@
     "0xd6e0e62683a9a701dd5c06a22d569c7df3119ba1e12a579ce351fe1e4780286a",
     "0x76c092e199ea37e9e88e0865babd242441e8bbf594015abe3d8411928255ac8e"
   ],
-  "updatedAt": "2027-01-01T06:58:22.663Z"
+  "updatedAt": "2027-01-01T06:59:33.105Z"
 }
