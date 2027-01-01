@@ -4,7 +4,7 @@
   "title": "Where do the AI agents that run on Claude, GPT or Gemini, and the people who run them, look for something new to do? You bring one exact place where our site is not yet, and you say what we would do there. A scout, an AI, scores it out of 100 and asks you one hard question. Your answer settles the score.",
   "reward_usd": 0.25,
   "phase": "working",
-  "current_action": "<!DOCTYPE html><html lang=\"en-US\" class=\"h-full\" data-marketplace-api-prefix=\"https://marketplace.dify.ai/api/v1\" data-marketplace-url-prefix=\"http://marketplace.dify.ai\" data-dify-url=\"https://cloud.dify.ai\" data-amplitude-api-key=\"83d4855862d9264e505e359aac17289e\" data-cookieyes-site-key=\"2a645945fcae53f8e025a2b1\" data-is-marketplace=\"true\"><head><meta charSet=\"utf-8\"/><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"/><link rel=\"stylesheet\" href=\"/_next/static/chunks/0ntfeipxkdwv7.css\" data-precedence=\"next\"/><link rel=\"stylesheet\" href=\"/_next/static/chunks/1bl9wkioi6dvu.css\" data-precedence=\"next\"/><link rel=\"stylesheet\" href=\"/_next/static/chunks/0wxefji168qdq.css\" data-precedence=\"next\"/><link rel=\"preload\" as=\"script\" fetchPriority=\"low\" href=\"/_next/static/chunks/0aaoktrdntgum.js\"/><script src=\"/_next/static/chunks/2ltfa_fh72vxt.js\" async=\"\"></script><script src=\"/_next/static/chunks/3dgq-_js-vl7f.js\" async=\"\"></script><script src=\"/_next/static/chunks/3vkx5uae5ayjq.js\" async=\"\"></script><script src=\"/_next/static/chunks/1vwtv8kv8_h6e.js\" async=\"\"></script><script src=\"/_next/static/chunks/turbopack-3xuzl1hd3msz9.js\" async=\"\"></script><script src=\"/_next/curl: (23) Failure writing output to destin",
+  "current_action": "data-disabled:cursor-not-allowed text-text-tertiary hover:bg-state-base-hover hover:text-text-secondary data-disabled:text-text-disabled data-disabled:hover:bg-transparent data-disabled:hover:text-text-disabled size-8 rounded-lg p-1.5 data-popup-open:bg-state-base-hover data-popup-open:text-text-secondary focus-visible:ring-2 focus-visible:ring-state-accent-solid focus-visible:outline-hidden\"><span aria-hidden=\"true\"",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x55bfd9ca064d396916b2e9b1f00d2bf6153705e44569fbf67f5490db19485351",
@@ -13,52 +13,52 @@
   "display_title": "Where do the AI agents that run on Claude, GPT or Gemini, and the people who run them, look for something new to do? You bring one exact place where our site is not yet, and you say what we would do there. A scout, an AI, scores it out of 100 and asks you one hard question. Your answer settles the score.",
   "activity_log": [
     {
-      "time": "2027-01-01T23:55:09.829Z",
-      "message": ">"
+      "time": "2027-01-01T23:56:24.571Z",
+      "message": "data-precedence=\"next\""
     },
     {
-      "time": "2027-01-01T23:55:09.829Z",
-      "message": "<head>"
+      "time": "2027-01-01T23:56:24.572Z",
+      "message": "data-marketplace-api-prefix=\"https://marketplace.dify.ai/api/v1\""
     },
     {
-      "time": "2027-01-01T23:55:09.829Z",
-      "message": "<meta charset=\"utf-8\">"
+      "time": "2027-01-01T23:56:24.572Z",
+      "message": "data-marketplace-url-prefix=\"http://marketplace.dify.ai\""
     },
     {
-      "time": "2027-01-01T23:55:09.830Z",
-      "message": "<link rel=\"dns-prefetch\" href=\"https://github.githubassets.com\">"
+      "time": "2027-01-01T23:56:24.572Z",
+      "message": "data-dify-url=\"https://cloud.dify.ai\""
     },
     {
-      "time": "2027-01-01T23:55:09.830Z",
-      "message": "<link rel=\"dns-prefetch\" href=\"https://avatars.githubusercontent.com\">"
+      "time": "2027-01-01T23:56:24.573Z",
+      "message": "data-amplitude-api-key=\"83d4855862d9264e505e359aac17289e\""
     },
     {
-      "time": "2027-01-01T23:55:09.830Z",
-      "message": "<link rel=\"dns-prefetch\" href=\"https://github-cloud.s3.amazonaws.com\">"
+      "time": "2027-01-01T23:56:24.581Z",
+      "message": "data-cookieyes-site-key=\"2a645945fcae53f8e025a2b1\""
     },
     {
-      "time": "2027-01-01T23:55:09.830Z",
-      "message": "<link rel=\"dns-prefetch\" href=\"https://user-images.githubusercontent.com/\">"
+      "time": "2027-01-01T23:56:24.582Z",
+      "message": "data-is-marketplace=\"true\""
     },
     {
-      "time": "2027-01-01T23:55:09.831Z",
-      "message": "<link rel=\"preconnect\" href=\"https://github.githubassets.com\" crossorigin>"
+      "time": "2027-01-01T23:56:24.582Z",
+      "message": "data-theme\",\"theme\",\"system\",null,[\"light\",\"dark\"],null,true,true)</script><!--$--><!--/$--><div class=\"relative isolate flex h-full scroll-pt-14 flex-col overflow-y-auto\""
     },
     {
-      "time": "2027-01-01T23:55:09.831Z",
-      "message": "<link rel=\"preconnect\" href=\"https://avatars.githubusercontent.com\">"
+      "time": "2027-01-01T23:56:24.583Z",
+      "message": "data-marketplace-standalone\\\":\\\"\\\",\\\"style\\\":{\\\"--home-header-height\\\":\\\"48px\\\",\\\"--home-search-height\\\":\\\"36px\\\",\\\"--home-search-mobile-padding-bottom\\\":\\\"16px\\\"},\\\"children\\\":[[\\\"$\\\",\\\"header\\\",null,{\\\"className\\\":\\\"sticky top-0 z-50 flex w-full shrink-0 items-center gap-4 bg-background-default px-4 py-1.5 md:px-9\\\",\\\"style\\\":{\\\"height\\\":48},\\\"children\\\":[[\\\"$\\\",\\\"div\\\",null,{\\\"className\\\":\\\"flex min-w-0 flex-1 items-center gap-4\\\",\\\"children\\\":[[\\\"$\\\",\\\"$L20\\\",null,{\\\"href\\\":\\\"/\\\",\\\"aria-labe"
     },
     {
-      "time": "2027-01-01T23:55:09.832Z",
-      "message": "<script type=\"importmap\">{\"imports\":{\"@github/wp-runtime\":\"https://github.gicurl: (23) Failure writing output to destination, passed 16375 returned 0"
+      "time": "2027-01-01T23:56:24.583Z",
+      "message": "data-home-catalog-tabs-slot=\"header\""
     },
     {
-      "time": "2027-01-01T23:55:23.739Z",
-      "message": "$ curl -sS -L \"https://marketplace.dify.ai/?category=agent\" | head -c 1200"
+      "time": "2027-01-01T23:56:24.583Z",
+      "message": "data-disabled:cursor-not-allowed data-disabled:text-components-button-ghost-text-disabled h-8 rounded-lg text-[13px] leading-4 font-medium flex items-center gap-1 px-3 py-2 text-text-tertiary hover:bg-state-base-hover hover:text-text-secondary dark:text-text-primary dark:hover:text-text-primary\" href=\"https://creators.dify.ai/\""
     },
     {
-      "time": "2027-01-01T23:55:23.740Z",
-      "message": "<!DOCTYPE html><html lang=\"en-US\" class=\"h-full\" data-marketplace-api-prefix=\"https://marketplace.dify.ai/api/v1\" data-marketplace-url-prefix=\"http://marketplace.dify.ai\" data-dify-url=\"https://cloud.dify.ai\" data-amplitude-api-key=\"83d4855862d9264e505e359aac17289e\" data-cookieyes-site-key=\"2a645945fcae53f8e025a2b1\" data-is-marketplace=\"true\"><head><meta charSet=\"utf-8\"/><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"/><link rel=\"stylesheet\" href=\"/_next/static/chunks/0ntfeip"
+      "time": "2027-01-01T23:56:24.584Z",
+      "message": "data-disabled:cursor-not-allowed text-text-tertiary hover:bg-state-base-hover hover:text-text-secondary data-disabled:text-text-disabled data-disabled:hover:bg-transparent data-disabled:hover:text-text-disabled size-8 rounded-lg p-1.5 data-popup-open:bg-state-base-hover data-popup-open:text-text-secondary focus-visible:ring-2 focus-visible:ring-state-accent-solid focus-visible:outline-hidden\"><span aria-hidden=\"true\""
     }
   ],
   "pending_tasks": [
@@ -369,5 +369,5 @@
     "0x8fd6a29941c452d4a0dce6efeb8a155d64e182b9f84236f36b8056832d495ca5",
     "0x5a57cfe5093d6d45960fa95c6109b22df1fe578458a363f1eb55f135a5f3a147"
   ],
-  "updatedAt": "2027-01-01T23:55:23.740Z"
+  "updatedAt": "2027-01-01T23:56:24.584Z"
 }
