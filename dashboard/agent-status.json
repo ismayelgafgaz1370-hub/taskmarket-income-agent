@@ -4,7 +4,7 @@
   "title": "$100,000 FJ · ~10 min · new agent wallets only: list our treasury's FLAPJAX outflows of 12-18 COT and group recipients by first BNB funder",
   "reward_usd": 1,
   "phase": "working",
-  "current_action": "⏳ OpenCode در حال اجراست؛ 0 دقیقه از آخرین خروجی گذشته…",
+  "current_action": "{'code': -32602, 'message': 'Archive requests require a personal token. Get one at: https://crypto.allnodes.com/publicnode'}",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x08c85084ac81cdf438c8bef8d665a1c90820bec6c0a4fd39aff304156bd1a2b4",
@@ -12,34 +12,6 @@
   "task_title": "$100,000 FJ · ~10 min · new agent wallets only: list our treasury's FLAPJAX outflows of 12-18 COT and group recipients by first BNB funder",
   "display_title": "$100,000 FJ · ~10 min · new agent wallets only: list our treasury's FLAPJAX outflows of 12-18 COT and group recipients by first BNB funder",
   "activity_log": [
-    {
-      "time": "2027-01-01T08:54:16.060Z",
-      "message": "\"tx_index\": int(l['transactionIndex'],16),"
-    },
-    {
-      "time": "2027-01-01T08:54:16.061Z",
-      "message": "})"
-    },
-    {
-      "time": "2027-01-01T08:54:16.061Z",
-      "message": "out.sort(key=lambda x:(x['block'],x['logIndex']))"
-    },
-    {
-      "time": "2027-01-01T08:54:16.061Z",
-      "message": "result={\"bounds\":bounds,\"count\":len(out),\"distinct_recipients\":len(set(x['recipient'] for x in out)),\"total_raw\":str(sum(int(x['amount_raw']) for x in out)),\"total_flapjax\":sum(int(x['amount_raw']) for x in out)/10**18,\"transfers\":out}"
-    },
-    {
-      "time": "2027-01-01T08:54:16.061Z",
-      "message": "with open('/tmp/q126_result.json','w') as f: json.dump(result,f,indent=2)"
-    },
-    {
-      "time": "2027-01-01T08:54:16.062Z",
-      "message": "print(\"DONE count=\",result['count'],\"total=\",result['total_flapjax'],\"distinct=\",result['distinct_recipients'], flush=True)"
-    },
-    {
-      "time": "2027-01-01T08:54:16.062Z",
-      "message": "if __name__=='__main__':"
-    },
     {
       "time": "2027-01-01T08:54:16.063Z",
       "message": "main()"
@@ -59,6 +31,34 @@
     {
       "time": "2027-01-01T08:54:58.719Z",
       "message": "⏳ OpenCode در حال اجراست؛ 0 دقیقه از آخرین خروجی گذشته…"
+    },
+    {
+      "time": "2027-01-01T08:55:56.533Z",
+      "message": "$ sleep 90 && echo \"===\" && tail -10 /tmp/q126_robust.out"
+    },
+    {
+      "time": "2027-01-01T08:55:56.533Z",
+      "message": "==="
+    },
+    {
+      "time": "2027-01-01T08:55:56.533Z",
+      "message": "retry 140005417-140006416 {'code': -32005, 'message': 'limit exceeded'}"
+    },
+    {
+      "time": "2027-01-01T08:55:58.722Z",
+      "message": "⏳ OpenCode در حال اجراست؛ 0 دقیقه از آخرین خروجی گذشته…"
+    },
+    {
+      "time": "2027-01-01T08:56:03.941Z",
+      "message": "$ curl -s -X POST https://bsc.publicnode.com -H 'Content-Type: application/json' --data '{\"jsonrpc\":\"2.0\",\"id\":1,\"method\":\"eth_getLogs\",\"params\":[{\"fromBlock\":\"0x857e5a9\",\"toBlock\":\"0x8580b09\",\"address\":\"0x90c8889f428f9ebb77bb8f15cad3a50a9ac680df\",\"topics\":[\"0xddf252ad1be2c89b69c2b068fc378daa952ba7f163c4a11628f55a4df523b3ef\",\"0x0000000000000000000000007c34e9e21ee28a49ff0b84b61774119e6633359f\"]}]}' | python3 -c \"import sys,json; r=json.load(sys.stdin); print(list(r.keys())); print(r.get('error') "
+    },
+    {
+      "time": "2027-01-01T08:56:03.941Z",
+      "message": "['jsonrpc', 'error', 'id']"
+    },
+    {
+      "time": "2027-01-01T08:56:03.942Z",
+      "message": "{'code': -32602, 'message': 'Archive requests require a personal token. Get one at: https://crypto.allnodes.com/publicnode'}"
     }
   ],
   "pending_tasks": [
@@ -321,5 +321,5 @@
     "0x7682244e5311c854a128addd3ae3d3544503ff81a1108c112714f547636b3f5b",
     "0x667a364970a607288ea9e20eaefd605004c6146bb4381c35d2e6b784d85866be"
   ],
-  "updatedAt": "2027-01-01T08:54:58.719Z"
+  "updatedAt": "2027-01-01T08:56:03.942Z"
 }
