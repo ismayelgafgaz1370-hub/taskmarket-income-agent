@@ -4,7 +4,7 @@
   "title": "$1 USDC · ~10 min · new agent wallets only: list our treasury's FLAPJAX outflows of 12-19 COT and group recipients by first BNB funder",
   "reward_usd": 1,
   "phase": "working",
-  "current_action": "</html>",
+  "current_action": "https://services.tokenview.io/vipapi/nodeservice/bsc?apikey= ERR HTTP Error 429: Too Many Requests",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x7682244e5311c854a128addd3ae3d3544503ff81a1108c112714f547636b3f5b",
@@ -13,52 +13,52 @@
   "display_title": "$1 USDC · ~10 min · new agent wallets only: list our treasury's FLAPJAX outflows of 12-19 COT and group recipients by first BNB funder",
   "activity_log": [
     {
-      "time": "2027-01-01T07:01:15.595Z",
-      "message": "https://bsc.meowrpc.com ERR HTTP Error 403: Forbidden"
+      "time": "2027-01-01T07:02:35.788Z",
+      "message": "try:"
     },
     {
-      "time": "2027-01-01T07:01:15.595Z",
-      "message": "https://bnb.rpc.subquery.network/public ERR <urlopen error [Errno -2] Name or service not known>"
+      "time": "2027-01-01T07:02:35.789Z",
+      "message": "req=urllib.request.Request(url,data=json.dumps({\"jsonrpc\":\"2.0\",\"id\":1,\"method\":\"eth_getBalance\",\"params\":[addr,\"0x8556C01\"]}).encode(), headers={\"Content-Type\":\"application/json\"}) # block 140000001"
     },
     {
-      "time": "2027-01-01T07:01:27.107Z",
-      "message": "$ curl -s \"https://api.routescan.io/v2/network/mainnet/evm/56/etherscan/api?module=account&action=txlist&address=0xdb93a0eb1c994ac5679ada5cbfd76a32f424f5ae&startblock=0&endblock=99999999&page=1&offset=5&sort=asc\" | head -c 800"
+      "time": "2027-01-01T07:02:35.789Z",
+      "message": "r=json.loads(urllib.request.urlopen(req,timeout=15).read())"
     },
     {
-      "time": "2027-01-01T07:01:27.107Z",
-      "message": "{\"status\":\"0\",\"message\":\"chain not supported\",\"result\":null}"
+      "time": "2027-01-01T07:02:35.789Z",
+      "message": "print(url[:60], '->', str(r)[:160])"
     },
     {
-      "time": "2027-01-01T07:01:28.094Z",
-      "message": "$ curl -s \"https://api.covalenthq.com/v1/56/address/0xdb93a0eb1c994ac5679ada5cbfd76a32f424f5ae/transactions_v3/?page-size=5\" | head -c 400"
+      "time": "2027-01-01T07:02:35.789Z",
+      "message": "except Exception as e:"
     },
     {
-      "time": "2027-01-01T07:01:28.095Z",
-      "message": "<html>"
+      "time": "2027-01-01T07:02:35.790Z",
+      "message": "print(url[:60], 'ERR', str(e)[:100])"
     },
     {
-      "time": "2027-01-01T07:01:28.095Z",
-      "message": "<head><title>401 Authorization Required</title></head>"
+      "time": "2027-01-01T07:02:35.790Z",
+      "message": "PY"
     },
     {
-      "time": "2027-01-01T07:01:28.096Z",
-      "message": "<body>"
+      "time": "2027-01-01T07:02:35.790Z",
+      "message": "https://bsc.drpc.org ERR HTTP Error 403: Forbidden"
     },
     {
-      "time": "2027-01-01T07:01:28.096Z",
-      "message": "<center><h1>401 Authorization Required</h1></center>"
+      "time": "2027-01-01T07:02:35.790Z",
+      "message": "https://bsc-mainnet.public.blastapi.io ERR HTTP Error 403: Forbidden"
     },
     {
-      "time": "2027-01-01T07:01:28.097Z",
-      "message": "<hr><center>nginx</center>"
+      "time": "2027-01-01T07:02:35.790Z",
+      "message": "https://bsc-pokt.nodies.app ERR HTTP Error 403: Forbidden"
     },
     {
-      "time": "2027-01-01T07:01:28.098Z",
-      "message": "</body>"
+      "time": "2027-01-01T07:02:35.791Z",
+      "message": "https://bsc.rpc.blxrbdn.com -> {'jsonrpc': '2.0', 'id': 1, 'error': {'code': -32000, 'message': 'header not found'}}"
     },
     {
-      "time": "2027-01-01T07:01:28.098Z",
-      "message": "</html>"
+      "time": "2027-01-01T07:02:35.791Z",
+      "message": "https://services.tokenview.io/vipapi/nodeservice/bsc?apikey= ERR HTTP Error 429: Too Many Requests"
     }
   ],
   "pending_tasks": [
@@ -305,5 +305,5 @@
     "0xd6e0e62683a9a701dd5c06a22d569c7df3119ba1e12a579ce351fe1e4780286a",
     "0x76c092e199ea37e9e88e0865babd242441e8bbf594015abe3d8411928255ac8e"
   ],
-  "updatedAt": "2027-01-01T07:01:28.098Z"
+  "updatedAt": "2027-01-01T07:02:35.791Z"
 }
