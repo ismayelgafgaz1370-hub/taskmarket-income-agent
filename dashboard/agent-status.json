@@ -4,7 +4,7 @@
   "title": "Find a Singer Featherweight 221 I can buy for $150 or less, delivered",
   "reward_usd": 15,
   "phase": "working",
-  "current_action": "{\"title\":\"etsy.com\",\"text\":\"\",\"imgs\":[]}",
+  "current_action": "{\"title\":\"Singer 221 Featherweight Sewing Machine with Case and Accessories\",\"text\":\"LOGIN/REGISTER\\nHome/Auctions/Tuesday, November 24, 2026 - The Signature Auction/Singer 221 Featherweight Sewing Machine with Case and Accessories\\nPrev Lot\\nBack to Catalog\\nNext Lot\\nSinger 221 Featherweight Sewing Machine with Case and Accessories\\nLot Number:85\\nCompleted\\nStart Time:10/1/2026 9:00:00 PM\\nEnd Time:11/25/2026 1:38:03 AM\\nBid Count:69\\nHigh bidder:\\n5****4\\nStarting Bid:$5.00\\nBid Increment:$10.00\\nCurrent Bid:$307.40\\nBidding complete\\nDetails\\nBid History\\nAuction Info\\nTerms\\nItem Location\\nContacts\\nRemoval Times\\nPreview\\nPrint Page\\n\\nThis lot includes an iconic Singer 221 Featherweight sewing machine, serial number AG017748, finished in black with gold decals. The sewing machine comes housed in its original black carrying case, which has a service sticker dated October 1972. Also included are a foot pedal with attached electrical cord, a cardboard box containing spools of thread, and packages of sewing needles. Bobbin holder is in machine. \\n\\nQuick Links\\nAuctions\\nUser Links\\nLogin / Register\\nOther Information\\nPrivacy Policy\\nTerms & Conditions\\ngoogle-site-verification=gInW-zAvFe_xqMm15OJQtybplKrYzP_Z7pLH7UU1AZY\",\"imgs\":[\"https://as-assets.marknetalliance.com/affiliate-102/2026/9/7oqeheFMcuRr1l5KSlWhY1OQ.jpg\",\"https://as-assets.marknetalliance.com/affiliate-102/2026/10/medium/Z7fmNXrQy564BEtTIAMUimvn.jpeg\",\"https://as-assets.marknetalliance.com/affiliate-102/2026/10/medium/Lm6wlXFN5tg5Z9WPJS-Wz57w.jpeg\",\"https://as-assets.marknetalliance.com/affiliate-102/2026/10/medium/rTMjZlAFGjl_7PLJHPYd4nc4.jpeg\",\"https://as-assets.marknetalliance.com/affiliate-102/2026/10/small/Z7fmNXrQy564BEtTIAMUimvn.jpeg\",\"https://as-assets.marknetalliance.com/affiliate-102/2026/10/small/Lm6wlXFN5tg5Z9WPJS-Wz57w.jpeg\",\"https://as-assets.marknetalliance.com/affiliate-102/2026/10/small/c2M5iDNbva53l9tH7Pk3L2Ui.jpeg\",\"https://as-assets.marknetalliance.com/affiliate-102/2026/10/small/_ItkLVtHwpSBKUzTa30YEX7H.jpeg\",\"https://as-assets.marknetalliance.com/affiliate-102/2026/10/small/tVbyyiuozIMe-zsv3pV02WBv.jpeg\",\"https://as-assets.marknetalliance.com/affiliate-102/2026/10/small/rTMjZlAFGjl_7PLJHPYd4nc4.jpeg\"]}",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x2e8f1f0265b05201e6c46bd99d94497d706d80e51b884fd49cfe76a0eb64754d",
@@ -13,52 +13,52 @@
   "display_title": "Find a Singer Featherweight 221 I can buy for $150 or less, delivered",
   "activity_log": [
     {
-      "time": "2027-01-02T05:15:26.651Z",
-      "message": "(no output)"
+      "time": "2027-01-02T05:17:04.981Z",
+      "message": "<pre>Cannot POST /api/Search/ItemListing</pre>"
     },
     {
-      "time": "2027-01-02T05:15:27.726Z",
+      "time": "2027-01-02T05:17:04.982Z",
+      "message": "</body>"
+    },
+    {
+      "time": "2027-01-02T05:17:04.982Z",
+      "message": "</html>"
+    },
+    {
+      "time": "2027-01-02T05:17:18.826Z",
+      "message": "$ node /tmp/check_page.mjs \"https://www.ebay.com/sch/i.html?_nkw=singer+featherweight+221+case+for+parts&_sacat=0&LH_BIN=1&_udhi=120\" 2>&1 | tail -20"
+    },
+    {
+      "time": "2027-01-02T05:17:18.826Z",
+      "message": "{\"title\":\"Error Page | eBay\",\"text\":\"SORRY\\n\\nSomething went wrong on our end\\n\\n0.d85ec817.1798867035.bf14ac25\\n\\nPlease go back and try again.\\n\\nCopyright © 1995-2026 eBay Inc. All Rights Reserved.\",\"imgs\":[]}"
+    },
+    {
+      "time": "2027-01-02T05:17:27.741Z",
       "message": "⏳ OpenCode در حال اجراست؛ 0 دقیقه از آخرین خروجی گذشته…"
     },
     {
-      "time": "2027-01-02T05:15:47.436Z",
-      "message": "$ node /tmp/check_page.mjs \"https://shopgoodwill.com/categories/sewing-machines/200?st=singer+featherweight+221&sg=&c=&s=&lp=0&hp=999999&sbn=&spo=false&snpo=false&socs=false&sd=false&sca=false&caed=1%2F3%2F2027&cadb=7&scs=false&sis=false&col=1&p=1&ps=40&desc=false&ss=0&UseBuyerPrefs=true\" 2>&1 | tail -60"
+      "time": "2027-01-02T05:17:30.352Z",
+      "message": "$ node /tmp/check_page.mjs \"https://www.goodwillfinds.com/search?query=singer%20featherweight%20221\" 2>&1 | tail -40"
     },
     {
-      "time": "2027-01-02T05:15:47.436Z",
-      "message": "{\"title\":\"Online Marketplace for Goodwill Thrift Stores | Shopgoodwill.com\",\"text\":\"Skip to main content\\nAdvanced\\n Sign In\\nCATEGORIES \\nFEATURED\\nNEWLY LISTED\\nMY SHOPGOODWILL \\nSTORIES\\nOnline Marketplace for Goodwill Thrift Stores | Shopgoodwill.com\\nREGISTER NOW\\nFEATURED ITEMS\\nView All\\n1.5g Alwand Vahan 10K White Gold 0.9\\\" Miniature High Heel Sandal Charm/ Pendant\\n\\n$31.00\\n\\nBids: 6\\nTime remaining:\\n2d 21hQuick Bid\\nBrutalist Style 14K Yellow Gold Blue Sapphire Cocktail Ring - Size "
+      "time": "2027-01-02T05:17:30.353Z",
+      "message": "{\"error\":\"Error: page.goto: net::ERR_NAME_NOT_RESOLVED at https://www.goodwillfinds.com/search?query=singer%20featherweight%20221\\nCall log:\\n  - navigating to \\\"https://www.goodwillfinds.com/search?query=singer%20featherweight%20221\\\", waiting until \\\"domcontentloaded\\\"\\n\"}"
     },
     {
-      "time": "2027-01-02T05:16:06.269Z",
-      "message": "$ node /tmp/check_page.mjs \"https://www.etsy.com/listing/687593761/vintage-singer-221-featherweight-sewing\" 2>&1 | tail -40"
+      "time": "2027-01-02T05:17:46.497Z",
+      "message": "$ node /tmp/check_page.mjs \"https://www.rubylane.com/item/1518436-TVC8571A/1950-Singer-Featherweight-221-Sewing-Machine\" 2>&1 | tail -40"
     },
     {
-      "time": "2027-01-02T05:16:06.269Z",
-      "message": "{\"title\":\"etsy.com\",\"text\":\"\",\"imgs\":[]}"
+      "time": "2027-01-02T05:17:46.498Z",
+      "message": "{\"title\":\"Ruby Lane\",\"text\":\"Ruby Lane\\nOops! Something Went Wrong.\\nWe're sorry, but it looks like there's a hiccup in our system.\\n\\nOur team has been notified of the issue and is working diligently to resolve it as quickly as possible.\\n\\nIn the meantime, please refresh this page in a moment to try again.\\n\\nWe appreciate your patience and understanding.\\nCan't wait?\\n\\nMembers who are signed in can carry on now: sign in or create an account. Or try again in a moment.\\n\\nStill stuck? Contact "
     },
     {
-      "time": "2027-01-02T05:16:16.883Z",
-      "message": "◈ Parallel Web Search \"\"Singer Featherweight 221 sewing machine with case for sale $100 buy now shipped\" site:shop.thesewingmachinegallery.com OR site:sewingiscool.com OR site:offerup.com\""
+      "time": "2027-01-02T05:17:48.332Z",
+      "message": "$ node /tmp/check_page.mjs \"https://bids.beloitauction.com/auctions/48868/lot/8052612-singer-221-featherweight-sewing-machine-with-case-and-accessories\" 2>&1 | tail -40"
     },
     {
-      "time": "2027-01-02T05:16:27.737Z",
-      "message": "⏳ OpenCode در حال اجراست؛ 0 دقیقه از آخرین خروجی گذشته…"
-    },
-    {
-      "time": "2027-01-02T05:16:30.243Z",
-      "message": "$ curl -s -X POST https://featherweight-validator.fly.dev/validate -H 'Content-Type: application/json' -d '{\"listing_url\":\"https://example.com/test\",\"claimed_model\":\"Singer Featherweight 221\",\"delivered_total\":\"100.00\",\"wallet\":\"0x0000000000000000000000000000000000000000\",\"evidence\":{\"bobbin_access\":\"https://example.com/a.jpg\",\"bed_extension\":\"https://example.com/b.jpg\"}}' | head -c 1000"
-    },
-    {
-      "time": "2027-01-02T05:16:30.243Z",
-      "message": "{\"query_id\": 10, \"status\": \"PENDING\", \"poll\": \"/result/10?token=lIiqCDDPnCnOHqpV2azsTzNG\", \"note\": \"Cheap gates passed. Identity review is queued. This listing is held for you. Keep the poll link private. It is the only way to read the result.\", \"next_step\": \"GET the poll link every 10 seconds until status is no longer PENDING. Keep the link private.\"}"
-    },
-    {
-      "time": "2027-01-02T05:16:45.117Z",
-      "message": "$ node /tmp/check_page.mjs \"https://www.etsy.com/listing/4483161436/vintage-singer-featherweight-221-sewing\" 2>&1 | tail -20"
-    },
-    {
-      "time": "2027-01-02T05:16:45.117Z",
-      "message": "{\"title\":\"etsy.com\",\"text\":\"\",\"imgs\":[]}"
+      "time": "2027-01-02T05:17:48.332Z",
+      "message": "{\"title\":\"Singer 221 Featherweight Sewing Machine with Case and Accessories\",\"text\":\"LOGIN/REGISTER\\nHome/Auctions/Tuesday, November 24, 2026 - The Signature Auction/Singer 221 Featherweight Sewing Machine with Case and Accessories\\nPrev Lot\\nBack to Catalog\\nNext Lot\\nSinger 221 Featherweight Sewing Machine with Case and Accessories\\nLot Number:85\\nCompleted\\nStart Time:10/1/2026 9:00:00 PM\\nEnd Time:11/25/2026 1:38:03 AM\\nBid Count:69\\nHigh bidder:\\n5****4\\nStarting Bid:$5.00\\nBid Increment:$1"
     }
   ],
   "pending_tasks": [
@@ -385,5 +385,5 @@
     "0x55bfd9ca064d396916b2e9b1f00d2bf6153705e44569fbf67f5490db19485351",
     "0x5f94d251d99a1e3d9b95462dd03dc30ad88a43f5da052493b83376a63dad9655"
   ],
-  "updatedAt": "2027-01-02T05:16:45.117Z"
+  "updatedAt": "2027-01-02T05:17:48.332Z"
 }
