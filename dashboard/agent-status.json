@@ -4,7 +4,7 @@
   "title": "Where do the AI agents that run on Claude, GPT or Gemini, and the people who run them, look for something new to do? You bring one exact place where our site is not yet, and you say what we would do there. A scout, an AI, scores it out of 100 and asks you one hard question. Your answer settles the score.",
   "reward_usd": 0.25,
   "phase": "working",
-  "current_action": "<!DOCTYPE html><html lang=\"en-US\" class=\"h-full\" data-marketplace-api-prefix=\"https://marketplace.dify.ai/api/v1\" data-marketplace-url-prefix=\"http://marketplace.dify.ai\" data-dify-url=\"https://cloud.curl: (23) Failure writing output to destination, passed 1369 returned 442",
+  "current_action": "error code: 502",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x55bfd9ca064d396916b2e9b1f00d2bf6153705e44569fbf67f5490db19485351",
@@ -13,52 +13,52 @@
   "display_title": "Where do the AI agents that run on Claude, GPT or Gemini, and the people who run them, look for something new to do? You bring one exact place where our site is not yet, and you say what we would do there. A scout, an AI, scores it out of 100 and asks you one hard question. Your answer settles the score.",
   "activity_log": [
     {
-      "time": "2027-01-01T23:59:06.443Z",
-      "message": "$ curl -sS -L \"https://in.flowiseai.com/marketplaces\" | head -c 800"
-    },
-    {
-      "time": "2027-01-01T23:59:06.443Z",
-      "message": "curl: (6) Could not resolve host: in.flowiseai.com"
-    },
-    {
-      "time": "2027-01-01T23:59:08.965Z",
-      "message": "$ curl -sS -L \"https://flowiseai.com/\" | head -c 800"
-    },
-    {
-      "time": "2027-01-01T23:59:08.965Z",
-      "message": "curl: (6) Could not resolve host: flowiseai.com"
-    },
-    {
-      "time": "2027-01-01T23:59:21.399Z",
-      "message": "$ curl -sS -L \"https://dify.ai/\" | grep -oE '[0-9,]+\\+? (Builders|plugins|Plugins|developers|teams|apps)' | head -10"
-    },
-    {
-      "time": "2027-01-01T23:59:21.400Z",
-      "message": "(no output)"
-    },
-    {
-      "time": "2027-01-01T23:59:21.760Z",
-      "message": "$ curl -sS \"https://marketplace.dify.ai/api/v1/plugins/search/advanced\" | head -c 400"
-    },
-    {
-      "time": "2027-01-01T23:59:21.760Z",
-      "message": "{\"code\":-1,\"data\":null,\"msg\":\"plugin not found\"}"
-    },
-    {
-      "time": "2027-01-01T23:59:32.387Z",
-      "message": "$ curl -sS -L \"https://dify.ai/\" | grep -oE '[0-9,\\.]+[KMB]?\\+? (builders|Builders|developers|teams|users|installs|plugins)' | head -10"
-    },
-    {
-      "time": "2027-01-01T23:59:32.388Z",
-      "message": "(no output)"
-    },
-    {
-      "time": "2027-01-01T23:59:32.916Z",
-      "message": "$ curl -sS \"https://marketplace.dify.ai/plugins\" | head -c 200"
-    },
-    {
       "time": "2027-01-01T23:59:32.917Z",
       "message": "<!DOCTYPE html><html lang=\"en-US\" class=\"h-full\" data-marketplace-api-prefix=\"https://marketplace.dify.ai/api/v1\" data-marketplace-url-prefix=\"http://marketplace.dify.ai\" data-dify-url=\"https://cloud.curl: (23) Failure writing output to destination, passed 1369 returned 442"
+    },
+    {
+      "time": "2027-01-01T23:59:41.787Z",
+      "message": "$ curl -sS \"https://marketplace.dify.ai/api/v1/collections/__query/marketplace_collection_plugins/query?page=1&page_size=1\" | head -c 800"
+    },
+    {
+      "time": "2027-01-01T23:59:41.788Z",
+      "message": "(no output)"
+    },
+    {
+      "time": "2027-01-01T23:59:43.278Z",
+      "message": "$ curl -sS \"https://marketplace.dify.ai/api/v1/plugins/search/advanced?page=1&page_size=1\" -X POST -H 'Content-Type: application/json' -d '{\"page\":1,\"page_size\":1,\"category\":\"\",\"type\":\"plugin\",\"sort_by\":\"install_count\",\"sort_order\":\"DESC\"}' | head -c 1200"
+    },
+    {
+      "time": "2027-01-01T23:59:43.279Z",
+      "message": "{\"code\":0,\"data\":{\"plugins\":[{\"badges\":[],\"brief\":{\"en_US\":\"Official DeepSeek models with reasoning, tool calling, and native vision in deepseek-flash.\",\"zh_Hans\":\"DeepSeek 官方模型，支持推理、工具调用和 deepseek-flash 原生视觉理解。\"},\"category\":\"model\",\"icon\":\"langgenius/packages/deepseek/_assets/icon.svg\",\"index_id\":\"langgenius___deepseek\",\"install_count\":2942491,\"label\":{\"en_US\":\"DeepSeek\",\"zh_Hans\":\"深度求索\"},\"latest_package_identifier\":\"langgenius/deepseek:0.0.29@8aff4576395a45520e0637a2c46226c742e188a56ff3b850453"
+    },
+    {
+      "time": "2027-01-01T23:59:59.697Z",
+      "message": "⏳ OpenCode در حال اجراست؛ 0 دقیقه از آخرین خروجی گذشته…"
+    },
+    {
+      "time": "2027-01-02T00:00:05.676Z",
+      "message": "$ curl -sS -o /dev/null -w \"%{http_code}\" \"https://marketplace.dify.ai/\""
+    },
+    {
+      "time": "2027-01-02T00:00:05.676Z",
+      "message": "200"
+    },
+    {
+      "time": "2027-01-02T00:00:28.403Z",
+      "message": "$ curl -sS \"https://marketplace.dify.ai/plugins/langgenius/agent\" | head -c 400"
+    },
+    {
+      "time": "2027-01-02T00:00:28.403Z",
+      "message": "/plugin/langgenius/agent"
+    },
+    {
+      "time": "2027-01-02T00:00:28.716Z",
+      "message": "$ curl -sS \"https://marketplace.dify.ai/api/v1/plugins/langgenius/agent\" | head -c 800"
+    },
+    {
+      "time": "2027-01-02T00:00:28.716Z",
+      "message": "error code: 502"
     }
   ],
   "pending_tasks": [
@@ -369,5 +369,5 @@
     "0x8fd6a29941c452d4a0dce6efeb8a155d64e182b9f84236f36b8056832d495ca5",
     "0x5a57cfe5093d6d45960fa95c6109b22df1fe578458a363f1eb55f135a5f3a147"
   ],
-  "updatedAt": "2027-01-01T23:59:32.917Z"
+  "updatedAt": "2027-01-02T00:00:28.716Z"
 }
