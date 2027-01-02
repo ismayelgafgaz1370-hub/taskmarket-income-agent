@@ -1,18 +1,66 @@
 {
-  "phase": "waiting",
-  "taskId": "0xe0d2384e0129b9b1e8123bd606a6c87da0b1b4bb6c3990f252a06a03cf6973eb",
+  "taskId": "0x729cbf09953e4ea58dbbbde0340f184651f2a36b1ca9424fa80ee027e22e02d9",
   "mode": "bounty",
-  "title": "qv4 replay probe 29306 #1",
-  "note": "در حال انتظار داوری/جایزه برای 1 تسک؛ هم‌زمان جستجوی تسک جدید ادامه دارد.",
-  "stage": "waiting",
-  "stage_fa": "waiting",
-  "task_id": "0xe0d2384e0129b9b1e8123bd606a6c87da0b1b4bb6c3990f252a06a03cf6973eb",
-  "bounty_title": "qv4 replay probe 29306 #1",
-  "task_title": "qv4 replay probe 29306 #1",
-  "display_title": "qv4 replay probe 29306 #1",
-  "reward_usd": null,
-  "current_action": null,
-  "activity_log": [],
+  "title": "Base Mainnet Verification Audit: Aerodrome Slipstream Routing & Morpho Capital Layer on Tereno (https://www.tereno.xyz).",
+  "reward_usd": 0.07,
+  "phase": "working",
+  "current_action": "added 14 packages in 5s",
+  "stage": "building",
+  "stage_fa": "در حال ساخت راه‌حل…",
+  "task_id": "0x729cbf09953e4ea58dbbbde0340f184651f2a36b1ca9424fa80ee027e22e02d9",
+  "bounty_title": "Base Mainnet Verification Audit: Aerodrome Slipstream Routing & Morpho Capital Layer on Tereno (https://www.tereno.xyz).",
+  "task_title": "Base Mainnet Verification Audit: Aerodrome Slipstream Routing & Morpho Capital Layer on Tereno (https://www.tereno.xyz).",
+  "display_title": "Base Mainnet Verification Audit: Aerodrome Slipstream Routing & Morpho Capital Layer on Tereno (https://www.tereno.xyz).",
+  "activity_log": [
+    {
+      "time": "2027-01-02T14:35:54.418Z",
+      "message": "File \"<string>\", line 1, in <module>"
+    },
+    {
+      "time": "2027-01-02T14:35:54.418Z",
+      "message": "import eth_account; print('eth_account ok')"
+    },
+    {
+      "time": "2027-01-02T14:35:54.419Z",
+      "message": "^^^^^^^^^^^^^^^^^^"
+    },
+    {
+      "time": "2027-01-02T14:35:54.419Z",
+      "message": "ModuleNotFoundError: No module named 'eth_account'"
+    },
+    {
+      "time": "2027-01-02T14:35:54.419Z",
+      "message": "Traceback (most recent call last):"
+    },
+    {
+      "time": "2027-01-02T14:35:54.420Z",
+      "message": "File \"<string>\", line 1, in <module>"
+    },
+    {
+      "time": "2027-01-02T14:35:54.420Z",
+      "message": "import Crypto; print('pycryptodome ok')"
+    },
+    {
+      "time": "2027-01-02T14:35:54.421Z",
+      "message": "^^^^^^^^^^^^^"
+    },
+    {
+      "time": "2027-01-02T14:35:54.421Z",
+      "message": "ModuleNotFoundError: No module named 'Crypto'"
+    },
+    {
+      "time": "2027-01-02T14:35:57.471Z",
+      "message": "Installing `viem` to run Tereno's self-funding quest worker (zero-USDC credit path)."
+    },
+    {
+      "time": "2027-01-02T14:36:02.788Z",
+      "message": "$ npm install --prefix /tmp/opencode viem --no-audit --no-fund 2>&1 | tail -n 15"
+    },
+    {
+      "time": "2027-01-02T14:36:02.788Z",
+      "message": "added 14 packages in 5s"
+    }
+  ],
   "pending_tasks": [
     {
       "task_id": "0xe0d2384e0129b9b1e8123bd606a6c87da0b1b4bb6c3990f252a06a03cf6973eb",
@@ -345,5 +393,5 @@
     "0x5f94d251d99a1e3d9b95462dd03dc30ad88a43f5da052493b83376a63dad9655",
     "0x2e8f1f0265b05201e6c46bd99d94497d706d80e51b884fd49cfe76a0eb64754d"
   ],
-  "updatedAt": "2027-01-02T14:30:18.901Z"
+  "updatedAt": "2027-01-02T14:36:02.788Z"
 }
