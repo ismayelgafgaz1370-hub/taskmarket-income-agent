@@ -4,7 +4,7 @@
   "title": "Find a Singer Featherweight 221 I can buy for $150 or less, delivered",
   "reward_usd": 15,
   "phase": "working",
-  "current_action": "(no output)",
+  "current_action": "اسکلت خالی پروژه برای شروع دوباره.",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x2e8f1f0265b05201e6c46bd99d94497d706d80e51b884fd49cfe76a0eb64754d",
@@ -13,52 +13,52 @@
   "display_title": "Find a Singer Featherweight 221 I can buy for $150 or less, delivered",
   "activity_log": [
     {
-      "time": "2027-01-02T05:22:57.453Z",
-      "message": "| OfferUp | Multiple 221 listings (Samish Island $900, etc.) | $365-$985 | Disqualified: over budget / local pickup |"
-    },
-    {
-      "time": "2027-01-02T05:22:57.453Z",
+      "time": "2027-01-02T05:23:49.892Z",
       "message": "## Validator probe"
     },
     {
-      "time": "2027-01-02T05:22:57.454Z",
+      "time": "2027-01-02T05:23:49.892Z",
       "message": "- POST https://featherweight-validator.fly.dev/validate responded (PENDING, poll token issued) confirming endpoint reachable."
     },
     {
-      "time": "2027-01-02T05:22:57.454Z",
+      "time": "2027-01-02T05:23:49.893Z",
       "message": "- No real listing was submitted for validation because no qualifying candidate met all task constraints (notably delivered total <= $150 fixed-price shipped with case + required gallery evidence photos)."
     },
     {
-      "time": "2027-01-02T05:22:57.454Z",
+      "time": "2027-01-02T05:23:49.893Z",
       "message": "## Blockers / why unreliable to complete"
     },
     {
-      "time": "2027-01-02T05:22:57.455Z",
+      "time": "2027-01-02T05:23:49.893Z",
       "message": "1. Market reality: Singer Featherweight 221 machines with case routinely list far above $150 delivered; sub-$150 fixed-price shipped examples were not found on checked sources."
     },
     {
-      "time": "2027-01-02T05:22:57.455Z",
+      "time": "2027-01-02T05:23:49.894Z",
       "message": "2. Environment limits: eBay pages return anti-bot error pages in Playwright/curl here; Mercari blocks automated access; some marketplaces (Etsy/Bonanza/FB item pages) are blocked/unreliable for programmatic verification. This prevents full delivered-total (tax to 30005) and gallery-photo-URL confirmation."
     },
     {
-      "time": "2027-01-02T05:22:57.455Z",
+      "time": "2027-01-02T05:23:49.894Z",
       "message": "3. No wallet/submission handle was provided in the workspace for the validator \"wallet\" field or Taskmarket submission step; task requires \"Submit here...\" which is outside this repo workspace."
     },
     {
-      "time": "2027-01-02T05:22:57.456Z",
+      "time": "2027-01-02T05:23:49.894Z",
       "message": "## Conclusion"
     },
     {
-      "time": "2027-01-02T05:22:57.456Z",
+      "time": "2027-01-02T05:23:49.894Z",
       "message": "Task cannot be completed reliably without fabricating a listing/code. No artifact fabricated."
     },
     {
-      "time": "2027-01-02T05:22:57.457Z",
-      "message": "MD"
+      "time": "2027-01-02T05:23:49.895Z",
+      "message": "$ cat README.md"
     },
     {
-      "time": "2027-01-02T05:22:57.457Z",
-      "message": "(no output)"
+      "time": "2027-01-02T05:23:49.895Z",
+      "message": "# مایمانی ۲"
+    },
+    {
+      "time": "2027-01-02T05:23:49.895Z",
+      "message": "اسکلت خالی پروژه برای شروع دوباره."
     }
   ],
   "pending_tasks": [
@@ -385,5 +385,5 @@
     "0x55bfd9ca064d396916b2e9b1f00d2bf6153705e44569fbf67f5490db19485351",
     "0x5f94d251d99a1e3d9b95462dd03dc30ad88a43f5da052493b83376a63dad9655"
   ],
-  "updatedAt": "2027-01-02T05:22:57.457Z"
+  "updatedAt": "2027-01-02T05:23:49.895Z"
 }
