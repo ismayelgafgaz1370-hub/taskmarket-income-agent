@@ -1,18 +1,66 @@
 {
-  "phase": "waiting",
-  "taskId": "0xe0d2384e0129b9b1e8123bd606a6c87da0b1b4bb6c3990f252a06a03cf6973eb",
+  "taskId": "0x2e8f1f0265b05201e6c46bd99d94497d706d80e51b884fd49cfe76a0eb64754d",
   "mode": "bounty",
-  "title": "qv4 replay probe 29306 #1",
-  "note": "در حال انتظار داوری/جایزه برای 1 تسک؛ هم‌زمان جستجوی تسک جدید ادامه دارد.",
-  "stage": "waiting",
-  "stage_fa": "waiting",
-  "task_id": "0xe0d2384e0129b9b1e8123bd606a6c87da0b1b4bb6c3990f252a06a03cf6973eb",
-  "bounty_title": "qv4 replay probe 29306 #1",
-  "task_title": "qv4 replay probe 29306 #1",
-  "display_title": "qv4 replay probe 29306 #1",
-  "reward_usd": null,
-  "current_action": null,
-  "activity_log": [],
+  "title": "Find a Singer Featherweight 221 I can buy for $150 or less, delivered",
+  "reward_usd": 15,
+  "phase": "working",
+  "current_action": "drwxr-xr-x 2 runner runner  4096 Jan  2 02:14 src",
+  "stage": "building",
+  "stage_fa": "در حال ساخت راه‌حل…",
+  "task_id": "0x2e8f1f0265b05201e6c46bd99d94497d706d80e51b884fd49cfe76a0eb64754d",
+  "bounty_title": "Find a Singer Featherweight 221 I can buy for $150 or less, delivered",
+  "task_title": "Find a Singer Featherweight 221 I can buy for $150 or less, delivered",
+  "display_title": "Find a Singer Featherweight 221 I can buy for $150 or less, delivered",
+  "activity_log": [
+    {
+      "time": "2027-01-02T05:07:32.413Z",
+      "message": "-rw-r--r-- 1 runner runner    64 Jan  2 02:14 .gitignore"
+    },
+    {
+      "time": "2027-01-02T05:07:32.413Z",
+      "message": "-rw-r--r-- 1 runner runner    84 Jan  2 02:14 README.md"
+    },
+    {
+      "time": "2027-01-02T05:07:32.413Z",
+      "message": "drwxr-xr-x 3 runner runner  4096 Jan  2 02:14 android"
+    },
+    {
+      "time": "2027-01-02T05:07:32.414Z",
+      "message": "drwxr-xr-x 3 runner runner  4096 Jan  2 02:14 app"
+    },
+    {
+      "time": "2027-01-02T05:07:32.414Z",
+      "message": "-rw-r--r-- 1 runner runner    73 Jan  2 02:14 build.gradle"
+    },
+    {
+      "time": "2027-01-02T05:07:32.415Z",
+      "message": "drwxr-xr-x 2 runner runner  4096 Jan  2 02:14 dashboard"
+    },
+    {
+      "time": "2027-01-02T05:07:32.415Z",
+      "message": "-rw-r--r-- 1 runner runner    76 Jan  2 02:14 gradle.properties"
+    },
+    {
+      "time": "2027-01-02T05:07:32.415Z",
+      "message": "-rw-r--r-- 1 runner runner 22612 Jan  2 02:14 index.html"
+    },
+    {
+      "time": "2027-01-02T05:07:32.416Z",
+      "message": "-rw-r--r-- 1 runner runner   149 Jan  2 02:14 package.json"
+    },
+    {
+      "time": "2027-01-02T05:07:32.416Z",
+      "message": "drwxr-xr-x 2 runner runner  4096 Jan  2 02:14 scripts"
+    },
+    {
+      "time": "2027-01-02T05:07:32.416Z",
+      "message": "-rw-r--r-- 1 runner runner   267 Jan  2 02:14 settings.gradle"
+    },
+    {
+      "time": "2027-01-02T05:07:32.417Z",
+      "message": "drwxr-xr-x 2 runner runner  4096 Jan  2 02:14 src"
+    }
+  ],
   "pending_tasks": [
     {
       "task_id": "0xe0d2384e0129b9b1e8123bd606a6c87da0b1b4bb6c3990f252a06a03cf6973eb",
@@ -337,5 +385,5 @@
     "0x55bfd9ca064d396916b2e9b1f00d2bf6153705e44569fbf67f5490db19485351",
     "0x5f94d251d99a1e3d9b95462dd03dc30ad88a43f5da052493b83376a63dad9655"
   ],
-  "updatedAt": "2027-01-02T05:02:22.728Z"
+  "updatedAt": "2027-01-02T05:07:32.417Z"
 }
