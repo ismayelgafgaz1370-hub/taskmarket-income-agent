@@ -4,7 +4,7 @@
   "title": "Find a Singer Featherweight 221 I can buy for $150 or less, delivered",
   "reward_usd": 15,
   "phase": "working",
-  "current_action": "ok",
+  "current_action": "⏳ OpenCode در حال اجراست؛ 0 دقیقه از آخرین خروجی گذشته…",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x2e8f1f0265b05201e6c46bd99d94497d706d80e51b884fd49cfe76a0eb64754d",
@@ -13,52 +13,52 @@
   "display_title": "Find a Singer Featherweight 221 I can buy for $150 or less, delivered",
   "activity_log": [
     {
-      "time": "2027-01-02T05:09:20.857Z",
-      "message": "(no output)"
+      "time": "2027-01-02T05:10:14.904Z",
+      "message": "at Object.getPackageJSONURL (node:internal/modules/package_json_reader:314:9)"
     },
     {
-      "time": "2027-01-02T05:09:27.658Z",
+      "time": "2027-01-02T05:10:14.905Z",
+      "message": "at packageResolve (node:internal/modules/esm/resolve:767:81)"
+    },
+    {
+      "time": "2027-01-02T05:10:14.905Z",
+      "message": "at moduleResolve (node:internal/modules/esm/resolve:853:18)"
+    },
+    {
+      "time": "2027-01-02T05:10:14.905Z",
+      "message": "at defaultResolve (node:internal/modules/esm/resolve:983:11)"
+    },
+    {
+      "time": "2027-01-02T05:10:14.908Z",
+      "message": "at #cachedDefaultResolve (node:internal/modules/esm/loader:731:20)"
+    },
+    {
+      "time": "2027-01-02T05:10:14.909Z",
+      "message": "at ModuleLoader.resolve (node:internal/modules/esm/loader:708:38)"
+    },
+    {
+      "time": "2027-01-02T05:10:14.909Z",
+      "message": "at ModuleLoader.getModuleJobForImport (node:internal/modules/esm/loader:310:38)"
+    },
+    {
+      "time": "2027-01-02T05:10:14.909Z",
+      "message": "at ModuleJob._link (node:internal/modules/esm/module_job:182:49) {"
+    },
+    {
+      "time": "2027-01-02T05:10:14.910Z",
+      "message": "code: 'ERR_MODULE_NOT_FOUND'"
+    },
+    {
+      "time": "2027-01-02T05:10:14.910Z",
+      "message": "}"
+    },
+    {
+      "time": "2027-01-02T05:10:14.910Z",
+      "message": "Node.js v22.21.0"
+    },
+    {
+      "time": "2027-01-02T05:10:27.672Z",
       "message": "⏳ OpenCode در حال اجراست؛ 0 دقیقه از آخرین خروجی گذشته…"
-    },
-    {
-      "time": "2027-01-02T05:09:28.476Z",
-      "message": "$ curl -s -L \"https://www.ebay.com/itm/157579644444\" -H \"User-Agent: Mozilla/5.0 (iPhone; CPU iPhone OS 16_0 like Mac OS X)\" | grep -oE '\"binPriceOnly\":true|\"convertedFromValue\":[0-9.]+\"|\"price\":\\{\"value\":\"[0-9.]+\"|\"shippingCost\":\\{\"value\":\"[0-9.]+\"' | head -10"
-    },
-    {
-      "time": "2027-01-02T05:09:28.476Z",
-      "message": "(no output)"
-    },
-    {
-      "time": "2027-01-02T05:09:37.765Z",
-      "message": "$ which playwright npx playwright python3 -m playwright 2>&1 | tail -10"
-    },
-    {
-      "time": "2027-01-02T05:09:37.766Z",
-      "message": "/opt/hostedtoolcache/node/22.21.0/x64/bin/playwright"
-    },
-    {
-      "time": "2027-01-02T05:09:37.766Z",
-      "message": "/opt/hostedtoolcache/node/22.21.0/x64/bin/npx"
-    },
-    {
-      "time": "2027-01-02T05:09:37.767Z",
-      "message": "/opt/hostedtoolcache/node/22.21.0/x64/bin/playwright"
-    },
-    {
-      "time": "2027-01-02T05:09:37.767Z",
-      "message": "/usr/bin/python3"
-    },
-    {
-      "time": "2027-01-02T05:09:37.768Z",
-      "message": "/opt/hostedtoolcache/node/22.21.0/x64/bin/playwright"
-    },
-    {
-      "time": "2027-01-02T05:09:37.873Z",
-      "message": "$ python3 -c \"import requests,sys; print('ok')\" 2>&1 | tail -2"
-    },
-    {
-      "time": "2027-01-02T05:09:37.873Z",
-      "message": "ok"
     }
   ],
   "pending_tasks": [
@@ -385,5 +385,5 @@
     "0x55bfd9ca064d396916b2e9b1f00d2bf6153705e44569fbf67f5490db19485351",
     "0x5f94d251d99a1e3d9b95462dd03dc30ad88a43f5da052493b83376a63dad9655"
   ],
-  "updatedAt": "2027-01-02T05:09:37.873Z"
+  "updatedAt": "2027-01-02T05:10:27.672Z"
 }
