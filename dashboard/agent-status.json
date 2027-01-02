@@ -4,7 +4,7 @@
   "title": "Find a Singer Featherweight 221 I can buy for $150 or less, delivered",
   "reward_usd": 15,
   "phase": "working",
-  "current_action": "[]",
+  "current_action": "(no output)",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
   "task_id": "0x2e8f1f0265b05201e6c46bd99d94497d706d80e51b884fd49cfe76a0eb64754d",
@@ -13,52 +13,52 @@
   "display_title": "Find a Singer Featherweight 221 I can buy for $150 or less, delivered",
   "activity_log": [
     {
-      "time": "2027-01-02T05:12:40.394Z",
-      "message": "const href = a.href.split('?')[0];"
-    },
-    {
-      "time": "2027-01-02T05:12:40.394Z",
-      "message": "if (seen.has(href)) return null;"
-    },
-    {
-      "time": "2027-01-02T05:12:40.395Z",
-      "message": "seen.add(href);"
-    },
-    {
-      "time": "2027-01-02T05:12:40.395Z",
-      "message": "const text = a.innerText?.trim().replace(/\\s+/g,' ');"
-    },
-    {
-      "time": "2027-01-02T05:12:40.395Z",
-      "message": "return {href, text: text?.slice(0,200)};"
-    },
-    {
-      "time": "2027-01-02T05:12:40.397Z",
-      "message": "}).filter(Boolean).slice(0,30);"
-    },
-    {
-      "time": "2027-01-02T05:12:40.397Z",
+      "time": "2027-01-02T05:13:22.260Z",
       "message": "});"
     },
     {
-      "time": "2027-01-02T05:12:40.397Z",
-      "message": "console.log(JSON.stringify(items, null, 2));"
+      "time": "2027-01-02T05:13:22.260Z",
+      "message": "console.log(JSON.stringify(data));"
     },
     {
-      "time": "2027-01-02T05:12:40.398Z",
+      "time": "2027-01-02T05:13:22.260Z",
       "message": "await browser.close();"
     },
     {
-      "time": "2027-01-02T05:12:40.398Z",
+      "time": "2027-01-02T05:13:22.261Z",
       "message": "SCRIPT"
     },
     {
-      "time": "2027-01-02T05:12:40.398Z",
-      "message": "node /tmp/search_mercari.mjs 2>&1 | tail -120"
+      "time": "2027-01-02T05:13:22.261Z",
+      "message": "node /tmp/check_merc.mjs 2>&1 | tail -60"
     },
     {
-      "time": "2027-01-02T05:12:40.399Z",
-      "message": "[]"
+      "time": "2027-01-02T05:13:22.262Z",
+      "message": "{\"title\":\"www.mercari.com\",\"body\":\"www.mercari.com\\nPerforming security verification\\n\\nThis website uses a security service to protect against malicious bots. This page is displayed while the website verifies you are not a bot.\\n\\nRay ID: a73746107a7a7ff4\\nPerformance and Security by Cloudflare\\nPrivacy\"}"
+    },
+    {
+      "time": "2027-01-02T05:13:27.715Z",
+      "message": "⏳ OpenCode در حال اجراست؛ 0 دقیقه از آخرین خروجی گذشته…"
+    },
+    {
+      "time": "2027-01-02T05:13:30.827Z",
+      "message": "$ curl -s \"https://www.bonanza.com/listings/Singer-Featherweight-221-Sewing-Machine-with-Case/1850000000\" -H \"User-Agent: Mozilla/5.0\" | grep -oE '\"price\":[^,]+|\"title\":\"[^\"]{0,120}\"' | head -10"
+    },
+    {
+      "time": "2027-01-02T05:13:30.828Z",
+      "message": "(no output)"
+    },
+    {
+      "time": "2027-01-02T05:13:31.829Z",
+      "message": "◈ Parallel Web Search \"\"Singer Featherweight 221 with case\" buy now fixed price under $120 site:bonanza.com OR site:rubylane.com OR site:etsy.com/listing\""
+    },
+    {
+      "time": "2027-01-02T05:13:43.961Z",
+      "message": "$ curl -s \"https://www.bonanza.com/items/search?q%5Bfilter_category_id%5D=&q%5Bsearch_term%5D=singer+featherweight+221+case\" -H \"User-Agent: Mozilla/5.0\" | grep -oE 'https://www\\.bonanza\\.com/listings/[^\"]+' | head -10"
+    },
+    {
+      "time": "2027-01-02T05:13:43.962Z",
+      "message": "(no output)"
     }
   ],
   "pending_tasks": [
@@ -385,5 +385,5 @@
     "0x55bfd9ca064d396916b2e9b1f00d2bf6153705e44569fbf67f5490db19485351",
     "0x5f94d251d99a1e3d9b95462dd03dc30ad88a43f5da052493b83376a63dad9655"
   ],
-  "updatedAt": "2027-01-02T05:12:40.399Z"
+  "updatedAt": "2027-01-02T05:13:43.962Z"
 }
