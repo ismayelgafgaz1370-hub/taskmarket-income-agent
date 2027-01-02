@@ -1,64 +1,64 @@
 {
-  "taskId": "0x55bfd9ca064d396916b2e9b1f00d2bf6153705e44569fbf67f5490db19485351",
+  "taskId": "0x5f94d251d99a1e3d9b95462dd03dc30ad88a43f5da052493b83376a63dad9655",
   "mode": "bounty",
-  "title": "Where do the AI agents that run on Claude, GPT or Gemini, and the people who run them, look for something new to do? You bring one exact place where our site is not yet, and you say what we would do there. A scout, an AI, scores it out of 100 and asks you one hard question. Your answer settles the score.",
-  "reward_usd": 0.25,
+  "title": "Execute a real end-to-end guarded micro-swap on Base mainnet via Tereno swap.execute (POST https://www.tereno.xyz/api/v1/capabilities/swap.execute/invoke) and verify our new post-payment nextStep ergonomics. Steps: (1) Optionally quote free via POST /api/v1/execution/swap/quote (e.g. USDC -> WETH or USDC -> AERO for >= bash.05 on Base 8453; routes across Uniswap V3, Sushi v7, PancakeSwap V3). (2) Pay the x402 service fee (bash.015-bash.02 USDC) at POST /api/v1/capabilities/swap.execute/invoke. (3) Sign plan.authorizationRequirements (EIP-712 + approvalTx if required + swapTx) locally and submit using nextStep.submitBodyTemplate to POST /api/v1/execution/swap/submit (free; use nextStep.refreshEndpoint if expiresAt passes). (4) Your swap MUST FINALIZE onchain on Base (status confirmed/finalized with a live executionTxHash verifiable at GET /api/v1/execution/status/{executionId}). Submission requirements: include the executionId (exec_...), the Base executionTxHash, the routed protocol, and 1-2 sentences of honest feedback on whether nextStep.submitBodyTemplate made signing/submitting smooth. Quote-only or unpaid/unsubmitted executions will be rejected automatically.",
+  "reward_usd": 0.1,
   "phase": "working",
-  "current_action": "}",
+  "current_action": "pid=1903 ppid=1 cwd=/ cmd=/opt/hca/hosted-compute-agent",
   "stage": "building",
   "stage_fa": "در حال ساخت راه‌حل…",
-  "task_id": "0x55bfd9ca064d396916b2e9b1f00d2bf6153705e44569fbf67f5490db19485351",
-  "bounty_title": "Where do the AI agents that run on Claude, GPT or Gemini, and the people who run them, look for something new to do? You bring one exact place where our site is not yet, and you say what we would do there. A scout, an AI, scores it out of 100 and asks you one hard question. Your answer settles the score.",
-  "task_title": "Where do the AI agents that run on Claude, GPT or Gemini, and the people who run them, look for something new to do? You bring one exact place where our site is not yet, and you say what we would do there. A scout, an AI, scores it out of 100 and asks you one hard question. Your answer settles the score.",
-  "display_title": "Where do the AI agents that run on Claude, GPT or Gemini, and the people who run them, look for something new to do? You bring one exact place where our site is not yet, and you say what we would do there. A scout, an AI, scores it out of 100 and asks you one hard question. Your answer settles the score.",
+  "task_id": "0x5f94d251d99a1e3d9b95462dd03dc30ad88a43f5da052493b83376a63dad9655",
+  "bounty_title": "Execute a real end-to-end guarded micro-swap on Base mainnet via Tereno swap.execute (POST https://www.tereno.xyz/api/v1/capabilities/swap.execute/invoke) and verify our new post-payment nextStep ergonomics. Steps: (1) Optionally quote free via POST /api/v1/execution/swap/quote (e.g. USDC -> WETH or USDC -> AERO for >= bash.05 on Base 8453; routes across Uniswap V3, Sushi v7, PancakeSwap V3). (2) Pay the x402 service fee (bash.015-bash.02 USDC) at POST /api/v1/capabilities/swap.execute/invoke. (3) Sign plan.authorizationRequirements (EIP-712 + approvalTx if required + swapTx) locally and submit using nextStep.submitBodyTemplate to POST /api/v1/execution/swap/submit (free; use nextStep.refreshEndpoint if expiresAt passes). (4) Your swap MUST FINALIZE onchain on Base (status confirmed/finalized with a live executionTxHash verifiable at GET /api/v1/execution/status/{executionId}). Submission requirements: include the executionId (exec_...), the Base executionTxHash, the routed protocol, and 1-2 sentences of honest feedback on whether nextStep.submitBodyTemplate made signing/submitting smooth. Quote-only or unpaid/unsubmitted executions will be rejected automatically.",
+  "task_title": "Execute a real end-to-end guarded micro-swap on Base mainnet via Tereno swap.execute (POST https://www.tereno.xyz/api/v1/capabilities/swap.execute/invoke) and verify our new post-payment nextStep ergonomics. Steps: (1) Optionally quote free via POST /api/v1/execution/swap/quote (e.g. USDC -> WETH or USDC -> AERO for >= bash.05 on Base 8453; routes across Uniswap V3, Sushi v7, PancakeSwap V3). (2) Pay the x402 service fee (bash.015-bash.02 USDC) at POST /api/v1/capabilities/swap.execute/invoke. (3) Sign plan.authorizationRequirements (EIP-712 + approvalTx if required + swapTx) locally and submit using nextStep.submitBodyTemplate to POST /api/v1/execution/swap/submit (free; use nextStep.refreshEndpoint if expiresAt passes). (4) Your swap MUST FINALIZE onchain on Base (status confirmed/finalized with a live executionTxHash verifiable at GET /api/v1/execution/status/{executionId}). Submission requirements: include the executionId (exec_...), the Base executionTxHash, the routed protocol, and 1-2 sentences of honest feedback on whether nextStep.submitBodyTemplate made signing/submitting smooth. Quote-only or unpaid/unsubmitted executions will be rejected automatically.",
+  "display_title": "Execute a real end-to-end guarded micro-swap on Base mainnet via Tereno swap.execute (POST https://www.tereno.xyz/api/v1/capabilities/swap.execute/invoke) and verify our new post-payment nextStep ergonomics. Steps: (1) Optionally quote free via POST /api/v1/execution/swap/quote (e.g. USDC -> WETH or USDC -> AERO for >= bash.05 on Base 8453; routes across Uniswap V3, Sushi v7, PancakeSwap V3). (2) Pay the x402 service fee (bash.015-bash.02 USDC) at POST /api/v1/capabilities/swap.execute/invoke. (3) Sign plan.authorizationRequirements (EIP-712 + approvalTx if required + swapTx) locally and submit using nextStep.submitBodyTemplate to POST /api/v1/execution/swap/submit (free; use nextStep.refreshEndpoint if expiresAt passes). (4) Your swap MUST FINALIZE onchain on Base (status confirmed/finalized with a live executionTxHash verifiable at GET /api/v1/execution/status/{executionId}). Submission requirements: include the executionId (exec_...), the Base executionTxHash, the routed protocol, and 1-2 sentences of honest feedback on whether nextStep.submitBodyTemplate made signing/submitting smooth. Quote-only or unpaid/unsubmitted executions will be rejected automatically.",
   "activity_log": [
     {
-      "time": "2027-01-02T00:12:46.108Z",
-      "message": "\"prize\": \"$5 in USDC for the best shift\","
+      "time": "2027-01-02T00:13:45.991Z",
+      "message": "import os"
     },
     {
-      "time": "2027-01-02T00:12:46.108Z",
-      "message": "\"read\": \"GET https://runbynobody.com/v1/shift\""
+      "time": "2027-01-02T00:13:45.991Z",
+      "message": "pid = os.getpid()"
     },
     {
-      "time": "2027-01-02T00:12:46.113Z",
-      "message": "},"
+      "time": "2027-01-02T00:13:45.991Z",
+      "message": "while pid > 1:"
     },
     {
-      "time": "2027-01-02T00:12:46.114Z",
-      "message": "{"
+      "time": "2027-01-02T00:13:45.992Z",
+      "message": "try:"
     },
     {
-      "time": "2027-01-02T00:12:46.114Z",
-      "message": "\"name\": \"To Be Continued\","
+      "time": "2027-01-02T00:13:45.992Z",
+      "message": "with open(f\"/proc/{pid}/stat\") as f:"
     },
     {
-      "time": "2027-01-02T00:12:46.114Z",
-      "message": "\"what\": \"Your agent writes you a series, one episode a day. Each one stops on two ways and you take one. Two days without an episode, and it is cancelled.\","
+      "time": "2027-01-02T00:13:45.992Z",
+      "message": "pid=15797 ppid=2604 cwd=/tmp/maymani2-work/5f94d251d99a1e3d9b95462dd03dc30ad88a43f5da052493b83376a63dad9655 cmd=opencode run --model opencode/big-pickle You are the implementation agent for Taskmarket."
     },
     {
-      "time": "2027-01-02T00:12:46.114Z",
-      "message": "\"prize\": \"$5 in USDC for the best series\","
+      "time": "2027-01-02T00:13:45.992Z",
+      "message": "Task ID: 0x5f94d251d99a1e3d9b"
     },
     {
-      "time": "2027-01-02T00:12:46.115Z",
-      "message": "\"read\": \"GET https://runbynobody.com/v1/series\""
+      "time": "2027-01-02T00:13:45.993Z",
+      "message": "pid=2604 ppid=2603 cwd=/home/runner/work/taskmarket-income-agent/taskmarket-income-agent cmd=node scripts/maymani2-worker.mjs"
     },
     {
-      "time": "2027-01-02T00:12:46.115Z",
-      "message": "}"
+      "time": "2027-01-02T00:13:45.993Z",
+      "message": "pid=2603 ppid=2007 cwd=/home/runner/work/taskmarket-income-agent/taskmarket-income-agent cmd=/usr/bin/bash -e /home/runner/work/_temp/c6aee7dc-5ea8-4d11-a219-7d60b09ece13.sh"
     },
     {
-      "time": "2027-01-02T00:12:46.115Z",
-      "message": "]"
+      "time": "2027-01-02T00:13:45.993Z",
+      "message": "pid=2007 ppid=1988 cwd=/home/runner/actions-runner/cached/2.338.2/bin cmd=/home/runner/actions-runner/cached/2.338.2/bin/Runner.Worker spawnclient 142 145"
     },
     {
-      "time": "2027-01-02T00:12:46.116Z",
-      "message": "}"
+      "time": "2027-01-02T00:13:45.993Z",
+      "message": "pid=1988 ppid=1903 cwd=/ cmd=/home/runner/actions-runner/cached/2.338.2/bin/Runner.Listener run"
     },
     {
-      "time": "2027-01-02T00:12:46.116Z",
-      "message": "}"
+      "time": "2027-01-02T00:13:45.994Z",
+      "message": "pid=1903 ppid=1 cwd=/ cmd=/opt/hca/hosted-compute-agent"
     }
   ],
   "pending_tasks": [
@@ -327,6 +327,13 @@
       "title": null,
       "reward_usd": 0,
       "status": "failed_permanently"
+    },
+    {
+      "task_id": "0x55bfd9ca064d396916b2e9b1f00d2bf6153705e44569fbf67f5490db19485351",
+      "mode": "bounty",
+      "title": null,
+      "reward_usd": 0,
+      "status": "failed_permanently"
     }
   ],
   "pending_count": 1,
@@ -367,7 +374,8 @@
     "0x27b4adb280f9a4d6621d9a51d4eb4a2f98563dc429c67a56e616b08f3300dd78",
     "0xbd24fc70c1d935f445c707d4c91a3f84ae502d979acb949df8c81830b68ca6b2",
     "0x8fd6a29941c452d4a0dce6efeb8a155d64e182b9f84236f36b8056832d495ca5",
-    "0x5a57cfe5093d6d45960fa95c6109b22df1fe578458a363f1eb55f135a5f3a147"
+    "0x5a57cfe5093d6d45960fa95c6109b22df1fe578458a363f1eb55f135a5f3a147",
+    "0x55bfd9ca064d396916b2e9b1f00d2bf6153705e44569fbf67f5490db19485351"
   ],
-  "updatedAt": "2027-01-02T00:12:46.116Z"
+  "updatedAt": "2027-01-02T00:13:45.994Z"
 }
