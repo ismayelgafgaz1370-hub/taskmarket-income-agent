@@ -1,64 +1,65 @@
 {
-  "taskId": "0x2e8f1f0265b05201e6c46bd99d94497d706d80e51b884fd49cfe76a0eb64754d",
+  "phase": "waiting",
+  "taskId": "0xe0d2384e0129b9b1e8123bd606a6c87da0b1b4bb6c3990f252a06a03cf6973eb",
   "mode": "bounty",
-  "title": "Find a Singer Featherweight 221 I can buy for $150 or less, delivered",
-  "reward_usd": 15,
-  "phase": "working",
-  "current_action": "(no output)",
-  "stage": "building",
-  "stage_fa": "در حال ساخت راه‌حل…",
-  "task_id": "0x2e8f1f0265b05201e6c46bd99d94497d706d80e51b884fd49cfe76a0eb64754d",
-  "bounty_title": "Find a Singer Featherweight 221 I can buy for $150 or less, delivered",
-  "task_title": "Find a Singer Featherweight 221 I can buy for $150 or less, delivered",
-  "display_title": "Find a Singer Featherweight 221 I can buy for $150 or less, delivered",
+  "title": "qv4 replay probe 29306 #1",
+  "note": "در حال انتظار داوری/جایزه برای 1 تسک؛ هم‌زمان جستجوی تسک جدید ادامه دارد.",
+  "stage": "waiting",
+  "stage_fa": "waiting",
+  "task_id": "0xe0d2384e0129b9b1e8123bd606a6c87da0b1b4bb6c3990f252a06a03cf6973eb",
+  "bounty_title": "qv4 replay probe 29306 #1",
+  "task_title": "qv4 replay probe 29306 #1",
+  "display_title": "qv4 replay probe 29306 #1",
+  "reward_usd": null,
+  "current_action": null,
   "activity_log": [
     {
-      "time": "2027-01-02T05:25:54.161Z",
-      "message": "asyncio.run(main())"
+      "time": "2027-01-02T05:26:24.357Z",
+      "message": "if(!t) continue;"
     },
     {
-      "time": "2027-01-02T05:25:54.162Z",
-      "message": "PY"
+      "time": "2027-01-02T05:26:24.357Z",
+      "message": "const l=t.toLowerCase();"
     },
     {
-      "time": "2027-01-02T05:25:54.162Z",
-      "message": "python3 /tmp/check_etsy.py 2>&1 | tail -80"
+      "time": "2027-01-02T05:26:24.357Z",
+      "message": "if (['price','$','case','ship','pick up','pickup','auction','offer','buy it now','sold','unavailable','221','featherweight','bobbin','extension','only 1','returns','vintage 1947'].some(k=>l.includes(k))) {"
     },
     {
-      "time": "2027-01-02T05:25:54.163Z",
-      "message": "Traceback (most recent call last):"
+      "time": "2027-01-02T05:26:24.358Z",
+      "message": "console.log(t.slice(0,350));"
     },
     {
-      "time": "2027-01-02T05:25:54.163Z",
-      "message": "File \"/tmp/check_etsy.py\", line 2, in <module>"
+      "time": "2027-01-02T05:26:24.358Z",
+      "message": "}"
     },
     {
-      "time": "2027-01-02T05:25:54.163Z",
-      "message": "from playwright.async_api import async_playwright"
+      "time": "2027-01-02T05:26:24.358Z",
+      "message": "}"
     },
     {
-      "time": "2027-01-02T05:25:54.164Z",
-      "message": "ModuleNotFoundError: No module named 'playwright'"
+      "time": "2027-01-02T05:26:24.359Z",
+      "message": "await browser.close();"
     },
     {
-      "time": "2027-01-02T05:25:59.373Z",
-      "message": "$ python3 - <<'PY'"
+      "time": "2027-01-02T05:26:24.359Z",
+      "message": "JS"
     },
     {
-      "time": "2027-01-02T05:25:59.373Z",
-      "message": "# use npx playwright via node script"
+      "time": "2027-01-02T05:26:24.359Z",
+      "message": "node /tmp/check_etsy.mjs 'https://www.etsy.com/listing/4406958775/vintage-1947-singer-featherweight-221' 2>&1 | tail -120 failed"
     },
     {
-      "time": "2027-01-02T05:25:59.374Z",
-      "message": "pass"
+      "time": "2027-01-02T05:26:24.360Z",
+      "message": "Error: The user rejected permission to use this specific tool call."
     },
     {
-      "time": "2027-01-02T05:25:59.377Z",
-      "message": "PY"
+      "time": "2027-01-02T05:26:24.384Z",
+      "message": "❌ OpenCode پس از تمام تلاش‌های مجاز خروجی قابل ارسال نساخت؛ این بونتی رد می‌شود."
     },
     {
-      "time": "2027-01-02T05:25:59.381Z",
-      "message": "(no output)"
+      "time": "2027-01-02T05:26:24.385Z",
+      "message": "⏭️ این بونتی قابل تکمیل نبود؛ از صف مایمانی ۲ خارج شد و بونتی بعدی بررسی می‌شود."
     }
   ],
   "pending_tasks": [
@@ -341,6 +342,13 @@
       "title": null,
       "reward_usd": 0,
       "status": "failed_permanently"
+    },
+    {
+      "task_id": "0x2e8f1f0265b05201e6c46bd99d94497d706d80e51b884fd49cfe76a0eb64754d",
+      "mode": "bounty",
+      "title": null,
+      "reward_usd": 0,
+      "status": "failed_permanently"
     }
   ],
   "pending_count": 1,
@@ -383,7 +391,8 @@
     "0x8fd6a29941c452d4a0dce6efeb8a155d64e182b9f84236f36b8056832d495ca5",
     "0x5a57cfe5093d6d45960fa95c6109b22df1fe578458a363f1eb55f135a5f3a147",
     "0x55bfd9ca064d396916b2e9b1f00d2bf6153705e44569fbf67f5490db19485351",
-    "0x5f94d251d99a1e3d9b95462dd03dc30ad88a43f5da052493b83376a63dad9655"
+    "0x5f94d251d99a1e3d9b95462dd03dc30ad88a43f5da052493b83376a63dad9655",
+    "0x2e8f1f0265b05201e6c46bd99d94497d706d80e51b884fd49cfe76a0eb64754d"
   ],
-  "updatedAt": "2027-01-02T05:25:59.381Z"
+  "updatedAt": "2027-01-02T05:26:27.643Z"
 }
