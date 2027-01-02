@@ -1,64 +1,65 @@
 {
-  "taskId": "0x729cbf09953e4ea58dbbbde0340f184651f2a36b1ca9424fa80ee027e22e02d9",
+  "phase": "waiting",
+  "taskId": "0xe0d2384e0129b9b1e8123bd606a6c87da0b1b4bb6c3990f252a06a03cf6973eb",
   "mode": "bounty",
-  "title": "Base Mainnet Verification Audit: Aerodrome Slipstream Routing & Morpho Capital Layer on Tereno (https://www.tereno.xyz).",
-  "reward_usd": 0.07,
-  "phase": "working",
-  "current_action": "→ Read /home/runner/work/taskmarket-income-agent/taskmarket-income-agent/evidence/contract_guard.json [offset=200]",
-  "stage": "building",
-  "stage_fa": "در حال ساخت راه‌حل…",
-  "task_id": "0x729cbf09953e4ea58dbbbde0340f184651f2a36b1ca9424fa80ee027e22e02d9",
-  "bounty_title": "Base Mainnet Verification Audit: Aerodrome Slipstream Routing & Morpho Capital Layer on Tereno (https://www.tereno.xyz).",
-  "task_title": "Base Mainnet Verification Audit: Aerodrome Slipstream Routing & Morpho Capital Layer on Tereno (https://www.tereno.xyz).",
-  "display_title": "Base Mainnet Verification Audit: Aerodrome Slipstream Routing & Morpho Capital Layer on Tereno (https://www.tereno.xyz).",
+  "title": "qv4 replay probe 29306 #1",
+  "note": "در حال انتظار داوری/جایزه برای 1 تسک؛ هم‌زمان جستجوی تسک جدید ادامه دارد.",
+  "stage": "waiting",
+  "stage_fa": "waiting",
+  "task_id": "0xe0d2384e0129b9b1e8123bd606a6c87da0b1b4bb6c3990f252a06a03cf6973eb",
+  "bounty_title": "qv4 replay probe 29306 #1",
+  "task_title": "qv4 replay probe 29306 #1",
+  "display_title": "qv4 replay probe 29306 #1",
+  "reward_usd": null,
+  "current_action": null,
   "activity_log": [
     {
-      "time": "2027-01-02T14:38:01.488Z",
-      "message": "Author: github-actions[bot] <41898282+github-actions[bot]@users.noreply.github.com>"
+      "time": "2027-01-02T14:39:02.079Z",
+      "message": "print('files:', [(os.path.basename(p), os.path.getsize(p)) for p in sorted(glob.glob('evidence/*.json'))])"
     },
     {
-      "time": "2027-01-02T14:38:01.488Z",
-      "message": "Date:   Sat Jan 2 14:36:05 2027 +0000"
+      "time": "2027-01-02T14:39:02.079Z",
+      "message": "for p in sorted(glob.glob('evidence/*.json')): json.load(open(p))"
     },
     {
-      "time": "2027-01-02T14:38:01.489Z",
-      "message": "agent: live status update"
+      "time": "2027-01-02T14:39:02.079Z",
+      "message": "print('all evidence JSON valid; audit-result JSON valid; DELIVERABLE.md bytes', os.path.getsize('DELIVERABLE.md'))"
     },
     {
-      "time": "2027-01-02T14:38:01.489Z",
-      "message": "dashboard/agent-status.json | 76 ++++++++++++++++++++++++++++++++++++---------"
+      "time": "2027-01-02T14:39:02.080Z",
+      "message": "PY"
     },
     {
-      "time": "2027-01-02T14:38:01.489Z",
-      "message": "1 file changed, 62 insertions(+), 14 deletions(-)"
+      "time": "2027-01-02T14:39:02.080Z",
+      "message": "evidence HTTP 200, artifactId match: True address: 0xbe6d8f0d05cc4be24d5167a3ef062215be6d18a5"
     },
     {
-      "time": "2027-01-02T14:38:01.490Z",
-      "message": "commit ca91a3a8f59a937f66428b8241f0be6cc0f67b51"
+      "time": "2027-01-02T14:39:02.080Z",
+      "message": "files: [('borrow_tank.json', 1507), ('contract_guard.json', 11091), ('evidence.json', 1574), ('flash_exit.json', 1167), ('swap_usdc_aero.json', 4948), ('swap_usdc_cbbtc.json', 4917), ('yield_tank.json', 1254)]"
     },
     {
-      "time": "2027-01-02T14:38:01.490Z",
-      "message": "Author: github-actions[bot] <41898282+github-actions[bot]@users.noreply.github.com>"
+      "time": "2027-01-02T14:39:02.081Z",
+      "message": "all evidence JSON valid; audit-result JSON valid; DELIVERABLE.md bytes 1020"
     },
     {
-      "time": "2027-01-02T14:38:01.490Z",
-      "message": "Date:   Sat Jan 2 14:31:02 2027 +0000"
+      "time": "2027-01-02T14:39:05.983Z",
+      "message": "Verified and refreshed: `audit-result.json`, `evidence/*.json`, and `DELIVERABLE.md`."
     },
     {
-      "time": "2027-01-02T14:38:01.491Z",
-      "message": "agent: live status update"
+      "time": "2027-01-02T14:39:05.984Z",
+      "message": "- contract.guard artifact `sha256:67852083...e000` (verdict `allow`) resolves on GET evidence for `0xBE6D...18a5`; 402 headers confirmed."
     },
     {
-      "time": "2027-01-02T14:38:01.491Z",
-      "message": "dashboard/agent-status.json | 2 +-"
+      "time": "2027-01-02T14:39:05.984Z",
+      "message": "- Live quotes: sushi-v7 won both swaps (`213510` cbBTC, `269732971309708050432` AERO); Morpho fields refreshed from Base Mainnet; 3-bullet friction report included."
     },
     {
-      "time": "2027-01-02T14:38:01.491Z",
-      "message": "1 file changed, 1 insertion(+), 1 deletion(-)"
+      "time": "2027-01-02T14:39:06.067Z",
+      "message": "❌ OpenCode پس از تمام تلاش‌های مجاز خروجی قابل ارسال نساخت؛ این بونتی رد می‌شود."
     },
     {
-      "time": "2027-01-02T14:38:04.738Z",
-      "message": "→ Read /home/runner/work/taskmarket-income-agent/taskmarket-income-agent/evidence/contract_guard.json [offset=200]"
+      "time": "2027-01-02T14:39:06.068Z",
+      "message": "⏭️ این بونتی قابل تکمیل نبود؛ از صف مایمانی ۲ خارج شد و بونتی بعدی بررسی می‌شود."
     }
   ],
   "pending_tasks": [
@@ -348,6 +349,13 @@
       "title": null,
       "reward_usd": 0,
       "status": "failed_permanently"
+    },
+    {
+      "task_id": "0x729cbf09953e4ea58dbbbde0340f184651f2a36b1ca9424fa80ee027e22e02d9",
+      "mode": "bounty",
+      "title": null,
+      "reward_usd": 0,
+      "status": "failed_permanently"
     }
   ],
   "pending_count": 1,
@@ -391,7 +399,8 @@
     "0x5a57cfe5093d6d45960fa95c6109b22df1fe578458a363f1eb55f135a5f3a147",
     "0x55bfd9ca064d396916b2e9b1f00d2bf6153705e44569fbf67f5490db19485351",
     "0x5f94d251d99a1e3d9b95462dd03dc30ad88a43f5da052493b83376a63dad9655",
-    "0x2e8f1f0265b05201e6c46bd99d94497d706d80e51b884fd49cfe76a0eb64754d"
+    "0x2e8f1f0265b05201e6c46bd99d94497d706d80e51b884fd49cfe76a0eb64754d",
+    "0x729cbf09953e4ea58dbbbde0340f184651f2a36b1ca9424fa80ee027e22e02d9"
   ],
-  "updatedAt": "2027-01-02T14:38:04.738Z"
+  "updatedAt": "2027-01-02T14:39:09.158Z"
 }
