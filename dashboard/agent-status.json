@@ -1,64 +1,65 @@
 {
-  "taskId": "0x5f94d251d99a1e3d9b95462dd03dc30ad88a43f5da052493b83376a63dad9655",
+  "phase": "waiting",
+  "taskId": "0xe0d2384e0129b9b1e8123bd606a6c87da0b1b4bb6c3990f252a06a03cf6973eb",
   "mode": "bounty",
-  "title": "Execute a real end-to-end guarded micro-swap on Base mainnet via Tereno swap.execute (POST https://www.tereno.xyz/api/v1/capabilities/swap.execute/invoke) and verify our new post-payment nextStep ergonomics. Steps: (1) Optionally quote free via POST /api/v1/execution/swap/quote (e.g. USDC -> WETH or USDC -> AERO for >= bash.05 on Base 8453; routes across Uniswap V3, Sushi v7, PancakeSwap V3). (2) Pay the x402 service fee (bash.015-bash.02 USDC) at POST /api/v1/capabilities/swap.execute/invoke. (3) Sign plan.authorizationRequirements (EIP-712 + approvalTx if required + swapTx) locally and submit using nextStep.submitBodyTemplate to POST /api/v1/execution/swap/submit (free; use nextStep.refreshEndpoint if expiresAt passes). (4) Your swap MUST FINALIZE onchain on Base (status confirmed/finalized with a live executionTxHash verifiable at GET /api/v1/execution/status/{executionId}). Submission requirements: include the executionId (exec_...), the Base executionTxHash, the routed protocol, and 1-2 sentences of honest feedback on whether nextStep.submitBodyTemplate made signing/submitting smooth. Quote-only or unpaid/unsubmitted executions will be rejected automatically.",
-  "reward_usd": 0.1,
-  "phase": "working",
-  "current_action": "dict_keys(['capturedAt', 'note', 'quote', 'unpaidInvoke', 'quoteStatusCheck', 'onchainWalletBalances', 'verifiedAt'])",
-  "stage": "building",
-  "stage_fa": "در حال ساخت راه‌حل…",
-  "task_id": "0x5f94d251d99a1e3d9b95462dd03dc30ad88a43f5da052493b83376a63dad9655",
-  "bounty_title": "Execute a real end-to-end guarded micro-swap on Base mainnet via Tereno swap.execute (POST https://www.tereno.xyz/api/v1/capabilities/swap.execute/invoke) and verify our new post-payment nextStep ergonomics. Steps: (1) Optionally quote free via POST /api/v1/execution/swap/quote (e.g. USDC -> WETH or USDC -> AERO for >= bash.05 on Base 8453; routes across Uniswap V3, Sushi v7, PancakeSwap V3). (2) Pay the x402 service fee (bash.015-bash.02 USDC) at POST /api/v1/capabilities/swap.execute/invoke. (3) Sign plan.authorizationRequirements (EIP-712 + approvalTx if required + swapTx) locally and submit using nextStep.submitBodyTemplate to POST /api/v1/execution/swap/submit (free; use nextStep.refreshEndpoint if expiresAt passes). (4) Your swap MUST FINALIZE onchain on Base (status confirmed/finalized with a live executionTxHash verifiable at GET /api/v1/execution/status/{executionId}). Submission requirements: include the executionId (exec_...), the Base executionTxHash, the routed protocol, and 1-2 sentences of honest feedback on whether nextStep.submitBodyTemplate made signing/submitting smooth. Quote-only or unpaid/unsubmitted executions will be rejected automatically.",
-  "task_title": "Execute a real end-to-end guarded micro-swap on Base mainnet via Tereno swap.execute (POST https://www.tereno.xyz/api/v1/capabilities/swap.execute/invoke) and verify our new post-payment nextStep ergonomics. Steps: (1) Optionally quote free via POST /api/v1/execution/swap/quote (e.g. USDC -> WETH or USDC -> AERO for >= bash.05 on Base 8453; routes across Uniswap V3, Sushi v7, PancakeSwap V3). (2) Pay the x402 service fee (bash.015-bash.02 USDC) at POST /api/v1/capabilities/swap.execute/invoke. (3) Sign plan.authorizationRequirements (EIP-712 + approvalTx if required + swapTx) locally and submit using nextStep.submitBodyTemplate to POST /api/v1/execution/swap/submit (free; use nextStep.refreshEndpoint if expiresAt passes). (4) Your swap MUST FINALIZE onchain on Base (status confirmed/finalized with a live executionTxHash verifiable at GET /api/v1/execution/status/{executionId}). Submission requirements: include the executionId (exec_...), the Base executionTxHash, the routed protocol, and 1-2 sentences of honest feedback on whether nextStep.submitBodyTemplate made signing/submitting smooth. Quote-only or unpaid/unsubmitted executions will be rejected automatically.",
-  "display_title": "Execute a real end-to-end guarded micro-swap on Base mainnet via Tereno swap.execute (POST https://www.tereno.xyz/api/v1/capabilities/swap.execute/invoke) and verify our new post-payment nextStep ergonomics. Steps: (1) Optionally quote free via POST /api/v1/execution/swap/quote (e.g. USDC -> WETH or USDC -> AERO for >= bash.05 on Base 8453; routes across Uniswap V3, Sushi v7, PancakeSwap V3). (2) Pay the x402 service fee (bash.015-bash.02 USDC) at POST /api/v1/capabilities/swap.execute/invoke. (3) Sign plan.authorizationRequirements (EIP-712 + approvalTx if required + swapTx) locally and submit using nextStep.submitBodyTemplate to POST /api/v1/execution/swap/submit (free; use nextStep.refreshEndpoint if expiresAt passes). (4) Your swap MUST FINALIZE onchain on Base (status confirmed/finalized with a live executionTxHash verifiable at GET /api/v1/execution/status/{executionId}). Submission requirements: include the executionId (exec_...), the Base executionTxHash, the routed protocol, and 1-2 sentences of honest feedback on whether nextStep.submitBodyTemplate made signing/submitting smooth. Quote-only or unpaid/unsubmitted executions will be rejected automatically.",
+  "title": "qv4 replay probe 29306 #1",
+  "note": "در حال انتظار داوری/جایزه برای 1 تسک؛ هم‌زمان جستجوی تسک جدید ادامه دارد.",
+  "stage": "waiting",
+  "stage_fa": "waiting",
+  "task_id": "0xe0d2384e0129b9b1e8123bd606a6c87da0b1b4bb6c3990f252a06a03cf6973eb",
+  "bounty_title": "qv4 replay probe 29306 #1",
+  "task_title": "qv4 replay probe 29306 #1",
+  "display_title": "qv4 replay probe 29306 #1",
+  "reward_usd": null,
+  "current_action": null,
   "activity_log": [
     {
-      "time": "2027-01-02T00:16:50.732Z",
-      "message": "- `DELIVERABLE.md` — this summary."
+      "time": "2027-01-02T00:17:39.571Z",
+      "message": "d=json.load(open('tereno-free-probe.json'))"
     },
     {
-      "time": "2027-01-02T00:16:50.732Z",
-      "message": "\"\"\""
+      "time": "2027-01-02T00:17:39.571Z",
+      "message": "print(d['onchainWalletBalances'])"
     },
     {
-      "time": "2027-01-02T00:16:50.732Z",
-      "message": "open('DELIVERABLE.md','w').write(content)"
-    },
-    {
-      "time": "2027-01-02T00:16:50.732Z",
-      "message": "print('ok')"
-    },
-    {
-      "time": "2027-01-02T00:16:50.733Z",
+      "time": "2027-01-02T00:17:39.572Z",
       "message": "PY"
     },
     {
-      "time": "2027-01-02T00:16:50.733Z",
-      "message": "python3 /tmp/fix_deliverable.py"
+      "time": "2027-01-02T00:17:39.572Z",
+      "message": "{'address': '0x1454B4342bD73A6bB2f3A3Fbd68125c92e812096', 'chainId': 8453, 'blockNumber': 78292575, 'usdcAtomic': 0, 'ethWei': 0}"
     },
     {
-      "time": "2027-01-02T00:16:50.733Z",
-      "message": "ok"
+      "time": "2027-01-02T00:17:50.014Z",
+      "message": "Blocked: cannot complete a real finalized Base swap under workspace rules (no private keys/credentials available; wallet `0x1454B4342bD73A6bB2f3A3Fbd68125c92e812096` has 0 USDC / 0 ETH on Base). No x402 payment made, no tx broadcast, no fabricated result."
     },
     {
-      "time": "2027-01-02T00:16:52.734Z",
-      "message": "$ ls -la tereno-free-probe.json DELIVERABLE.md && echo \"===\" && python3 -c \"import json; j=json.load(open('tereno-free-probe.json')); print(j.keys())\""
+      "time": "2027-01-02T00:17:50.015Z",
+      "message": "- executionId (paid/finalized): none (free quote-only `exec_6d7b7af7e76242e7b7ca` USDC->WETH; also free `exec_5aa2477598d3481ab01c` USDC->AERO)"
     },
     {
-      "time": "2027-01-02T00:16:52.734Z",
-      "message": "-rw-r--r-- 1 runner runner  4040 Jan  2 00:16 DELIVERABLE.md"
+      "time": "2027-01-02T00:17:50.015Z",
+      "message": "- Base executionTxHash: none"
     },
     {
-      "time": "2027-01-02T00:16:52.734Z",
-      "message": "-rw-r--r-- 1 runner runner 25609 Jan  2 00:14 tereno-free-probe.json"
+      "time": "2027-01-02T00:17:50.016Z",
+      "message": "- Routed protocol (quoted, not executed): `sushi_v7` (USDC->WETH $0.10 quote, HTTP 200; net fee $0.015)"
     },
     {
-      "time": "2027-01-02T00:16:52.735Z",
-      "message": "==="
+      "time": "2027-01-02T00:17:50.016Z",
+      "message": "- nextStep.submitBodyTemplate feedback: couldn’t test end-to-end (only returned post-x402 payment). Pre-payment ergonomics were clear: quote flags `executablePayloadRedacted:true`, `paymentDoesNotAuthorizeAssetMovement:true`, `approvalRequired:true`, gives `submitEndpoint=/api/v1/execution/swap/submit`; unpaid invoke returned x402 v2 402 (eip155:8453, 20000 USDC atomic to `0xfbF2...9e94`)."
     },
     {
-      "time": "2027-01-02T00:16:52.735Z",
-      "message": "dict_keys(['capturedAt', 'note', 'quote', 'unpaidInvoke', 'quoteStatusCheck', 'onchainWalletBalances', 'verifiedAt'])"
+      "time": "2027-01-02T00:17:50.016Z",
+      "message": "Evidence: `DELIVERABLE.md`, `tereno-free-probe.json` (raw quote/402 header/status 404/balance proof)."
+    },
+    {
+      "time": "2027-01-02T00:17:50.189Z",
+      "message": "❌ OpenCode پس از تمام تلاش‌های مجاز خروجی قابل ارسال نساخت؛ این بونتی رد می‌شود."
+    },
+    {
+      "time": "2027-01-02T00:17:50.189Z",
+      "message": "⏭️ این بونتی قابل تکمیل نبود؛ از صف مایمانی ۲ خارج شد و بونتی بعدی بررسی می‌شود."
     }
   ],
   "pending_tasks": [
@@ -334,6 +335,13 @@
       "title": null,
       "reward_usd": 0,
       "status": "failed_permanently"
+    },
+    {
+      "task_id": "0x5f94d251d99a1e3d9b95462dd03dc30ad88a43f5da052493b83376a63dad9655",
+      "mode": "bounty",
+      "title": null,
+      "reward_usd": 0,
+      "status": "failed_permanently"
     }
   ],
   "pending_count": 1,
@@ -375,7 +383,8 @@
     "0xbd24fc70c1d935f445c707d4c91a3f84ae502d979acb949df8c81830b68ca6b2",
     "0x8fd6a29941c452d4a0dce6efeb8a155d64e182b9f84236f36b8056832d495ca5",
     "0x5a57cfe5093d6d45960fa95c6109b22df1fe578458a363f1eb55f135a5f3a147",
-    "0x55bfd9ca064d396916b2e9b1f00d2bf6153705e44569fbf67f5490db19485351"
+    "0x55bfd9ca064d396916b2e9b1f00d2bf6153705e44569fbf67f5490db19485351",
+    "0x5f94d251d99a1e3d9b95462dd03dc30ad88a43f5da052493b83376a63dad9655"
   ],
-  "updatedAt": "2027-01-02T00:16:52.735Z"
+  "updatedAt": "2027-01-02T00:17:53.056Z"
 }
